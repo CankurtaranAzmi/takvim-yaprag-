@@ -1048,7 +1048,7 @@
     "url": "https://tr.wikipedia.org/wiki/8_Aral%C4%B1k",
     "revid": 36513038
   },
-  "guncelleme": "2026-11-28T15:13:14.748Z",
+  "guncelleme": "2026-11-29T15:15:18.158Z",
   "haberler": [
     {
       "id": "2025-haber-2459635",
@@ -1061,30 +1061,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-valiligi-nin-sokakta-kopek-beslenmesine-yonelik-kisitlamasina-karsi-dava-acildi-2459635"
       },
-      "konular": [
-        "İstanbul Barosu",
-        "İstanbul Valiliği",
-        "Sokak hayvanları"
-      ],
+      "konular": [],
       "yayin": "2025-12-08T16:13:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "İstanbul'daki sokak hayvanı besleme yasağı yargıya taşındı",
-      "ozet": "İstanbul Barosu Hayvan Hakları Merkezi, şehirde sokak hayvanlarının beslenmesini kısıtlayan valilik kararının yürütmesinin durdurulması ve iptali için mahkemeye başvurdu. Söz konusu genelgenin hukuki dayanaktan yoksun olduğunu belirten kurum, kararın uygulanması durumunda ortaya çıkabilecek olumsuz sonuçlara dikkat çekerek yargı sürecini başlattığını kamuoyuna açıkladı.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Davut_G%C3%BCl_%28cropped%29.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Davut_G%C3%BCl_%28cropped%29.jpg",
-        "genislik": 627,
-        "yukseklik": 803,
-        "orijinalGenislik": 627,
-        "yazar": "Yasin Akgül",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Davut_G%C3%BCl_(cropped).jpg",
-        "aciklama": "Gaziantep Valisi Davut Gül.",
-        "konu": "İstanbul Valiliği"
-      }
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2459732",
@@ -1097,17 +1077,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-macaristan-la-ticaret-hacmi-hedefimiz-10-milyar-dolar-2459732"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Viktor Orban",
-        "Türkiye-Macaristan ilişkileri"
-      ],
+      "konular": [],
       "yayin": "2025-12-08T21:06:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Türkiye ve Macaristan Arasında Ticaret Hedefi Belirlendi",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Macaristan Başbakanı Viktor Orban ile gerçekleştirdiği görüşmenin ardından düzenlenen basın toplantısında konuştu. İki ülke arasındaki ekonomik ilişkileri değerlendiren Erdoğan, ticaret hacmi için 10 milyar dolarlık bir hedef belirlediklerini açıkladı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2277037",
@@ -1120,16 +1093,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmmde-butce-maratonu-yarin-basliyor-2277037"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Bütçe"
-      ],
+      "konular": [],
       "yayin": "2024-12-08T09:38:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "TBMM Genel Kurulunda Bütçe Görüşmeleri Süreci Başlıyor",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulunda 2025 yılı bütçe kanun teklifi ile 2023 yılı kesin hesap kanun teklifinin ele alınacağı görüşmeler başlıyor. Söz konusu oturumlarda bütçe tasarısı üzerindeki değerlendirmeler yapılacak ve siyasi partiler kendi görüşlerini ifade edecekler. Meclis gündemine gelen bu mali düzenlemelerle ilgili süreç, milletvekillerinin katılımıyla gerçekleştirilecek.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2149531",
@@ -1142,16 +1109,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmm-genel-kurulunda-butce-mesaisi-basliyor-2149531"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Türkiye Cumhuriyeti bütçesi"
-      ],
+      "konular": [],
       "yayin": "2023-12-08T17:01:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "TBMM Genel Kurulu bütçe görüşmeleri için hazırlıklarını tamamladı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, 2024 yılına ait merkezi yönetim bütçe kanun teklifini değerlendirmek üzere bir araya geliyor. Söz konusu bütçe görüşmelerinin önümüzdeki hafta pazartesi günü itibarıyla başlaması planlandı. Meclis çatısı altında gerçekleştirilecek olan bu oturumlarda bütçe tasarısının detayları ele alınacak.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2149554",
@@ -1164,17 +1125,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/halkbank-kulupler-dunya-sampiyonasinda-yari-finalde-2149554"
       },
-      "konular": [
-        "Halkbank (erkek voleybol takımı)",
-        "FIVB Erkekler Kulüpler Dünya Şampiyonası",
-        "Voleybol"
-      ],
+      "konular": [],
       "yayin": "2023-12-08T17:46:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Halkbank Kulüpler Dünya Şampiyonası'nda Yarı Finale Çıktı",
-      "ozet": "Brezilya'da düzenlenen FIVB Erkekler Kulüpler Dünya Şampiyonası'nda mücadele eden Halkbank, turnuvadaki başarısını sürdürdü. Rakibi Sada Cruzeiro ile karşı karşıya gelen temsilcimiz, sahadan galibiyetle ayrılarak adını yarı finale yazdırdı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2009982",
@@ -1187,16 +1141,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/euro-ve-dolar-ne-kadar-oldu-8-aralik-2022-2009982"
       },
-      "konular": [
-        "Döviz kuru",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2022-12-08T09:52:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Döviz piyasalarında güncel veriler ve küresel eğilimler",
-      "ozet": "Dolar kuru uzun süredir devam eden yatay hareketliliğini koruyarak 18,6 seviyelerinde dengelendi. Küresel piyasalarda risk iştahının azaldığı gözlemlenirken, euro dolar paritesi yüzde 0,7 oranında değer kazanarak 1 seviyesinin üzerine çıktı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2009935",
@@ -1209,17 +1157,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/cumhurbaskani-kararlari-resmi-gazetede-yayimlandi-2009935"
       },
-      "konular": [
-        "Resmi Gazete",
-        "Kamulaştırma",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2022-12-08T07:08:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Resmi Gazete'de orman sınırları ve kamulaştırma kararları yayımlandı",
-      "ozet": "Resmi Gazete aracılığıyla duyurulan yeni kararlara göre Sakarya, Kocaeli, Zonguldak, Rize ve Balıkesir illerindeki belirli bölgeler orman sınırları dışına çıkarıldı. Aynı zamanda Rize'nin İyidere ilçesinde yer alan bazı taşınmazlar için acele kamulaştırma yapılmasına hükmedildi. Söz konusu düzenlemeler yürürlüğe girdi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1891140",
@@ -1232,17 +1173,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/milli-halterci-saziye-erdogan-dunya-sampiyonasinda-1-gumus-2-bronz-madalya-kazandi-1891140"
       },
-      "konular": [
-        "Şaziye Erdoğan",
-        "Halter",
-        "Dünya Halter Şampiyonası"
-      ],
+      "konular": [],
       "yayin": "2021-12-08T16:26:00+03:00",
       "puan": 15,
-      "durum": "elendi",
-      "baslik": "Şaziye Erdoğan Dünya Halter Şampiyonası'nda üç madalya kazandı",
-      "ozet": "Özbekistan'ın başkenti Taşkent'te düzenlenen Büyükler Dünya Halter Şampiyonası'nda milli sporcu Şaziye Erdoğan başarılı bir performans sergiledi. Organizasyonda mücadele eden Erdoğan, bir gümüş ve iki bronz madalya elde ederek kürsüde yer aldı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1891150",
@@ -1255,17 +1189,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/erdogan-akpli-vekili-yalanladi-konu-merkez-bankasi-rezervi-1891150"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Recep Tayyip Erdoğan",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2021-12-08T16:49:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan Merkez Bankası Rezervlerine İlişkin Açıklama Yaptı",
-      "ozet": "Katar ziyareti dönüşünde açıklamalarda bulunan Cumhurbaşkanı Recep Tayyip Erdoğan, Merkez Bankası rezerv miktarının 124 milyar dolar seviyesinde olduğunu belirtti. Bu açıklama, daha önce Türkiye Büyük Millet Meclisi çatısı altında rezervlerin hiçbir dönemde 128 milyar dolara ulaşmadığını savunan milletvekili Nilgün Ök'ün ifadeleriyle farklılık gösterdi. Söz konusu durum, ekonomi yönetimi ve rezerv miktarı üzerine yürütülen tartışmaları yeniden gündeme taşıdı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1797179",
@@ -1278,17 +1205,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/eczacibasi-vitra-cev-sampiyonlar-ligine-galibiyetle-basladi-1797179"
       },
-      "konular": [
-        "Eczacıbaşı (kadın voleybol takımı)",
-        "CEV Kadınlar Şampiyonlar Ligi",
-        "Voleybol"
-      ],
+      "konular": [],
       "yayin": "2020-12-08T23:25:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Eczacıbaşı VitrA Avrupa sahnesine galibiyetle giriş yaptı",
-      "ozet": "CEV Şampiyonlar Ligi D Grubu mücadelesinde sahaya çıkan Eczacıbaşı VitrA, turnuvadaki ilk sınavını başarıyla geçti. Alman temsilcisi Allianz MTV Stuttgart ile karşı karşıya gelen Türk ekibi, çekişmeli geçen müsabakayı 3-2 skorla kazanarak organizasyona iyi bir başlangıç yaptı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1797112",
@@ -1301,30 +1221,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/reuters-covidin-ikinci-dalgasi-erdoganin-kemer-sikma-politikalarindaki-kararliligini-test-edecek-1797112"
       },
-      "konular": [
-        "COVID-19 pandemisi",
-        "Recep Tayyip Erdoğan",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2020-12-08T15:36:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Ekonomik Politikalar ve Salgın Süreci Üzerine Değerlendirmeler",
-      "ozet": "Uluslararası bir haber ajansı, Türkiye ekonomisine dair bir analiz yayımladı. Söz konusu değerlendirmede, artan vaka sayıları ve olası ekonomik zorluklar karşısında Cumhurbaşkanı Recep Tayyip Erdoğan'ın izleyeceği mali politikaların ve faiz oranlarına yönelik tutumunun önem kazandığı ifade edildi. Salgının etkilerinin ekonomi üzerindeki baskıyı artırdığına dikkat çekildi.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1707046",
@@ -1337,16 +1237,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/15-yas-alti-balkan-badminton-sampiyonasinda-11-madalya-1707046"
       },
-      "konular": [
-        "Badminton",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2019-12-08T19:58:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "15 Yaş Altı Balkan Badminton Şampiyonası'nda Türkiye'ye 11 Madalya",
-      "ozet": "Romanya'nın başkenti Bükreş'te gerçekleştirilen 15 Yaş Altı Balkan Badminton Şampiyonası tamamlandı. Turnuvada mücadele eden milli sporcular, gösterdikleri performansla toplamda 11 madalya kazanarak organizasyonu başarıyla noktaladı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1707083",
@@ -1359,17 +1253,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/umut-nayir-son-dakika-golleri-sampiyonlugun-habercisidir-derler-1707083"
       },
-      "konular": [
-        "Umut Nayir",
-        "Beşiktaş (futbol takımı)",
-        "Süper Lig"
-      ],
+      "konular": [],
       "yayin": "2019-12-08T22:28:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Umut Nayir son dakika gollerinin önemine değindi",
-      "ozet": "Beşiktaş forması giyen genç futbolcu Umut Nayir, maçların son anlarında atılan gollerin şampiyonluk yolunda belirleyici bir işaret olduğunu ifade etti. Başarılı oyuncu, takımının elde ettiği sonuçlar üzerinden şampiyonluk hedefine dair iddialı açıklamalarda bulundu.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1163602",
@@ -1382,16 +1269,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bank-asya-avukatligi-yapmis-akpli-il-baskani-fikret-yeni-istifasini-sundu-1163602"
       },
-      "konular": [
-        "Adalet ve Kalkınma Partisi",
-        "Adana"
-      ],
+      "konular": [],
       "yayin": "2018-12-08T08:42:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Adana AKP İl Başkanı Fikret Yeni görevinden ayrıldı",
-      "ozet": "Adana il teşkilatında başkanlık görevini yürüten Fikret Yeni, istifa kararını kamuoyuyla paylaştı. Görevinden ayrılan Yeni, parti binasında düzenlenen veda buluşmasında yönetim kurulu üyeleri ve çalışanlarla bir araya gelerek vedalaştı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1164154",
@@ -1404,17 +1285,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/galatasarayin-ilk-11i-belli-oldu-mugdat-1164154"
       },
-      "konular": [
-        "Galatasaray (futbol takımı)",
-        "Çaykur Rizespor",
-        "Süper Lig"
-      ],
+      "konular": [],
       "yayin": "2018-12-08T17:43:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "Galatasaray ve Çaykur Rizespor Lig Mücadelesinde Karşılaşıyor",
-      "ozet": "Spor Toto Süper Lig'in on beşinci haftasında Galatasaray, kendi sahasında Çaykur Rizespor ile karşı karşıya geldi. Maç öncesinde ev sahibi ekibin sahaya çıkacak ilk on biri kamuoyu ile paylaşıldı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-881979",
@@ -1427,30 +1301,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/polonya-basbakani-beata-szydlo-istifa-etti-881979"
       },
-      "konular": [
-        "Beata Szydlo",
-        "Mateusz Morawiecki",
-        "Polonya"
-      ],
+      "konular": [],
       "yayin": "2017-12-08T09:19:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Polonya Başbakanı Beata Szydlo görevinden ayrıldı",
-      "ozet": "İki yıldır Polonya hükümetinin başında bulunan Beata Szydlo, görevini bıraktığını duyurdu. Szydlo'nun istifasının ardından boşalan başbakanlık koltuğu için Mateusz Morawiecki aday gösterildi. Morawiecki, mevcut hükümette başbakan yardımcısı ve kalkınma bakanı olarak görev yapıyordu.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg/960px-Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg/500px-Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1278,
-        "orijinalGenislik": 1899,
-        "yazar": "Kancelaria Premiera",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_(cropped).jpg",
-        "aciklama": "Mateusz Morawiecki Prezes Rady Ministrów",
-        "konu": "Mateusz Morawiecki"
-      }
+      "durum": "haber"
     },
     {
       "id": "2017-haber-882466",
@@ -1463,30 +1317,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdoganaihmin-kararlarinin-uygulanmasini-bekliyoruz-882466"
       },
-      "konular": [
-        "Batı Trakya Türkleri",
-        "Recep Tayyip Erdoğan",
-        "Gümülcine"
-      ],
+      "konular": [],
       "yayin": "2017-12-08T17:34:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Cumhurbaşkanı Erdoğan Batı Trakya Türkleri ile bir araya geldi",
-      "ozet": "Gümülcine ziyareti sırasında Batı Trakya Türklerine seslenen Cumhurbaşkanı Erdoğan, bölgedeki soydaşların Lozan Anlaşması ve Avrupa Birliği standartları çerçevesinde tüm haklardan faydalanması gerektiğini vurguladı. Konuşmasında Avrupa İnsan Hakları Mahkemesi tarafından alınan kararların hayata geçirilmesi konusundaki beklentisini dile getirdi. Bu adımların evrensel insan hakları ilkeleriyle uyumlu bir şekilde atılmasının önemine dikkat çekti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/20060515_Balkanatolia_Music_Group_from_Komotini_Rhodope_Greece_8.jpg/960px-20060515_Balkanatolia_Music_Group_from_Komotini_Rhodope_Greece_8.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/20060515_Balkanatolia_Music_Group_from_Komotini_Rhodope_Greece_8.jpg/500px-20060515_Balkanatolia_Music_Group_from_Komotini_Rhodope_Greece_8.jpg",
-        "genislik": 960,
-        "yukseklik": 624,
-        "orijinalGenislik": 1200,
-        "yazar": "Ggia",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:20060515_Balkanatolia_Music_Group_from_Komotini_Rhodope_Greece_8.jpg",
-        "aciklama": "Balkanatolia Music Group from Komotini, Rhodope, Thrace, Greece. The photograph is from the train station of Komotini.",
-        "konu": "Batı Trakya Türkleri"
-      }
+      "durum": "haber"
     },
     {
       "id": "2016-haber-642137",
@@ -1499,17 +1333,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-acilisina-katilmisti-dev-sut-fabrikasina-feto-operasyonu-642137"
       },
-      "konular": [
-        "Aynes Gıda",
-        "Denizli",
-        "FETÖ"
-      ],
+      "konular": [],
       "yayin": "2016-12-08T13:18:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Denizli merkezli gıda şirketine yönelik operasyon düzenlendi",
-      "ozet": "Denizli emniyet birimleri tarafından yürütülen soruşturma kapsamında Aynes Gıda isimli firmaya baskın yapıldı. Operasyon neticesinde şirket yönetim kurulunda yer alan isimlerin de aralarında bulunduğu toplam 17 kişi gözaltına alındı. Söz konusu şirket, geçmiş yıllarda üst düzey devlet yetkililerinin katılımıyla gerçekleştirilen açılış törenleriyle gündeme gelmişti.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-642352",
@@ -1522,18 +1349,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/akp-ve-mhp-anayasa-metninde-uzlasti-uzmanlar-uyariyor-15-temmuz-anayasasi-642352"
       },
-      "konular": [
-        "Türkiye Cumhuriyeti Anayasası değişikliği",
-        "Adalet ve Kalkınma Partisi",
-        "Milliyetçi Hareket Partisi"
-      ],
+      "konular": [],
       "yayin": "2016-12-08T20:25:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Anayasa değişikliği teklifi için uzlaşma sağlandı",
-      "ozet": "Adalet ve Kalkınma Partisi ile Milliyetçi Hareket Partisi temsilcileri, hazırlanan yeni anayasa metni üzerinde mutabakata vardı. Hazırlanan taslağın kısa süre içerisinde Türkiye Büyük Millet Meclisi başkanlığına teslim edilmesi planlanıyor. Söz konusu düzenleme hakkında hukukçular ve uzmanlar çeşitli değerlendirmelerde bulundu.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2015-haber-444807",
@@ -1546,17 +1365,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fed-karari-sonrasi-dolar-ne-olur-444807"
       },
-      "konular": [
-        "Federal Rezerv",
-        "Döviz kuru",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2015-12-08T12:08:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Finans piyasaları Fed faiz kararına odaklandı",
-      "ozet": "Yılın son dönemine girilirken yatırımcılar ve piyasa uzmanları gözlerini Amerika Birleşik Devletleri Merkez Bankası tarafından açıklanacak olan faiz kararına çevirdi. Söz konusu kararın finansal piyasalar üzerindeki olası etkileri ve döviz kurlarına yansımaları yakından takip ediliyor.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2015-haber-444750",
@@ -1569,30 +1381,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yilin-kisisi-anketinde-finale-kalanlar-belli-oldu-bagdadi-de-listede-444750"
       },
-      "konular": [
-        "Time (dergi)",
-        "Yılın Kişisi",
-        "Ebubekir el-Bağdadi"
-      ],
+      "konular": [],
       "yayin": "2015-12-08T11:13:00+03:00",
       "puan": 8,
-      "durum": "yazildi",
-      "baslik": "Time dergisinin Yılın Kişisi anketinde finale kalan isimler açıklandı",
-      "ozet": "Amerikan merkezli Time dergisi, geleneksel olarak gerçekleştirdiği Yılın Kişisi anketinin son aşamasına kalan sekiz adayı kamuoyuyla paylaştı. Listede yer alan isimler arasında Ebubekir el-Bağdadi de bulunuyor. Dergi yönetimi tarafından belirlenen bu adaylar, yıl boyunca dünya gündeminde öne çıkan figürler arasından seçildi.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mustafa_Kemal_Pasha_Time_magazine_Vol._I_No._4_Mar._24%2C_1923.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mustafa_Kemal_Pasha_Time_magazine_Vol._I_No._4_Mar._24%2C_1923.jpg",
-        "genislik": 400,
-        "yukseklik": 527,
-        "orijinalGenislik": 400,
-        "yazar": "Artist: Gordon Stevenson (1892-1982)TIME Magazine",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_Pasha_Time_magazine_Vol._I_No._4_Mar._24,_1923.jpg",
-        "aciklama": "The first president of the Republic of Turkey Mustafa Kemal Atatürk on the cover of the Time Magazine, Vol. I No. 4, March 24, 1923. Title: \"Mustapha Kemal Pasha\".",
-        "konu": "Time (dergi)"
-      }
+      "durum": "haber"
     },
     {
       "id": "2014-haber-158657",
@@ -1605,17 +1397,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-son-iki-ayin-zirvesinde-158657"
       },
-      "konular": [
-        "Dolar",
-        "Türk lirası",
-        "Döviz kuru"
-      ],
+      "konular": [],
       "yayin": "2014-12-08T12:25:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Dolar kuru iki ayın en yüksek seviyesine ulaştı",
-      "ozet": "Dolar, Türk Lirası karşısında değer kazanarak son iki aylık dönemdeki en yüksek noktasına çıktı. Piyasalardaki hareketlilik sonucunda döviz kurunda yaşanan bu yükseliş dikkat çekti.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2014-haber-158903",
@@ -1628,17 +1413,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-yukseldi-merkez-bankasi-mudahale-etti-158903"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Döviz kuru",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2014-12-08T15:45:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "Merkez Bankasından döviz kurlarına yönelik yeni müdahale kararı",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası döviz piyasasında yaşanan hareketliliğin ardından bir adım attı. Kurdaki dalgalanmaları dengelemek amacıyla günlük döviz satım ihale miktarını artırma kararı aldı. Bu kapsamda daha önce en az 20 milyon dolar olarak uygulanan ihale tutarı, ertesi günden itibaren en az 40 milyon dolara çıkarıldı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-16819",
@@ -1651,17 +1429,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/taraf-basbakana-dava-aciyor-16819"
       },
-      "konular": [
-        "Taraf (gazete)",
-        "Recep Tayyip Erdoğan",
-        "Türkiye'de siyaset"
-      ],
+      "konular": [],
       "yayin": "2013-12-08T10:14:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Taraf Gazetesi Başbakan Erdoğan Hakkında Suç Duyurusunda Bulunuyor",
-      "ozet": "Taraf gazetesi yönetimi, kendilerine yönelik vatana ihanet suçlamasında bulunan Başbakan Recep Tayyip Erdoğan hakkında hukuki süreç başlatma kararı aldı. Gazete temsilcileri, Başbakanın yargı organlarına talimat verdiği iddiasıyla savcılığa suç duyurusunda bulunacaklarını açıkladı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-389104",
@@ -1674,16 +1445,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakan-erdogan-bakanlarla-bir-araya-geldi-389104"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Adalet ve Kalkınma Partisi"
-      ],
+      "konular": [],
       "yayin": "2012-12-08T15:33:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Başbakan Erdoğan parti merkezinde bakanlarla görüştü",
-      "ozet": "Hafta sonu mesaisini parti genel merkezinde geçiren Başbakan ve AKP Genel Başkanı Recep Tayyip Erdoğan, kabinede yer alan bazı bakanları kabul etti. Gerçekleştirilen toplantıda gündemdeki konuların değerlendirildiği ifade edildi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-389142",
@@ -1696,17 +1461,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/turkiyenin-buyumesinden-payimizi-alalim-389142"
       },
-      "konular": [
-        "Memur-Sen",
-        "Ahmet Gündoğdu",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2012-12-08T19:36:00+03:00",
       "puan": 4,
-      "durum": "elendi",
-      "baslik": "Memur-Sen Genel Başkanı ekonomik büyümeden pay talep etti",
-      "ozet": "Memur-Sen Genel Başkanı Ahmet Gündoğdu, Türkiye ekonomisinin büyüme kaydettiği bir dönemde çalışanların da bu gelişmeden hak ettiği payı alması gerektiğini ifade etti. Ülke genelinde bir kriz yaşanmadığını belirten Gündoğdu, ekonomik ilerlemenin refah düzeyine yansıması gerektiğini vurguladı. Sendika temsilcisi, büyüme oranlarının çalışanların gelirlerine yansıtılması yönündeki beklentilerini dile getirdi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2011-haber-304072",
@@ -1719,30 +1477,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sike-yasasi-aynen-meclise-304072"
       },
-      "konular": [
-        "Şike davası",
-        "Türkiye Büyük Millet Meclisi",
-        "Abdullah Gül"
-      ],
+      "konular": [],
       "yayin": "2011-12-08T18:14:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Şike yasası Türkiye Büyük Millet Meclisi tarafından yeniden onaylandı",
-      "ozet": "Cumhurbaşkanı Abdullah Gül tarafından incelenmek üzere parlamentoya iade edilen şike düzenlemesi, herhangi bir değişiklik yapılmadan kabul edildi. Bakan Suat Kılıç, söz konusu yasal düzenlemenin Genel Kurul gündemine taşınacağını ifade etti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Abdullah_G%C3%BCl_Senate_of_Poland_%28cropped%29.JPG",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Abdullah_G%C3%BCl_Senate_of_Poland_%28cropped%29.JPG",
-        "genislik": 624,
-        "yukseklik": 854,
-        "orijinalGenislik": 624,
-        "yazar": "Michał Koziczyński",
-        "lisans": "CC BY-SA 3.0 pl",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Abdullah_G%C3%BCl_Senate_of_Poland_(cropped).JPG",
-        "aciklama": "President of Turkey Abdullah Gül in the Polish Senate",
-        "konu": "Abdullah Gül"
-      }
+      "durum": "haber"
     },
     {
       "id": "2011-haber-304068",
@@ -1755,30 +1493,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kasirgalar-depremlere-neden-olabilir-304068"
       },
-      "konular": [
-        "Kasırga",
-        "Deprem",
-        "Jeoloji"
-      ],
+      "konular": [],
       "yayin": "2011-12-08T18:05:00+03:00",
       "puan": 6,
-      "durum": "yazildi",
-      "baslik": "Tropikal Kasırgaların Depremleri Tetikleyebileceği İddia Edildi",
-      "ozet": "Bilim dünyasında yapılan yeni bir değerlendirme, tropikal kasırgaların yeryüzü hareketleri üzerindeki etkisini gündeme getirdi. Araştırmacılar, şiddetli fırtınaların yol açtığı toprak kaymalarının, yer kabuğundaki dengeleri değiştirerek sismik hareketliliği tetikleyebileceğini belirtti. Bu durum, doğa olayları arasındaki karmaşık etkileşimin daha yakından incelenmesi gerektiğini ortaya koydu.",
-      "kategori": "Bilim",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29.jpg/960px-Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29.jpg/500px-Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29.jpg",
-        "genislik": 960,
-        "yukseklik": 640,
-        "orijinalGenislik": 5568,
-        "yazar": "NASA/Goddard Space Flight Center",
-        "lisans": "CC BY 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210).jpg",
-        "aciklama": "iss056e162175 (Sept. 12, 2018) --- Cameras outside the International Space Station captured a stark and sobering view of Hurricane Florence the morning of Sept. 12 as it churned across the Atlantic in",
-        "konu": "Kasırga"
-      }
+      "durum": "haber"
     }
   ],
   "haberYillari": [

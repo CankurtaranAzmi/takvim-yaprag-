@@ -1184,7 +1184,7 @@
     "url": "https://tr.wikipedia.org/wiki/30_Kas%C4%B1m",
     "revid": 36735734
   },
-  "guncelleme": "2026-11-28T15:13:10.942Z",
+  "guncelleme": "2026-11-29T15:15:14.549Z",
   "haberler": [
     {
       "id": "2025-haber-2457241",
@@ -1205,8 +1205,8 @@
       "yayin": "2025-11-30T17:10:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Çanakkale Ayvacıkta heyelan sonucu kapanan yol trafiğe açıldı",
-      "ozet": "Çanakkale ilinin Ayvacık ilçesinde etkili olan aşırı yağışlar toprak kaymasına yol açtı. Meydana gelen heyelan nedeniyle Sazlı köyü sahil yolu geçici olarak ulaşıma kapandı. Bölgede gerçekleştirilen çalışmaların ardından yol yeniden araç trafiğine açıldı.",
+      "baslik": "Çanakkale Ayvacık'ta heyelan sonrası kapanan yol trafiğe açıldı",
+      "ozet": "Çanakkale'nin Ayvacık ilçesinde etkili olan şiddetli yağışlar toprak kaymasına yol açtı. Bu doğa olayı nedeniyle Sazlı köyü sahil yolu bir süreliğine araç geçişlerine kapatıldı. Ekiplerin bölgede yürüttüğü çalışmaların ardından yol tekrar ulaşıma uygun hale getirildi.",
       "kategori": "Ulaşım"
     },
     {
@@ -1227,8 +1227,8 @@
       "yayin": "2025-11-30T12:30:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Dikmen Halk Temsilcileri Meclisi faaliyete geçti",
-      "ozet": "Dikmen Halk Temsilcileri Meclisi, cumhuriyet değerlerini korumak ve toplumcu bir yönetim anlayışını hayata geçirmek amacıyla çalışmalarına resmen başladı. Söz konusu yapı, halk yararına bir düzen kurma hedefiyle yola çıktığını duyurdu.",
+      "baslik": "Dikmen Halk Temsilcileri Meclisi faaliyetlerine başladı",
+      "ozet": "Dikmen Halk Temsilcileri Meclisi, cumhuriyet değerlerini korumak ve halk odaklı bir yönetim anlayışını benimsemek amacıyla kuruldu. THTM bünyesinde yer alan bu yeni oluşum, toplumsal düzeni güçlendirmek için çalışmalarına resmen adım attı.",
       "kategori": "Siyaset"
     },
     {
@@ -1477,9 +1477,8 @@
         "url": "https://www.cumhuriyet.com.tr/haber/besiktasin-derbilerde-yuzu-daha-cok-gulmeye-basladi-1794980"
       },
       "konular": [
-        "Beşiktaş (futbol takımı)",
-        "Süper Lig",
-        "Derbi"
+        "Beşiktaş JK",
+        "Süper Lig"
       ],
       "yayin": "2020-11-30T11:05:00+03:00",
       "puan": 12,
@@ -1824,23 +1823,10 @@
       ],
       "yayin": "2013-11-30T16:43:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Başbakan Erdoğan tencere tava eylemlerine ilişkin değerlendirmelerde bulundu",
-      "ozet": "Dönemin Başbakanı Recep Tayyip Erdoğan, kamuoyunda tencere tava çalınarak gerçekleştirilen protesto gösterileri hakkında açıklama yaptı. Erdoğan, söz konusu eylemlerin niteliğine ve toplumsal yansımalarına dair görüşlerini kamuoyuyla paylaştı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "elendi",
+      "baslik": "Başbakan Erdoğan tencere ve tava eylemlerine ilişkin değerlendirme yaptı",
+      "ozet": "Dönemin Başbakanı Recep Tayyip Erdoğan, kamuoyunda tencere ve tava kullanılarak gerçekleştirilen protesto gösterileri hakkında açıklamalarda bulundu. Söz konusu eylemlerin niteliğine ve toplumsal yansımalarına dair görüşlerini paylaşan Erdoğan, bu tür tepki yöntemlerini değerlendirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2013-haber-14599",
@@ -1862,7 +1848,7 @@
       "puan": 6,
       "durum": "elendi",
       "baslik": "Fenerbahçe'nin ezeli rakiplerine karşı ligdeki istatistiksel üstünlüğü",
-      "ozet": "Süper Lig'de zirvede yer alan Fenerbahçe, Beşiktaş ile oynayacağı derbi mücadelesi öncesinde dikkat çeken bir istatistiğe sahip oldu. Sarı lacivertli ekip, son dönemde ligde karşılaştığı Beşiktaş ve Galatasaray maçlarında hem galibiyet sayısı hem de attığı gol miktarı bakımından rakiplerine karşı daha başarılı bir grafik çizdi.",
+      "ozet": "Süper Lig'de lider konumda bulunan Fenerbahçe, Beşiktaş ile oynayacağı derbi mücadelesi öncesinde dikkat çeken bir istatistiğe sahip. Sarı lacivertli ekip, son dönemde ligde karşılaştığı Beşiktaş ve Galatasaray maçlarında hem galibiyet sayısı hem de attığı gol miktarı bakımından rakiplerine karşı önde yer aldı.",
       "kategori": "Spor"
     },
     {

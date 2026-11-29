@@ -1147,7 +1147,7 @@
     "url": "https://tr.wikipedia.org/wiki/24_Kas%C4%B1m",
     "revid": 38692249
   },
-  "guncelleme": "2026-11-28T15:13:07.153Z",
+  "guncelleme": "2026-11-29T15:15:12.447Z",
   "haberler": [
     {
       "id": "2025-haber-2455461",
@@ -1160,17 +1160,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/kayyimin-sisli-belediye-meclisiyle-ilgili-karari-idare-mahkemesine-tasindi-2455461"
       },
-      "konular": [
-        "Şişli",
-        "Belediye meclisi",
-        "Kayyım"
-      ],
+      "konular": [],
       "yayin": "2025-11-24T16:12:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Şişli Belediye Meclisinin Yetkileri İçin Yargı Süreci Başladı",
-      "ozet": "Şişli Belediye Başkanı Resul Emrah Şahan'ın tutuklanması ve yerine kayyım atanmasının ardından işlevini yitiren belediye meclisinin yetkilerinin geri verilmesi talebiyle açılan davanın ilk duruşması Bölge İdare Mahkemesinde yapıldı. Söz konusu hukuki süreç, belediye meclisinin görevlerini yeniden yerine getirebilmesi amacıyla başlatıldı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2455433",
@@ -1183,17 +1176,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/galatasaray-sampiyonlar-ligi-nde-ilk-pesinde-2455433"
       },
-      "konular": [
-        "Galatasaray (futbol takımı)",
-        "Union Saint-Gilloise",
-        "UEFA Şampiyonlar Ligi"
-      ],
+      "konular": [],
       "yayin": "2025-11-24T15:06:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Galatasaray Avrupa arenasında Belçika temsilcisiyle karşılaşıyor",
-      "ozet": "UEFA Şampiyonlar Ligi grup aşamasının beşinci haftasında Galatasaray, sahasında Union Saint-Gilloise takımını ağırlamaya hazırlanıyor. Sarı kırmızılı ekip, bu müsabakayla birlikte tarihinde Belçika kulüplerine karşı dokuzuncu kez sahaya çıkmış olacak.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2272074",
@@ -1206,30 +1192,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/chp-kayyum-ve-siyasi-yasak-davalarinin-erdoganin-guvenligi-icin-2272074"
       },
-      "konular": [
-        "Cumhuriyet Halk Partisi",
-        "Özgür Özel",
-        "Kayyum"
-      ],
+      "konular": [],
       "yayin": "2024-11-24T04:00:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "CHP Genel Başkanı Özel belediye başkanlarını Ankara toplantısına çağırdı",
-      "ozet": "Cumhuriyet Halk Partisi Genel Başkanı Özgür Özel, Tunceli ve Ovacık belediyelerine yapılan görevlendirmelerin ardından bir değerlendirme süreci başlattı. Bu kapsamda parti bünyesindeki tüm belediye başkanlarını 30 Kasım tarihinde Ankara'da düzenlenecek olan toplantıya davet etti. Söz konusu atamaların ve siyasi yasak davalarının iktidarın kendi güvenliğini sağlama amacı taşıdığını ifade etti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%C3%96zg%C3%BCr_%C3%96zel_rally_in_%C4%B0zmir%2C_May_2026_37_%28cropped%29.jpg/960px-%C3%96zg%C3%BCr_%C3%96zel_rally_in_%C4%B0zmir%2C_May_2026_37_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%C3%96zg%C3%BCr_%C3%96zel_rally_in_%C4%B0zmir%2C_May_2026_37_%28cropped%29.jpg/500px-%C3%96zg%C3%BCr_%C3%96zel_rally_in_%C4%B0zmir%2C_May_2026_37_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1327,
-        "orijinalGenislik": 1836,
-        "yazar": "Koray",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:%C3%96zg%C3%BCr_%C3%96zel_rally_in_%C4%B0zmir,_May_2026_37_(cropped).jpg",
-        "aciklama": "Mutlak butlan kararı sonrası Özgür Özel'in İzmir'deki ilk mitingi",
-        "konu": "Özgür Özel"
-      }
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2272084",
@@ -1242,16 +1208,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/karsta-deprem-mi-oldu-24-kasim-2024-nerede-ne-zaman-deprem-oldu-2272084"
       },
-      "konular": [
-        "Deprem",
-        "Kars"
-      ],
+      "konular": [],
       "yayin": "2024-11-24T09:04:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Kars merkezli sarsıntı bölgede hissedildi",
-      "ozet": "Kars ilinde meydana gelen deprem çevre bölgelerde de hissedildi. Sarsıntının ardından bölge halkı depremin merkez üssü ve şiddeti hakkında bilgi almak için ilgili kurumların verilerini takip etti. Yetkililer tarafından yapılan açıklamalarla sarsıntının detayları kamuoyuyla paylaşıldı.",
-      "kategori": "Afet"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2144303",
@@ -1264,17 +1224,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dev-abdli-yatirim-bankasi-goldman-sachstan-faiz-kararina-iliskin-yeni-2144303"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Goldman Sachs",
-        "Faiz"
-      ],
+      "konular": [],
       "yayin": "2023-11-24T09:09:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Goldman Sachs Türkiye Cumhuriyet Merkez Bankası faiz beklentisini güncelledi",
-      "ozet": "ABD merkezli yatırım kuruluşu Goldman Sachs, Türkiye Cumhuriyet Merkez Bankası tarafından alınan son faiz kararını değerlendirdi. Banka, politika faizinin 250 baz puanlık bir artışla yüzde 42,50 seviyesine ulaşacağını ve bu hamlenin ardından mevcut sıkılaşma döngüsünün sona ereceğini öngördüğünü belirtti.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2144412",
@@ -1287,17 +1240,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/iyi-partide-toplu-istifa-para-muslugunun-basinda-olan-kisi-ile-2144412"
       },
-      "konular": [
-        "İYİ Parti",
-        "Bandırma",
-        "Siyaset"
-      ],
+      "konular": [],
       "yayin": "2023-11-24T12:48:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "İYİ Parti Bandırma teşkilatında toplu ayrılık kararı alındı",
-      "ozet": "Bandırma Demokrat Platformu Başkanı Adnan Erdan ve beraberindeki yaklaşık yüz kişilik grup, İYİ Parti üyeliğinden ayrılacaklarını duyurdu. Söz konusu grup, parti yönetimiyle yaşadıkları görüş ayrılıkları nedeniyle bu kararı aldıklarını belirtti. İstifa eden isimler, parti içindeki mali süreçlerin yönetimiyle ilgili eleştirilerini dile getirerek yollarını ayırdıklarını ifade etti.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2005643",
@@ -1310,17 +1256,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolartlnin-gozu-merkez-bankasinin-faiz-kararinda-dolar-ne-kadar-oldu-24-kasim-2022-2005643"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Dolar",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2022-11-24T09:31:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Merkez Bankası faiz kararı piyasalar tarafından takip ediliyor",
-      "ozet": "Dolar kuru 18,60 seviyelerinde yatay bir seyir izlerken gözler Türkiye Cumhuriyet Merkez Bankası tarafından açıklanacak faiz kararına çevrildi. Beklentiler, politika faizinin yüzde 9 seviyesine indirilerek yıl sonu için hedeflenen tek haneli rakamlara ulaşılması ve mevcut gevşeme sürecinin sonlandırılması yönünde yoğunlaştı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1887517",
@@ -1333,18 +1272,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/ajax-besiktas-macinda-sampiyonlar-ligi-tarihine-gecti-1887517"
       },
-      "konular": [
-        "UEFA Şampiyonlar Ligi",
-        "Ajax",
-        "Sebastian Haller"
-      ],
+      "konular": [],
       "yayin": "2021-11-24T22:51:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Ajax Şampiyonlar Ligi grup aşamasında tarihi bir başarıya ulaştı",
-      "ozet": "Beşiktaş ile oynadığı karşılaşmadan galibiyetle ayrılan Ajax, Şampiyonlar Ligi grup aşamasındaki ilk beş mücadelesini de kazanarak turnuva tarihinde bir ilki gerçekleştirdi. Hollanda ekibinin elde ettiği bu başarıda önemli rol oynayan Sebastian Haller, attığı gollerle organizasyonun istatistiklerine adını yazdırdı. Kulüp ve oyuncu bazında kırılan bu rekorlar, Avrupa futbolunda dikkat çeken bir gelişme olarak kayıtlara geçti.",
-      "kategori": "Spor",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1887516",
@@ -1357,17 +1288,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika--5inci-yargi-paketini-iceren-kanun-teklifi-tbmm-genel-kurulunda-kabul-edildi-1887516"
       },
-      "konular": [
-        "İcra ve İflas Kanunu",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2021-11-24T22:33:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Beşinci Yargı Paketi Türkiye Büyük Millet Meclisi Genel Kurulunda Onaylandı",
-      "ozet": "İcra ve İflas Kanunu ile çeşitli kanunlarda düzenlemeler öngören yasal teklif, Türkiye Büyük Millet Meclisi Genel Kurulunda yapılan görüşmelerin ardından kabul edildi. Kabul edilen yeni düzenleme ile birlikte vatandaşların haczedilen mallarının satış ve elden çıkarılma süreçlerinde kolaylık sağlanması hedeflendi.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1793532",
@@ -1380,29 +1304,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/arincin-istifasi-ve-reform-soyleminin-altinin-doldurulamamasinin-ardindan-dolar-yeniden-yukselise-gecti-1793532"
       },
-      "konular": [
-        "Dolar",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2020-11-24T19:39:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Döviz kurlarında yeniden yukarı yönlü hareketlilik gözlemlendi",
-      "ozet": "Ekonomi yönetimindeki değişikliklerin ardından bir süre gerileyen dolar kuru, piyasalardaki gelişmelerle birlikte tekrar yükselişe geçti. Söz konusu döviz kuru, gün içerisinde 8 Türk lirasının üzerine çıkarak yeniden değer kazandı.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/960px-USDnotes.png",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/500px-USDnotes.png",
-        "genislik": 960,
-        "yukseklik": 837,
-        "orijinalGenislik": 2380,
-        "yazar": "derivative work: Hidro (talk) USDnotes.jpg: The original uploader was Andyhi18 at English Wikipedia.",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:USDnotes.png",
-        "aciklama": "Includes new banknotes",
-        "konu": "Dolar"
-      }
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1793509",
