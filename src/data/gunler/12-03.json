@@ -1473,7 +1473,7 @@
     "url": "https://tr.wikipedia.org/wiki/3_Aral%C4%B1k",
     "revid": 38170407
   },
-  "guncelleme": "2026-11-29T15:15:15.631Z",
+  "guncelleme": "2026-11-30T18:39:34.268Z",
   "haberler": [
     {
       "id": "2025-haber-2458131",
@@ -1769,23 +1769,10 @@
       ],
       "yayin": "2020-12-03T21:36:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
+      "durum": "elendi",
       "baslik": "Türkiye salgın sürecinde birçok ülkeye destek sağladı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, küresel çapta etkili olan koronavirüs salgınıyla mücadele kapsamında yürütülen yardım faaliyetlerine dair açıklamalarda bulundu. Türkiye'nin bu süreçte 156 farklı ülkeye ve 9 uluslararası kuruluşa çeşitli alanlarda destek sunduğunu belirtti. Söz konusu yardımların salgının olumsuz etkilerini hafifletmek amacıyla gerçekleştirildiği ifade edildi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, küresel salgın döneminde Türkiye'nin uluslararası alandaki yardım faaliyetlerine değindi. Erdoğan, bu süreçte toplamda 156 farklı ülkeye ve 9 uluslararası kuruluşa çeşitli destekler ulaştırıldığını açıkladı. Türkiye'nin salgınla mücadele eden devletlere yönelik yardım çalışmalarının devam ettiği belirtildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1706005",
@@ -1807,7 +1794,7 @@
       "puan": 11,
       "durum": "yazildi",
       "baslik": "Finlandiya Başbakanı Antti Rinne görevinden ayrıldı",
-      "ozet": "Koalisyon ortağı olan Merkez Partisi, yaklaşan güven oylamasında karşı yönde oy kullanacağını bildirdi. Bu gelişmenin ardından Finlandiya Başbakanı Antti Rinne, hükümetteki desteğini kaybetmesi nedeniyle görevini bıraktığını duyurdu.",
+      "ozet": "Finlandiya hükümetinde yer alan Merkez Partisi, yapılacak güven oylamasında destek vermeyeceğini duyurdu. Bu gelişmenin ardından Başbakan Antti Rinne, görevini bırakma kararı aldı. Koalisyon ortağının tutumu sonrası yaşanan bu siyasi süreç, hükümetin istifasıyla sonuçlandı.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Finnish_Council_Presidency_priorities_debated_in_plenary_%2848308299127%29_%28cropped%29.jpg",
@@ -1893,16 +1880,17 @@
         "url": "https://www.cumhuriyet.com.tr/haber/youtubeun-en-fazla-kazanani-yilik-22-milyon-dolarla-8-yasinda-bir-cocuk-1159251"
       },
       "konular": [
-        "Ryan ToysReview",
+        "Ryan's World",
         "YouTube",
         "İnternet fenomenleri"
       ],
       "yayin": "2018-12-03T23:07:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "Youtube üzerinde en yüksek geliri sekiz yaşındaki bir çocuk elde etti",
-      "ozet": "Video içerik platformunda yayınladığı oyuncak inceleme videolarıyla tanınan sekiz yaşındaki bir çocuk, yıllık 22 milyon dolarlık kazancıyla platformun en çok gelir elde eden ismi oldu. Ryan isimli çocuğun yönettiği kanalı 17 milyonu aşkın kullanıcı takip ediyor.",
-      "kategori": "Teknoloji"
+      "durum": "yazildi",
+      "baslik": "Youtube platformunun en yüksek gelirli ismi sekiz yaşındaki bir çocuk oldu",
+      "ozet": "Video paylaşım sitesi üzerinden elde edilen yıllık kazanç verileri kamuoyuyla paylaşıldı. Listede ilk sırada, oyuncak incelemeleri yaptığı kanalıyla dikkat çeken sekiz yaşındaki Ryan yer aldı. On yedi milyonu aşkın abonesi bulunan kanalın sahibi, bir yıl içerisinde yirmi iki milyon dolarlık gelire ulaştı.",
+      "kategori": "Teknoloji",
+      "gorsel": null
     },
     {
       "id": "2017-haber-879091",
@@ -1923,8 +1911,8 @@
       "yayin": "2017-12-03T21:42:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Hakan Çavuşoğlu'ndan Kemal Kılıçdaroğlu'na yönelik proje iddiası",
-      "ozet": "Başbakan Yardımcısı Hakan Çavuşoğlu, CHP Genel Başkanı Kemal Kılıçdaroğlu'nun Cumhurbaşkanı Erdoğan ve yakın çevresiyle ilgili kamuoyuna sunduğu belgeler üzerinden değerlendirmelerde bulundu. Çavuşoğlu, muhalefet liderinin izlediği siyasi tutumu bir proje olarak tanımladı.",
+      "baslik": "Hakan Çavuşoğlu'ndan Kemal Kılıçdaroğlu'na yönelik açıklama",
+      "ozet": "Başbakan Yardımcısı Hakan Çavuşoğlu, Cumhuriyet Halk Partisi Genel Başkanı Kemal Kılıçdaroğlu'nun Cumhurbaşkanı Recep Tayyip Erdoğan ve yakın çevresiyle ilgili paylaştığı belgeler üzerine değerlendirmelerde bulundu. Çavuşoğlu, ana muhalefet liderinin tutumunu eleştirerek kendisinin bir proje olduğunu ifade etti.",
       "kategori": "Siyaset"
     },
     {
@@ -1992,8 +1980,8 @@
       "yayin": "2015-12-03T10:57:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Kasım ayında en yüksek fiyat artışı domateste yaşandı",
-      "ozet": "Tüketici fiyat endeksi verilerine göre kasım ayı içerisinde fiyatı en fazla yükselen ürün domates olarak belirlendi. Söz konusu sebzenin fiyatında yüzde kırkın üzerinde bir artış meydana geldi. Bu oranla domates, ayın zam şampiyonu oldu.",
+      "baslik": "Kasım ayında en çok fiyat artışı domateste yaşandı",
+      "ozet": "Tüketici fiyatları üzerinden yapılan hesaplamalara göre kasım ayında fiyatı en fazla yükselen ürün domates olarak belirlendi. Söz konusu sebzenin fiyatında yüzde 40,75 oranında bir artış meydana geldi. Bu yükselişle birlikte domates kasım ayının zam şampiyonu oldu.",
       "kategori": "Ekonomi"
     },
     {
@@ -2096,8 +2084,8 @@
       "yayin": "2013-12-03T13:40:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Muğla ve Marmaris teşkilatlarında aday belirleme süreci istifalar getirdi",
-      "ozet": "Adalet ve Kalkınma Partisi tarafından Muğla ve Marmaris bölgeleri için açıklanan adaylar parti içerisinde memnuniyetsizliğe yol açtı. Belirlenen isimlere tepki gösteren çok sayıda partili görevlerinden ayrılma kararı aldı.",
+      "baslik": "Muğla ve Marmaris teşkilatlarında aday belirleme süreci istifalara yol açtı",
+      "ozet": "Adalet ve Kalkınma Partisi tarafından Muğla ve Marmaris için açıklanan adaylar, yerel teşkilatlarda memnuniyetsizlik yarattı. Bu gelişmenin ardından çok sayıda partili görevlerinden ayrılma kararı aldı. İstifa eden isimler, aday belirleme yöntemine yönelik tepkilerini bu şekilde dile getirdi.",
       "kategori": "Siyaset"
     },
     {
@@ -2165,8 +2153,8 @@
       "yayin": "2011-12-03T13:20:00+03:00",
       "puan": 7,
       "durum": "yazildi",
-      "baslik": "Seyit Rıza'nın Torunu Başbakanlık'ta Görüşme Gerçekleştirdi",
-      "ozet": "Dersim olaylarının önemli isimlerinden Seyit Rıza'nın torunu olan Rüstem Polat, Başbakanlık binasına bir ziyaret gerçekleştirdi. Polat, bu ziyaret kapsamında Başbakan Yardımcısı Bülent Arınç ile bir araya gelerek görüşmelerde bulundu.",
+      "baslik": "Seyit Rıza'nın torunu Başbakanlık'ta görüşme gerçekleştirdi",
+      "ozet": "Dersim olaylarının sembol isimlerinden biri olan Seyit Rıza'nın torunu Rüstem Polat, Başbakanlık binasını ziyaret etti. Polat, burada Başbakan Yardımcısı Bülent Arınç ile bir araya gelerek görüşmelerde bulundu.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sey_Riza.jpg",
