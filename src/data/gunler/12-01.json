@@ -1131,7 +1131,7 @@
     },
     {
       "yil": 1949,
-      "metin": "Sebastián Piñera, Şilili milyarder iş insanı ve siyasetçi (ö. 2024)"
+      "metin": "Sebastián Piñera, Şilili milyarder iş adamı ve siyasetçi (ö. 2024)"
     },
     {
       "yil": 1952,
@@ -1405,7 +1405,7 @@
     },
     {
       "yil": 1998,
-      "metin": "Mazhar Apa, Türk iş insanı ve ressam (d. 1905)"
+      "metin": "Mazhar Apa, Türk iş adamı ve ressam (d. 1905)"
     },
     {
       "yil": 2004,
@@ -1546,15 +1546,19 @@
     {
       "yil": 2023,
       "metin": "Can Gürzap, Türk sinema, tiyatro ve dizi oyuncusu, yazar ve eğitmen (d. 1944)"
+    },
+    {
+      "yil": 2026,
+      "metin": "Michael Caine, İngiliz oyuncu (d. 1933)"
     }
   ],
   "ozelGunler": [],
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/1_Aral%C4%B1k",
-    "revid": 38117570
+    "revid": 38742169
   },
-  "guncelleme": "2026-11-30T18:39:33.580Z",
+  "guncelleme": "2026-12-02T01:33:17.684Z",
   "haberler": [
     {
       "id": "2025-haber-2457453",
@@ -1950,8 +1954,8 @@
       "yayin": "2019-12-01T16:00:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Down Sendromlular Judo Şampiyonasında İki Türk Sporcudan Altın Madalya",
-      "ozet": "Dünya Down Sendromlular Judo Şampiyonası kapsamında gerçekleşen müsabakalarda milli sporcular üstün bir başarı sergiledi. T23 kategorisinde mücadele eden Talha Ahmet Erdem, Türkiye adına bu branştaki ilk dünya şampiyonluğunu elde etti. Aynı organizasyonda T21 kategorisinde yarışan Doğukan Coşar da altın madalya kazanan diğer sporcu oldu.",
+      "baslik": "Dünya Down Sendromlular Judo Şampiyonasında Türkiye İki Altın Madalya Kazandı",
+      "ozet": "Dünya Down Sendromlular Judo Şampiyonasında mücadele eden sporcularımız önemli bir başarıya imza attı. T23 kategorisinde yarışan Talha Ahmet Erdem, altın madalya elde ederek Türkiye adına bu branştaki ilk dünya şampiyonluğunu kazandı. Aynı organizasyonda T21 kategorisinde mindere çıkan Doğukan Coşar da altın madalyanın sahibi oldu.",
       "kategori": "Spor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Judo_throw.jpg/960px-Judo_throw.jpg",
@@ -2060,30 +2064,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ilker-basbug-suriye-ic-savasini-esad-kazandi-877325"
       },
-      "konular": [
-        "Suriye İç Savaşı",
-        "İlker Başbuğ",
-        "Beşşar Esad"
-      ],
+      "konular": [],
       "yayin": "2017-12-01T09:27:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "İlker Başbuğ Suriye İç Savaşı Hakkında Değerlendirmelerde Bulundu",
-      "ozet": "Eski Genelkurmay Başkanı İlker Başbuğ, Uludağ Üniversitesi'nde düzenlenen bir söyleşiye katılarak Ortadoğu'daki gelişmeleri ele aldı. Osmanlı döneminden günümüze uzanan süreçte bölgedeki sorunları ve Kürt meselesinin kökenlerini değerlendiren Başbuğ, Suriye'deki çatışmaların sonuna gelindiğini ifade etti. IŞİD benzeri yapıların varlığı sona erdiğinde savaşın tamamen biteceğini belirten Başbuğ, mevcut durumda Esad yönetiminin galip geldiğini dile getirdi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
-        "genislik": 704,
-        "yukseklik": 499,
-        "orijinalGenislik": 704,
-        "yazar": "jan Sefti",
-        "lisans": "CC BY-SA 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
-        "aciklama": "The phrase \"Down with Bashar\" (yaskut Baššār), during the Syrian Uprising 2011.",
-        "konu": "Suriye İç Savaşı"
-      }
+      "durum": "haber"
     },
     {
       "id": "2016-haber-638500",
