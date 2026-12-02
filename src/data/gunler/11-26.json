@@ -999,7 +999,7 @@
     "url": "https://tr.wikipedia.org/wiki/26_Kas%C4%B1m",
     "revid": 38704934
   },
-  "guncelleme": "2026-11-30T18:39:31.836Z",
+  "guncelleme": "2026-12-02T01:33:14.808Z",
   "haberler": [
     {
       "id": "2025-haber-2456114",
@@ -1012,17 +1012,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dev-bankadan-altinda-yeni-rekor-tahmini-2026-yilinda-yeni-zirveler-gorulecek-2456114"
       },
-      "konular": [
-        "Altın",
-        "Deutsche Bank",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2025-11-26T15:20:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Deutsche Bank altın fiyatlarında yükseliş beklentisini paylaştı",
-      "ozet": "Deutsche Bank tarafından yayınlanan güncel analizde altın piyasasına dair iyimser öngörüler yer aldı. Küresel ölçekte artan yatırımcı talebinin fiyatları yukarı taşıdığı belirtilen raporda, önümüzdeki dönemde değerli metalin yeni zirvelere ulaşabileceği ifade edildi. Banka yetkilileri piyasadaki genel beklentinin yükseliş yönünde olduğunu vurguladı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2456128",
@@ -1035,16 +1028,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/12-dev-adam-in-dunya-kupasi-yolculugu-basliyor-2456128"
       },
-      "konular": [
-        "Türkiye millî basketbol takımı",
-        "FIBA Basketbol Dünya Kupası"
-      ],
+      "konular": [],
       "yayin": "2025-11-26T15:56:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "A Milli Erkek Basketbol Takımı Dünya Kupası Elemeleri'ne başlıyor",
-      "ozet": "A Milli Erkek Basketbol Takımı, 2027 Dünya Kupası Avrupa Elemeleri kapsamındaki ilk müsabakasında Bosna Hersek ile karşı karşıya gelecek. Kendi sahasında oynanacak olan bu önemli karşılaşma perşembe günü akşam saatlerinde gerçekleşecek.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2272868",
@@ -1057,17 +1044,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmm-plan-ve-butce-komisyonu-gorusmelerinde-tartismalar-yasanirken-chp-2272868"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Ulaştırma ve Altyapı Bakanlığı",
-        "Abdülkadir Uraloğlu"
-      ],
+      "konular": [],
       "yayin": "2024-11-26T11:20:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Ulaştırma ve Altyapı Bakanlığı bütçe görüşmelerinde gergin anlar yaşandı",
-      "ozet": "Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonu bünyesinde Ulaştırma ve Altyapı Bakanlığına ayrılan bütçe üzerine değerlendirmeler yapıldı. Bakan Abdülkadir Uraloğlu tarafından sunumun gerçekleştirildiği esnada çeşitli tartışmalar meydana geldi. Cumhuriyet Halk Partisi kanadından gelen tepkilerde özellikle kamu özel işbirliği projeleriyle sağlanan ödemeler eleştirildi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2145093",
@@ -1080,16 +1060,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/tbmmde-bu-hafta-fahis-fiyat-ve-vergi-istisnalari-gorusulecek-2145093"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2023-11-26T16:54:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Türkiye Büyük Millet Meclisi Genel Kurulu'nun Haftalık Gündemi",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, yeni haftada yoğun bir çalışma takvimiyle toplanmaya hazırlandı. Milletvekilleri, gündemlerinde yer alan çeşitli uluslararası anlaşmaların onaylanmasına ilişkin kanun tekliflerini değerlendirmek üzere mesai harcayacak. Ayrıca toplantılarda fahiş fiyat uygulamaları ve vergi istisnaları gibi ekonomi başlıkları da ele alınacak.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2145051",
@@ -1102,30 +1076,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/secil-erzanin-banka-kasasi-acildi-el-konuldu-2145051"
       },
-      "konular": [
-        "Seçil Erzan",
-        "Çorlu",
-        "Dolandırıcılık"
-      ],
+      "konular": [],
       "yayin": "2023-11-26T14:28:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Seçil Erzan'ın banka kasasında ve mal varlığında inceleme yapıldı",
-      "ozet": "Dolandırıcılık suçlamasıyla tutuklu bulunan banka müdürü Seçil Erzan'ın Çorlu'daki banka kasası yetkililer tarafından açıldı. Yapılan incelemeler sonucunda kasada altın bulunduğu tespit edildi. Ayrıca Erzan'ın Çorlu'da bir konut ve iş yeri ile Bozcaada'da bir bağ arazisine sahip olduğu belirlendi.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%C3%87orluMunicipality.jpg/960px-%C3%87orluMunicipality.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%C3%87orluMunicipality.jpg/500px-%C3%87orluMunicipality.jpg",
-        "genislik": 960,
-        "yukseklik": 599,
-        "orijinalGenislik": 4744,
-        "yazar": "CeeGee",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:%C3%87orluMunicipality.jpg",
-        "aciklama": "Municipal building in Çorlu, Tekirdağ, Turkey",
-        "konu": "Çorlu"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2006349",
@@ -1138,30 +1092,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/portekizli-yildiz-cristiano-ronaldo-dunya-kupasindaki-rekorlarini-guncelledi-2006349"
       },
-      "konular": [
-        "Cristiano Ronaldo",
-        "2022 FIFA Dünya Kupası",
-        "Portekiz millî futbol takımı"
-      ],
+      "konular": [],
       "yayin": "2022-11-26T12:28:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Cristiano Ronaldo Dünya Kupası tarihinde yeni bir rekora imza attı",
-      "ozet": "Katar ev sahipliğinde gerçekleştirilen 2022 FIFA Dünya Kupası müsabakalarında Portekiz milli takımında görev alan Cristiano Ronaldo, Gana ile yapılan karşılaşmada önemli bir başarıya ulaştı. Deneyimli futbolcu, bu maçta sergilediği performansla turnuva tarihindeki rekorlarına yenilerini ekleyerek kariyerindeki istatistiklerini geliştirdi.",
-      "kategori": "Spor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/960px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/500px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1439,
-        "orijinalGenislik": 2812,
-        "yazar": "Bryan Berlin",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
-        "aciklama": "Cristiano Ronaldo during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
-        "konu": "Cristiano Ronaldo"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2006350",
@@ -1174,17 +1108,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/yandas-isim-akp-ve-mhpde-konusulan-secim-tarihini-acikladi-2006350"
       },
-      "konular": [
-        "Adalet ve Kalkınma Partisi",
-        "Milliyetçi Hareket Partisi",
-        "Türkiye'de seçimler"
-      ],
+      "konular": [],
       "yayin": "2022-11-26T12:28:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Cumhur İttifakı için seçim tarihi kulislerde konuşulmaya başlandı",
-      "ozet": "Gazeteci Zafer Şahin, iktidar kanadında yer alan partilerin seçim takvimi üzerine yürüttüğü görüşmeleri kamuoyuyla paylaştı. Yapılan değerlendirmeler sonucunda Cumhur İttifakı bünyesinde öne çıkan tarihin 14 Mayıs olduğu ifade edildi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1887774",
@@ -1197,17 +1124,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/ibbnin-43-milyar-650-milyon-liralik-butcesi-kabul-edildi-1887774"
       },
-      "konular": [
-        "İstanbul Büyükşehir Belediyesi",
-        "Ekrem İmamoğlu",
-        "İstanbul"
-      ],
+      "konular": [],
       "yayin": "2021-11-26T00:33:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "İstanbul Büyükşehir Belediyesi'nin Gelecek Yıl Bütçesi Onaylandı",
-      "ozet": "İstanbul Büyükşehir Belediyesi'nin 2022 yılı mali planı meclis toplantısında görüşüldü. Toplamda 43 milyar 650 milyon lira olarak belirlenen bütçe teklifi yapılan oylama sonucunda oy çokluğuyla kabul edildi. Belediye başkanı Ekrem İmamoğlu sürece dair açıklamalarda bulundu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1888000",

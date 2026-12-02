@@ -1201,7 +1201,7 @@
     "url": "https://tr.wikipedia.org/wiki/28_Kas%C4%B1m",
     "revid": 38723665
   },
-  "guncelleme": "2026-11-30T18:39:32.534Z",
+  "guncelleme": "2026-12-02T01:33:16.215Z",
   "haberler": [
     {
       "id": "2025-haber-2456548",
@@ -1223,7 +1223,7 @@
       "puan": 16,
       "durum": "elendi",
       "baslik": "Yeniden Değerleme Oranı Yüzde 25.49 Olarak Belirlendi",
-      "ozet": "Hazine ve Maliye Bakanlığı, yılın enflasyon verilerine dayanan yeniden değerleme oranını yüzde 25.49 seviyesinde duyurdu. Söz konusu oranla birlikte idari cezalarda otomatik bir artış meydana geldi. Hazine ve Maliye Bakanı Mehmet Şimşek, vergi ve harç kalemlerindeki yükselişin daha sınırlı tutulması adına yürütülen çalışmalara değindi.",
+      "ozet": "Hazine ve Maliye Bakanlığı, kasım ayı enflasyon rakamlarına göre hesaplanan yeniden değerleme oranını yüzde 25.49 seviyesinde duyurdu. Bu oranla birlikte çeşitli ceza tutarlarında artış yaşanırken, vergi ve harç kalemlerine uygulanacak oranlar konusunda çalışmaların sürdüğü belirtildi. Bakan Mehmet Şimşek, vergi ve harçlardaki yükselişin daha sınırlı tutulması için çaba gösterdiklerini ifade etti.",
       "kategori": "Ekonomi"
     },
     {
@@ -1468,17 +1468,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/besiktasta-fenerbahce-derbisinin-kamp-kadrosu-belli-oldu-ljajic-yok-1794620"
       },
-      "konular": [
-        "Beşiktaş (futbol takımı)",
-        "Fenerbahçe (futbol takımı)",
-        "Süper Lig"
-      ],
+      "konular": [],
       "yayin": "2020-11-28T18:39:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Beşiktaş'ın Fenerbahçe Derbisi İçin Kamp Kadrosu Açıklandı",
-      "ozet": "Süper Lig'in onuncu haftasında oynanacak Fenerbahçe ve Beşiktaş karşılaşması öncesinde siyah beyazlı ekibin kamp kadrosu duyuruldu. Kadroda Adem Ljajic'in yer almadığı belirtildi. Beşiktaş, deplasmanda oynayacağı derbi mücadelesi için hazırlıklarını tamamladı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1704898",
@@ -1491,18 +1484,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmmde-ilk-kez-hdp-onergesi-kabul-edildi-1704898"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Halkların Demokratik Partisi",
-        "İçişleri Bakanlığı"
-      ],
+      "konular": [],
       "yayin": "2019-11-28T13:12:00+03:00",
       "puan": 14,
-      "durum": "yazildi",
-      "baslik": "Mecliste HDP tarafından sunulan bir önerge onaylandı",
-      "ozet": "Türkiye Büyük Millet Meclisi genel kurulunda HDP tarafından verilen bir önerge kabul edildi. Adalet ve Kalkınma Partisi milletvekillerinin de desteklediği bu karar neticesinde, İçişleri Bakanlığı bünyesindeki mülki idare amirlerinin birinci sınıf statüsünden çıkarılabilmesine olanak tanıyan düzenleme yürürlükten kaldırıldı. Böylece ilgili bakanlığa tanınan yetki sınırlandırılmış oldu.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1704913",
@@ -1515,29 +1500,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/maldivler-eski-basbakani-5-yil-hapis-cezasina-carptirildi-1704913"
       },
-      "konular": [
-        "Abdulla Yameen",
-        "Maldivler"
-      ],
+      "konular": [],
       "yayin": "2019-11-28T14:24:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Maldivler eski devlet başkanı Abdulla Yameen hapis cezası aldı",
-      "ozet": "Maldivler eski devlet başkanı Abdulla Yameen hakkında yürütülen hukuki süreç neticelendi. Mahkeme, eski liderin beş yıl boyunca hapis cezasına çarptırılmasına karar verdi. Ayrıca Yameen'in beş milyon dolar tutarında para cezası ödemesine hükmedildi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Abdulla_Yameen_Abdul_Gayoom_in_January_2014.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Abdulla_Yameen_Abdul_Gayoom_in_January_2014.jpg",
-        "genislik": 400,
-        "yukseklik": 537,
-        "orijinalGenislik": 400,
-        "yazar": "Prime Minister's Office",
-        "lisans": "GODL-India",
-        "lisansUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Abdulla_Yameen_Abdul_Gayoom_in_January_2014.jpg",
-        "aciklama": "The Prime Minister, Dr. Manmohan Singh meeting the President of the Republic of Maldives, Mr. Abdulla Yameen Abdul Gayoom, in New Delhi on January 02, 2014.",
-        "konu": "Abdulla Yameen"
-      }
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1154078",
@@ -1550,30 +1516,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-ve-putinden-dolar-karari-1154078"
       },
-      "konular": [
-        "S-400 füze sistemi",
-        "Vladimir Putin",
-        "Türkiye-Rusya ilişkileri"
-      ],
+      "konular": [],
       "yayin": "2018-11-28T13:35:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Türkiye ve Rusya Arasında S-400 Ödemeleri İçin Yeni Karar",
-      "ozet": "Rusya Devlet Başkanı Vladimir Putin, Türkiye ile gerçekleştirilecek S-400 hava savunma sistemi ticaretinde ABD dolarının kullanılmayacağını duyurdu. İki ülke arasındaki bu savunma sanayii alışverişinin ve sevkiyat sürecinin farklı para birimleri üzerinden yürütüleceği açıklandı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "genislik": 666,
-        "yukseklik": 917,
-        "orijinalGenislik": 666,
-        "yazar": "Kremlin.ru",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
-        "aciklama": "Vladimir Putin con il colonnello Vjacheslav Vedenin",
-        "konu": "Vladimir Putin"
-      }
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1153915",
@@ -1586,17 +1532,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sampiyonlar-ligi-maci-savas-alanina-dondu-1153915"
       },
-      "konular": [
-        "AEK (futbol takımı)",
-        "AFC Ajax",
-        "UEFA Şampiyonlar Ligi"
-      ],
+      "konular": [],
       "yayin": "2018-11-28T11:58:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "AEK ve Ajax Arasındaki Şampiyonlar Ligi Karşılaşmasında Gerginlik",
-      "ozet": "Yunanistan temsilcisi AEK ile Hollanda takımı Ajax arasında oynanan Şampiyonlar Ligi mücadelesi sırasında saha dışında ve tribünlerde istenmeyen olaylar yaşandı. İki kulübün karşı karşıya geldiği müsabaka esnasında yaşanan gerginlikler spor gündemine yansıdı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-875607",
@@ -1609,17 +1548,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/irlanda-basbakan-yardimcisi-fitzgerald-istifa-etti-875607"
       },
-      "konular": [
-        "Frances Fitzgerald",
-        "İrlanda"
-      ],
+      "konular": [],
       "yayin": "2017-11-28T18:36:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "İrlanda Başbakan Yardımcısı Frances Fitzgerald görevinden ayrıldı",
-      "ozet": "İrlanda hükümetinde Başbakan Yardımcısı olarak görev yapan Frances Fitzgerald, makamından istifa etme kararı aldığını duyurdu. Söz konusu gelişme, ülkede siyasi gündemin öne çıkan başlıklarından biri oldu.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2017-haber-875548",
@@ -1632,17 +1564,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-tum-ayvaliktaki-satilik-mahalleleri-tbmmye-tasidi-875548"
       },
-      "konular": [
-        "Ayvalık",
-        "Mehmet Tüm",
-        "Cumhuriyet Halk Partisi"
-      ],
+      "konular": [],
       "yayin": "2017-11-28T17:23:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Ayvalık'taki arazi satışları meclis gündemine taşındı",
-      "ozet": "Balıkesir milletvekili Mehmet Tüm, Ayvalık ilçesinde bulunan çok sayıda kırsal mahalledeki arazilerin Hazine tarafından ihaleyle satışa sunulması konusunu meclise taşıdı. Çamoba, Akçapınar, Bağyüzü ve Karaayıt gibi yerleşim yerlerinde yaşayan vatandaşların mağduriyetine dikkat çeken milletvekili, konuyla ilgili bir soru önergesi hazırlayarak yetkililerden açıklama talep etti.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-637066",
@@ -1655,17 +1580,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/eski-fenerbahceli-oyuncunun-simdiki-takimi-brezilyada-sampiyon-oldu-637066"
       },
-      "konular": [
-        "Palmeiras",
-        "Brezilya Série A",
-        "Edu Dracena"
-      ],
+      "konular": [],
       "yayin": "2016-11-28T13:59:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Palmeiras Brezilya Ligi şampiyonluğunu ilan etti",
-      "ozet": "Brezilya birinci futbol liginde mücadele eden Palmeiras, kendi sahasında karşılaştığı Chapecoense ekibini tek golle mağlup etti. Bu galibiyetle puanını yükselten takım, ligin bitimine bir hafta kala şampiyonluğunu garantiledi. Fenerbahçe forması giymiş olan Edu Dracena da şampiyonluk yaşayan kadroda yer aldı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-637247",
@@ -1678,16 +1596,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/hakkaride-3-ilcede-ozel-guvenlik-bolgesi-ilan-edildi-637247"
       },
-      "konular": [
-        "Hakkari",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2016-11-28T18:55:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Hakkari'nin Bazı Bölgelerinde Özel Güvenlik Uygulaması Başlatıldı",
-      "ozet": "Hakkari il merkezi ile üç farklı ilçede bulunan belirli bölgeler, güvenlik gerekçesiyle özel güvenlik alanı olarak belirlendi. Söz konusu bölgelerde uygulamanın on beş gün boyunca geçerli olacağı duyuruldu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2015-haber-435469",
@@ -1700,30 +1612,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-mit-tirlarini-dunyaya-duyurdular-435469"
       },
-      "konular": [
-        "MİT TIR'ları skandalı",
-        "Recep Tayyip Erdoğan",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2015-11-28T18:37:00+03:00",
       "puan": 5,
-      "durum": "yazildi",
-      "baslik": "Cumhurbaşkanı Erdoğan MİT TIR'ları Olayına İlişkin Açıklamalarda Bulundu",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, MİT'e ait araçların durdurulması ve içeriklerinin görüntülenmesi sürecine dair değerlendirmeler yaptı. Erdoğan, söz konusu araçların bir ajan aracılığıyla kontrol edilerek içeriklerinin uluslararası kamuoyuna ifşa edildiğini ifade etti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "haber"
     },
     {
       "id": "2015-haber-435227",
@@ -1736,30 +1628,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tarihin-en-buyuk-dijital-hirsizliginin-arkasindan-ruslar-cikti-435227"
       },
-      "konular": [
-        "Siber saldırı",
-        "FBI",
-        "Rusya"
-      ],
+      "konular": [],
       "yayin": "2015-11-28T14:27:00+03:00",
       "puan": 5,
-      "durum": "yazildi",
-      "baslik": "Dijital dünyada gerçekleştirilen büyük çaplı veri hırsızlığının faili belirlendi",
-      "ozet": "İnternet üzerindeki bir milyar ikiyüz milyon kullanıcı hesabının bilgilerinin ele geçirildiği siber saldırının arkasında Rusya bağlantılı bir grubun olduğu tespit edildi. Federal Soruşturma Bürosu tarafından yürütülen detaylı incelemeler sonucunda, tarihin en kapsamlı dijital hırsızlık olaylarından biri olarak kayıtlara geçen bu saldırının faillerine dair önemli bulgulara ulaşıldı.",
-      "kategori": "Teknoloji",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Vulnerabilit%C3%A9_par_type_depuis_1999.png",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Vulnerabilit%C3%A9_par_type_depuis_1999.png",
-        "genislik": 778,
-        "yukseklik": 470,
-        "orijinalGenislik": 778,
-        "yazar": "Mailcube024",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Vulnerabilit%C3%A9_par_type_depuis_1999.png",
-        "aciklama": "Distribution des vulnérabilités exploités de 1999 à 2016",
-        "konu": "Siber saldırı"
-      }
+      "durum": "haber"
     },
     {
       "id": "2014-haber-151143",
@@ -1772,17 +1644,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/havada-40-kisilik-rekor-151143"
       },
-      "konular": [
-        "Paraşüt",
-        "Hayko Cepkin",
-        "Selçuk"
-      ],
+      "konular": [],
       "yayin": "2014-11-28T21:43:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "İzmir'de paraşütle çoklu tutuşma rekoru kırıldı",
-      "ozet": "İzmir'in Selçuk ilçesinde bir araya gelen paraşütçüler, Türkiye çoklu tutuşma rekorunu geliştirdi. Aralarında Hayko Cepkin'in de bulunduğu grup, daha önce 24 kişiyle sınırlı olan rekoru 40 kişiye taşıyarak yeni bir başarıya imza attı. Türk Hava Kurumu lisanslı sporcuların katılımıyla gerçekleşen etkinlik, Türkiye'deki paraşütçülük faaliyetleri açısından önemli bir gelişme olarak kaydedildi.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2014-haber-151079",
@@ -1795,30 +1660,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/papa-ve-erdogandan-ortak-basin-toplantisi-151079"
       },
-      "konular": [
-        "Papa Franciscus",
-        "Recep Tayyip Erdoğan",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2014-11-28T16:15:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Papa Franciscus ve Cumhurbaşkanı Erdoğan Ankara'da görüştü",
-      "ozet": "Katolik dünyasının ruhani lideri Papa Franciscus, Türkiye'ye gerçekleştirdiği ziyaret kapsamında Cumhurbaşkanı Recep Tayyip Erdoğan ile bir araya geldi. İki lider, görüşmelerinin ardından basın mensuplarına ortak bir açıklama yaparak temaslarına dair değerlendirmelerde bulundu.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pope_Francis_Korea_Haemi_Castle_19.jpg/960px-Pope_Francis_Korea_Haemi_Castle_19.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pope_Francis_Korea_Haemi_Castle_19.jpg/500px-Pope_Francis_Korea_Haemi_Castle_19.jpg",
-        "genislik": 960,
-        "yukseklik": 1272,
-        "orijinalGenislik": 1797,
-        "yazar": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-        "lisans": "CC BY-SA 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19.jpg",
-        "aciklama": "2014 Pastoral Visit of Pope Francis to Korea Closing Mass for Asian Youth Day August 17, 2014 Haemi Castle, Seosan-si, Chungcheongnam-do",
-        "konu": "Papa Franciscus"
-      }
+      "durum": "haber"
     },
     {
       "id": "2013-haber-14011",
@@ -1831,16 +1676,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bu-bir-rekor-1-gunde-25-milyon-izlenme-14011"
       },
-      "konular": [
-        "Miley Cyrus",
-        "Müzik videosu"
-      ],
+      "konular": [],
       "yayin": "2013-11-28T17:22:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Miley Cyrus video klibiyle izlenme rekoru kırdı",
-      "ozet": "Miley Cyrus tarafından yayınlanan yeni müzik videosu, dijital platformlarda büyük bir ilgiyle karşılandı. Sanatçının klibi, sadece yirmi dört saatlik zaman dilimi içerisinde yirmi beş milyon kez izlenerek önemli bir başarıya ulaştı. Bu izlenme oranı, internet dünyasında kısa sürede ulaşılan en yüksek rakamlardan biri olarak kayıtlara geçti.",
-      "kategori": "Sanat"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-386574",
@@ -1853,16 +1692,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/talih-kusunda-yilbasi-heyecani-basliyor-386574"
       },
-      "konular": [
-        "Milli Piyango İdaresi",
-        "Piyango"
-      ],
+      "konular": [],
       "yayin": "2012-11-28T10:00:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "Milli Piyango yılbaşı biletleri satışa çıkıyor",
-      "ozet": "Milli Piyango yılbaşı özel çekilişi için hazırlanan biletler yarın itibarıyla vatandaşların alımına sunuldu. Bu yılki çekilişte verilecek olan 45 milyon liralık büyük ikramiye, kurumun tarihinde dağıtılan en yüksek tutar olarak kayıtlara geçti.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-386532",
@@ -1875,30 +1708,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbaglar-katliami-zamanasimina-giriyor-386532"
       },
-      "konular": [
-        "Başbağlar Katliamı",
-        "Kemaliye",
-        "Erzincan"
-      ],
+      "konular": [],
       "yayin": "2012-11-28T07:41:00+03:00",
       "puan": 6,
-      "durum": "yazildi",
-      "baslik": "Başbağlar köyündeki saldırı dosyası zamanaşımı riskiyle karşı karşıya",
-      "ozet": "Erzincan ilinin Kemaliye ilçesinde bulunan Başbağlar köyünde gerçekleşen ve otuz üç sivilin hayatını kaybettiği saldırı ile ilgili hukuki süreçte zamanaşımı süreci gündeme geldi. Bin dokuz yüz doksan üç yılında yaşanan bu acı olayla ilgili yürütülen soruşturma ve dava dosyası, hukuki takvim gereği zamanaşımı tehlikesiyle karşı karşıya kaldı.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Kemaliye_-_E%C4%9Fin.JPG/960px-Kemaliye_-_E%C4%9Fin.JPG",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Kemaliye_-_E%C4%9Fin.JPG/500px-Kemaliye_-_E%C4%9Fin.JPG",
-        "genislik": 960,
-        "yukseklik": 640,
-        "orijinalGenislik": 5184,
-        "yazar": "Mehmetaergun",
-        "lisans": "CC0",
-        "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Kemaliye_-_E%C4%9Fin.JPG",
-        "aciklama": "Kemaliye (Eğin), Erzincan",
-        "konu": "Kemaliye"
-      }
+      "durum": "haber"
     },
     {
       "id": "2011-haber-301378",
@@ -1911,30 +1724,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fuze-kalkanini-basbakanin-villasina-kurun-301378"
       },
-      "konular": [
-        "Kürecik Radar Üssü",
-        "Veli Ağbaba",
-        "Malatya"
-      ],
+      "konular": [],
       "yayin": "2011-11-28T13:15:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Kürecik füze savunma sistemi projesine muhalefetten eleştiri geldi",
-      "ozet": "Malatya Kürecik bölgesinde hayata geçirilmesi planlanan füze savunma sistemi projesi, siyaset dünyasında tartışmalara yol açtı. CHP Malatya Milletvekili Veli Ağbaba, söz konusu projenin bölgeye yerleştirilmesine karşı çıkarak uygulamayı sert bir dille eleştirdi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/FBX_T.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/FBX_T.jpg",
-        "genislik": 612,
-        "yukseklik": 365,
-        "orijinalGenislik": 612,
-        "yazar": "US Army employee",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:FBX_T.jpg",
-        "aciklama": "AN-TPY-2 radar",
-        "konu": "Kürecik Radar Üssü"
-      }
+      "durum": "haber"
     },
     {
       "id": "2011-haber-301446",
@@ -1947,30 +1740,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-time-yilin-kisisi-siralamasinda-birinci-301446"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Time (dergi)",
-        "Yılın Kişisi"
-      ],
+      "konular": [],
       "yayin": "2011-11-28T19:02:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Time dergisinin yılın kişisi anketinde Erdoğan birinci sırada yer aldı",
-      "ozet": "Time dergisi tarafından düzenlenen yılın kişisi oylamasında Recep Tayyip Erdoğan okuyucuların tercihiyle ilk sırada yer buldu. İnternet üzerinden gerçekleştirilen ve dünya genelinden yoğun katılımın olduğu bu oylama süreci neticesinde elde edilen sonuçlar kamuoyuyla paylaşıldı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "haber"
     }
   ],
   "haberYillari": [
