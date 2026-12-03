@@ -1142,7 +1142,7 @@
     "url": "https://tr.wikipedia.org/wiki/12_Aral%C4%B1k",
     "revid": 38117582
   },
-  "guncelleme": "2026-12-02T01:33:22.941Z",
+  "guncelleme": "2026-12-03T06:32:15.900Z",
   "haberler": [
     {
       "id": "2025-haber-2460916",
@@ -1426,10 +1426,23 @@
       ],
       "yayin": "2019-12-12T01:28:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Merih Demiral Şampiyonlar Ligi sahnesine ilk kez çıktı",
-      "ozet": "Juventus forması giyen milli futbolcu Merih Demiral, Bayer Leverkusen ile oynanan müsabakada görev alarak kariyerinde ilk defa Şampiyonlar Ligi deneyimi yaşadı. İtalyan ekibinin kadrosunda yer alan oyuncu, Avrupa futbolunun en prestijli turnuvasındaki ilk maçına bu karşılaşmayla adım attı.",
-      "kategori": "Spor"
+      "durum": "yazildi",
+      "baslik": "Merih Demiral Şampiyonlar Ligi sahnesinde ilk kez yer aldı",
+      "ozet": "Juventus forması giyen milli futbolcu Merih Demiral, Bayer Leverkusen ile oynanan karşılaşmada görev alarak kariyerinde ilk defa Şampiyonlar Ligi maçına çıktı. Başarılı savunma oyuncusu, Avrupa futbolunun en prestijli turnuvasındaki ilk deneyimini bu müsabakada yaşadı.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Merih_Demiral_2026.jpg/960px-Merih_Demiral_2026.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Merih_Demiral_2026.jpg/500px-Merih_Demiral_2026.jpg",
+        "genislik": 960,
+        "yukseklik": 1194,
+        "orijinalGenislik": 1059,
+        "yazar": "OmarZi64",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Merih_Demiral_2026.jpg",
+        "aciklama": "Merih Demiral (born 5 March 1998) is a Turkish professional footballer who plays as a centre-back for Saudi Pro League club Al-Ahli and Turkey national team.",
+        "konu": "Merih Demiral"
+      }
     },
     {
       "id": "2018-haber-1168119",
@@ -1774,7 +1787,7 @@
       "puan": 9,
       "durum": "elendi",
       "baslik": "Kuveyt'te genel seçimlerin ardından yeni hükümet oluşturuldu",
-      "ozet": "Kuveyt Emiri Sabah el-Ahmed el-Cabir es-Sabah, ülkede gerçekleştirilen genel seçimlerin sonrasında yeni kabineyi onayladı. Bir aralık tarihinde yapılan seçimin ardından yeni hükümet yapısı resmiyet kazandı.",
+      "ozet": "Kuveyt Emiri Sabah el-Ahmed el-Cabir es-Sabah, ülkede gerçekleştirilen genel seçimlerin sonrasında yeni kabineyi belirledi. Seçim sürecinin tamamlanmasıyla birlikte yönetim kadrosunda değişikliğe gidilerek yeni hükümet yapısı resmen kuruldu.",
       "kategori": "Siyaset"
     },
     {
@@ -1797,7 +1810,7 @@
       "puan": 8,
       "durum": "yazildi",
       "baslik": "Almanya Federal Meclisi sünnet düzenlemesini onayladı",
-      "ozet": "Almanya'da hükümet tarafından hazırlanan ve erkek çocuklarının sünnet edilmesine ilişkin yasal kuralları belirleyen tasarı Federal Meclis'te kabul edildi. Yapılan oylama sonucunda yasalaşan düzenleme, ülkede sünnet uygulamasıyla ilgili hukuki çerçeveyi oluşturdu.",
+      "ozet": "Almanya hükümeti tarafından hazırlanan ve erkek çocukların sünnet edilmesine ilişkin yasal çerçeveyi belirleyen tasarı Federal Meclis tarafından kabul edildi. Yapılan oylama sonucunda yasalaşan düzenleme, ülkede sünnet uygulamasına dair hukuki kuralları netleştirdi.",
       "kategori": "Siyaset",
       "gorsel": null
     },
@@ -1821,7 +1834,7 @@
       "puan": 6,
       "durum": "elendi",
       "baslik": "Kasım ayında yatırımcısına en yüksek reel getiriyi külçe altın sağladı",
-      "ozet": "Kasım ayı içerisinde gerçekleştirilen finansal analizler sonucunda, üretici fiyat endeksi baz alındığında en fazla kazandıran yatırım aracının külçe altın olduğu belirlendi. Söz konusu dönemde altın yüzde 2.27 oranında reel getiri elde etti. Üç aylık süreçte ise dolar, hem üretici hem de tüketici fiyat endekslerine göre yatırımcısına en az kaybettiren finansal enstrüman olarak kayıtlara geçti.",
+      "ozet": "Kasım ayı içerisinde gerçekleştirilen finansal değerlendirmeler sonucunda, üretici fiyat endeksi baz alındığında en fazla kazandıran yatırım aracı külçe altın oldu. Söz konusu dönemde altın yüzde 2.27 oranında reel getiri elde etti. Üç aylık süreçte ise dolar, hem üretici hem de tüketici fiyat endekslerine göre yatırımcısına en az kaybettiren finansal enstrüman olarak kayıtlara geçti.",
       "kategori": "Ekonomi"
     },
     {
