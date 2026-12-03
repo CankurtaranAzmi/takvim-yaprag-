@@ -1550,15 +1550,19 @@
     {
       "yil": 2026,
       "metin": "Michael Caine, İngiliz oyuncu (d. 1933)"
+    },
+    {
+      "yil": 2026,
+      "metin": "Warren Buffett, Amerikalı iş adamı ve yatırımcı (d. 1930)"
     }
   ],
   "ozelGunler": [],
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/1_Aral%C4%B1k",
-    "revid": 38742169
+    "revid": 38746738
   },
-  "guncelleme": "2026-12-02T01:33:17.684Z",
+  "guncelleme": "2026-12-03T06:32:10.545Z",
   "haberler": [
     {
       "id": "2025-haber-2457453",
@@ -1912,30 +1916,6 @@
       "kategori": "Spor"
     },
     {
-      "id": "2019-haber-1705553",
-      "yil": 2019,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Irak Başbakanı Adil Abdulmehdi’nin istifası kabul edildi",
-      "aciklama": "Irak Meclisi, Başbakan Adil Abdulmehdi’nin istifasını kabul etti",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/irak-basbakani-adil-abdulmehdinin-istifasi-kabul-edildi-1705553"
-      },
-      "konular": [
-        "Adil Abdulmehdi",
-        "Irak Parlamentosu",
-        "Irak"
-      ],
-      "yayin": "2019-12-01T14:51:00+03:00",
-      "puan": 16,
-      "durum": "yazildi",
-      "baslik": "Irak Parlamentosu Başbakan Adil Abdulmehdi'nin İstifasını Onayladı",
-      "ozet": "Irak meclisi, Başbakan Adil Abdulmehdi tarafından sunulan istifa dilekçesini değerlendirerek kararı onayladı. Ülkede yaşanan siyasi gelişmelerin ardından gerçekleşen bu oylama ile hükümetin görevden ayrılma süreci resmileşmiş oldu.",
-      "kategori": "Siyaset",
-      "gorsel": null
-    },
-    {
       "id": "2019-haber-1705564",
       "yil": 2019,
       "bolge": "turkiye",
@@ -2064,10 +2044,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ilker-basbug-suriye-ic-savasini-esad-kazandi-877325"
       },
-      "konular": [],
+      "konular": [
+        "Suriye İç Savaşı",
+        "İlker Başbuğ",
+        "Beşşar Esad"
+      ],
       "yayin": "2017-12-01T09:27:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İlker Başbuğ Suriye İç Savaşı Hakkında Değerlendirmelerde Bulundu",
+      "ozet": "Eski Genelkurmay Başkanı İlker Başbuğ, Uludağ Üniversitesi'nde düzenlenen bir söyleşiye katılarak Ortadoğu'daki gelişmeleri ele aldı. Osmanlı döneminden günümüze uzanan süreçte bölgedeki sorunları ve Kürt meselesinin kökenlerini değerlendiren Başbuğ, Suriye'deki çatışmaların sonuna gelindiğini ifade etti. IŞİD benzeri yapıların varlığı sona erdiğinde savaşın tamamen biteceğini belirten Başbuğ, mevcut durumda Esad yönetiminin galip geldiğini dile getirdi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "genislik": 704,
+        "yukseklik": 499,
+        "orijinalGenislik": 704,
+        "yazar": "jan Sefti",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "aciklama": "The phrase \"Down with Bashar\" (yaskut Baššār), during the Syrian Uprising 2011.",
+        "konu": "Suriye İç Savaşı"
+      }
     },
     {
       "id": "2016-haber-638500",
@@ -2347,8 +2347,8 @@
       "yayin": "2012-12-01T11:52:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "Mısır'da yeni anayasa taslağı için referandum tarihi belirlendi",
-      "ozet": "Mısır Cumhurbaşkanı Muhammed Mursi, hazırlanan yeni anayasa taslağının halk oylamasına sunulacağı tarihi açıkladı. Yapılan açıklamaya göre, ülke genelinde gerçekleştirilecek referandum süreci 15 Aralık tarihinde başlayacak.",
+      "baslik": "Mısır'da yeni anayasa için referandum tarihi belirlendi",
+      "ozet": "Mısır Cumhurbaşkanı Muhammed Mursi, hazırlanan yeni anayasa taslağının halk oylamasına sunulacağı tarihi açıkladı. Yapılan resmi duyuruya göre anayasa değişikliği süreci kapsamında referandum 15 Aralık tarihinde gerçekleştirilecek.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mohamed_Morsi-05-2013.jpg",
