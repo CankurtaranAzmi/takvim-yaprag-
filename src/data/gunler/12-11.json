@@ -1091,7 +1091,7 @@
     "url": "https://tr.wikipedia.org/wiki/11_Aral%C4%B1k",
     "revid": 38171615
   },
-  "guncelleme": "2026-12-03T06:32:15.104Z",
+  "guncelleme": "2026-12-04T14:29:24.936Z",
   "haberler": [
     {
       "id": "2025-haber-2460500",
@@ -1107,14 +1107,27 @@
       "konular": [
         "2023 Kahramanmaraş depremleri",
         "Hatay",
-        "Deprem"
+        "Deprem davası"
       ],
       "yayin": "2025-12-11T11:43:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Hatay'da yıkılan Asel Apartmanı davası depremden sonra başladı",
-      "ozet": "Hatay ilinde meydana gelen deprem felaketinde yerle bir olan ve dört vatandaşın hayatını kaybettiği Asel Apartmanı ile ilgili hukuki süreç başlatıldı. Söz konusu binanın yıkılmasına ilişkin dört sanığın yargılanacağı dava, deprem felaketinin üzerinden geçen otuz dört aylık sürenin ardından mahkemeye taşındı.",
-      "kategori": "Toplum"
+      "durum": "yazildi",
+      "baslik": "Hatay'daki Asel Apartmanı davası depremden uzun süre sonra başladı",
+      "ozet": "Hatay'da yaşanan büyük deprem felaketinde yıkılan ve dört vatandaşın hayatını kaybettiği Asel Apartmanı ile ilgili hukuki süreç başlatıldı. Söz konusu binanın yıkılmasına ilişkin soruşturma kapsamında dört sanık hakkında dava açıldı. Depremin üzerinden geçen otuz dört ayın ardından hazırlanan iddianame ile sorumluların yargılanmasına geçildi.",
+      "kategori": "Afet",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/960px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/500px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
+        "genislik": 960,
+        "yukseklik": 960,
+        "orijinalGenislik": 1400,
+        "yazar": "Adem",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
+        "aciklama": "2023 Turkey–Syria earthquake",
+        "konu": "2023 Kahramanmaraş depremleri"
+      }
     },
     {
       "id": "2025-haber-2460558",
@@ -1290,13 +1303,13 @@
       "konular": [
         "Avrupa Tekvando Şampiyonası",
         "Tekvando",
-        "Türkiye"
+        "Saraybosna"
       ],
       "yayin": "2020-12-11T20:31:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Avrupa Tekvando Şampiyonası'nda Türkiye'ye Üç Madalya",
-      "ozet": "Bosna Hersek'in başkenti Saraybosna'da gerçekleştirilen Avrupa Tekvando Şampiyonası'nda milli sporcularımız başarılı sonuçlar elde etti. Avrupa Tekvando Birliği tarafından organize edilen turnuvada Türkiye, dört kadın ve dört erkek sporcudan oluşan bir ekiple mücadele etti. Organizasyon sonunda milli tekvandocularımız toplamda üç madalya kazanarak yurda döndü.",
+      "baslik": "Milli Tekvandocular Avrupa Şampiyonası'ndan Üç Madalya ile Döndü",
+      "ozet": "Bosna Hersek'in başkenti Saraybosna'da organize edilen Avrupa Tekvando Şampiyonası sona erdi. Avrupa Tekvando Birliği tarafından gerçekleştirilen bu organizasyonda Türkiye, dört kadın ve dört erkek sporcudan oluşan bir ekiple yer aldı. Müsabakalar sonucunda Türk sporcular toplamda üç madalya kazanarak organizasyonu tamamladı.",
       "kategori": "Spor"
     },
     {
@@ -1429,13 +1442,14 @@
       },
       "konular": [
         "Türkiye ekonomisi",
-        "Türkiye İstatistik Kurumu"
+        "Türkiye İstatistik Kurumu",
+        "Gayrisafi yurtiçi hasıla"
       ],
       "yayin": "2017-12-11T10:06:00+03:00",
       "puan": 11,
       "durum": "yazildi",
       "baslik": "Türkiye ekonomisi üçüncü çeyrekte yüzde 11,1 oranında büyüdü",
-      "ozet": "Türkiye İstatistik Kurumu, yılın üçüncü çeyreğine ilişkin ekonomik büyüme verilerini kamuoyuyla paylaştı. Açıklanan verilere göre gayrisafi yurtiçi hasıla, zincirlenmiş hacim endeksi baz alınarak bir önceki yılın aynı dönemine kıyasla yüzde 11,1 seviyesinde artış gösterdi.",
+      "ozet": "Türkiye İstatistik Kurumu, yılın üçüncü dönemine ilişkin ekonomik büyüme verilerini kamuoyuyla paylaştı. Yapılan hesaplamalara göre ülke ekonomisi, bir önceki yılın aynı dönemine kıyasla zincirlenmiş hacim endeksine göre yüzde 11,1 oranında artış gösterdi. Bu sonuçla birlikte Türkiye ekonomisi yılın üçüncü çeyreğinde çift haneli büyüme kaydetmiş oldu.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/960px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
@@ -1471,7 +1485,7 @@
       "puan": 7,
       "durum": "yazildi",
       "baslik": "Polonya'da Mateusz Morawiecki Başbakanlık Görevine Başladı",
-      "ozet": "Polonya'da hükümetin yeni lideri olarak belirlenen Mateusz Morawiecki, düzenlenen törenle birlikte görevi resmen üstlendi. Cumhurbaşkanı Andrzej Duda tarafından gerçekleştirilen devir teslim süreciyle birlikte yeni başbakan makamına yerleşti.",
+      "ozet": "Polonya'da hükümetin yeni lideri Mateusz Morawiecki, Cumhurbaşkanı Andrzej Duda ile bir araya geldi. Gerçekleşen devir teslim töreninin ardından Morawiecki resmen başbakanlık görevini üstlendi.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg/960px-Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg",
@@ -1701,13 +1715,13 @@
       },
       "konular": [
         "Kick boks",
-        "Spor kazası"
+        "Spor kazaları"
       ],
       "yayin": "2013-12-11T21:34:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Kick boks müsabakasında sporcu hayatını kaybetti",
-      "ozet": "Düzenlenen kick boks şampiyonası sırasında bir sporcu müsabaka esnasında fenalaştı. Sporcunun başına aldığı darbeler neticesinde yaşamını yitirdiği ifade edildi.",
+      "baslik": "Kick Boks Müsabakasında Hayatını Kaybeden Sporcu",
+      "ozet": "Gerçekleştirilen bir kick boks şampiyonası sırasında bir sporcu müsabaka esnasında fenalaştı. Sporcunun başına aldığı darbelerin ardından durumu kötüleştiği ve yaşanan olay sonucunda hayatını kaybettiği belirtildi.",
       "kategori": "Spor"
     },
     {
@@ -1823,8 +1837,8 @@
       "yayin": "2011-12-11T08:14:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "Muharrem İnce hakkında dokunulmazlık fezlekesi hazırlandı",
-      "ozet": "Pamukova Cumhuriyet Savcılığı tarafından hazırlanan fezleke Türkiye Büyük Millet Meclisi başkanlığına ulaştırıldı. Cumhuriyet Halk Partisi Grup Başkanvekili Muharrem İnce'nin iktidara yönelik eleştirileri nedeniyle dokunulmazlığının kaldırılması ve yargılanması talep edildi. Söz konusu gelişme meclis tarihinde bir ilk olarak kayıtlara geçti.",
+      "baslik": "Muharrem İnce Hakkında Dokunulmazlık Fezlekesi Hazırlandı",
+      "ozet": "Pamukova Cumhuriyet Savcılığı tarafından hazırlanan bir fezleke Türkiye Büyük Millet Meclisi'ne ulaştırıldı. Söz konusu dosyada, Cumhuriyet Halk Partisi Grup Başkanvekili Muharrem İnce'nin iktidara yönelik eleştirileri gerekçe gösterilerek yasama dokunulmazlığının kaldırılması ve yargılanması talep edildi. Bu gelişme, meclis tarihinde bir milletvekilinin eleştirileri nedeniyle dokunulmazlığının kaldırılmasının istendiği nadir örneklerden biri olarak kayıtlara geçti.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Muharrem_%C4%B0nce_in_2023_%28cropped%29.jpg",

@@ -962,7 +962,7 @@
     "url": "https://tr.wikipedia.org/wiki/7_Aral%C4%B1k",
     "revid": 38171157
   },
-  "guncelleme": "2026-12-03T06:32:13.249Z",
+  "guncelleme": "2026-12-04T14:29:23.089Z",
   "haberler": [
     {
       "id": "2025-haber-2459255",
@@ -1162,16 +1162,29 @@
         "url": "https://www.cumhuriyet.com.tr/dunya/mozambik-eski-cumhurbaskaninin-ogluna-12-yil-hapis-cezasi-2009740"
       },
       "konular": [
+        "Armando Guebuza",
         "Mozambik",
         "Yolsuzluk"
       ],
       "yayin": "2022-12-07T12:45:00+03:00",
       "puan": 11,
       "durum": "yazildi",
-      "baslik": "Mozambik eski devlet başkanının oğluna yolsuzluktan hapis cezası",
-      "ozet": "Mozambik'te görülen bir yolsuzluk davasında eski Cumhurbaşkanının oğlu suçlu bulundu. Mahkeme heyeti, sanığın karıştığı usulsüzlükler nedeniyle on iki yıl hapis cezası ile cezalandırılmasına hükmetti.",
+      "baslik": "Mozambik eski devlet başkanının oğluna hapis cezası verildi",
+      "ozet": "Mozambik'te yürütülen bir yolsuzluk davasında karar açıklandı. Mahkeme, eski Cumhurbaşkanının oğlunun suçlu olduğuna hükmederek kendisine 12 yıl hapis cezası verdi. Söz konusu yargılama süreci ülkedeki geniş kapsamlı bir usulsüzlük soruşturmasının parçası olarak gerçekleştirildi.",
       "kategori": "Siyaset",
-      "gorsel": null
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Guebuza2006.jpg/960px-Guebuza2006.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Guebuza2006.jpg/500px-Guebuza2006.jpg",
+        "genislik": 960,
+        "yukseklik": 1370,
+        "orijinalGenislik": 1013,
+        "yazar": "Ricardo Stuckert/PR",
+        "lisans": "CC BY 3.0 br",
+        "lisansUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Guebuza2006.jpg",
+        "aciklama": "President of Mozambique, Armando Emílio Guebuza, November 29, 2006.",
+        "konu": "Armando Guebuza"
+      }
     },
     {
       "id": "2021-haber-1890793",
@@ -1220,17 +1233,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/asgari-ucret-ne-kadar-olacak-bakanlar-erdogana-tek-tek-sayi-verdi-1890678"
       },
-      "konular": [
-        "Asgari ücret",
-        "Recep Tayyip Erdoğan",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2021-12-07T08:42:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Asgari ücret görüşmelerinde bakanların değerlendirmeleri alındı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, yeni dönem asgari ücret rakamlarının belirlenmesi süreci kapsamında kabine üyeleriyle bir araya geldi. Toplantıda bakanlar, konuyla ilgili kendi önerilerini ve değerlendirmelerini Cumhurbaşkanı ile paylaştı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1796887",
@@ -1310,7 +1316,7 @@
       "puan": 10,
       "durum": "yazildi",
       "baslik": "Eczacıbaşı VitrA Dünya Kulüpler Şampiyonası finaline yükseldi",
-      "ozet": "Çin'de düzenlenen FIVB Dünya Kulüpler Şampiyonası yarı final mücadelesinde Eczacıbaşı VitrA, İtalyan temsilcisi Igor Gorgonzola Novara ile karşılaştı. Rakibini 3-2'lik skorla mağlup etmeyi başaran Türk ekibi, turnuvada üçüncü kez finale çıkma başarısı gösterdi.",
+      "ozet": "FIVB Dünya Kulüpler Şampiyonası yarı finalinde Igor Gorgonzola Novara ile karşı karşıya gelen Eczacıbaşı VitrA, rakibini 3-2 skorla geçti. Bu galibiyetle birlikte turnuvada finale kalan temsilcimiz, tarihinde üçüncü kez bu başarıyı tekrarladı.",
       "kategori": "Spor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Europei_di_pallavolo_2005_-_Italia-Russia.jpg/960px-Europei_di_pallavolo_2005_-_Italia-Russia.jpg",
@@ -1361,14 +1367,15 @@
         "url": "https://www.cumhuriyet.com.tr/haber/1-ton-271-kilogram-eroin-ele-gecirilmisti-tirin-sahibi-vergi-rekortmeni-cikti-1163531"
       },
       "konular": [
+        "Uyuşturucu kaçakçılığı",
         "Erzincan",
-        "Uyuşturucu kaçakçılığı"
+        "Van"
       ],
       "yayin": "2018-12-07T23:04:00+03:00",
       "puan": 11,
       "durum": "elendi",
       "baslik": "Erzincan'daki büyük uyuşturucu operasyonunda iş insanı gözaltına alındı",
-      "ozet": "Erzincan emniyet güçleri tarafından gerçekleştirilen denetimlerde bir tır içerisinde bir ton iki yüz yetmiş bir kilogram eroin bulundu. Cumhuriyet tarihinin tek seferde ele geçirilen en yüksek miktarlı uyuşturucu yakalaması olarak kayıtlara geçen olayla bağlantılı olarak, Van ilinde vergi rekortmenleri listesinde yer alan bir iş insanı hakkında gözaltı kararı uygulandı.",
+      "ozet": "Erzincan emniyet ekiplerinin üç gün önce bir tıra düzenlediği aramada, cumhuriyet tarihinin tek seferde yakalanan en yüksek miktarı olan 1 ton 271 kilogram eroin ele geçirildi. Olayla bağlantılı olduğu belirlenen ve Van ilinde vergi rekortmenleri listesinde yer alan bir iş insanı hakkında gözaltı kararı uygulandı.",
       "kategori": "Toplum"
     },
     {
@@ -1479,14 +1486,14 @@
       },
       "konular": [
         "Matteo Renzi",
-        "Sergio Mattarella",
-        "İtalya"
+        "İtalya",
+        "Siyaset"
       ],
       "yayin": "2016-12-07T22:15:00+03:00",
       "puan": 11,
       "durum": "yazildi",
       "baslik": "İtalya Başbakanı Matteo Renzi görevinden ayrıldı",
-      "ozet": "İtalya Başbakanı Matteo Renzi, görevini bırakma kararı aldı. Renzi, istifasına ilişkin resmi belgeyi Cumhurbaşkanı Sergio Mattarella'ya teslim etti.",
+      "ozet": "İtalya Başbakanı Matteo Renzi, görevinden ayrılma kararı alarak bu yöndeki dilekçesini Cumhurbaşkanı Sergio Mattarella'ya iletti. Başbakanın istifası resmen onaylanarak yürürlüğe girdi.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Matteo_Renzi_2015.jpeg",
@@ -1543,7 +1550,7 @@
       "puan": 11,
       "durum": "yazildi",
       "baslik": "Letonya Başbakanı Laimdota Straujuma görevinden ayrıldı",
-      "ozet": "Letonya Başbakanı Laimdota Straujuma görevini bırakma kararı aldı. Söz konusu karar, Başbakanın Devlet Başkanı Raimonds Vejonis ile gerçekleştirdiği sabah saatlerindeki görüşmenin hemen ardından kamuoyuna duyuruldu.",
+      "ozet": "Letonya Başbakanı Laimdota Straujuma istifa etme kararı aldı. Söz konusu gelişme, Başbakan Straujuma ile Devlet Başkanı Raimonds Vejonis arasında sabah saatlerinde gerçekleşen görüşmenin hemen ardından kamuoyuna duyuruldu.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Laimdota_Straujuma_2014-10-27.jpg",
@@ -1668,8 +1675,8 @@
       "yayin": "2012-12-07T14:53:00+03:00",
       "puan": 9,
       "durum": "yazildi",
-      "baslik": "Aşık Veysel'in Sivrialan'daki Müze Evi Yenilenerek Hizmete Girdi",
-      "ozet": "Halk ozanı Aşık Veysel'in anısını yaşatmak amacıyla Sivas'ın Şarkışla ilçesindeki Sivrialan köyünde bulunan evi, kapsamlı bir yenileme sürecinin ardından tekrar ziyarete açıldı. Düzenlenen resmi törenle kapılarını yeniden açan müze, ozanın kişisel eşyalarını ve yaşamına dair izleri sergilemeye devam ediyor.",
+      "baslik": "Aşık Veysel Müzesi yeniden ziyarete açıldı",
+      "ozet": "Halk ozanı Aşık Veysel'in Sivas'ın Şarkışla ilçesi Sivrialan köyünde bulunan evi, gerçekleştirilen yenileme çalışmalarının ardından düzenlenen törenle tekrar kullanıma sunuldu. Müze, sanatçının kişisel eşyalarının sergilendiği bir alan olarak ziyaretçilerini ağırlamaya başladı.",
       "kategori": "Sanat",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sivrialan_%28g%C3%B6r%C3%BCn%C3%BCm%29.png/960px-Sivrialan_%28g%C3%B6r%C3%BCn%C3%BCm%29.png",
