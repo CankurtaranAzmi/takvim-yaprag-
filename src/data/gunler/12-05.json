@@ -1058,7 +1058,7 @@
     "url": "https://tr.wikipedia.org/wiki/5_Aral%C4%B1k",
     "revid": 36484337
   },
-  "guncelleme": "2026-12-03T06:32:12.076Z",
+  "guncelleme": "2026-12-04T14:29:22.126Z",
   "haberler": [
     {
       "id": "2025-haber-2458692",
@@ -1187,8 +1187,8 @@
       "yayin": "2024-12-05T08:32:00+03:00",
       "puan": 11,
       "durum": "yazildi",
-      "baslik": "Güney Kore Savunma Bakanı Kim Yong-hyun görevinden ayrıldı",
-      "ozet": "Güney Kore Devlet Başkanı Yoon Suk Yeol, ülkede kısa süreliğine sıkıyönetim ilan edilmesini tavsiye eden Savunma Bakanı Kim Yong-hyun'un sunduğu istifa talebini onayladı. Söz konusu karar, ülkede yaşanan siyasi hareketliliğin ardından hızlı bir şekilde hayata geçirildi.",
+      "baslik": "Güney Kore Savunma Bakanı görevinden ayrıldı",
+      "ozet": "Güney Kore Devlet Başkanı Yoon Suk Yeol, ülkede kısa süreliğine sıkıyönetim ilan edilmesini tavsiye eden Savunma Bakanı Kim Yong-hyun'un istifa talebini onayladı. Bakanın görevinden ayrılmasıyla sonuçlanan bu süreç, ülkede yaşanan siyasi hareketliliğin ardından gerçekleşti.",
       "kategori": "Siyaset",
       "gorsel": null
     },
@@ -1662,29 +1662,16 @@
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-icin-devrik-diktatorun-ucagi-satin-alindi-78-milyon-dolar-odendi-640548"
       },
       "konular": [
+        "Zeynel Abidin Bin Ali",
         "Airbus A340",
-        "Recep Tayyip Erdoğan",
-        "Zeynel Abidin Bin Ali"
+        "Recep Tayyip Erdoğan"
       ],
       "yayin": "2016-12-05T14:58:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Cumhurbaşkanlığı için Tunus'tan özel uçak satın alındı",
-      "ozet": "Türkiye, Tunus'un eski lideri Zeynel Abidin Bin Ali'ye ait olan Airbus A340 tipi VIP uçağı devraldı. Söz konusu hava aracı için 78 milyon dolar ödeme yapıldı. Satın alınan uçağın Cumhurbaşkanı Recep Tayyip Erdoğan'ın kullanımına tahsis edileceği açıklandı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/HB-JMO_LLBG_08-08-2014a.jpg/960px-HB-JMO_LLBG_08-08-2014a.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/HB-JMO_LLBG_08-08-2014a.jpg/500px-HB-JMO_LLBG_08-08-2014a.jpg",
-        "genislik": 960,
-        "yukseklik": 720,
-        "orijinalGenislik": 2564,
-        "yazar": "Oyoyoy",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:HB-JMO_LLBG_08-08-2014a.jpg",
-        "aciklama": "Landing at Ben Gurion International airport",
-        "konu": "Airbus A340"
-      }
+      "durum": "elendi",
+      "baslik": "Tunus'un eski liderine ait uçak Türkiye tarafından satın alındı",
+      "ozet": "Türkiye, Tunus'un görevden uzaklaştırılan lideri Zeynel Abidin Bin Ali'ye ait olan Airbus A340 model VIP uçağı bünyesine kattı. Söz konusu hava aracı için toplamda 78 milyon dolarlık bir ödeme gerçekleştirildi. Satın alınan uçağın Cumhurbaşkanı Recep Tayyip Erdoğan'ın kullanması için tahsis edileceği açıklandı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2014-haber-155895",
@@ -1823,7 +1810,7 @@
       "puan": 6,
       "durum": "yazildi",
       "baslik": "Yünnan eyaletindeki maden ocağında grizu patlaması yaşandı",
-      "ozet": "Çin'in güney bölgesinde yer alan Yünnan eyaletindeki bir kömür madeninde grizu kaynaklı bir patlama meydana geldi. Yaşanan bu elim kaza sonucunda maden ocağında çalışan 16 işçi hayatını kaybetti. Yetkililer tarafından yapılan açıklamada, patlamanın ardından bölgedeki can kaybı sayısı doğrulandı.",
+      "ozet": "Çin'in güney bölgesinde yer alan Yünnan eyaletindeki bir kömür madeninde grizu kaynaklı bir patlama meydana geldi. Yaşanan bu kazada maden ocağında çalışan 16 işçi yaşamını yitirdi.",
       "kategori": "Afet",
       "gorsel": null
     },

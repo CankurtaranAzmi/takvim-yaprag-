@@ -13,9 +13,8 @@
       "baslik": "Konstantinopolis'i Sarsan Büyük Deprem",
       "ozet": "Bizans İmparatorluğu'nun başkenti Konstantinopolis, 14 Aralık 557 gecesi tarihinin en yıkıcı doğal afetlerinden birini yaşadı. Şehirde yıl boyunca hissedilen sarsıntıların ardından gelen bu ana deprem, dönemin kaynaklarına göre eşsiz bir şiddetle gerçekleşerek kentin büyük bir bölümünü harabeye çevirdi. Depremin etkisi sadece konutlarla sınırlı kalmadı, aynı zamanda şehrin simgesi olan Ayasofya'nın yapısında da ciddi hasarlar meydana getirdi. Bu hasar, takip eden yıl içerisinde yapının kubbesinin çökmesine neden olacak kadar kritik bir boyuttaydı.\n\nDepremin yarattığı tahribat, şehrin savunma sistemlerini de zayıflattı. Konstantinopolis surlarında oluşan ağır hasarlar, Bizans'ın savunma gücünü olumsuz etkileyerek sonraki dönemlerde Hun akıncılarının şehre nüfuz etmesini kolaylaştıran bir zafiyet yarattı. Tarihçiler Agathias ve İoannis Malalas gibi isimlerin eserlerinde detaylandırdığı bu olay, Bizans'ın hem mimari mirasının korunması hem de askeri güvenliği açısından dönüm noktalarından biri olarak kabul edilir.",
       "kategori": "Afet",
-      "durum": "yayinda",
       "gorsel": null,
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1819-alabama-abdnin-22-eyaleti-oldu",
@@ -28,8 +27,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1900-bilim-insani-max-planck-kuantum-teorisini-berlin",
@@ -42,7 +41,6 @@
       "baslik": "Modern Fiziğin Dönüm Noktası: Kuantum Teorisi'nin Doğuşu",
       "ozet": "Alman fizikçi Max Planck, 14 Aralık 1900 tarihinde Berlin Fizik Birliği'ne sunduğu tebliğ ile bilim dünyasında yeni bir dönemin kapılarını araladı. Planck, kara cisim ışıması üzerine yaptığı çalışmalar sırasında enerjinin sürekli bir akış değil, paketçikler halinde yayıldığını öne sürerek kuantum kuramının temelini attı. Bu yaklaşım, o güne kadar kabul gören klasik fizik yasalarının açıklayamadığı atom altı dünyayı anlamak için devrimsel bir adım oldu.\n\nPlanck'ın ortaya koyduğu bu teori, fizik dünyasında köklü bir değişime yol açarak kuantum mekaniğinin gelişmesine zemin hazırladı. Enerjinin kuantize edildiği fikri, daha sonra Albert Einstein, Niels Bohr ve Werner Heisenberg gibi bilim insanlarının çalışmalarıyla genişletildi. Bugün atom altı parçacıkların davranışlarından modern teknolojinin temelini oluşturan elektronik cihazlara kadar pek çok alanda kullanılan kuantum fiziği, Planck'ın bu cesur teorisi sayesinde bilimsel bir disiplin haline gelmiştir.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg/960px-Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg/500px-Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg",
@@ -56,7 +54,7 @@
         "aciklama": "Max Planck, 1938 Image size: 30.1 x 23.2 cm",
         "konu": "Max Planck"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1911-norvecli-roald-amundsen-guney-kutbuna-ulasti",
@@ -70,7 +68,6 @@
       "baslik": "Güney Kutbu'na İlk Ulaşan İnsan: Roald Amundsen",
       "ozet": "Norveçli kâşif Roald Amundsen, 14 Aralık 1911 tarihinde ekibiyle birlikte dünyanın en güney noktası olan Güney Kutbu'na ayak basarak tarihe geçti. Viking lakabıyla da bilinen Amundsen, aslında başlangıçta Kuzey Kutbu'nu hedeflemişti; ancak rakiplerinin bu hedefe kendisinden önce ulaşması üzerine rotasını Antarktika'ya çevirdi. Bu zorlu keşif yolculuğu, insanlık tarihinin en büyük maceralarından biri olarak kabul edilir.\n\nAmundsen'in başarısı, sadece coğrafi bir keşif değil, aynı zamanda titiz bir planlama ve dayanıklılığın sonucuydu. İngiliz kâşif Robert Falcon Scott ile girdiği bu amansız yarışı kazanan Amundsen, kutup bölgesindeki zorlu hava koşullarına ve erzak sıkıntılarına rağmen hedefine ulaşmayı başardı. Scott'tan 35 gün önce kutup noktasına varan ekip, bölgedeki buzulların ve ekstrem iklimin yarattığı engelleri aşarak modern keşif tarihinin en önemli başarılarından birine imza attı. Bu olay, Antarktika'nın gizeminin çözülmesinde ve kutup araştırmalarının hız kazanmasında dönüm noktası oldu.",
       "kategori": "Keşif",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Nlc_amundsen.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Nlc_amundsen.jpg",
@@ -84,7 +81,7 @@
         "aciklama": "Roald Amundsen",
         "konu": "Roald Amundsen"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1927-cinde-can-kay-sek-kuvvetleri-kantondaki-komunist-ayaklanmayi",
@@ -99,7 +96,6 @@
       "baslik": "Kanton'da Komünist Ayaklanmanın Bastırılması",
       "ozet": "1927 yılının Aralık ayında, Çin'in Kanton şehrinde komünistlerin başlattığı silahlı ayaklanma, Çan Kay-Şek liderliğindeki Milliyetçi hükümet güçleri tarafından sert bir şekilde bastırıldı. Bu olay, Çin'de Milliyetçiler ile Komünistler arasındaki gerilimin zirveye ulaştığı bir dönemde gerçekleşti. Ayaklanmanın bastırılması, Milliyetçi hükümetin ülkedeki otoritesini pekiştirme çabalarının önemli bir parçası olarak kayıtlara geçti. Kanton'daki bu çatışmalar, Çin'in birleştirilmesi sürecinde Milliyetçilerin izlediği askeri stratejinin bir yansımasıydı.\n\nÇan Kay-Şek, Sun Yat-sen'in ölümünün ardından Kuomintang içindeki liderlik mücadelesini kazanmış ve 1926 yılında başlattığı Kuzey Seferi ile Çin'i merkezi bir yönetim altında birleştirmeye odaklanmıştı. Kanton'daki komünist direnişin kırılması, Milliyetçilerin siyasi rakiplerini tasfiye ederek iktidarlarını merkezileştirme sürecinde kritik bir dönemeç oldu. Bu süreç, ilerleyen yıllarda Çin İç Savaşı'nın derinleşmesine ve taraflar arasındaki çatışmaların tüm ülkeye yayılmasına zemin hazırladı. Söz konusu olay, Çin'in modern siyasi tarihinde ideolojik kamplaşmanın ve askeri müdahalelerin belirleyici olduğu bir dönemi simgelemektedir.",
       "kategori": "Savaş",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg/960px-Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg/500px-Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg",
@@ -113,7 +109,7 @@
         "aciklama": "Chiang Kai-shek",
         "konu": "Çan Kay-Şek"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1936-istanbul-universitesi-iktisat-fakultesi-kuruldu",
@@ -125,7 +121,6 @@
       "baslik": "Türkiye'nin İlk İktisat Fakültesi Kuruldu",
       "ozet": "Türkiye'de iktisadi düşüncenin akademik bir disiplin olarak yerleşmesi adına atılan en önemli adımlardan biri, 14 Aralık 1936 tarihinde İstanbul Üniversitesi bünyesinde İktisat Fakültesi'nin kurulmasıyla gerçekleşti. Ülkenin köklü eğitim geleneğine sahip İstanbul Üniversitesi çatısı altında hayata geçirilen bu fakülte, Türkiye'de doğrudan bu isimle eğitim veren ilk yükseköğretim kurumu olma unvanını kazandı. Beyazıt Kampüsü'nde faaliyetlerine başlayan fakülte, modern Türkiye'nin iktisadi kalkınma hedefleri doğrultusunda ihtiyaç duyulan nitelikli uzmanların yetiştirilmesinde merkezi bir rol üstlendi.\n\nKuruluşuyla birlikte iktisat biliminin Türkiye'deki akademik standartlarını belirleyen kurum, yıllar içerisinde pek çok siyasetçi, bürokrat ve iş insanının yetiştiği bir merkez haline geldi. İktisadi teorilerin yerel dinamiklerle harmanlanarak öğretildiği fakülte, sadece bir eğitim yuvası olmanın ötesinde, Türkiye'nin ekonomi politikalarının şekillenmesine katkı sağlayan bir düşünce merkezi işlevi de gördü. Bugün hala Türkiye'nin en köklü iktisat eğitimi veren kurumlarından biri olarak kabul edilen fakülte, akademik birikimi ve mezunlarıyla ülkenin iktisadi tarihine yön vermeye devam etmektedir.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/%C4%B0stanbul_%C3%9Cniversitesi_%C4%B0ktisat_Fak%C3%BCltesi_Giri%C5%9Fi.jpg/960px-%C4%B0stanbul_%C3%9Cniversitesi_%C4%B0ktisat_Fak%C3%BCltesi_Giri%C5%9Fi.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/%C4%B0stanbul_%C3%9Cniversitesi_%C4%B0ktisat_Fak%C3%BCltesi_Giri%C5%9Fi.jpg/500px-%C4%B0stanbul_%C3%9Cniversitesi_%C4%B0ktisat_Fak%C3%BCltesi_Giri%C5%9Fi.jpg",
@@ -139,7 +134,7 @@
         "aciklama": "Istanbul University Faculty of Economics entrance",
         "konu": "İstanbul Üniversitesi İktisat Fakültesi"
       },
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "1939-sovyetler-birligi-milletler-cemiyeti-uyeliginden-cikarildi",
@@ -152,8 +147,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1954-kibris-sorunu-birlesmis-milletlerde-gorusuldu-turk-delegesi",
@@ -165,7 +160,6 @@
       "baslik": "Birleşmiş Milletler'de Kıbrıs Tartışmaları",
       "ozet": "Birleşmiş Milletler Genel Kurulu'nda 1954 yılında ele alınan Kıbrıs meselesi, adanın geleceği üzerindeki uluslararası gerilimin önemli bir aşamasını oluşturdu. Görüşmeler sırasında Türkiye'yi temsil eden Selim Sarper, adanın Yunanistan'a olan uzaklığı ile Türkiye'nin kıyılarına olan yakınlığını temel alan stratejik bir savunma yaptı. Sarper, Kıbrıs'ın Türk sahillerine sadece 40 mil mesafede bulunmasına karşın Yunanistan'a 600 mil uzaklıkta olduğunu belirterek, adanın Yunanistan'a bağlanması talebinin coğrafi gerçeklerle bağdaşmadığını savundu.\n\nBu tartışmalar, Kıbrıs'ın statüsünün sadece yerel bir mesele olmadığını, aynı zamanda bölgesel güç dengelerini doğrudan etkileyen uluslararası bir sorun olduğunu gözler önüne serdi. Türkiye'nin adadaki Türk varlığının güvenliği ve coğrafi yakınlık üzerinden geliştirdiği bu tez, ilerleyen yıllarda Kıbrıs politikasının temel taşlarından biri haline geldi. Birleşmiş Milletler platformunda dile getirilen bu görüşler, adanın siyasi geleceği üzerindeki diplomatik mücadelenin seyrini belirleyen kritik bir duruş olarak tarihe geçti.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cyprus_ESA356100.jpg/960px-Cyprus_ESA356100.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cyprus_ESA356100.jpg/500px-Cyprus_ESA356100.jpg",
@@ -179,7 +173,7 @@
         "aciklama": "The third largest island in the Mediterranean, Cyprus is about 240 km long and 100 km wide. It is located on the Anatolian plate and therefore belongs geologically to Asia, but politically it is a mem",
         "konu": "Kıbrıs"
       },
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "1955-arnavutluk-avusturya-bulgaristan-kambocya-seylan-simdiki-sri",
@@ -195,8 +189,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1960-ekonomik-isbirligi-ve-kalkinma-orgutu-oecd-kuruldu",
@@ -212,8 +206,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1960-istanbul-bogazinda-yunan-world-harmony-ve-yugoslav",
@@ -225,8 +219,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1962-nasanin-mariner-2-adli-uzay-araci-venus-gezegeninin",
@@ -240,7 +234,6 @@
       "baslik": "Uzay Keşiflerinde Bir İlk: Mariner-2 Venüs'e Ulaştı",
       "ozet": "NASA tarafından geliştirilen Mariner-2 uzay aracı, 14 Aralık 1962 tarihinde Venüs gezegeninin yakınından geçerek uzay araştırmaları tarihinde çığır açan bir başarıya imza attı. Bu görev, insan yapımı bir aracın başka bir gezegenin yakınından geçerek veri topladığı ilk başarılı gezegenler arası uçuş olarak kayıtlara geçti. Mariner-2, Venüs'ün atmosferi ve yüzey koşulları hakkında Dünya'ya değerli bilgiler göndererek gezegenin yapısının anlaşılmasına büyük katkı sağladı. Bu uçuş, Güneş Sistemi'nin derinliklerini keşfetme yolunda atılan en önemli adımlardan biri kabul edilir. Mariner-2'nin elde ettiği veriler, Venüs'ün yoğun atmosferi nedeniyle yüzey sıcaklığının tahmin edilenden çok daha yüksek olduğunu ortaya koydu. Bu keşif, gezegenin neden Güneş Sistemi'nin en sıcak gezegeni olduğunun anlaşılmasında kilit rol oynadı. Elde edilen bu bilgiler, sonraki yıllarda gerçekleştirilecek daha karmaşık uzay görevleri için temel oluşturdu ve gezegen biliminin gelişimine ivme kazandırdı. Mariner-2'nin başarısı, NASA'nın sivil uzay programının kapasitesini kanıtlaması açısından da büyük bir önem taşımaktadır.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg/960px-PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg/500px-PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg",
@@ -254,7 +247,7 @@
         "aciklama": "PIA23791: Venus from Mariner 10 https://photojournal.jpl.nasa.gov/catalog/PIA23791 Click here for the combined view for PIA23791 Click on an individual image below for the larger versions: Click here ",
         "konu": "Venüs (gezegen)"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1977-chpli-aytekin-kotil-istanbul-belediye-baskani-oldu",
@@ -268,8 +261,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1977-tunc-okanin-yonettigi-otobus-filmi-gosterime-girdi",
@@ -282,8 +275,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1981-israil-suriye-kontrolundeki-golan-tepelerini-ilhak-etti",
@@ -297,8 +290,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1983-istanbul-vanikoydeki-100-yillik-hasan-birinci-yalisi",
@@ -310,8 +303,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1989-silide-ilk-demokratik-secimler-yapildi",
@@ -323,8 +316,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1990-polonyali-futbolcu-roman-kosecki-2-milyon-dolara",
@@ -337,9 +330,8 @@
       "baslik": "Galatasaray'ın Rekor Transferi: Roman Kosecki",
       "ozet": "Galatasaray, 1990 yılının Aralık ayında Polonyalı forvet oyuncusu Roman Kosecki'yi kadrosuna katarak Türk futbolunda önemli bir eşiği aştı. 2 milyon dolar karşılığında gerçekleşen bu transfer, o dönem için Türkiye'de bir futbolcuya ödenen en yüksek bonservis bedeli olarak kayıtlara geçti. Bu hamle, Türk kulüplerinin uluslararası transfer piyasasındaki harcama kapasitesini ve vizyonunu göstermesi açısından dikkat çekici bir gelişme olarak değerlendirildi.\n\nKosecki'nin transferi, Galatasaray'ın Avrupa kupalarındaki hedefleri doğrultusunda kadrosunu güçlendirme çabalarının bir parçasıydı. Polonyalı oyuncu, sürati ve teknik becerileriyle kısa sürede dikkatleri üzerine çekmeyi başardı. Bu transfer, Türkiye'de profesyonel futbolun ekonomik boyutunun hızla büyüdüğü ve kulüplerin yabancı oyuncu tercihlerinde daha yüksek maliyetli isimlere yönelmeye başladığı bir dönemin simgelerinden biri haline geldi. Kosecki, Galatasaray formasıyla sergilediği performansla Türk futbolseverlerin hafızasında yer edindi.",
       "kategori": "Spor",
-      "durum": "yayinda",
       "gorsel": null,
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "1994-demokrasi-partisi-dep-avukatlarindan-av-faik-candan",
@@ -353,8 +345,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1994-aksiyon-dergisi-yayin-hayatina-basladi",
@@ -366,8 +358,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1995-savasin-taraflari-alia-izzetbegovic-bosna-slobodan-milosevic",
@@ -383,7 +375,6 @@
       "baslik": "Bosna Savaşı'nı Bitiren Dayton Antlaşması İmzalandı",
       "ozet": "Bosna-Hersek Cumhurbaşkanı Aliya İzzetbegoviç, Sırbistan Devlet Başkanı Slobodan Miloşeviç ve Hırvatistan Cumhurbaşkanı Franjo Tucman, üç yıl süren kanlı çatışmaları sonlandırmak amacıyla ABD'nin Dayton kentinde bir araya geldi. 14 Aralık 1995 tarihinde imzalanan Dayton Antlaşması, eski Yugoslavya topraklarında yaşanan ve binlerce insanın hayatını kaybettiği savaşa resmi olarak nokta koydu. Bu tarihi belge, bölgedeki etnik çatışmaları durdurmayı ve Bosna-Hersek'in toprak bütünlüğünü koruyarak yeni bir siyasi yapı oluşturmayı hedefliyordu.\n\nAntlaşma, Bosna-Hersek'i iki ana entiteye ayıran karmaşık bir idari sistem getirerek barışın tesis edilmesini sağladı. Savaşın tarafları arasında sağlanan bu uzlaşı, sadece askeri operasyonların durdurulması anlamına gelmiyordu; aynı zamanda bölgenin gelecekteki siyasi ve toplumsal yapısını belirleyen temel bir çerçeve oluşturuyordu. Dayton Antlaşması, uluslararası toplumun müdahalesiyle sağlanan en önemli diplomatik başarılardan biri olarak kabul edilirken, bölgede uzun süreli bir istikrarın kapısını araladı. İmzalanan bu metin, savaşın yıkıcı etkilerini geride bırakmaya çalışan Bosna halkı için yeni bir dönemin başlangıcı oldu.",
       "kategori": "Savaş",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DaytonAgreement.jpg/960px-DaytonAgreement.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DaytonAgreement.jpg/500px-DaytonAgreement.jpg",
@@ -397,7 +388,7 @@
         "aciklama": "President Slobodan Milosevic of the Federal Republic of Yugoslavia, President Alija Izetbegovic of the Republic of Bosnia and Herzegovina, and President Franjo Tudjman of the Republic of Croatia initi",
         "konu": "Dayton Antlaşması"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1996-kamu-emekcileri-sendikalari-konfederasyonunun-kesk-ankarada-duzenledigi",
@@ -410,8 +401,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1999-fransadan-turkiyeye-iadesi-kararlastirilan-organize-suc-orgutu",
@@ -424,8 +415,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2000-18-cezaevinde-865-tutuklu-ve-hukumlunun-baslattigi",
@@ -435,8 +426,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2002-iraktaki-bm-silah-denetcileri-sefi-hans-blix",
@@ -449,7 +440,6 @@
       "baslik": "Hans Blix'in Irak'tan Bilim İnsanı Listesi Talebi",
       "ozet": "Birleşmiş Milletler Gözetim, Doğrulama ve Denetim Komisyonu Başkanı Hans Blix, 2002 yılının Aralık ayında Irak hükümetine resmi bir başvuruda bulunarak, ülkenin geçmişteki ve mevcut kimyasal, biyolojik ve balistik füze programlarında yer alan bilim insanlarının isimlerini istedi. Bu talep, Irak'ın kitle imha silahlarına sahip olduğu iddialarının uluslararası arenada en yoğun tartışıldığı dönemde, denetim sürecinin şeffaflığını artırmak amacıyla atılmış kritik bir adımdı. Blix, bu kişilerin denetçilerle doğrudan görüşmesinin, ülkedeki silah envanterinin doğrulanması için hayati önem taşıdığını savunuyordu. Söz konusu girişim, Irak Savaşı'na giden süreçte diplomatik baskının zirveye ulaştığı bir döneme denk geliyordu. Hans Blix liderliğindeki denetim ekibi, Irak'ın silah programlarını tasfiye etme konusundaki kararlılığını test etmeye çalışırken, bu tür talepler Bağdat yönetimi ile uluslararası toplum arasındaki gerilimi daha da tırmandırdı. Blix, ilerleyen dönemlerde yaptığı açıklamalarda, Irak'a yönelik kitle imha silahı suçlamalarının bazı batılı güçler tarafından abartıldığını belirterek, denetim sürecinin siyasi bir araç haline getirilmesine dair eleştirilerde bulunacaktı.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hans_Blix_in_Vienna_2002.jpg/960px-Hans_Blix_in_Vienna_2002.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hans_Blix_in_Vienna_2002.jpg/500px-Hans_Blix_in_Vienna_2002.jpg",
@@ -463,7 +453,7 @@
         "aciklama": "Hans Blix, chairman of IAEA 1981 - 1997Description: Executive Chairman of UNMOVIC, Dr Hans Blix, addresses the international press corps upon arrival to the VIC. He was attending the IAEA, UNMOVIC, Ir",
         "konu": "Hans Blix"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "2002-dyp-7-olagan-buyuk-kongresinde-elazig-milletvekili",
@@ -477,9 +467,8 @@
       "baslik": "Mehmet Ağar Doğru Yol Partisi Genel Başkanı Seçildi",
       "ozet": "Doğru Yol Partisi'nin 14 Aralık 2002 tarihinde gerçekleştirilen 7. Olağan Büyük Kongresi, Türk siyasi hayatı açısından önemli bir dönüm noktası oldu. Kongrede yapılan seçimler sonucunda, daha önce emniyet genel müdürlüğü ve çeşitli bakanlık görevlerinde bulunmuş olan Elazığ milletvekili Mehmet Ağar, partinin genel başkanlığına getirildi. Bu değişim, partinin 3 Kasım 2002 genel seçimlerinde meclis dışında kalmasının ardından yaşanan arayış sürecinin bir parçası olarak değerlendirildi.\n\nSüleyman Demirel ve Tansu Çiller gibi isimlerin liderliğinde uzun yıllar Türk siyasetinde merkez sağın en güçlü temsilcilerinden biri olan Doğru Yol Partisi, Ağar'ın genel başkanlığı döneminde yeni bir yapılanma sürecine girdi. Mehmet Ağar, 2008 yılına kadar sürdürdüğü bu görev boyunca partinin siyasi çizgisini ve teşkilat yapısını yeniden şekillendirmeye çalıştı. Bu süreç, partinin 2007 yılında isim değiştirerek Demokrat Parti adını almasıyla sonuçlanan dönüşümün de temel taşlarından biri oldu.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": null,
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "2012-sandy-hook-ilkokulu-saldirisi-20-yasindaki-adam",
@@ -492,7 +481,6 @@
       "baslik": "Sandy Hook İlkokulu'nda Gerçekleşen Silahlı Saldırı",
       "ozet": "Amerika Birleşik Devletleri'nin Connecticut eyaletinde bulunan Newtown kentindeki Sandy Hook İlkokulu, 14 Aralık 2012 tarihinde modern tarihin en sarsıcı olaylarından birine sahne oldu. Yirmi yaşındaki Adam Lanza, önce evinde annesini öldürdükten sonra okula giderek 20'si henüz altı ve yedi yaşlarında olan çocuklar ile 6 yetişkin okul personelini ateşli silahla katletti. Olay yerine ulaşan ilk müdahale ekipleri, saldırganın kendi yaşamına son verdiğini tespit etti. Bu trajik olay, Connecticut eyalet tarihinin en ölümcül saldırısı olarak kayıtlara geçti.\n\nSaldırı, Amerika Birleşik Devletleri genelinde bireysel silahlanma ve silah kontrolü tartışmalarını yeniden alevlendirdi. Yaşanan büyük acı, özellikle yarı otomatik silahların satışı, şarjör kapasiteleri ve geçmiş kontrol sistemlerinin sıkılaştırılması gibi konularda federal ve eyalet düzeyinde yeni yasal düzenleme arayışlarını tetikledi. Connecticut Eyalet Savcılığı tarafından yürütülen soruşturma, Lanza'nın saldırıyı tek başına planladığını ortaya koysa da, saldırganın motivasyonuna veya okulu neden hedef aldığına dair kesin bir bulguya ulaşılamadı. Bu olay, okul güvenliği ve ruh sağlığı politikalarının yeniden değerlendirilmesi gerektiği yönündeki toplumsal talepleri de beraberinde getirdi.",
       "kategori": "Toplum",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Police_at_Sandy_Hook.PNG",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Police_at_Sandy_Hook.PNG",
@@ -506,7 +494,7 @@
         "aciklama": "Police arrive at Sandy Hook Elementary, after the shooting on December 14, 2012.",
         "konu": "Sandy Hook İlkokulu saldırısı"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "2025-avustralyadaki-bondi-plajinda-yahudi-bayrami-hanukanin-baslangici",
@@ -520,9 +508,8 @@
       "baslik": "Bondi Plajı'nda Hanuka Kutlamasına Silahlı Saldırı",
       "ozet": "Avustralya'nın Sidney şehrinde bulunan dünyaca ünlü Bondi Plajı, 14 Aralık 2025 tarihinde büyük bir trajediye sahne oldu. Yahudi toplumu tarafından düzenlenen Hanuka Bayramı kutlamaları sırasında, Campbell Parade yakınlarında iki silahlı saldırgan tarafından gerçekleştirilen terör saldırısı sonucunda çok sayıda sivil yaşamını yitirdi ve onlarca kişi yaralandı. Olay, bölgedeki kutlamalara katılanlar arasında büyük bir paniğe yol açarken, güvenlik güçleri bölgeyi hızla kordon altına alarak halkı güvenli alanlara yönlendirdi. Saldırı, Avustralya tarihinin en karanlık günlerinden biri olarak kayıtlara geçti. New South Wales Polis Teşkilatı tarafından terör eylemi olarak nitelendirilen bu saldırı, 1996 yılındaki Port Arthur katliamından bu yana ülkede gerçekleşen en ölümcül toplu silahlı saldırı olma özelliğini taşıyor. Hanuka, Yahudi inancında Kudüs'ün geri alınışını simgeleyen ve sekiz gün boyunca mumların yakılmasıyla kutlanan köklü bir bayramdır. Barışçıl bir dini kutlama sırasında gerçekleştirilen bu şiddet eylemi, hem Avustralya'da hem de uluslararası kamuoyunda derin bir üzüntü ve tepkiyle karşılandı.",
       "kategori": "Savaş",
-      "durum": "yayinda",
       "gorsel": null,
-      "bolge": "dunya"
+      "durum": "yayinda"
     }
   ],
   "dogumlar": [
@@ -1011,5 +998,488 @@
     "url": "https://tr.wikipedia.org/wiki/14_Aral%C4%B1k",
     "revid": 37116431
   },
-  "guncelleme": "2026-10-23T11:12:10.741Z"
+  "guncelleme": "2026-12-04T14:29:26.342Z",
+  "haberler": [
+    {
+      "id": "2025-haber-2461299",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "DEM Parti'den TBMM önünde 'bütçe' protestosu... Tuncer Bakırhan: 'İktidarın tek derdi sermayeye, savaşa ve faiz lobilerine bütçe yapmak'",
+      "aciklama": "DEM Parti Eş Genel Başkanları Tülay Hatimoğulları ile Tuncer Bakırhan ve partililer, TBMM önüne yürüyerek, Meclis'te görüşülen 2026 yılı bütçesini protesto etti. Eylemde konuşan Tuncer Bakırhan",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/dem-parti-den-tbmm-onunde-butce-protestosu-tuncer-bakirhan-iktidarin-tek-derdi-sermayeye-savasa-ve-faiz-lobilerine-butce-yapmak-2461299"
+      },
+      "konular": [],
+      "yayin": "2025-12-14T14:07:00+03:00",
+      "puan": 15,
+      "durum": "haber"
+    },
+    {
+      "id": "2025-haber-2461153",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP, 11. Yargı Paketi’ne düştüğü şerhte ‘adalet krizini’ anlattı: ‘Asıl ihtiyaç anayasaya sadakat’",
+      "aciklama": "CHP, 11. Yargı Paketi’ne düştüğü şerhte siyasetin yargıya müdahalesi nedeniyle çok partili hayatın tehlikeye girdiğini, yüksek yargı kararlarına uyulmadığı için “adalet krizi yaşandığını” vurguladı. Şerhte öğrencilerin, siyasilerin ve gazetecilerin “halkı kin ve düşmanlığa tahrik",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/chp-11-yargi-paketi-ne-dustugu-serhte-adalet-krizini-anlatti-asil-ihtiyac-anayasaya-sadakat-2461153"
+      },
+      "konular": [],
+      "yayin": "2025-12-14T04:00:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2024-haber-2279208",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan'dan, Özgür Özel'e: 'Baas düşünce CHP de mi kaybetmiş oldu? Bunu açıkla'",
+      "aciklama": "AKP Erzurum 8. Olağan İl Kongresi'nde konuşan Cumhurbaşkanı Erdoğan,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/erdogandan-ozgur-ozele-baas-dusunce-chp-de-mi-kaybetmis-oldu-bunu-2279208"
+      },
+      "konular": [],
+      "yayin": "2024-12-14T15:55:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2024-haber-2279245",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "TBMM'de tansiyon yine yükseldi! AKP’nin tabutu CHP sıralarına kondu: 'Bu kadar korkacağınızı tahmin etmedim...'",
+      "aciklama": "TBMM Genel Kurul Bütçe Görüşmeleri sürerken dikkat çeken bir olay yaşandı. CHP Adana Milletvekili Ayhan Barut, kürsüye “AK Parti” yazan temsili bir küçük tabutla çıkmak istedi ancak TBMM Başkanvekili Bekir Bozdağ buna izin vermedi. CHP'li Barut,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/tbmmde-tansiyon-yine-yukseldi-akpnin-tabutu-chp-siralarina-kondu-2279245"
+      },
+      "konular": [],
+      "yayin": "2024-12-14T17:47:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2151601",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Merkez Bankası rezervlerinde yeni rekor!",
+      "aciklama": "TCMB toplam rezervleri, 8 Aralık haftasında bir önceki haftaya göre 1 milyar 225 milyon dolar artışla 141 milyar 374 milyon dolara çıkarak tüm zamanların en yüksek seviyesine ulaştı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasi-rezervlerinde-yeni-rekor-2151601"
+      },
+      "konular": [],
+      "yayin": "2023-12-14T15:04:00+03:00",
+      "puan": 14,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2151500",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan 'Faiz lobisini çökerttik' demişti! Türk Lirası faiz lobisi için tekrar 'cazip' hale geldi",
+      "aciklama": "Almanya merkezli Deutsche Bank, Türk Lirası'nda 'carry trade' fırsatlı bir rapor hazırladı. Raporda, TL'nin faiz getirisi üzerinde bir iyileşme olduğu belirtildi. Bu gelişmelerin ardından AKP'li Cumhurbaşkanı Erdoğan'ın 2022 yılında faiz lobisi hakkında sarf ettiği sözler akla ge",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/erdogan-faiz-lobisini-cokerttik-demisti-turk-lirasi-faiz-lobisi-icin-2151500"
+      },
+      "konular": [],
+      "yayin": "2023-12-14T11:32:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-2011793",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan, önümüzdeki yıl için herkesin yüzde 20 enflasyona göre hesap yapmasını istedi",
+      "aciklama": "Baz etkisi ile düşen enflasyonda yeni hedef hayali bulundu. İş dünyasının bütçesinde enflasyon en düşük yüzde 40 olarak yer aldı. Seçim sonrası ise büyük bir bilinmezlik.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/erdogan-onumuzdeki-yil-icin-herkesin-yuzde-20-enflasyona-gore-hesap-yapmasini-istedi-2011793"
+      },
+      "konular": [],
+      "yayin": "2022-12-14T04:00:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-2011947",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Pınar Karşıyaka'nın FIBA Şampiyonlar Ligi'ndeki maçına seyircisiz oynama kararı",
+      "aciklama": "FIBA Şampiyonlar Ligi'ndeki temsilcimiz Pınar Karşıyaka'nın deplasmanda oynayacağı AEK mücadelesinin seyircisiz olacağı açıklandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/spor/pinar-karsiyakanin-fiba-sampiyonlar-ligindeki-macina-seyircisiz-oynama-karari-2011947"
+      },
+      "konular": [],
+      "yayin": "2022-12-14T14:50:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1892483",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'li Ayhan Barut'a, Meclis'e verdiği soru önergesi nedeniyle dava açıldı",
+      "aciklama": "Tarım ve Orman Bakan Yardımcısı Ayşe Ayşin Işıkgece hakkındaki iddialar için Meclis'e verdiği soru önergesi nedeniyle CHP Adana Milletvekili Ayhan Barut’a dava açıldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/chpli-ayhan-barut-meclise-verdigi-soru-onergesi-nedeniyle-dava-acildi-1892483"
+      },
+      "konular": [],
+      "yayin": "2021-12-14T04:00:00+03:00",
+      "puan": 15,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1892733",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Yurttaşlar 'barınamıyoruz",
+      "aciklama": "Yurtiçi varlıkların son aylarda TL bazında hızla değer kaybetmesi Türkiye'de yaşayan vatandaşları yükselen konut fiyatları ve fahiş kira artışları ile karşı karşıya bırakırken; gayrimenkul yatırımının döviz karşılığının cazip hale gelmesiyle, yabancıların konut alımları Kasım ayı",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/yurttaslar-kira-odeyemiyor-yabancilar-turkiye-konut-piyasasindaki-alimlariyla-rekora-kosuyor-1892733"
+      },
+      "konular": [],
+      "yayin": "2021-12-14T16:28:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2020-haber-1798525",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Japon uzmanlardan olası İstanbul depremi ve tsunami değerlendirmesi",
+      "aciklama": "Japon uzmanların da katıldığı panelde, olası İstanbul depreminde  etkilenebilecek binalar ve olası tsunami konusunu değerlendirildi. Türkiye’deki 20 milyona yakın yapıdan yüzde 67’sinin son deprem yönetmeliğine uygun olmadığı vurgulanırken, tsunami tehlikesinin Japonya’daki kadar",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/japon-uzmanlardan-olasi-istanbul-depremi-ve-tsunami-degerlendirmesi-1798525"
+      },
+      "konular": [],
+      "yayin": "2020-12-14T12:25:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2020-haber-1798426",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Her şeye karar veren Cumhurbaşkanlığı, salgında kullanılamayan izinlerde topu bakanlığa attı",
+      "aciklama": "Memurların salgın nedeniyle kullanmadıkları izinlerin gelecek yıla devredilme kararını Cumhurbaşkanlığı, Aile, Çalışma ve Sosyal Hizmetler Bakanlığı’na bıraktı. Eğer karar çıkmazsa geçen yıldan kalan izinler 1 Ocak’ta iptal olacak.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/her-seye-karar-veren-cumhurbaskanligi-salginda-kullanilamayan-izinlerde-topu-bakanliga-atti-1798426"
+      },
+      "konular": [],
+      "yayin": "2020-12-14T06:00:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2019-haber-1708230",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Halterci Hakan Şükrü Kurnaz Avrupa rekorunu kırıp Avrupa şampiyonu oldu",
+      "aciklama": "Yıldızlar Avrupa Halter Şampiyonası'nda Türkiye'yi temsil eden Hakan Şükrü Kurnaz, toplamda 299 kilogram kaldırarak hem kendi rekoronu kırdı, hem de Avrupa şampiyonu oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/halterci-hakan-sukru-kurnaz-avrupa-rekorunu-kirip-avrupa-sampiyonu-oldu-1708230"
+      },
+      "konular": [],
+      "yayin": "2019-12-14T15:19:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2019-haber-1708164",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Kredi çekip, gittikleri şampiyonada üçüncü oldular",
+      "aciklama": "Erzurum Sancak Atlıspor Kulübü, bankadan kredi çekerek 6-9 Aralık tarihlerinde Ankara'da düzenlenen Türkiye şampiyonasına katılarak üçüncü oldu. Kulüp Başkanı Saffet Fidan,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/kredi-cekip-gittikleri-sampiyonada-ucuncu-oldular-1708164"
+      },
+      "konular": [],
+      "yayin": "2019-12-14T09:56:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-1170066",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP Parti Meclisi tarihi öne alındı",
+      "aciklama": "CHP Parti Meclisi, yerel seçim gündemi ile 18 Aralık Salı günü toplanacak.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chp-parti-meclisi-tarihi-one-alindi-1170066"
+      },
+      "konular": [],
+      "yayin": "2018-12-14T12:10:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-1170008",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Avrupa'da rekorlardan hüzne geri dönüş",
+      "aciklama": "UEFA Avrupa Ligi'ne gruplarda veda eden Beşiktaş, Avrupa'da büyük hayal kırıklığı yaşattı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/avrupada-rekorlardan-huzne-geri-donus-1170008"
+      },
+      "konular": [],
+      "yayin": "2018-12-14T11:41:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-886297",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Cumhurbaşkanı başdanışmanı istifa etti",
+      "aciklama": "AKP'nin kurucu üyelerinden Bülent Gedikli, bugün itibariyle Cumhurbaşkanı başdanışmanlık görevinden ayrıldığını açıkladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskani-basdanismani-istifa-etti-886297"
+      },
+      "konular": [],
+      "yayin": "2017-12-14T17:27:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-886098",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Merkez Bankası faiz kararını açıkladı, dolar fırladı",
+      "aciklama": "Merkez Bankası Para Politikası Kurulu, yılın son toplantısında politika faizini yüzde 8 ile sabit tuttu. Piyasayı fonladığı Geç Likidite Penceresi faizini ise yüzde 12.75'e çıkardı. Merkez Bankası’nın kritik faiz kararı öncesi 3.8284 seviyesinde hareket eden dolar fiyatları, bekl",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/merkez-bankasi-faiz-kararini-acikladi-dolar-firladi-886098"
+      },
+      "konular": [],
+      "yayin": "2017-12-14T14:05:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-645250",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP'nin eski adayı Bergama Milli Eğitim Müdürü, Beşiktaş saldırısı için CHP'yi suçladı",
+      "aciklama": "AKP'li Bergama Milli Eğitim Müdürü Nuri Kiraz, Beşiktaş saldırısından sonra kişisel Facebook sayfasına yazdığı değerlendirmede CHP'yi suçladı ve CHP'ye",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/akpnin-eski-adayi-bergama-milli-egitim-muduru-besiktas-saldirisi-icin-chpyi-sucladi-645250"
+      },
+      "konular": [],
+      "yayin": "2016-12-14T12:16:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-645610",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "FED faiz kararını açıkladı... Dolar ve avro önce yükseldi sonra duruldu",
+      "aciklama": "FED piyasaların beklediği kararını açıkladı. FED'in faiz kararı sonrasında dolar ve avro yükselmeye başladı. Dolar ve avronun yükselişi gün içerisinde duruldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/fed-faiz-kararini-acikladi-dolar-ve-avro-once-yukseldi-sonra-duruldu-645610"
+      },
+      "konular": [],
+      "yayin": "2016-12-14T22:04:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-447771",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Suudi Arabistan'da ilk kez bir kadın belediye meclisine seçildi",
+      "aciklama": "Suudi Arabistan'da dün yapılan seçimlerde kadınlar ilk kez oy kullanırken, bir kadın belediye meclisine seçildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/suudi-arabistanda-ilk-kez-bir-kadin-belediye-meclisine-secildi-447771"
+      },
+      "konular": [],
+      "yayin": "2015-12-14T10:06:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-447797",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Dolar yeni bir rekora koşuyor",
+      "aciklama": "ABD'de faiz artırımı beklentisiyle dolar 3.0 lira sınırına yaklaştı",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/dolar-yeni-bir-rekora-kosuyor-447797"
+      },
+      "konular": [],
+      "yayin": "2015-12-14T10:38:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2014-haber-162465",
+      "yil": 2014,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Fenerbahçeli atlet Avrupa şampiyonu oldu",
+      "aciklama": "Fenerbahçeli atlet Emine Hatun Tuna, Avrupa Kros Şampiyonası 3000 metre genç kızlar birincisi olarak altın madalya kazandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/fenerbahceli-atlet-avrupa-sampiyonu-oldu-162465"
+      },
+      "konular": [],
+      "yayin": "2014-12-14T11:40:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-18719",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "4.4’lük büyüme Erdoğan’ın ‘faiz lobisi’nden geldi",
+      "aciklama": "‘Başarı’ diye sunulan 4.4’lük büyüme Erdoğan’ın ‘faiz lobisi’ diye yerdiği bankalardan geldi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/44luk-buyume-erdoganin-faiz-lobisinden-geldi-18719"
+      },
+      "konular": [],
+      "yayin": "2013-12-14T04:00:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-18929",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Başbakanlık otobüsünde Noel bebek",
+      "aciklama": "Başbakan Erdoğan'ın bindiği otobüsteki Noel bebek dikkati çekti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/basbakanlik-otobusunde-noel-bebek-18929"
+      },
+      "konular": [],
+      "yayin": "2013-12-14T15:44:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-390620",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Güreş: Türkiye Şampiyonası",
+      "aciklama": "Türkiye Güreş Şampiyonası'nda, bayanlarda madalyalar sahiplerini buldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/gures-turkiye-sampiyonasi-390620"
+      },
+      "konular": [],
+      "yayin": "2012-12-14T18:13:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-390604",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Irak'ta Kürt yönetimi-Başbakan Maliki gerilimi",
+      "aciklama": "Irak Kürt Bölgesel Yönetimi, kendi idari sınırlarına dahil olup olmadığı konusunda Bağdat yönetimiyle sorun yaşadığı ve Irak anayasasında",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/irakta-kurt-yonetimi-basbakan-maliki-gerilimi-390604"
+      },
+      "konular": [],
+      "yayin": "2012-12-14T16:03:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2011-haber-305408",
+      "yil": 2011,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Tunus'ta başbakan resmen atandı",
+      "aciklama": "Tunus'un yeni Cumhurbaşkanı Monsef Marzuki yeni hükümeti kurması için, kurucu mecliste en çok sandalye sayısına sahip olan Ennahda Partisi Genel Sekreteri Hammadi Cibali'yi başbakan olarak atadı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/tunusta-basbakan-resmen-atandi-305408"
+      },
+      "konular": [],
+      "yayin": "2011-12-14T17:05:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2011-haber-305392",
+      "yil": 2011,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İntibak Yasası Bakanlar Kurulu'nda",
+      "aciklama": "Çalışma ve Sosyal Güvenlik Bakanı Faruk Çelik, İntibak Yasası'nı imzaladığını ve Bakanlar Kurulu'na gönderdiğini açıkladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/intibak-yasasi-bakanlar-kurulunda-305392"
+      },
+      "konular": [],
+      "yayin": "2011-12-14T17:48:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    }
+  ],
+  "haberYillari": [
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012,
+    2011
+  ]
 }
