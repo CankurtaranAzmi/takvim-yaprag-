@@ -926,7 +926,7 @@
     "url": "https://tr.wikipedia.org/wiki/9_Aral%C4%B1k",
     "revid": 36498875
   },
-  "guncelleme": "2026-12-04T14:29:24.006Z",
+  "guncelleme": "2026-12-05T15:19:43.248Z",
   "haberler": [
     {
       "id": "2025-haber-2460078",
@@ -941,13 +941,14 @@
       },
       "konular": [
         "Türkiye Büyük Millet Meclisi",
-        "Türkiye Cumhuriyeti bütçesi"
+        "Türkiye Cumhuriyeti Adalet Bakanlığı",
+        "Türkiye Cumhuriyeti Dışişleri Bakanlığı"
       ],
       "yayin": "2025-12-09T23:00:00+03:00",
       "puan": 12,
       "durum": "elendi",
-      "baslik": "Bazı Kamu Kurumlarının 2026 Yılı Bütçeleri Meclis Tarafından Onaylandı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, yürütülen bütçe görüşmelerini tamamladı. Yapılan oylama sonucunda TBMM, Anayasa Mahkemesi, Sayıştay ile Adalet ve Dışişleri bakanlıklarına ait 2026 yılı bütçe teklifleri kabul edildi. İlgili kurumların gelecek yılki harcama planları yasal süreçlerin ardından kesinleşti.",
+      "baslik": "TBMM ve çeşitli bakanlıkların 2026 yılı bütçeleri onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, yürütülen bütçe görüşmelerini tamamladı. Yapılan oylama sonucunda meclis, Anayasa Mahkemesi, Sayıştay ile Adalet ve Dışişleri bakanlıklarının 2026 yılına ait bütçe teklifleri kabul edildi.",
       "kategori": "Siyaset"
     },
     {
@@ -1008,15 +1009,15 @@
         "url": "https://www.cumhuriyet.com.tr/siyaset/kabine-bugun-toplaniyor-gundemde-suriye-ve-asgari-ucret-var-2277292"
       },
       "konular": [
-        "Cumhurbaşkanlığı Kabinesi",
-        "Türkiye",
-        "Suriye İç Savaşı"
+        "Türkiye Cumhuriyeti Cumhurbaşkanlığı Kabinesi",
+        "Suriye İç Savaşı",
+        "Asgari ücret"
       ],
       "yayin": "2024-12-09T09:12:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Cumhurbaşkanlığı Kabinesi Suriye ve Ekonomi Gündemiyle Toplanıyor",
-      "ozet": "Cumhurbaşkanlığı Kabinesi, verilen aranın ardından gündemindeki kritik konuları görüşmek üzere bir araya geldi. Toplantıda Suriye'deki güncel durum, bölgedeki siyasi süreçler ve İsrail'in Gazze ile Lübnan'a yönelik yürüttüğü askeri operasyonlar ele alındı. Ekonomik başlıklar altında ise yeni dönem asgari ücret belirleme çalışmaları değerlendirildi.",
+      "baslik": "Cumhurbaşkanlığı Kabinesi dış politika ve ekonomi gündemiyle toplandı",
+      "ozet": "Cumhurbaşkanlığı Kabinesi iki haftalık bir aranın ardından bir araya geldi. Toplantıda Suriye'deki son durum ve bölgedeki siyasi süreçlerin yanı sıra İsrail'in Gazze ve Lübnan'a yönelik askeri operasyonları değerlendirildi. Ekonomi başlığında ise asgari ücret belirleme sürecine dair görüşmeler ele alındı.",
       "kategori": "Siyaset"
     },
     {
@@ -1032,14 +1033,14 @@
       },
       "konular": [
         "Asgari ücret",
-        "İşçi sağlığı ve iş güvenliği",
+        "İşçi hakları",
         "Ankara"
       ],
       "yayin": "2023-12-09T18:00:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Ankara İşçi Sağlığı ve İş Güvenliği Meclisi'nden asgari ücret açıklaması",
-      "ozet": "Ankara İşçi Sağlığı ve İş Güvenliği Meclisi üyeleri, asgari ücret belirleme çalışmaları sürerken Madenci Anıtı önünde bir araya geldi. Kansu Yıldırım tarafından yapılan açıklamada, mevcut komisyon yapısının çalışanların haklarını yeterince yansıtmadığı vurgulandı. Grup üyeleri, ücret belirleme sürecindeki temsil yapısına yönelik eleştirilerini kamuoyuyla paylaştı.",
+      "baslik": "Ankara'da asgari ücret görüşmelerine yönelik protesto düzenlendi",
+      "ozet": "Ankara İşçi Sağlığı ve İş Güvenliği Meclisi üyeleri, asgari ücret belirleme süreci öncesinde Madenci Anıtı önünde bir araya geldi. Grup adına konuşan Kansu Yıldırım, mevcut komisyon yapısının çalışanların haklarını yeterince temsil etmediğini ifade etti. Katılımcılar, ücret politikalarına yönelik eleştirilerini dile getirerek tepkilerini kamuoyuyla paylaştı.",
       "kategori": "Siyaset"
     },
     {
@@ -1361,13 +1362,14 @@
       },
       "konular": [
         "İstanbul Büyükşehir Belediyespor (güreş takımı)",
-        "Dünya Kulüpler Güreş Şampiyonası"
+        "Dünya Kulüpler Güreş Şampiyonası",
+        "Güreş"
       ],
       "yayin": "2016-12-09T22:17:00+03:00",
       "puan": 10,
       "durum": "elendi",
       "baslik": "İstanbul Büyükşehir Belediyesi Güreş Takımı Dünya İkincisi Oldu",
-      "ozet": "Dünya Kulüpler Güreş Şampiyonası müsabakaları tamamlandı. Organizasyonda mücadele eden İstanbul Büyükşehir Belediyesi Grekoromen Güreş takımı, gösterdiği performansla turnuvayı ikinci sırada bitirdi.",
+      "ozet": "Dünya Kulüpler Güreş Şampiyonası kapsamında mindere çıkan İstanbul Büyükşehir Belediyesi Grekoromen Güreş takımı, turnuvayı ikinci sırada tamamladı. Organizasyon boyunca sergilediği performansla dikkat çeken temsilcimiz, şampiyonayı gümüş madalya ile noktaladı.",
       "kategori": "Spor"
     },
     {
@@ -1412,8 +1414,8 @@
       "yayin": "2014-12-09T14:59:00+03:00",
       "puan": 11,
       "durum": "yazildi",
-      "baslik": "Time Dergisi Okurları Narendra Modi'yi Yılın Kişisi Seçti",
-      "ozet": "Time dergisi tarafından düzenlenen geleneksel yılın kişisi anketinde okuyucuların oylarıyla Hindistan Başbakanı Narendra Modi birinci sırada yer aldı. Yapılan halk oylaması sonucunda Modi, okuyucuların en çok tercih ettiği isim olarak belirlendi.",
+      "baslik": "Time okurları Narendra Modi'yi yılın kişisi olarak belirledi",
+      "ozet": "Time dergisi tarafından düzenlenen geleneksel ankette okuyucuların oyları Narendra Modi üzerinde yoğunlaştı. Hindistan Başbakanı, gerçekleştirilen halk oylaması sonucunda yılın kişisi unvanına layık görüldü.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Narendra_Modi_Portrait_2026.jpg",
@@ -1483,8 +1485,8 @@
       "puan": 5,
       "durum": "elendi",
       "baslik": "Samsun'da kanalizasyon çalışmasında göçük altında kalan işçi kurtarıldı",
-      "ozet": "Samsun'da yürütülen bir kanalizasyon altyapı çalışması esnasında toprak kayması meydana geldi. Göçük altında mahsur kalan Tuncay Başer isimli çalışan, ekiplerin sürdürdüğü yaklaşık kırk dakikalık yoğun uğraşın ardından sağ olarak çıkarıldı. Kurtarılan işçi sağlık ekiplerine teslim edildi.",
-      "kategori": "Afet"
+      "ozet": "Samsun'da yürütülen kanalizasyon altyapı çalışmaları esnasında toprak kayması meydana geldi. Göçük altında kalan Tuncay Başer isimli işçi, ekiplerin yaklaşık kırk dakika süren yoğun çabaları sonucunda bulunduğu yerden çıkarıldı. Sağlık ekiplerine teslim edilen işçinin kurtarılmasıyla olay yerindeki çalışmalar tamamlandı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2012-haber-389312",
