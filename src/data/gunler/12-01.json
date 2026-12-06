@@ -1562,7 +1562,7 @@
     "url": "https://tr.wikipedia.org/wiki/1_Aral%C4%B1k",
     "revid": 38746738
   },
-  "guncelleme": "2026-12-05T15:19:40.396Z",
+  "guncelleme": "2026-12-06T15:23:12.834Z",
   "haberler": [
     {
       "id": "2025-haber-2457453",
@@ -1575,17 +1575,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/kasim-ayi-zam-sampiyonu-belli-oldu-o-urunun-fiyatinda-buyuk-artis-2457453"
       },
-      "konular": [
-        "Türkiye Ziraat Odaları Birliği",
-        "Enflasyon",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2025-12-01T11:54:00+03:00",
       "puan": 15,
-      "durum": "elendi",
-      "baslik": "Kasım ayında market ve üretici fiyatlarındaki değişimler açıklandı",
-      "ozet": "Türkiye Ziraat Odaları Birliği tarafından kasım ayına ilişkin üretici ve market fiyatlarındaki değişimler kamuoyuyla paylaşıldı. Yapılan incelemeler sonucunda bazı ürünlerin fiyatlarında artış gözlemlenirken, bazı ürünlerde ise düşüş yaşandığı belirtildi. Kurum, kasım ayı içerisinde fiyatı en fazla yükselen ürünleri ve piyasadaki genel fiyat hareketliliğini detaylı bir şekilde raporladı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2457456",
@@ -1598,17 +1591,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/norvec-te-tarihi-sampiyonluk-34-yil-sonra-zirvede-2457456"
       },
-      "konular": [
-        "Viking FK",
-        "Eliteserien",
-        "Norveç"
-      ],
+      "konular": [],
       "yayin": "2025-12-01T11:57:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Viking Norveç Liginde Uzun Süren Şampiyonluk Hasretini Bitirdi",
-      "ozet": "Norveç Ligi mücadelesinde Viking, kendi sahasında karşılaştığı Valerenga ekibini beş bir gibi farklı bir skorla mağlup etti. Bu galibiyetin ardından puan tablosunun zirvesine yerleşen Viking, otuz dört yıllık şampiyonluk özlemine son vererek kupayı müzesine götürdü.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2274585",
@@ -1621,30 +1607,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/2025-merkezi-yonetim-butce-kanun-teklifi-tbmm-plan-ve-butce-2274585"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Devlet bütçesi",
-        "Siyaset"
-      ],
+      "konular": [],
       "yayin": "2024-12-01T04:00:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "2025 Yılı Merkezi Yönetim Bütçe Kanun Teklifi Komisyondan Geçti",
-      "ozet": "Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonu, 2025 yılına ait merkezi yönetim bütçe kanun teklifini onayladı. Görüşmeler sırasında muhalefet kanadının öğretmen atamaları, emekli ikramiyeleri ve kamu özel iş birliği projelerindeki garanti ödemelerine ilişkin sunduğu tüm değişiklik önergeleri reddedildi. Böylece bütçe teklifi, komisyon aşamasını tamamlayarak genel kurul sürecine taşındı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/960px-Government-Vedder-Highsmith-detail-1.jpeg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/500px-Government-Vedder-Highsmith-detail-1.jpeg",
-        "genislik": 960,
-        "yukseklik": 609,
-        "orijinalGenislik": 3696,
-        "yazar": "Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol Highsmith (1946–), who explicitly placed the photograph in the public domain.",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg",
-        "aciklama": "Detail from Government. Mural by Elihu Vedder. Lobby to Main Reading Room, Library of Congress Thomas Jefferson Building, Washington, D.C. Main figure is seated atop a pedestal saying \"GOVERNMENT\" and",
-        "konu": "Devlet bütçesi"
-      }
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2274587",
@@ -1657,16 +1623,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/erdoganin-korumalari-icin-gunluk-yapilan-masraf-385-asgari-ucrete-denk-2274587"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Türkiye Cumhuriyeti Cumhurbaşkanlığı"
-      ],
+      "konular": [],
       "yayin": "2024-12-01T04:00:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanlığı koruma giderlerinde yıllık artış verileri açıklandı",
-      "ozet": "Cumhurbaşkanlığı koruma hizmetleri için yılın ilk on aylık döneminde yaklaşık iki milyar lira harcama yapıldı. Geçen yılın aynı dönemine kıyasla harcama miktarında iki katından fazla bir yükseliş gözlemlendi. Söz konusu maliyet artışı, önceki yılın verileriyle karşılaştırmalı olarak kamuoyuna duyuruldu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2146846",
@@ -1679,29 +1639,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/yerel-secim-takvimi-belli-oldu-ysk-karari-resmi-gazetede-yayimlandi-2146846"
       },
-      "konular": [
-        "2024 Türkiye yerel seçimleri",
-        "Yüksek Seçim Kurulu"
-      ],
+      "konular": [],
       "yayin": "2023-12-01T04:17:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Mahalli idareler genel seçimlerine ilişkin takvim süreci resmileşti",
-      "ozet": "Yüksek Seçim Kurulu, mart ayında gerçekleştirilecek yerel seçimlere dair uygulama takvimini kamuoyuyla paylaştı. Resmi Gazete üzerinden duyurulan karara göre seçim süreci ocak ayının başında başlayacak. Belirlenen takvim doğrultusunda seçime girmeye hak kazanan siyasi partilerin listesi ise ocak ayının ikinci gününde açıklanacak.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/T%C3%BClay_Hatimo%C4%9Fullar%C4%B1_Oru%C3%A7_2023_%28cropped%29.jpg/960px-T%C3%BClay_Hatimo%C4%9Fullar%C4%B1_Oru%C3%A7_2023_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/T%C3%BClay_Hatimo%C4%9Fullar%C4%B1_Oru%C3%A7_2023_%28cropped%29.jpg/500px-T%C3%BClay_Hatimo%C4%9Fullar%C4%B1_Oru%C3%A7_2023_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1238,
-        "orijinalGenislik": 3265,
-        "yazar": "Hestutv",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:T%C3%BClay_Hatimo%C4%9Fullar%C4%B1_Oru%C3%A7_2023_(cropped).jpg",
-        "aciklama": "Tülay Hatimoğulları Oruç",
-        "konu": "2024 Türkiye yerel seçimleri"
-      }
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2147030",
@@ -1714,30 +1655,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/3-kisinin-hayatini-kaybettigi-ucak-kazasinda-karar-havalimani-2147030"
       },
-      "konular": [
-        "Pegasus Hava Yolları 2193 sefer sayılı uçuşu",
-        "Sabiha Gökçen Havalimanı",
-        "Havacılık kazası"
-      ],
+      "konular": [],
       "yayin": "2023-12-01T15:48:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Sabiha Gökçen Havalimanı uçak kazası davasında bilirkişi raporu açıklandı",
-      "ozet": "Üç kişinin yaşamını yitirdiği uçak kazasına ilişkin hazırlanan yeni bilirkişi raporu mahkemeye sunuldu. Raporda, havalimanında pist sonu emniyet alanının bulunmaması önemli bir eksiklik olarak değerlendirildi. Bu durum nedeniyle havalimanı otoritesi asli kusurlu olarak belirlendi.",
-      "kategori": "Ulaşım",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%C4%B0stanbul_Sabiha_G%C3%B6k%C3%A7en_Uluslararas%C4%B1_Havaliman%C4%B1.jpg/960px-%C4%B0stanbul_Sabiha_G%C3%B6k%C3%A7en_Uluslararas%C4%B1_Havaliman%C4%B1.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%C4%B0stanbul_Sabiha_G%C3%B6k%C3%A7en_Uluslararas%C4%B1_Havaliman%C4%B1.jpg/500px-%C4%B0stanbul_Sabiha_G%C3%B6k%C3%A7en_Uluslararas%C4%B1_Havaliman%C4%B1.jpg",
-        "genislik": 960,
-        "yukseklik": 640,
-        "orijinalGenislik": 1620,
-        "yazar": "Apaleutos25",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Sabiha_G%C3%B6k%C3%A7en_Uluslararas%C4%B1_Havaliman%C4%B1.jpg",
-        "aciklama": "Sabiha Gökçen International Airport",
-        "konu": "Sabiha Gökçen Havalimanı"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2007874",
@@ -1750,30 +1671,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/fransa-rekora-ortak-oldu-2022-dunya-kupasinda-bir-ilk-2007874"
       },
-      "konular": [
-        "2022 FIFA Dünya Kupası",
-        "Fransa millî futbol takımı",
-        "Tunus millî futbol takımı"
-      ],
+      "konular": [],
       "yayin": "2022-12-01T09:51:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Fransa Dünya Kupası tarihinde bir rekora ortak oldu",
-      "ozet": "Katar ev sahipliğinde düzenlenen turnuvada Fransa ile Tunus karşı karşıya geldi. Müsabakayı Tunus tek golle kazanmayı başardı. Bu sonuçla birlikte Fransa, Dünya Kupası tarihindeki önemli bir istatistiksel rekora ortak oldu.",
-      "kategori": "Spor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/PAN-TUN_%285%29.jpg/960px-PAN-TUN_%285%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/PAN-TUN_%285%29.jpg/500px-PAN-TUN_%285%29.jpg",
-        "genislik": 960,
-        "yukseklik": 602,
-        "orijinalGenislik": 1200,
-        "yazar": "Екатерина Лаут",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:PAN-TUN_(5).jpg",
-        "aciklama": "Tunisia national football team",
-        "konu": "Tunus millî futbol takımı"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2007967",
@@ -1786,17 +1687,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/depremin-ardindan-duzce-valiliginden-yuksek-kira-uyarisi-2007967"
       },
-      "konular": [
-        "2022 Düzce depremi",
-        "Düzce Valiliği",
-        "Düzce"
-      ],
+      "konular": [],
       "yayin": "2022-12-01T13:20:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Düzce Valiliğinden deprem sonrası kira artışı uyarısı",
-      "ozet": "Düzce merkezli yaşanan sarsıntının ardından bölgedeki konut piyasasında hareketlilik gözlendi. Valilik makamı, ağır hasarlı binaların tahliye edilmesini fırsat bilerek fahiş kira bedelleri talep eden kişilere karşı vatandaşları bilgilendirdi. Bu tür haksız uygulamalara karşı gerekli denetimlerin yapılacağı ve yasal süreçlerin takip edileceği vurgulandı.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1889382",
@@ -1809,30 +1703,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/ek-gosterge-zammi-genel-kurulda-kabul-edildi-1889382"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Doktor",
-        "Ek gösterge"
-      ],
+      "konular": [],
       "yayin": "2021-12-01T18:10:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Doktorların ek gösterge düzenlemesi mecliste onaylandı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, hekimlerin özlük haklarını iyileştirmeye yönelik hazırlanan ek gösterge artışını içeren yasa teklifini görüşerek kabul etti. Yapılan oylama sonucunda doktorların mali haklarında düzenleme yapılmasını öngören karar resmiyet kazandı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg/960px-The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg/500px-The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg",
-        "genislik": 960,
-        "yukseklik": 652,
-        "orijinalGenislik": 6617,
-        "yazar": "Joseph Tomanek, reproduction of original by Luke Fildes",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:The_Doctor_-_Joseph_Tomanek,_after_Luke_Fildes.jpg",
-        "aciklama": "Reproduction of Luke Fildes' painting The Doctor, by Joseph Tomanek",
-        "konu": "Doktor"
-      }
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1889358",
