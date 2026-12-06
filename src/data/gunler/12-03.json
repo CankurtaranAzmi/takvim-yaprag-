@@ -1473,7 +1473,7 @@
     "url": "https://tr.wikipedia.org/wiki/3_Aral%C4%B1k",
     "revid": 38741909
   },
-  "guncelleme": "2026-12-05T15:19:41.098Z",
+  "guncelleme": "2026-12-06T15:23:13.550Z",
   "haberler": [
     {
       "id": "2025-haber-2458131",
@@ -1578,16 +1578,29 @@
         "url": "https://www.cumhuriyet.com.tr/dunya/olimpiyat-sampiyonu-yuzucuye-tutuklama-karari-2147520"
       },
       "konular": [
+        "2021 Amerika Birleşik Devletleri Kongre Binası baskını",
         "Klete Keller",
-        "2021 Amerika Birleşik Devletleri Kongre Binası baskını"
+        "Yüzme"
       ],
       "yayin": "2023-12-03T10:22:00+03:00",
       "puan": 11,
       "durum": "yazildi",
-      "baslik": "Olimpiyat madalyalı yüzücüye Kongre baskını nedeniyle hapis cezası verildi",
-      "ozet": "Atina Olimpiyatları'nda altın madalya kazanan sporcu Klete Keller, Kongre binasında gerçekleşen olaylara dahil olduğu için yargılandı. Mahkeme, eski milli yüzücünün eylemleri sebebiyle altı ay boyunca ev hapsi çekmesine karar verdi.",
-      "kategori": "Spor",
-      "gorsel": null
+      "baslik": "Olimpiyat madalyalı yüzücüye Kongre baskını nedeniyle ceza verildi",
+      "ozet": "Atina Olimpiyatları'nda altın madalya kazanan eski milli yüzücü Klete Keller, Kongre binasına düzenlenen baskında yer aldığı gerekçesiyle yargılandı. Mahkeme, sporcunun eylemleri sonucunda altı ay süreyle ev hapsinde tutulmasına hükmetti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/DM_Freiwasserschwimmen_2009_Lindau.JPG/960px-DM_Freiwasserschwimmen_2009_Lindau.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/DM_Freiwasserschwimmen_2009_Lindau.JPG/500px-DM_Freiwasserschwimmen_2009_Lindau.JPG",
+        "genislik": 960,
+        "yukseklik": 1440,
+        "orijinalGenislik": 2048,
+        "yazar": "Giacomo1970",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:DM_Freiwasserschwimmen_2009_Lindau.JPG",
+        "aciklama": "DM Freiwasserschwimmen; 19. Juni 2009 in Lindau am Bodensee",
+        "konu": "Yüzme"
+      }
     },
     {
       "id": "2023-haber-2147517",
@@ -1898,8 +1911,8 @@
       "yayin": "2017-12-03T21:42:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Hakan Çavuşoğlu'ndan Kemal Kılıçdaroğlu'na yönelik açıklama",
-      "ozet": "Başbakan Yardımcısı Hakan Çavuşoğlu, Cumhuriyet Halk Partisi Genel Başkanı Kemal Kılıçdaroğlu'nun Cumhurbaşkanı Recep Tayyip Erdoğan ve yakın çevresiyle ilgili paylaştığı belgeler üzerine değerlendirmelerde bulundu. Çavuşoğlu, ana muhalefet liderinin tutumunu eleştirerek kendisinin bir proje olduğunu ifade etti.",
+      "baslik": "Hakan Çavuşoğlu'ndan Kemal Kılıçdaroğlu'na yönelik proje açıklaması",
+      "ozet": "Başbakan Yardımcısı Hakan Çavuşoğlu, CHP Genel Başkanı Kemal Kılıçdaroğlu'nun Cumhurbaşkanı Erdoğan ve yakın çevresiyle ilgili iddialarını değerlendirdi. Çavuşoğlu, söz konusu belgeleri gündeme getiren Kılıçdaroğlu'nun bir proje olduğunu ifade etti.",
       "kategori": "Siyaset"
     },
     {
@@ -1944,9 +1957,9 @@
       "yayin": "2015-12-03T21:11:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Today's Zaman Genel Yayın Yönetmeni Bülent Keneş görevinden ayrıldı",
-      "ozet": "İngilizce dilinde yayın yapan Today's Zaman gazetesinin genel yayın yönetmenliği görevini sürdüren Bülent Keneş, bu pozisyondan istifa ettiğini duyurdu. Gazete yönetimi tarafından gerçekleştirilen değişikliğin ardından Keneş, görevini bıraktığını resmen açıklamış oldu.",
-      "kategori": "Siyaset"
+      "baslik": "Today's Zaman gazetesinde genel yayın yönetmeni değişikliği",
+      "ozet": "İngilizce dilinde yayın yapan Today's Zaman gazetesinin genel yayın yönetmeni Bülent Keneş görevinden ayrıldı. Keneş, yürüttüğü genel yayın yönetmenliği pozisyonunu bıraktığını duyurdu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2015-haber-440771",
