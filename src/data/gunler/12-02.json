@@ -1382,7 +1382,7 @@
     "url": "https://tr.wikipedia.org/wiki/2_Aral%C4%B1k",
     "revid": 38746726
   },
-  "guncelleme": "2026-12-06T15:23:13.191Z",
+  "guncelleme": "2026-12-07T18:44:04.720Z",
   "haberler": [
     {
       "id": "2025-haber-2457795",
@@ -1395,17 +1395,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/kritik-veri-aciklandi-istanbul-da-kasim-ayi-zam-sampiyonu-belli-oldu-2457795"
       },
-      "konular": [
-        "İstanbul Ticaret Odası",
-        "İstanbul",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2025-12-02T12:22:00+03:00",
       "puan": 15,
-      "durum": "elendi",
-      "baslik": "İstanbul Ticaret Odası kasım ayı fiyat değişimlerini paylaştı",
-      "ozet": "İstanbul Ticaret Odası tarafından hazırlanan raporla kasım ayındaki perakende fiyat hareketleri kamuoyuna duyuruldu. Yapılan incelemeler sonucunda endekste bulunan yüzlerce üründen büyük bir kısmının fiyatında artış yaşandığı tespit edildi. Kurum, bu dönemde en yüksek fiyat artışının görüldüğü ürünü de belirleyerek verileri paylaştı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2457764",
@@ -1418,17 +1411,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/akp-nin-teklifi-kabul-edildi-sgk-afad-tuik-baskanina-30-bin-tl-zam-2457764"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Sosyal Güvenlik Kurumu",
-        "Türkiye İstatistik Kurumu"
-      ],
+      "konular": [],
       "yayin": "2025-12-02T11:41:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Kamudaki üst düzey yöneticilerin maaşlarında artış kararı alındı",
-      "ozet": "Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonu, kamu kurumlarında görevli üst düzey yöneticilerin maaşlarına yönelik hazırlanan düzenlemeyi onayladı. Kabul edilen teklif doğrultusunda, ilgili yöneticilerin aylık gelirlerine otuz bin Türk lirası tutarında seyyanen zam yapılması öngörüldü. Söz konusu yasal düzenleme, ilerleyen süreçte Türkiye Büyük Millet Meclisi Genel Kurulu'nun gündemine taşınarak görüşülmeye başlanacak.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2275051",
@@ -1441,17 +1427,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/istanbulda-kasim-ayi-zam-sampiyonu-belli-oldu-fiyati-yuzde-49-artti-2275051"
       },
-      "konular": [
-        "İstanbul Ticaret Odası",
-        "Enflasyon",
-        "İstanbul"
-      ],
+      "konular": [],
       "yayin": "2024-12-02T13:22:00+03:00",
       "puan": 15,
-      "durum": "elendi",
-      "baslik": "İstanbul'da Kasım Ayının Fiyat Değişim Verileri Açıklandı",
-      "ozet": "İstanbul Ticaret Odası, şehirdeki perakende fiyat hareketlerini içeren kasım ayı raporunu paylaştı. Yapılan incelemeler sonucunda patlıcan fiyatlarında en yüksek artışın yaşandığı belirlenirken, limon fiyatlarında ise belirgin bir düşüş kaydedildi. Kurum, piyasadaki ürünlerin fiyat değişim oranlarını kamuoyuyla paylaştı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2275068",
@@ -1464,30 +1443,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/buyuk-marmara-depremi-icin-dikkat-ceken-uyari-sadece-istanbul-2275068"
       },
-      "konular": [
-        "Marmara Depremi",
-        "Haluk Eyidoğan",
-        "İstanbul"
-      ],
+      "konular": [],
       "yayin": "2024-12-02T14:06:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Uzmanlardan Marmara Bölgesi genelindeki deprem riski için uyarı",
-      "ozet": "Prof. Dr. Haluk Eyidoğan, beklenen büyük Marmara depreminin etkilerinin yalnızca İstanbul ile sınırlı kalmayacağını belirtti. Bölgedeki sismik hareketliliğin çevre illeri de ciddi şekilde tehdit ettiğini vurgulayan uzman, geniş bir coğrafyanın bu durumdan etkilenebileceğine dikkat çekti.",
-      "kategori": "Afet",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
-        "genislik": 640,
-        "yukseklik": 480,
-        "orijinalGenislik": 640,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Izmit_eart3.jpg",
-        "aciklama": null,
-        "konu": "Marmara Depremi"
-      }
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2147242",
@@ -1500,17 +1459,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/istanbulda-zam-sampiyonu-erkek-paltosu-2147242"
       },
-      "konular": [
-        "Enflasyon",
-        "İstanbul",
-        "Tüketici fiyat endeksi"
-      ],
+      "konular": [],
       "yayin": "2023-12-02T11:05:00+03:00",
       "puan": 13,
-      "durum": "elendi",
-      "baslik": "Kasım ayında fiyatı en çok artan ve azalan ürünler belli oldu",
-      "ozet": "İstanbul piyasasında kasım ayı içerisinde fiyatı en yüksek oranda yükselen ürün erkek paltosu olarak kaydedildi. Aynı dönemde pırasa ise fiyatında yaşanan düşüşle listenin ilk sırasında yer aldı. Veriler, giyim ve gıda sektöründeki fiyat değişimlerini gözler önüne serdi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2147402",
@@ -1523,16 +1475,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/euro-2024un-para-odulleri-belli-oldu-sampiyon-takim-ne-kadar-2147402"
       },
-      "konular": [
-        "2024 Avrupa Futbol Şampiyonası",
-        "Türkiye millî futbol takımı"
-      ],
+      "konular": [],
       "yayin": "2023-12-02T18:21:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "EURO 2024 Avrupa Futbol Şampiyonası ödül miktarları duyuruldu",
-      "ozet": "Almanya ev sahipliğinde gerçekleştirilecek olan 2024 Avrupa Futbol Şampiyonası kapsamında takımlara verilecek para ödüllerinin detayları netleşti. A Milli Futbol Takımı'nın da yer alacağı turnuvada şampiyonluğa ulaşacak ekibin elde edeceği kazanç kamuoyuyla paylaşıldı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2008396",
@@ -1545,17 +1491,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/akp-grup-baskanvekili-acikladi-basortusu-teklifi-imzaya-acildi-2008396"
       },
-      "konular": [
-        "Başörtüsü",
-        "Özlem Zengin",
-        "Adalet ve Kalkınma Partisi"
-      ],
+      "konular": [],
       "yayin": "2022-12-02T18:36:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Başörtüsüne yönelik anayasa değişikliği teklifi imzaya sunuldu",
-      "ozet": "Adalet ve Kalkınma Partisi Grup Başkanvekili Özlem Zengin, başörtüsü konusundaki yasal düzenleme çalışmalarının ilerlediğini duyurdu. Hazırlanan anayasa değişikliği teklifi, milletvekillerinin imzasına açıldı. Söz konusu girişimin meclis gündemine taşınması için resmi süreç başlatılmış oldu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2008374",
@@ -1568,16 +1507,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/galatasaray-kulubu-baskani-dursun-ozbekten-sampiyonluk-mesaji-2008374"
       },
-      "konular": [
-        "Galatasaray (futbol takımı)",
-        "Dursun Özbek"
-      ],
+      "konular": [],
       "yayin": "2022-12-02T17:06:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Galatasaray Başkanı Dursun Özbek'ten Şampiyonluk Hedefi Açıklaması",
-      "ozet": "Galatasaray Kulübü Başkanı Dursun Özbek, 1905 Galatasaraylı Yönetici ve İş İnsanları Derneği tarafından düzenlenen bir etkinlikte konuştu. Kulüp camiasına yönelik değerlendirmelerde bulunan Özbek, sezon sonu için şampiyonluk hedefini vurguladı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1889668",
@@ -1590,16 +1523,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/cumhurbaskani-erdogan-sampiyon-sporcularla-bir-araya-geldi-1889668"
       },
-      "konular": [
-        "2020 Yaz Paralimpik Oyunları",
-        "Recep Tayyip Erdoğan"
-      ],
+      "konular": [],
       "yayin": "2021-12-02T21:39:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan milli paralimpik sporcuları kabul etti",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 2020 Tokyo Paralimpik Oyunları'nda dereceye giren sporcularla bir araya geldi. Kabulde, organizasyonda madalya kazanma başarısı gösteren milli sporcular yer aldı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1889609",
@@ -1612,17 +1539,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/chpli-tanju-ozcandan-partisini-kizdiracak-sozler-erdogana-faiz-destegi-1889609"
       },
-      "konular": [
-        "Tanju Özcan",
-        "Bolu Belediyesi",
-        "Cumhuriyet Halk Partisi"
-      ],
+      "konular": [],
       "yayin": "2021-12-02T15:34:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Bolu Belediye Başkanı Tanju Özcan'dan Faiz Politikasına Destek",
-      "ozet": "Bolu Belediye Başkanı Tanju Özcan, belediye meclis toplantısı sırasında gerçekleştirdiği konuşmada ekonomi politikalarına dair görüşlerini paylaştı. Özcan, Cumhurbaşkanı Recep Tayyip Erdoğan'ın faiz konusundaki yaklaşımına destek veren ifadeler kullandı. Bu açıklamalar, mensubu olduğu Cumhuriyet Halk Partisi içerisinde farklı değerlendirmelere yol açtı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1795718",
