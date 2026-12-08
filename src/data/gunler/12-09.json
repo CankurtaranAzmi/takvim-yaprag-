@@ -926,7 +926,7 @@
     "url": "https://tr.wikipedia.org/wiki/9_Aral%C4%B1k",
     "revid": 36498875
   },
-  "guncelleme": "2026-12-07T18:44:07.907Z",
+  "guncelleme": "2026-12-08T17:50:02.918Z",
   "haberler": [
     {
       "id": "2025-haber-2460078",
@@ -939,10 +939,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/tbmm-aym-sayistay-adalet-ve-disisleri-bakanligi-nin-2026-butceleri-meclis-ten-gecti-2460078"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Türkiye Cumhuriyeti Adalet Bakanlığı",
+        "Türkiye Cumhuriyeti Dışişleri Bakanlığı"
+      ],
       "yayin": "2025-12-09T23:00:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM ve çeşitli bakanlıkların 2026 yılı bütçeleri onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, yürütülen bütçe görüşmelerini tamamladı. Yapılan oylama sonucunda meclis, Anayasa Mahkemesi, Sayıştay ile Adalet ve Dışişleri bakanlıklarının 2026 yılına ait bütçe teklifleri kabul edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2025-haber-2460027",
@@ -955,10 +962,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmm-genel-kurulu-nda-2026-butce-gorusmelerinde-yargi-bagimsizligi-tartismasi-2460027"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Bütçe",
+        "Yargı bağımsızlığı"
+      ],
       "yayin": "2025-12-09T19:40:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM Bütçe Görüşmelerinde Yargı Bağımsızlığı Tartışması",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu bünyesinde gerçekleştirilen bütçe görüşmeleri sırasında yargı bağımsızlığı konusu gündeme geldi. Muhalefet partisi temsilcileri, iktidarın yargı üzerindeki etkisini eleştirerek Meclis'in işlevselliğinin azaldığını ve toplumsal beklentilerin karşılanmadığını savundu. Görüşmelerde iktidar ve muhalefet kanadı arasında sert fikir ayrılıkları yaşandı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2277570",
@@ -971,10 +985,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmmde-butce-maratonu-basladi-chp-lideri-ozgur-ozel-sandik-2277570"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Özgür Özel",
+        "Türkiye siyaseti"
+      ],
       "yayin": "2024-12-09T21:10:00+03:00",
       "puan": 16,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Büyük Millet Meclisinde 2025 yılı bütçe görüşmeleri başladı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulunda 2025 yılı bütçesini ele almak üzere tüm siyasi partilerin katılımıyla görüşmeler başlatıldı. Cumhuriyet Halk Partisi Genel Başkanı Özgür Özel, bütçenin halkın beklentilerini karşılamadığını savunarak erken seçim talebini dile getirdi. Özel, yerel seçim sonuçlarının bir değişim sürecini işaret ettiğini belirterek sandığın yeniden kurulması gerektiğini ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2277292",
@@ -987,10 +1008,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/kabine-bugun-toplaniyor-gundemde-suriye-ve-asgari-ucret-var-2277292"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyeti Cumhurbaşkanlığı Kabinesi",
+        "Suriye İç Savaşı",
+        "Asgari ücret"
+      ],
       "yayin": "2024-12-09T09:12:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanlığı Kabinesi dış politika ve ekonomi gündemiyle toplandı",
+      "ozet": "Cumhurbaşkanlığı Kabinesi iki haftalık bir aranın ardından bir araya geldi. Toplantıda Suriye'deki son durum ve bölgedeki siyasi süreçlerin yanı sıra İsrail'in Gazze ve Lübnan'a yönelik askeri operasyonları değerlendirildi. Ekonomi başlığında ise asgari ücret belirleme sürecine dair görüşmeler ele alındı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2023-haber-2149820",
@@ -1003,10 +1031,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/ankara-isci-sagligi-ve-is-guvenligi-meclisi-uyelerinden-asgari-ucret-2149820"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "İşçi hakları",
+        "Ankara"
+      ],
       "yayin": "2023-12-09T18:00:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Ankara'da asgari ücret görüşmelerine yönelik protesto düzenlendi",
+      "ozet": "Ankara İşçi Sağlığı ve İş Güvenliği Meclisi üyeleri, asgari ücret belirleme süreci öncesinde Madenci Anıtı önünde bir araya geldi. Grup adına konuşan Kansu Yıldırım, mevcut komisyon yapısının çalışanların haklarını yeterince temsil etmediğini ifade etti. Katılımcılar, ücret politikalarına yönelik eleştirilerini dile getirerek tepkilerini kamuoyuyla paylaştı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2023-haber-2149809",
@@ -1019,10 +1054,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/halkbank-kulupler-dunya-sampiyonasi-yari-finalinde-kaybetti-2149809"
       },
-      "konular": [],
+      "konular": [
+        "FIVB Voleybol Erkekler Kulüpler Dünya Şampiyonası",
+        "Halkbank (erkek voleybol takımı)",
+        "Sir Safety Perugia"
+      ],
       "yayin": "2023-12-09T16:57:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Halkbank Kulüpler Dünya Şampiyonası yarı finalinde elendi",
+      "ozet": "Hindistan'da düzenlenen FIVB Kulüpler Dünya Şampiyonası'nda mücadele eden temsilcimiz Halkbank, yarı final karşılaşmasında İtalyan ekibi Sir Sicoma Perugia ile karşı karşıya geldi. Rakibine karşı üstünlük kuramayan temsilcimiz, müsabakadan mağlup ayrılarak turnuvaya veda etti.",
+      "kategori": "Spor"
     },
     {
       "id": "2022-haber-2010334",
@@ -1035,10 +1077,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/sampiyonluk-kutlamasinda-gozunu-kaybetti-savcilik-takipsizlik-verdi-2010334"
       },
-      "konular": [],
+      "konular": [
+        "MKE Ankaragücü",
+        "Ankara"
+      ],
       "yayin": "2022-12-09T11:38:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Ankaragücü kutlamasındaki yaralanma olayına takipsizlik kararı",
+      "ozet": "Ankaragücü şampiyonluk kutlamaları sırasında patlayan bir meşale nedeniyle Samet Yörükbaş gözünü kaybetti. Olayla ilgili yürütülen soruşturmada savcılık, meşaleyi ateşleyen kişinin belirlenememesi ve organizasyon sorumlularının doğrudan bir kusurunun bulunmaması gerekçesiyle takipsizlik kararı verdi.",
+      "kategori": "Toplum"
     },
     {
       "id": "2021-haber-1891388",
@@ -1051,10 +1099,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/davutoglundan-erdogana-avrupa-birligi-ve-avrupa-konseyi-arasindaki-farki-dahi-bilmiyor-1891388"
       },
-      "konular": [],
+      "konular": [
+        "Ahmet Davutoğlu",
+        "Recep Tayyip Erdoğan",
+        "Gelecek Partisi"
+      ],
       "yayin": "2021-12-09T16:05:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Gelecek Partisi Genel Başkanı Davutoğlu'ndan Cumhurbaşkanı Erdoğan'a Eleştiri",
+      "ozet": "Gelecek Partisi Genel Başkanı Ahmet Davutoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Avrupa Birliği ile Avrupa Konseyi arasındaki temel farkları bilmediğini iddia etti. Davutoğlu, yaptığı açıklamada bu iki kurumun işleyişi ve yapısı konusundaki bilgi eksikliğine dikkat çekerek eleştirilerini dile getirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2021-haber-1891289",
@@ -1067,10 +1122,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/meclisteki-cakallik-tartismasi-davalik-oluyor-1891289"
       },
-      "konular": [],
+      "konular": [
+        "Süleyman Soylu",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2021-12-09T10:42:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Bakan Soylu ve milletvekili arasındaki hakaret davası süreci",
+      "ozet": "İçişleri Bakanı Süleyman Soylu, Türkiye Büyük Millet Meclisi genel kurulunda kendisine yönelik sarf edilen ifadeler nedeniyle hukuki yollara başvurdu. Bakan Soylu, söz konusu tartışma sırasında kullanılan kelimelerin kişilik haklarına saldırı niteliği taşıdığını belirterek dava açma kararı aldı. Bu gelişme üzerine taraflar arasındaki gerginlik yargı aşamasına taşınmış oldu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2020-haber-1797467",
@@ -1083,10 +1144,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/eczacibasi-vitra-cev-sampiyonlar-liginde-2de-2-yapti-1797467"
       },
-      "konular": [],
+      "konular": [
+        "Eczacıbaşı (kadın voleybol takımı)",
+        "CEV Kadınlar Şampiyonlar Ligi"
+      ],
       "yayin": "2020-12-09T22:31:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Eczacıbaşı VitrA Avrupa arenasında galibiyet serisini sürdürdü",
+      "ozet": "CEV Kadınlar Şampiyonlar Ligi D Grubu mücadelesinde Eczacıbaşı VitrA, Lokomotiv Kaliningrad ile karşı karşıya geldi. Rakibini set vermeden üç sıfırla geçen temsilcimiz, gruptaki ikinci maçından da galibiyetle ayrıldı. Bu sonuçla birlikte turnuvadaki başarılı performansını devam ettiren takım, ikide iki yaparak gruptaki iddiasını ortaya koydu.",
+      "kategori": "Spor"
     },
     {
       "id": "2020-haber-1797461",
@@ -1099,10 +1166,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmmde-mhp-chp-ve-hdp-milletvekilleri-arasinda-mahir-cayan-ve-alaattin-cakici-tartismasi-1797461"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Siyaset"
+      ],
       "yayin": "2020-12-09T21:53:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Meclis bütçe görüşmelerinde siyasi tartışma yaşandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirilen bütçe görüşmeleri esnasında farklı siyasi partilerin milletvekilleri arasında gerginlik meydana geldi. MHP, CHP ve HDP temsilcileri arasında Mahir Çayan ve Alaattin Çakıcı isimleri üzerinden ırkçılık iddialarını da içeren bir tartışma yaşandı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1707124",
@@ -1115,10 +1188,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/butce-maratonu-tbmm-genel-kurulunda-basliyor-1707124"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Cumhuriyet Halk Partisi",
+        "Bütçe"
+      ],
       "yayin": "2019-12-09T10:18:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Büyük Millet Meclisinde bütçe görüşmeleri başlıyor",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, yeni yılın bütçe tasarısını değerlendirmek üzere toplandı. Cumhuriyet Halk Partisi milletvekilleri, bütçe görüşmeleri kapsamında hazırladıkları eleştirileri ve görüşlerini sunmak üzere hazırlıklarını tamamladı. Meclis çatısı altında gerçekleştirilecek olan bu oturumlar, bütçenin tüm detaylarıyla incelenmesine olanak tanıyacak.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1707128",
@@ -1131,10 +1211,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sanna-marin-dunyanin-en-genc-basbakani-finlandiyada-goreve-basliyor-1707128"
       },
-      "konular": [],
+      "konular": [
+        "Sanna Marin",
+        "Finlandiya",
+        "Başbakan"
+      ],
       "yayin": "2019-12-09T10:14:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Finlandiya tarihinde en genç başbakan Sanna Marin göreve getirildi",
+      "ozet": "Finlandiya Ulaştırma Bakanı Sanna Marin, Sosyal Demokrat Parti liderliğine seçilmesinin ardından başbakanlık görevini üstlendi. Ülke siyasetinde önemli bir değişimi temsil eden Marin, Finlandiya tarihinin en genç başbakanı unvanıyla kabineye liderlik etmeye başladı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/SannaMarin-byPhilipRomano.jpg/960px-SannaMarin-byPhilipRomano.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/SannaMarin-byPhilipRomano.jpg/500px-SannaMarin-byPhilipRomano.jpg",
+        "genislik": 960,
+        "yukseklik": 1443,
+        "orijinalGenislik": 4024,
+        "yazar": "PhilipRomano",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:SannaMarin-byPhilipRomano.jpg",
+        "aciklama": "Sanna Marin at the 2026 Edinburgh International Book Festival",
+        "konu": "Sanna Marin"
+      }
     },
     {
       "id": "2018-haber-1164847",
@@ -1147,10 +1247,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/vakifbank-3-kez-dunya-sampiyonu-1164847"
       },
-      "konular": [],
+      "konular": [
+        "FIVB Kadınlar Dünya Kulüpler Voleybol Şampiyonası",
+        "VakıfBank (kadın voleybol takımı)"
+      ],
       "yayin": "2018-12-09T16:39:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "VakıfBank Kadın Voleybol Takımı Dünya Şampiyonluğuna Ulaştı",
+      "ozet": "FIVB Kadınlar Dünya Kulüpler Voleybol Şampiyonası final mücadelesinde VakıfBank, Brezilya temsilcisi Minas ile karşı karşıya geldi. Rakibini üç set sonunda mağlup etmeyi başaran Türk ekibi, turnuvayı şampiyon olarak tamamladı. Bu sonuçla birlikte VakıfBank, tarihinde üçüncü kez dünya şampiyonluğu unvanını elde etti.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2018-haber-1164637",
@@ -1163,10 +1270,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/mlste-sampiyon-atlanta-united-1164637"
       },
-      "konular": [],
+      "konular": [
+        "Atlanta United",
+        "Major League Soccer"
+      ],
       "yayin": "2018-12-09T12:39:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Atlanta United Amerikan Futbol Ligi Şampiyonu Oldu",
+      "ozet": "Amerikan Birinci Futbol Ligi final mücadelesinde karşı karşıya gelen Atlanta United ve Portland Timbers takımları sahaya çıktı. Rakibini iki golle mağlup etmeyi başaran Atlanta United, ligi şampiyonlukla tamamladı. Bu sonuçla birlikte Atlanta ekibi, kupa sevincini yaşayan taraf oldu.",
+      "kategori": "Spor"
     },
     {
       "id": "2017-haber-882751",
@@ -1179,10 +1292,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cenkin-transferi-sampiyonlar-ligi-kurasina-bagli-882751"
       },
-      "konular": [],
+      "konular": [
+        "Cenk Tosun",
+        "Beşiktaş (futbol takımı)",
+        "UEFA Şampiyonlar Ligi"
+      ],
       "yayin": "2017-12-09T10:18:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cenk Tosun'un Geleceği Şampiyonlar Ligi Kurasına Göre Şekillenecek",
+      "ozet": "Beşiktaş forması giyen başarılı golcü Cenk Tosun'un takımdaki geleceği hakkında belirsizlik sürüyor. Oyuncunun transfer durumu, Avrupa kupalarındaki kura çekiminin ardından netleşecek. Kulüp yönetimi, Şampiyonlar Ligi'ndeki eşleşmelere göre oyuncunun durumuyla ilgili nihai kararını verecek.",
+      "kategori": "Spor"
     },
     {
       "id": "2017-haber-883087",
@@ -1195,10 +1315,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/danistaydan-besiktas-belediye-baskani-sorusturmasi-hakkinda-karar-883087"
       },
-      "konular": [],
+      "konular": [
+        "Murat Hazinedar",
+        "Beşiktaş Belediyesi",
+        "Danıştay"
+      ],
       "yayin": "2017-12-09T19:55:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Beşiktaş Belediye Başkanı hakkındaki soruşturma kararı yargıya taşındı",
+      "ozet": "İstanbul Valiliği tarafından 19 Mayıs etkinliklerinin yasaklanmasının ardından Beşiktaş Belediyesi bir ilan yayınlayarak duruma tepki göstermişti. İçişleri Bakanlığı söz konusu ilan nedeniyle belediye başkanı hakkında soruşturma başlatma kararı aldı. Belediye başkanı ise bu karara karşı hukuki yollara başvurarak itirazda bulundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2016-haber-642753",
@@ -1211,10 +1338,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-kampanyasi-erdogani-tatmin-etmedi-642753"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2016-12-09T14:16:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan döviz bozdurma kampanyasını değerlendirdi",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, başlatılan döviz bozdurma kampanyasına ilişkin açıklamalarda bulundu. Erdoğan, mevcut katılım düzeyinin kendisini yeterince memnun etmediğini ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2016-haber-643002",
@@ -1227,10 +1360,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/istanbul-buyuksehir-belediyespor-dunya-kulupler-sampiyonasi-ikincisi-oldu-643002"
       },
-      "konular": [],
+      "konular": [
+        "İstanbul Büyükşehir Belediyespor (güreş takımı)",
+        "Dünya Kulüpler Güreş Şampiyonası"
+      ],
       "yayin": "2016-12-09T22:17:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İstanbul Büyükşehir Belediyesi Güreş Takımı Dünya İkincisi Oldu",
+      "ozet": "Dünya Kulüpler Güreş Şampiyonası müsabakaları tamamlandı. Organizasyonda mücadele eden İstanbul Büyükşehir Belediyesi Grekoromen Güreş takımı, gösterdiği performansla turnuvayı ikinci sırada bitirdi.",
+      "kategori": "Spor"
     },
     {
       "id": "2014-haber-160341",
@@ -1243,10 +1382,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/galatasaray-sampiyonlar-liginde-besiktasin-rekorunu-kirdi-160341"
       },
-      "konular": [],
+      "konular": [
+        "Galatasaray (futbol takımı)",
+        "UEFA Şampiyonlar Ligi",
+        "Arsenal FC"
+      ],
       "yayin": "2014-12-09T22:40:00+03:00",
       "puan": 15,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Galatasaray Şampiyonlar Ligi grup aşamasında rekor gol yedi",
+      "ozet": "Şampiyonlar Ligi grup aşamasını son sırada bitiren Galatasaray, Arsenal ile oynadığı son karşılaşmada kalesinde dört gol gördü. Bu sonuçla sarı kırmızılı ekip, turnuva tarihinde bir grup aşamasında en çok gol yiyen Türk takımı unvanını Beşiktaş'tan devraldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2014-haber-159936",
@@ -1259,10 +1405,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/hindistan-basbakani-modi-yilin-kisisi-secildi-159936"
       },
-      "konular": [],
+      "konular": [
+        "Narendra Modi",
+        "Time (dergi)",
+        "Hindistan"
+      ],
       "yayin": "2014-12-09T14:59:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Time okurları Narendra Modi'yi yılın kişisi olarak belirledi",
+      "ozet": "Time dergisi tarafından düzenlenen geleneksel ankette okuyucuların oyları Narendra Modi üzerinde yoğunlaştı. Hindistan Başbakanı, gerçekleştirilen halk oylaması sonucunda yılın kişisi unvanına layık görüldü.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Narendra_Modi_Portrait_2026.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Narendra_Modi_Portrait_2026.jpg",
+        "genislik": 400,
+        "yukseklik": 400,
+        "orijinalGenislik": 400,
+        "yazar": "Prime Minister's Office",
+        "lisans": "GODL-India",
+        "lisansUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Portrait_2026.jpg",
+        "aciklama": "Prime Minister Shri Narendra Modi in 2026",
+        "konu": "Narendra Modi"
+      }
     },
     {
       "id": "2013-haber-17049",
@@ -1275,10 +1441,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tayland-basbakani-hukumeti-feshetti-17049"
       },
-      "konular": [],
+      "konular": [
+        "Yingluck Shinawatra",
+        "Tayland"
+      ],
       "yayin": "2013-12-09T10:43:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Tayland Başbakanı hükümeti feshederek erken seçim kararı aldı",
+      "ozet": "Tayland Başbakanı Yingluck Shinawatra, mevcut hükümetin görevine son verdiğini duyurdu. Ülkeyi en kısa sürede sandık başına götürmeyi planladığını belirten Shinawatra, yeni seçim sürecinin başlatılacağını ifade etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/9153ri-Yingluck_Shinawatra.jpg/960px-9153ri-Yingluck_Shinawatra.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/9153ri-Yingluck_Shinawatra.jpg/500px-9153ri-Yingluck_Shinawatra.jpg",
+        "genislik": 960,
+        "yukseklik": 1308,
+        "orijinalGenislik": 2127,
+        "yazar": "Gerd Seidel (Rob Irgendwer)",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:9153ri-Yingluck_Shinawatra.jpg",
+        "aciklama": "Yingluck Shinawatra, Prime Minister of Thailand",
+        "konu": "Yingluck Shinawatra"
+      }
     },
     {
       "id": "2013-haber-17089",
@@ -1291,10 +1476,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/40-dakika-yasam-savasi-verdi-17089"
       },
-      "konular": [],
+      "konular": [
+        "Samsun",
+        "İş kazası"
+      ],
       "yayin": "2013-12-09T13:08:00+03:00",
       "puan": 5,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Samsun'da kanalizasyon çalışmasında göçük altında kalan işçi kurtarıldı",
+      "ozet": "Samsun'da yürütülen kanalizasyon altyapı çalışmaları esnasında toprak kayması meydana geldi. Göçük altında kalan Tuncay Başer isimli işçi, ekiplerin yaklaşık kırk dakika süren yoğun çabaları sonucunda bulunduğu yerden çıkarıldı. Sağlık ekiplerine teslim edilen işçinin kurtarılmasıyla olay yerindeki çalışmalar tamamlandı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2012-haber-389312",
@@ -1307,10 +1498,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chp-siledeki-olayi-meclise-tasiyacak-389312"
       },
-      "konular": [],
+      "konular": [
+        "Gürsel Tekin",
+        "Cumhuriyet Halk Partisi",
+        "Şile"
+      ],
       "yayin": "2012-12-09T20:32:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "CHP Şile açıklarında batan gemi için Meclis araştırması talep etti",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Gürsel Tekin, Şile kıyılarında meydana gelen gemi kazasıyla ilgili açıklamalarda bulundu. Tekin, yaşanan olayın tüm boyutlarıyla incelenmesi amacıyla konuyu Türkiye Büyük Millet Meclisi gündemine taşıyacaklarını belirtti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-389248",
@@ -1323,10 +1521,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/umut-oran-vergi-politikasi-vur-abaliya-389248"
       },
-      "konular": [],
+      "konular": [
+        "Umut Oran",
+        "Cumhuriyet Halk Partisi",
+        "Özel Tüketim Vergisi"
+      ],
       "yayin": "2012-12-09T11:25:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "CHP yönetiminden hükümetin vergi politikasına eleştiri",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Umut Oran, hükümetin uyguladığı vergi sistemini eleştirdi. Oran, özellikle Özel Tüketim Vergisi gibi dolaylı vergi kalemlerinde yapılan artışların, vergi yükünün büyük kısmını dar gelirli vatandaşların sırtına yüklediğini ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-304192",
@@ -1339,10 +1544,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/vucut-olculerimize-uygun-bir-anayasa-gerekli-304192"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyeti Anayasası",
+        "Cemil Çiçek",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2011-12-09T11:41:00+03:00",
       "puan": 5,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "TBMM Başkanı Cemil Çiçek yeni anayasa ihtiyacını değerlendirdi",
+      "ozet": "Türkiye Büyük Millet Meclisi Başkanı Cemil Çiçek, mevcut anayasaların ülkenin ihtiyaçlarını karşılamakta yetersiz kaldığını belirtti. Geçmiş dönemlerde hazırlanan anayasaların toplumsal beklentilere uygun olmadığını ifade eden Çiçek, yeni bir anayasa yapılması gerekliliğine vurgu yaptı. Bu açıklamasıyla anayasal düzenlemelerin güncel şartlara göre yeniden şekillendirilmesi gerektiğini savundu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf/page1-960px-Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf/page1-960px-Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf.jpg",
+        "genislik": 960,
+        "yukseklik": 1357,
+        "orijinalGenislik": 1239,
+        "yazar": "Republic of Türkiye",
+        "lisans": "Copyrighted free use",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_Republic_of_T%C3%BCrkiye_(1982).pdf",
+        "aciklama": "Constitution of the Republic of Türkiye (1982)",
+        "konu": "Türkiye Cumhuriyeti Anayasası"
+      }
     },
     {
       "id": "2011-haber-304174",
@@ -1355,10 +1580,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/el-kaide-meclisi-vuracakti-304174"
       },
-      "konular": [],
+      "konular": [
+        "El Kaide",
+        "Türkiye Büyük Millet Meclisi",
+        "Terörizm"
+      ],
       "yayin": "2011-12-09T08:42:00+03:00",
       "puan": 5,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "El Kaide üyelerine yönelik hazırlanan iddianame detayları açıklandı",
+      "ozet": "Güvenlik güçleri tarafından yakalanan on bir kişilik El Kaide hücresine dair hazırlanan iddianamede önemli bulgular yer aldı. Yapılan operasyonlarda yedi yüz kilogram patlayıcı madde ele geçirildiği belirtildi. Söz konusu grubun Türkiye Büyük Millet Meclisi'ni hedef almayı planladığına dair iddialar yargı sürecine yansıdı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     }
   ],
   "haberYillari": [

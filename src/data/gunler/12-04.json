@@ -1231,7 +1231,7 @@
     "url": "https://tr.wikipedia.org/wiki/4_Aral%C4%B1k",
     "revid": 38767616
   },
-  "guncelleme": "2026-12-07T18:44:05.683Z",
+  "guncelleme": "2026-12-08T17:50:00.956Z",
   "haberler": [
     {
       "id": "2025-haber-2458661",
@@ -1244,10 +1244,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/vergi-sisteminde-duzenlemeleri-iceren-kanun-teklifi-tbmm-genel-kurulu-nda-kabul-edildi-2458661"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Vergi hukuku",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2025-12-04T23:42:00+03:00",
       "puan": 17,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Vergi sistemini yeniden düzenleyen kanun teklifi mecliste onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, vergi mevzuatında kapsamlı değişiklikler öngören yasa teklifini görüşerek kabul etti. Düzenleme kapsamında katma değer vergisi istisnaları sınırlandırılırken, gayrimenkul ve tapu işlemlerine yönelik yeni vergi kuralları getirildi. Ayrıca kayıt dışı ekonomiyle mücadele edilmesi ve kamu gelirlerinin artırılarak bütçe dengesinin sağlanması hedeflendi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/960px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/500px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 637,
+        "orijinalGenislik": 4437,
+        "yazar": "Acode37",
+        "lisans": "CC0",
+        "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:IFM_G%C3%B6rsel_(cropped).jpg",
+        "aciklama": "default",
+        "konu": "Türkiye ekonomisi"
+      }
     },
     {
       "id": "2024-haber-2275892",
@@ -1260,10 +1280,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/turk-lirasi-4-yilin-zirvesinde-merkez-bankasi-verileri-ortaya-2275892"
       },
-      "konular": [],
+      "konular": [
+        "Türk lirası",
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Ekonomi"
+      ],
       "yayin": "2024-12-04T17:44:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türk Lirası reel efektif döviz kuru endeksinde dört yılın en yüksek seviyesine ulaştı",
+      "ozet": "Merkez Bankası tarafından paylaşılan geçici veriler, Türk Lirası'nın değerinde önemli bir değişim yaşandığını gösterdi. Tüketici fiyat endeksi baz alınarak hesaplanan reel efektif döviz kuru endeksi, bir önceki aya göre yükseliş kaydetti. Bu gelişmeyle birlikte Türk Lirası, son dört yılın en değerli noktasına ulaştı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2024-haber-2275639",
@@ -1276,10 +1303,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/guney-kore-cumhurbaskani-neden-aniden-sikiyonetim-ilan-etti-2275639"
       },
-      "konular": [],
+      "konular": [
+        "Yoon Suk-yeol",
+        "Güney Kore",
+        "Sıkıyönetim"
+      ],
       "yayin": "2024-12-04T06:44:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Güney Kore'de Sıkıyönetim Kararı ve Geri Adım",
+      "ozet": "Güney Kore Cumhurbaşkanı Yoon Suk-yeol, yoğun siyasi baskılar neticesinde ülkede yarım asrı aşkın süredir uygulanmayan sıkıyönetim kararını yürürlüğe koydu. Parlamentonun bu karara karşı çıkarak engelleme yapmasının ardından Cumhurbaşkanı, sıkıyönetim uygulamasını sonlandıracağını duyurdu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/South_Korea_President_Yoon_Suk_Yeol_portrait.jpg/960px-South_Korea_President_Yoon_Suk_Yeol_portrait.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/South_Korea_President_Yoon_Suk_Yeol_portrait.jpg/500px-South_Korea_President_Yoon_Suk_Yeol_portrait.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 3070,
+        "yazar": "Office of the President of South Korea",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:South_Korea_President_Yoon_Suk_Yeol_portrait.jpg",
+        "aciklama": "South Korea President Yoon Suk-yeol official portrait",
+        "konu": "Yoon Suk-yeol"
+      }
     },
     {
       "id": "2023-haber-2147839",
@@ -1292,10 +1339,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/fiyat-artisi-belli-oldu-kasim-ayinin-zam-sampiyonu-tereyagi-2147839"
       },
-      "konular": [],
+      "konular": [
+        "Tüketici fiyat endeksi",
+        "Enflasyon",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2023-12-04T11:02:00+03:00",
       "puan": 15,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kasım ayında en yüksek fiyat artışı tereyağında gerçekleşti",
+      "ozet": "Tüketici fiyat endeksi verilerine göre kasım ayında ürün bazında en büyük fiyat yükselişi yüzde 13,63 oranıyla tereyağında yaşandı. Aynı dönem içerisinde fiyatı en çok gerileyen ürün grubu ise yüzde 4,96 düşüşle taze meyveler oldu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2147884",
@@ -1308,10 +1362,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/kasimda-e-ticarette-tum-zamanlarin-rekoru-kirildi-2147884"
       },
-      "konular": [],
+      "konular": [
+        "Elektronik ticaret",
+        "ETİD"
+      ],
       "yayin": "2023-12-04T12:05:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kasım ayında e-ticaret sektöründe tarihi satış hacmine ulaşıldı",
+      "ozet": "Elektronik Ticaret İşletmecileri Derneği Başkanı Hakan Çevikoğlu, kasım ayında dijital alışveriş platformlarında tüm zamanların en yüksek satış rakamlarının kaydedildiğini duyurdu. Söz konusu dönemde toplam işlem hacminin 300 milyar liraya ulaştığı ve tüketicilerin 500 milyon adet sipariş verdiği açıklandı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2008875",
@@ -1324,10 +1384,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/sgkden-yeni-hizmet-emekli-maasi-hesaplama-erisime-acildi-2008875"
       },
-      "konular": [],
+      "konular": [
+        "Emeklilikte Yaşa Takılanlar",
+        "Sosyal Güvenlik Kurumu"
+      ],
       "yayin": "2022-12-04T16:05:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Sosyal Güvenlik Kurumu emekli maaşı hesaplama sistemini kullanıma sundu",
+      "ozet": "Emeklilikte Yaşa Takılanlar düzenlemesine yönelik beklentilerin artmasıyla birlikte vatandaşların emekli maaşı tutarlarına dair merakı yükseldi. Bu süreçte Sosyal Güvenlik Kurumu, sigortalı çalışanların alacakları tahmini emekli maaşlarını öğrenebilmeleri amacıyla dijital bir hesaplama aracını erişime açtı. Söz konusu uygulama, 1999 yılı öncesinde sigorta girişi bulunan ve yasal düzenleme bekleyen kişilerin emeklilik haklarına dair bilgilere ulaşmasını kolaylaştırdı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2008745",

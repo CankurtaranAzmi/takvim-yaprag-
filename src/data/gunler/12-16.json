@@ -1115,7 +1115,7 @@
     "url": "https://tr.wikipedia.org/wiki/16_Aral%C4%B1k",
     "revid": 36957424
   },
-  "guncelleme": "2026-12-07T18:44:11.008Z",
+  "guncelleme": "2026-12-08T17:50:05.411Z",
   "haberler": [
     {
       "id": "2025-haber-2461936",
@@ -1128,10 +1128,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmm-de-butce-gorusmelerinde-son-duzluk-gelecek-hafta-11-yargi-paketi-gorusulecek-2461936"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Yargı Paketi"
+      ],
       "yayin": "2025-12-16T14:31:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM Genel Kurulu 11. Yargı Paketi İçin Hazırlıklarını Tamamlıyor",
+      "ozet": "Türkiye Büyük Millet Meclisi bünyesindeki bütçe müzakerelerinin pazar günü sona ermesi planlanıyor. Bu sürecin ardından gündeme gelecek olan 11. Yargı Paketi, yaklaşık elli bin kişinin tahliyesine olanak tanıyacak düzenlemeleri içeriyor. Söz konusu yasal düzenlemenin yıl sonuna kadar yasalaştırılması hedefleniyor.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2025-haber-2461842",
@@ -1144,10 +1150,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/furkan-torlak-in-istifasiyla-cem-kucuk-de-acildi-uyusturucu-testinden-gecmeli-neler-cevirdigini-biliyoruz-2461842"
       },
-      "konular": [],
+      "konular": [
+        "Furkan Torlak",
+        "Cem Küçük",
+        "Dezenformasyonla Mücadele Merkezi"
+      ],
       "yayin": "2025-12-16T10:28:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Furkan Torlak'ın istifası sonrası Cem Küçük'ten sert açıklamalar geldi",
+      "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi Koordinatörlüğü görevinden ayrılan Furkan Torlak hakkında Cem Küçük çeşitli iddialarda bulundu. Küçük, Torlak'ın uyuşturucu testine girmesi gerektiğini ifade ederek bazı yolsuzluk imalarında bulundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2279881",
@@ -1160,10 +1173,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/tbmmde-cocuk-haklari-alt-komisyonu-tartismali-basladi-chpli-tanal-2279881"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Mahmut Tanal",
+        "Çocuk hakları"
+      ],
       "yayin": "2024-12-16T20:42:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM Çocuk Hakları Alt Komisyonu toplantısında gergin anlar yaşandı",
+      "ozet": "Türkiye Büyük Millet Meclisi bünyesinde toplanan Çocuk Hakları Alt Komisyonu oturumu tartışmalarla başladı. Söz hakkı verilmediğini ve basın mensuplarının salondan çıkarıldığını belirten Cumhuriyet Halk Partisi milletvekili Mahmut Tanal, uygulamaya tepki göstererek toplantıdan ayrıldı. Tanal, yaşanan durumu yasakçı bir anlayış olarak nitelendirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2279583",
@@ -1176,10 +1196,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/bitcoinden-yeni-rekor-106-bin-dolarin-uzerine-cikti-2279583"
       },
-      "konular": [],
+      "konular": [
+        "Bitcoin",
+        "Donald Trump",
+        "Kripto para"
+      ],
       "yayin": "2024-12-16T08:03:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Bitcoin piyasasında tarihi zirve: Değeri 106 bin doları aştı",
+      "ozet": "Donald Trump'ın başkanlık seçimini kazanmasının ardından yükseliş eğilimine giren Bitcoin, değerini 106 bin doların üzerine taşıyarak yeni bir rekor seviyeye ulaştı. Seçim sonuçlarının açıklanmasından bu yana kripto para birimindeki toplam değer artışı yüzde 50 oranını geçti.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 1638,
+        "yazar": "Daniel Torok",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "konu": "Donald Trump"
+      }
     },
     {
       "id": "2023-haber-2152338",
@@ -1192,10 +1232,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/iyi-partide-diyarbakir-depremi-12-bin-750-uyeyle-istifa-ettigimizi-2152338"
       },
-      "konular": [],
+      "konular": [
+        "Mehmet Salim Ensarioğlu",
+        "İYİ Parti",
+        "Diyarbakır"
+      ],
       "yayin": "2023-12-16T17:47:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İYİ Parti Diyarbakır teşkilatında toplu istifa kararı alındı",
+      "ozet": "Diyarbakır'da bir bulvara verilen isim konusunda yaptığı açıklamalar nedeniyle hakkında disiplin soruşturması başlatılan Mehmet Salim Ensarioğlu, İYİ Parti'den ayrılma kararı aldı. Bu gelişmenin ardından Diyarbakır İl Başkanlığı bünyesindeki yaklaşık 12 bin 750 üye, karara destek vererek partiden istifa ettiklerini duyurdu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2022-haber-2012719",
@@ -1208,10 +1255,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-2023-yili-merkezi-yonetim-butce-kanun-teklifi-kabul-edildi-2012719"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Bütçe"
+      ],
       "yayin": "2022-12-16T22:50:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "2023 Yılı Merkezi Yönetim Bütçe Kanun Teklifi Meclis'te Onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda yürütülen görüşmeler neticesinde, gelecek yılın bütçesini kapsayan kanun teklifi oylamaya sunuldu. Yapılan değerlendirmelerin ardından söz konusu bütçe tasarısı milletvekillerinin oylarıyla kabul edilerek yasalaştı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ledger.png/960px-Ledger.png",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ledger.png/500px-Ledger.png",
+        "genislik": 960,
+        "yukseklik": 504,
+        "orijinalGenislik": 1706,
+        "yazar": "RaphaelQS",
+        "lisans": "CC0",
+        "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+        "aciklama": "This is a german ledger from 1828",
+        "konu": "Bütçe"
+      }
     },
     {
       "id": "2022-haber-2012633",
@@ -1224,10 +1290,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/cin-japonyaya-karsi-harekete-gecti-savas-gemileri-pasifike-acildi-2012633"
       },
-      "konular": [],
+      "konular": [
+        "Çin Halk Kurtuluş Ordusu Donanması",
+        "Japonya",
+        "Pasifik Okyanusu"
+      ],
       "yayin": "2022-12-16T16:32:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Çin donanması Pasifik sularında askeri hareketlilik başlattı",
+      "ozet": "Japonya tarafından açıklanan yeni savunma stratejisi sonrasında Çin donanmasına ait savaş gemileri bölgede faaliyet gösterdi. Söz konusu gemiler, Japon adalarına yakın konumda bulunan uluslararası boğazlardan geçiş yaptı. Bu gelişme, iki ülke arasındaki savunma politikalarının güncellendiği bir dönemde yaşandı.",
+      "kategori": "Savaş",
+      "gorsel": null
     },
     {
       "id": "2021-haber-1893154",
@@ -1240,10 +1314,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/ihale-sampiyonu-1-milyar-degerindeki-arazi-akpli-vekil-erdoganin-esine-gitti-1893154"
       },
-      "konular": [],
+      "konular": [
+        "Eyüpsultan",
+        "Kemerburgaz",
+        "Pasifik İnşaat"
+      ],
       "yayin": "2021-12-16T09:53:00+03:00",
       "puan": 16,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Eyüpsultan Belediyesine Ait İki Arsa İhale Yoluyla Satıldı",
+      "ozet": "Eyüpsultan Belediyesi mülkiyetinde bulunan Kemerburgaz bölgesindeki iki arazi, düzenlenen ihale sonucunda el değiştirdi. Söz konusu taşınmazlar, toplamda bir milyar yedi yüz yetmiş dört milyon lira bedelle Pasifik İnşaat şirketine devredildi. Şirketin sahibi olan Fatih Erdoğan, aynı zamanda Ankara milletvekili Asuman Erdoğan'ın eşidir.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1893277",
@@ -1256,10 +1337,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasinin-kararinda-yer-alan-indirimde-sinir-tamamlandi-ifadesi-ne-anlama-geliyor-1893277"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Faiz",
+        "Ekonomi"
+      ],
       "yayin": "2021-12-16T17:00:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Merkez Bankası faiz kararı metnindeki yeni ifade değerlendirildi",
+      "ozet": "Merkez Bankası tarafından açıklanan faiz indirimi kararının gerekçesinde yer alan indirimde sınır tamamlandı ifadesi ekonomi çevrelerinde tartışıldı. Kurumun yayınladığı metinde yer alan bu ibarenin para politikası uygulamaları açısından ne tür bir anlam taşıdığı ve gelecek dönemdeki faiz kararlarını nasıl etkileyeceği üzerine analizler yapıldı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/500px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 2448,
+        "yazar": "Vikiçizer",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "aciklama": "TC Merkez Bankası ön cephe",
+        "konu": "Türkiye Cumhuriyet Merkez Bankası"
+      }
     },
     {
       "id": "2020-haber-1799010",
@@ -1272,10 +1373,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yunanistanin-2021-savunma-butcesinde-rekor-artisa-onay-1799010"
       },
-      "konular": [],
+      "konular": [
+        "Yunanistan",
+        "Doğu Akdeniz",
+        "Türkiye-Yunanistan ilişkileri"
+      ],
       "yayin": "2020-12-16T10:03:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yunanistan Parlamentosu Savunma Harcamalarını Artırma Kararı Aldı",
+      "ozet": "Yunanistan meclisi, ülkenin savunma bütçesini bir önceki yıla oranla beş katına çıkaran yeni tasarıyı kabul etti. Söz konusu bütçe artışının temel gerekçesi olarak Türkiye ile Doğu Akdeniz bölgesinde yaşanan gerilim gösterildi. Bu kararla birlikte savunma alanına ayrılan kaynaklarda önemli bir yükseliş yaşandı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2020-haber-1799190",
@@ -1288,10 +1397,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/milli-guresci-yasemin-adar-dunya-kupasinda-gumus-madalya-kazandi-1799190"
       },
-      "konular": [],
+      "konular": [
+        "Yasemin Adar",
+        "Güreş"
+      ],
       "yayin": "2020-12-16T23:04:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yasemin Adar Dünya Güreş Kupası'nda gümüş madalya elde etti",
+      "ozet": "Bireysel Dünya Güreş Kupası müsabakalarında mindere çıkan milli sporcu Yasemin Adar, 76 kilo kategorisinde final maçına ulaştı. Alman rakibi Aline Rotter Focken ile karşılaştığı final mücadelesinden mağlup ayrılan Adar, turnuvayı ikinci sırada tamamlayarak gümüş madalyanın sahibi oldu.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Yasemin_Adar.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Yasemin_Adar.jpg",
+        "genislik": 543,
+        "yukseklik": 960,
+        "orijinalGenislik": 543,
+        "yazar": "Yasemin Adar",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Yasemin_Adar.jpg",
+        "aciklama": "Türk güreşçi Yasemin Adar",
+        "konu": "Yasemin Adar"
+      }
     },
     {
       "id": "2019-haber-1708563",
@@ -1304,10 +1432,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/libyayla-askeri-isbirligi-anlasmasi-kabul-edildi-1708563"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye-Libya Güvenlik ve Askeri İş Birliği Mutabakat Muhtırası",
+        "Türkiye Büyük Millet Meclisi",
+        "Libya"
+      ],
       "yayin": "2019-12-16T16:41:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Türkiye ve Libya Arasında Askeri İş Birliği Mutabakatı Onaylandı",
+      "ozet": "Türkiye ile Libya hükümetleri arasında hazırlanan güvenlik ve askeri iş birliği anlaşması, Türkiye Büyük Millet Meclisi genel kurulunda görüşülerek kabul edildi. İki ülke arasındaki savunma ilişkilerini düzenleyen mutabakat metni, yasama sürecinin tamamlanmasıyla birlikte resmiyet kazandı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2019-haber-1708536",
@@ -1320,10 +1456,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sampiyonlar-liginde-son-16-turu-kuralari-cekildi-1708536"
       },
-      "konular": [],
+      "konular": [
+        "UEFA Şampiyonlar Ligi",
+        "Liverpool FC",
+        "Real Madrid"
+      ],
       "yayin": "2019-12-16T14:35:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "UEFA Şampiyonlar Ligi Son 16 Turu Eşleşmeleri Belirlendi",
+      "ozet": "İsviçre'nin Nyon şehrinde gerçekleştirilen kura çekimiyle Şampiyonlar Ligi'nde son 16 turunda karşılaşacak takımlar belli oldu. Yapılan eşleşmeler sonucunda son şampiyon Liverpool, Atletico Madrid ile mücadele etmeye hak kazandı. Turnuva tarihinde en fazla kupa kazanan ekip olan Real Madrid ise Manchester City ile eşleşti.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2018-haber-1171619",
@@ -1336,10 +1480,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/9-kisi-hayatini-kaybetmisti-yht-faciasinin-meydana-geldigi-hat-kullanima-acildi-1171619"
       },
-      "konular": [],
+      "konular": [
+        "Marşandiz tren kazası",
+        "Yüksek Hızlı Tren",
+        "Ankara"
+      ],
       "yayin": "2018-12-16T07:40:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Ankara'daki tren kazasının yaşandığı hat yeniden hizmete girdi",
+      "ozet": "Ankara ile Konya arasında sefer yapan yüksek hızlı trenin kılavuz lokomotifle çarpışması sonucu dokuz kişinin yaşamını yitirdiği Marşandiz İstasyonu'ndaki demir yolu hattı onarıldı. Yapılan çalışmaların ardından söz konusu hat tekrar tren trafiğine açıldı ve seferler kaldığı yerden devam etmeye başladı.",
+      "kategori": "Ulaşım",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mar%C5%9Fandiz_Tren_Kazas%C4%B1.webm/960px-Mar%C5%9Fandiz_Tren_Kazas%C4%B1.webm.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mar%C5%9Fandiz_Tren_Kazas%C4%B1.webm/500px-Mar%C5%9Fandiz_Tren_Kazas%C4%B1.webm.jpg",
+        "genislik": 960,
+        "yukseklik": 528,
+        "orijinalGenislik": 1920,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Mar%C5%9Fandiz_Tren_Kazas%C4%B1.webm",
+        "aciklama": "Marşandiz Tren Kazası",
+        "konu": "Marşandiz tren kazası"
+      }
     },
     {
       "id": "2018-haber-1171970",
@@ -1352,10 +1516,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/emre-sakci-rekor-kirdi-dunya-5si-oldu-1171970"
       },
-      "konular": [],
+      "konular": [
+        "Emre Sakçı",
+        "Yüzme",
+        "FINA Dünya Kısa Kulvar Yüzme Şampiyonası"
+      ],
       "yayin": "2018-12-16T15:38:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Emre Sakçı yüzmede Türkiye rekorunu geliştirdi",
+      "ozet": "Çin'de gerçekleştirilen 14. FINA Dünya Kısa Kulvar Yüzme Şampiyonası'nda milli sporcu Emre Sakçı önemli bir başarıya imza attı. 50 metre kurbağalama kategorisinde final yarışına çıkan yüzücü, 25.89 saniyelik derecesiyle yeni Türkiye rekorunun sahibi oldu. Bu performansıyla genel klasmanda dünya beşinciliğini elde etti.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/H%C3%BCseyinEmreSak%C3%A7%C4%B1-0149.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/H%C3%BCseyinEmreSak%C3%A7%C4%B1-0149.jpg",
+        "genislik": 705,
+        "yukseklik": 1058,
+        "orijinalGenislik": 705,
+        "yazar": "Idobi",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:H%C3%BCseyinEmreSak%C3%A7%C4%B1-0149.jpg",
+        "aciklama": "Swimmer Hüseyin Emre Sakcı at the 2015 European Short Course Swimming Championships in Netanya",
+        "konu": "Emre Sakçı"
+      }
     },
     {
       "id": "2017-haber-887508",
@@ -1368,10 +1552,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bm-sozcusu-trump-abdyi-esitsizlikte-dunya-sampiyonu-yapmaya-calisiyor-887508"
       },
-      "konular": [],
+      "konular": [
+        "Philip Alston",
+        "Donald Trump",
+        "Birleşmiş Milletler"
+      ],
       "yayin": "2017-12-16T17:03:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Birleşmiş Milletler raporunda ABD'deki gelir adaletsizliği eleştirildi",
+      "ozet": "Birleşmiş Milletler özel raportörü Philip Alston, Amerika Birleşik Devletleri'nde yoksulluk ve insan hakları üzerine hazırlanan bir raporu kamuoyuyla paylaştı. Söz konusu raporda, mevcut hükümetin ve yasama organındaki Cumhuriyetçi kanadın politikaları eleştirildi. Ülkedeki ekonomik uçurumun derinleştiğine dikkat çeken yetkili, yönetimin izlediği uygulamaların toplumsal eşitsizliği dünya genelinde en üst seviyeye taşıma riski taşıdığını ifade etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 1638,
+        "yazar": "Daniel Torok",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "konu": "Donald Trump"
+      }
     },
     {
       "id": "2017-haber-887676",
@@ -1384,10 +1588,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fifa-kulupler-dunya-kupasinda-sampiyon-real-madrid-887676"
       },
-      "konular": [],
+      "konular": [
+        "FIFA Kulüpler Dünya Kupası",
+        "Real Madrid",
+        "Gremio"
+      ],
       "yayin": "2017-12-16T22:10:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Real Madrid FIFA Kulüpler Dünya Kupası Şampiyonu Oldu",
+      "ozet": "On dördüncü kez organize edilen FIFA Kulüpler Dünya Kupası final mücadelesi tamamlandı. İspanyol temsilcisi Real Madrid, rakibi Gremio karşısında tek golle galibiyete ulaşarak turnuvayı şampiyonlukla noktaladı.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2016-haber-646681",
@@ -1400,10 +1612,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/2017-butcesi-tbmmde-kabul-edildi-646681"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Bütçe"
+      ],
       "yayin": "2016-12-16T22:10:00+03:00",
       "puan": 16,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "2017 Merkezi Yönetim Bütçe Kanunu Tasarısı Meclis'te onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, yeni döneme ait bütçe tasarısını görüşerek karara bağladı. Yapılan oylama sonucunda 2017 Yılı Merkezi Yönetim Bütçe Kanunu Tasarısı ile 2015 Yılı Merkezi Yönetim Kesinhesap Kanunu Tasarısı kabul edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2016-haber-646676",
@@ -1416,10 +1634,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/meclis-baskanvekili-silivride-gazeteciler-haberciler-ozgurse-demokrasi-gucludur-646676"
       },
-      "konular": [],
+      "konular": [
+        "Akif Hamzaçebi",
+        "Silivri Cezaevi",
+        "Basın özgürlüğü"
+      ],
       "yayin": "2016-12-16T21:44:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM Başkanvekili Hamzaçebi Silivri Cezaevinde Ziyaretlerde Bulundu",
+      "ozet": "Türkiye Büyük Millet Meclisi Başkanvekili Akif Hamzaçebi, Silivri Cezaevinde tutuklu bulunan gazetecileri ziyaret etti. Gerçekleştirdiği görüşmelerin ardından izlenimlerini paylaşan Hamzaçebi, basının özgür olduğu bir ortamda demokrasinin daha sağlam temellere oturacağını ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2015-haber-449010",
@@ -1432,10 +1657,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/adada-leicester-firtinasi-sampiyonluk-oranlari-tepetaklak-449010"
       },
-      "konular": [],
+      "konular": [
+        "Leicester City FC",
+        "Premier League"
+      ],
       "yayin": "2015-12-16T11:45:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Leicester City İngiltere Premier Lig'de Beklenmedik Bir Çıkış Yakaladı",
+      "ozet": "İngiltere Premier Lig'de mücadele eden Leicester City, sergilediği performansla futbol dünyasında şaşkınlık yarattı. Takımın elde ettiği başarılı sonuçlar, ligdeki şampiyonluk tahminlerini ve bahis oranlarını önemli ölçüde değiştirdi.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2015-haber-449388",
@@ -1448,10 +1680,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fed-karari-sonrasi-dolarda-son-durum-449388"
       },
-      "konular": [],
+      "konular": [
+        "Federal Rezerv",
+        "Dolar",
+        "Ekonomi"
+      ],
       "yayin": "2015-12-16T21:32:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD Merkez Bankası faiz kararı piyasalarda hareketliliğe yol açtı",
+      "ozet": "ABD Merkez Bankası tarafından açıklanan faiz kararı sonrasında finansal piyasalarda belirgin dalgalanmalar gözlemlendi. Alınan kararın ardından dolar kurunda hızlı değişimler yaşanırken yatırımcılar piyasadaki gelişmeleri yakından takip etti.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/960px-USDnotes.png",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/500px-USDnotes.png",
+        "genislik": 960,
+        "yukseklik": 837,
+        "orijinalGenislik": 2380,
+        "yazar": "derivative work: Hidro (talk) USDnotes.jpg: The original uploader was Andyhi18 at English Wikipedia.",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:USDnotes.png",
+        "aciklama": "Includes new banknotes",
+        "konu": "Dolar"
+      }
     },
     {
       "id": "2014-haber-163177",
@@ -1464,10 +1716,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdoganin-cikisi-sonrasi-abden-karsi-hamle-163177"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye-Avrupa Birliği ilişkileri",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2014-12-16T08:24:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Avrupa Birliği ve Türkiye Arasında Diplomatik Gerilim",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 14 Aralık operasyonlarına yönelik eleştirilerde bulunan Avrupa Birliği yetkililerine tepki gösterdi. Türkiye'nin hukuka saygı göstermesi gerektiğini belirten birliğe karşı kendi işlerine bakmaları yönünde yanıt veren Erdoğan'ın bu çıkışı sonrası, Avrupa Birliği tarafı Türkiye ile olan ilişkilerini yeniden değerlendirme kararı aldı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2014-haber-163653",
@@ -1480,10 +1751,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/merkez-bankasindan-doviz-icin-bir-hamle-daha-163653"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Döviz kuru",
+        "Ekonomi"
+      ],
       "yayin": "2014-12-16T14:31:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Merkez Bankası döviz piyasasına yönelik yeni bir müdahalede bulundu",
+      "ozet": "Döviz kurlarında yaşanan hızlı artış ve rekor seviyeler üzerine Merkez Bankası harekete geçti. Daha önce düzenlenen ihalelerde miktar artışına gidilmesine rağmen piyasadaki hareketliliğin devam etmesi nedeniyle kurum yeni bir düzenleme yapma kararı aldı. Alınan bu yeni önlemle döviz piyasasındaki dalgalanmanın kontrol altına alınması hedeflendi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/500px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 2448,
+        "yazar": "Vikiçizer",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "aciklama": "TC Merkez Bankası ön cephe",
+        "konu": "Türkiye Cumhuriyet Merkez Bankası"
+      }
     },
     {
       "id": "2013-haber-19479",
@@ -1496,10 +1787,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sampiyonlar-ligi-eslesmelerini-tam-20-saat-once-duyurdu-19479"
       },
-      "konular": [],
+      "konular": [
+        "UEFA Şampiyonlar Ligi",
+        "UEFA"
+      ],
       "yayin": "2013-12-16T14:15:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Şampiyonlar Ligi kura çekimi sonuçları vaktinden önce sızdırıldı",
+      "ozet": "Avrupa futbolunun en prestijli organizasyonu olan Şampiyonlar Ligi için yapılacak kura çekiminin sonuçları, resmi duyurudan yirmi saat önce kamuoyuna yansıdı. Yaşanan bu durum, kura sürecinin güvenilirliği ve gizliliği konusunda tartışmaları beraberinde getirdi. İlgili kurumlar, eşleşmelerin önceden bilinmesine yol açan bu sızıntı hakkında inceleme başlattı.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2013-haber-19559",
@@ -1512,10 +1810,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/meclis-kursusunden-akpye-dur-isareti-19559"
       },
-      "konular": [],
+      "konular": [
+        "Özgür Özel",
+        "Türkiye Büyük Millet Meclisi",
+        "Cumhuriyet Halk Partisi"
+      ],
       "yayin": "2013-12-16T16:54:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Meclis Genel Kurulu'nda tren memuru sembollü protesto",
+      "ozet": "Cumhuriyet Halk Partisi Manisa Milletvekili Özgür Özel, Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirdiği konuşma sırasında tren hareket memuru şapkası taktı. Özel, elindeki ışıklı levhayı kullanarak iktidar partisine yönelik eleştirilerini dile getirdi ve mevcut politikalara karşı tepkisini bu sembolik eylemle gösterdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-390952",
@@ -1528,10 +1833,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakan-muhtesem-yuzyil-icin-cok-gec-kaldi-390952"
       },
-      "konular": [],
+      "konular": [
+        "Muhteşem Yüzyıl",
+        "İlber Ortaylı"
+      ],
       "yayin": "2012-12-16T13:03:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İlber Ortaylı'dan Muhteşem Yüzyıl Dizisi Üzerine Değerlendirme",
+      "ozet": "İlber Ortaylı, kaleme aldığı Cumhuriyetin İlk Yüzyılı adlı eserinde tarihsel konulara değindi. Yazar, o dönemde televizyonda yayınlanan Muhteşem Yüzyıl dizisi hakkındaki tartışmalara da yer verdi. Ortaylı, dizinin içeriğine yönelik eleştirilerin zamanlama açısından geç yapıldığını ifade etti.",
+      "kategori": "Sanat"
     },
     {
       "id": "2011-haber-305874",
@@ -1544,10 +1855,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-ozcan-cumhurbaskanini-istifaya-cagirdi-305874"
       },
-      "konular": [],
+      "konular": [
+        "Tanju Özcan",
+        "Cumhuriyet Halk Partisi",
+        "Türkiye siyaseti"
+      ],
       "yayin": "2011-12-16T11:53:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "CHP Milletvekili Tanju Özcan'dan Cumhurbaşkanı'na İstifa Çağrısı",
+      "ozet": "Cumhuriyet Halk Partisi Bolu Milletvekili Tanju Özcan, Cumhurbaşkanı'nın görev süresinin beş yıl olması gerektiğini ifade etti. Bu görüşü doğrultusunda mevcut Cumhurbaşkanı'nı görevinden ayrılmaya davet etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-305852",
@@ -1560,10 +1878,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chp-il-meclisi-toplantisinda-baydemir-uyarisi-305852"
       },
-      "konular": [],
+      "konular": [
+        "Cumhuriyet Halk Partisi",
+        "Isparta",
+        "Ali Haydar Öner"
+      ],
       "yayin": "2011-12-16T12:18:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "CHP Isparta İl Genel Meclisi Toplantısı Gerçekleştirildi",
+      "ozet": "Cumhuriyet Halk Partisi Isparta İl Genel Meclisi üyelerinin katılımıyla bir toplantı düzenlendi. Etkinliğin açılış konuşmasını, eski vali ve mevcut milletvekili Ali Haydar Öner yaptı. Toplantıda yerel yönetim süreçlerine dair değerlendirmelerde bulunuldu.",
+      "kategori": "Siyaset"
     }
   ],
   "haberYillari": [
