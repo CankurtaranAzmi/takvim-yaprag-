@@ -1142,7 +1142,7 @@
     "url": "https://tr.wikipedia.org/wiki/12_Aral%C4%B1k",
     "revid": 38117582
   },
-  "guncelleme": "2026-12-07T18:44:09.227Z",
+  "guncelleme": "2026-12-08T17:50:04.043Z",
   "haberler": [
     {
       "id": "2025-haber-2460916",
@@ -1155,10 +1155,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/yozgat-belediyesi-meclis-toplantisinda-akp-ve-yrp-li-uyeler-arasinda-arbede-2460916"
       },
-      "konular": [],
+      "konular": [
+        "Yozgat Belediyesi",
+        "Yozgat"
+      ],
       "yayin": "2025-12-12T18:55:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Yozgat Belediyesi Meclis Toplantısında Sözlü ve Fiziksel Tartışma Çıktı",
+      "ozet": "Yozgat Belediyesi aralık ayı meclis toplantısının ikinci oturumu gergin anlara sahne oldu. Arsa satışı ve taşınmazların kiralanması hususunda belediye encümenine yetki verilmesi konusundaki görüş ayrılıkları, meclis üyeleri arasında tartışmaya yol açtı. Geçtiğimiz hafta gerçekleştirilen ilk toplantıda da aynı konu nedeniyle kesintiye uğrayan oturumda, taraflar arasında arbede yaşandı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2025-haber-2460893",
@@ -1171,10 +1177,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/hayata-donus-davasinda-zaman-asimi-kararina-itiraz-2460893"
       },
-      "konular": [],
+      "konular": [
+        "Hayata Dönüş Operasyonu",
+        "Bayrampaşa Cezaevi",
+        "İstanbul"
+      ],
       "yayin": "2025-12-12T17:33:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Bayrampaşa Cezaevi operasyonu davasında zaman aşımı kararına itiraz edildi",
+      "ozet": "Geçmişte Bayrampaşa Cezaevi'nde gerçekleşen ve on iki kişinin hayatını kaybetmesiyle sonuçlanan operasyona ilişkin davada verilen zaman aşımı kararı yargıya taşındı. Olayda yaralanan yirmi dokuz kişinin de bulunduğu süreçte, mahkemenin aldığı hukuki karara karşı yapılan itiraz başvurusu değerlendirme aşamasına geçti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "genislik": 960,
+        "yukseklik": 494,
+        "orijinalGenislik": 2048,
+        "yazar": "Alexxx Malev",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
+        "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
+        "konu": "İstanbul"
+      }
     },
     {
       "id": "2024-haber-2278375",
@@ -1187,10 +1213,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/3-bakanligin-butceleri-tbmmde-kabul-edildi-2278375"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Bütçe"
+      ],
       "yayin": "2024-12-12T00:51:00+03:00",
       "puan": 19,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Üç bakanlığın gelecek yılki bütçe planları mecliste onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirilen oturumlar neticesinde üç bakanlığın bütçe tasarıları oylamaya sunuldu. Yapılan değerlendirmelerin ardından Enerji ve Tabii Kaynaklar Bakanlığı, Ulaştırma ve Altyapı Bakanlığı ile Sağlık Bakanlığı'nın 2025 yılına ait bütçeleri kabul edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2278422",
@@ -1203,10 +1235,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/sampiyonlar-ligine-kenan-yildiz-damgasi-juventus-tarihine-gecti-2278422"
       },
-      "konular": [],
+      "konular": [
+        "Kenan Yıldız",
+        "Juventus FC",
+        "UEFA Şampiyonlar Ligi"
+      ],
       "yayin": "2024-12-12T10:07:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Kenan Yıldız Juventus formasıyla Şampiyonlar Ligi tarihinde yerini aldı",
+      "ozet": "Juventus, UEFA Şampiyonlar Ligi mücadelesinde kendi evinde Manchester City ekibini iki golle geçmeyi başardı. Karşılaşmada görev alan milli oyuncu Kenan Yıldız, yaptığı asist katkısıyla kulüp tarihine adını yazdırdı. Genç futbolcunun sergilediği performans, Juventus'un Avrupa kupalarındaki önemli başarılarından biri olarak kayıtlara geçti.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2023-haber-2150643",
@@ -1219,10 +1259,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-tlde-yeni-zirve-29u-gecti-dolar-ve-avro-ne-kadar-oldu-12-2150643"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Türk lirası",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-12T09:39:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz kurlarında yeni seviyeler kaydedildi",
+      "ozet": "Dolar kuru, bir süredir devam eden kademeli artış eğiliminin ardından 29 seviyesinin üzerine çıkarak yeni bir zirveye ulaştı. Aynı süreçte avro ise piyasalarda 31,26 bandında değerlenerek güne sınırlı bir yükselişle başladı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2150831",
@@ -1235,10 +1282,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/olimpiyat-sampiyonuna-cinsel-saldiri-suclamasi-2150831"
       },
-      "konular": [],
+      "konular": [
+        "Somluck Khamsing",
+        "Boks",
+        "Tayland"
+      ],
       "yayin": "2023-12-12T15:07:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Eski Olimpiyat şampiyonu boksöre yönelik cinsel saldırı suçlaması",
+      "ozet": "Taylandlı eski Olimpiyat şampiyonu boksör Somluck Khamsing hakkında ciddi bir iddia ortaya atıldı. On yedi yaşındaki bir genç kız, sporcunun kendisine cinsel saldırıda bulunduğunu öne sürerek şikayetçi oldu. Söz konusu suçlama üzerine olayla ilgili yasal süreç başlatıldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2022-haber-2011309",
@@ -1251,10 +1305,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/dunya-kupasinda-sampiyonluk-oranlari-guncellendi-2011309"
       },
-      "konular": [],
+      "konular": [
+        "2022 FIFA Dünya Kupası",
+        "Futbol"
+      ],
       "yayin": "2022-12-12T15:37:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Dünya Kupası şampiyonluk bahis oranları yeniden belirlendi",
+      "ozet": "Dünya Kupası turnuvasında sona yaklaşılırken şampiyonluk tahminlerine yönelik bahis oranlarında değişikliğe gidildi. Turnuvayı kazanması beklenen takımlar için güncellenen yeni oranlar kamuoyu ile paylaşıldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2021-haber-1891996",
@@ -1267,10 +1327,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasinin-faiz-karari-oncesinde-endiselendiren-sozler-ucak-gibi-cakildigini-gorecegiz-1891996"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Atilla Yeşilada",
+        "Faiz"
+      ],
       "yayin": "2021-12-12T07:58:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Ekonomist Atilla Yeşilada'dan Merkez Bankası Faiz Kararı Öncesi Uyarı",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası tarafından açıklanacak faiz kararı öncesinde piyasalarda beklenti ve tedirginlik hakim oldu. Ekonomist Atilla Yeşilada, karar haftasına girilirken ekonomik gidişata dair karamsar bir tablo çizdi. Yeşilada, önümüzdeki günlerde yaşanabilecek olası gelişmelere ilişkin dikkat çekici değerlendirmelerde bulundu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2020-haber-1798145",
@@ -1283,10 +1350,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/survivor-yarismasinin-eski-sampiyonu-turabi-gercekten-cok-acili-bir-surec-1798145"
       },
-      "konular": [],
+      "konular": [
+        "Turabi Çamkıran",
+        "Survivor Türkiye",
+        "COVID-19 pandemisi"
+      ],
       "yayin": "2020-12-12T15:31:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Turabi Çamkıran koronavirüs testinin pozitif çıktığını duyurdu",
+      "ozet": "Survivor yarışmasıyla tanınan Turabi Çamkıran, kişisel sosyal medya hesabı üzerinden yaptığı paylaşımda koronavirüse yakalandığını takipçilerine bildirdi. Yaşadığı sağlık sürecinin oldukça zorlu ve acı verici olduğunu belirten Çamkıran, hastalığıyla ilgili kamuoyuna bilgilendirmede bulundu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2020-haber-1798183",
@@ -1299,10 +1373,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/direnis-devlet-filmi-meclis-gundeminde-halkin-butcesi-sarayin-cevirdigi-filmlere-dayanmiyor-1798183"
       },
-      "konular": [],
+      "konular": [
+        "Tekin Bingöl",
+        "Türkiye Büyük Millet Meclisi",
+        "Cumhurbaşkanlığı"
+      ],
       "yayin": "2020-12-12T18:21:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanlığı yapımı film projeleri meclis gündemine taşındı",
+      "ozet": "Cumhuriyet Halk Partisi Ankara Milletvekili Tekin Bingöl, Cumhurbaşkanlığı tarafından hazırlanan Direniş Devlet ve Medeniyetler Beşiği Anadolu isimli film projelerini meclis gündemine getirdi. Bingöl, söz konusu yapımların gerçekleri gizlemek amacıyla çekildiğini öne sürdü. Ayrıca halkın ekonomik zorluklar yaşadığı bir dönemde bu tür harcamaların yapılmasını eleştirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1707916",
@@ -1315,10 +1396,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/abdnin-turkiyeye-yaptirim-tasarisi-temsilciler-meclisinde-kabul-edildi-1707916"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye-Amerika Birleşik Devletleri ilişkileri",
+        "ABD Temsilciler Meclisi"
+      ],
       "yayin": "2019-12-12T23:41:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD Temsilciler Meclisi Türkiye'ye Yönelik Yaptırım Tasarısını Onayladı",
+      "ozet": "Amerika Birleşik Devletleri Temsilciler Meclisi, Türkiye'ye karşı uygulanması öngörülen yaptırım tasarısını oylayarak kabul etti. Söz konusu karar, iki ülke arasındaki diplomatik ilişkilerde yeni bir gelişme olarak kayıtlara geçti. Tasarının yasalaşma süreciyle ilgili adımlar kamuoyunun gündeminde yer aldı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2019-haber-1707731",
@@ -1331,10 +1419,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/merih-demiral-ilk-kez-sampiyonlar-liginde-1707731"
       },
-      "konular": [],
+      "konular": [
+        "Merih Demiral",
+        "Juventus FC",
+        "UEFA Şampiyonlar Ligi"
+      ],
       "yayin": "2019-12-12T01:28:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Merih Demiral Şampiyonlar Ligi sahnesine ilk kez adım attı",
+      "ozet": "Juventus forması giyen milli futbolcu Merih Demiral, kariyerinde ilk defa UEFA Şampiyonlar Ligi mücadelesinde görev aldı. Leverkusen ile oynanan karşılaşmada sahaya çıkan oyuncu, Avrupa futbolunun kulüpler düzeyindeki en prestijli organizasyonunda forma giyme başarısı gösterdi.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Merih_Demiral_2026.jpg/960px-Merih_Demiral_2026.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Merih_Demiral_2026.jpg/500px-Merih_Demiral_2026.jpg",
+        "genislik": 960,
+        "yukseklik": 1194,
+        "orijinalGenislik": 1059,
+        "yazar": "OmarZi64",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Merih_Demiral_2026.jpg",
+        "aciklama": "Merih Demiral (born 5 March 1998) is a Turkish professional footballer who plays as a centre-back for Saudi Pro League club Al-Ahli and Turkey national team.",
+        "konu": "Merih Demiral"
+      }
     },
     {
       "id": "2018-haber-1168119",
@@ -1347,10 +1455,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/galatasaray-sampiyonlar-liginde-ne-kadar-kazandi-1168119"
       },
-      "konular": [],
+      "konular": [
+        "Galatasaray (futbol takımı)",
+        "UEFA Şampiyonlar Ligi"
+      ],
       "yayin": "2018-12-12T17:25:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Galatasaray'ın Şampiyonlar Ligi'ndeki Geliri Belli Oldu",
+      "ozet": "Galatasaray'ın Şampiyonlar Ligi'nde mücadele ettiği dönemde elde ettiği toplam kazanç miktarı açıklandı. Kulübün turnuvadaki performansı ve katılım payları doğrultusunda kasasına giren tutar kamuoyu ile paylaşıldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-1168307",
@@ -1363,10 +1477,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/macaristanda-kole-yasasi-kabul-edildi-1168307"
       },
-      "konular": [],
+      "konular": [
+        "Macaristan",
+        "Macaristan Parlamentosu"
+      ],
       "yayin": "2018-12-12T20:15:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Macaristan Parlamentosunda Fazla Mesai Düzenlemesi Onaylandı",
+      "ozet": "Macaristan meclisinde yıllık fazla çalışma sürelerini yükselten yasal düzenleme oylanarak kabul edildi. Sendikaların ve muhalefet kanadının yoğun itirazlarına rağmen yürürlüğe giren bu karar, ülkede çalışma saatleri konusunda yeni bir dönemi başlattı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2017-haber-884786",
@@ -1379,10 +1500,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/11-yasinda-hamile-kaldi-mahkeme-karariyla-kurtaj-oldu-dna-testi-14-yasindaki-zanliyi-dogruladi-884786"
       },
-      "konular": [],
+      "konular": [
+        "Çocuk istismarı",
+        "Afyonkarahisar"
+      ],
       "yayin": "2017-12-12T16:07:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Afyonkarahisar'da çocuk istismarı davasında DNA testi sonucu belli oldu",
+      "ozet": "Afyonkarahisar'da karın ağrısı şikayetiyle hastaneye başvuran on bir yaşındaki bir öğrencinin hamile olduğu tespit edildi. Mahkeme kararıyla kürtaj işlemi gerçekleştirilen çocuğun, kendisine cinsel istismarda bulunduğunu öne sürdüğü on dört yaşındaki okul arkadaşı üzerinde yapılan DNA incelemesi iddiaları doğruladı. Olayla ilgili hukuki süreç başlatıldı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2017-haber-885049",
@@ -1395,10 +1522,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gazetemiz-internet-sitesi-yayin-yonetmeni-oguz-guvene-cumhurbaskanina-hakaret-davasi-885049"
       },
-      "konular": [],
+      "konular": [
+        "Oğuz Güven",
+        "Cumhurbaşkanına hakaret"
+      ],
       "yayin": "2017-12-12T23:24:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Oğuz Güven Hakkında Cumhurbaşkanına Hakaret Davası Açıldı",
+      "ozet": "İnternet haber sitesinin genel yayın yönetmenliği görevini yürüten Oğuz Güven hakkında hukuki süreç başlatıldı. Söz konusu dava, cumhurbaşkanına hakaret edildiği iddiası üzerine mahkemeye taşındı. Yargı süreciyle ilgili gelişmeler kamuoyuna yansıdı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2016-haber-644047",
@@ -1411,10 +1544,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chp-buyu-bozma-ve-cin-hastanesini-tbmmye-tasidi-bakanlik-onayiyla-mi-acildi-644047"
       },
-      "konular": [],
+      "konular": [
+        "Murat Bakan",
+        "Cumhuriyet Halk Partisi",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2016-12-12T12:12:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "CHP, İstanbul'daki tartışmalı şifa merkezi iddialarını meclise taşıdı",
+      "ozet": "Cumhuriyet Halk Partisi İzmir Milletvekili Murat Bakan, İstanbul İkitelli bölgesinde faaliyet gösteren ve büyü bozma ile cin çıkarma gibi iddialarla gündeme gelen bir merkezin durumunu Türkiye Büyük Millet Meclisi gündemine getirdi. Söz konusu işletmenin resmi bir bakanlık onayı alıp almadığını sorgulayan milletvekili, konunun açıklığa kavuşturulması amacıyla soru önergesi sundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2016-haber-644118",
@@ -1427,10 +1567,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/havuz-medyasi-hedef-gosterdi-operasyon-basladi-cem-mumcuya-gozalti-karari-644118"
       },
-      "konular": [],
+      "konular": [
+        "Cem Mumcu",
+        "Mücahit Avcı",
+        "İstanbul"
+      ],
       "yayin": "2016-12-12T13:40:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cem Mumcu ve Mücahit Avcı hakkında gözaltı kararı alındı",
+      "ozet": "İstanbul Beşiktaş'ta gerçekleşen terör saldırılarının ardından yazar Cem Mumcu ile sosyal medya danışmanı Mücahit Avcı hakkında gözaltı kararı çıkarıldı. İçişleri Bakanlığı tarafından yapılan açıklamada, ülke genelinde yürütülen operasyonlar kapsamında toplam 235 kişinin gözaltına alındığı bildirildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "genislik": 960,
+        "yukseklik": 494,
+        "orijinalGenislik": 2048,
+        "yazar": "Alexxx Malev",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
+        "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
+        "konu": "İstanbul"
+      }
     },
     {
       "id": "2015-haber-447346",
@@ -1443,10 +1603,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-degisikligi-onerisi-akp-yargiyi-belirlemek-istiyor-447346"
       },
-      "konular": [],
+      "konular": [
+        "Anayasa değişikliği",
+        "Ahmet Davutoğlu",
+        "Adalet ve Kalkınma Partisi"
+      ],
       "yayin": "2015-12-12T22:27:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa değişikliği kapsamında yargı organları için yeni düzenleme önerisi",
+      "ozet": "Dönemin başbakanı Ahmet Davutoğlu tarafından gündeme getirilen anayasa değişikliği teklifi, yargı kurumlarının yapısında önemli bir düzenleme öngördü. Söz konusu öneri metninde, yargı organlarında görev alacak üyelerin belirlenmesi sürecinde Adalet ve Kalkınma Partisi'nin tek yetkili konumuna gelmesini hedefleyen bir yaklaşım dikkat çekti. Bu durum, yargı bağımsızlığı ve atama süreçleri üzerindeki tartışmaları beraberinde getirdi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ahmet_Davuto%C4%9Flu_2022_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ahmet_Davuto%C4%9Flu_2022_%28cropped%29.jpg",
+        "genislik": 451,
+        "yukseklik": 613,
+        "orijinalGenislik": 451,
+        "yazar": "https://www.youtube.com/@voaturkce",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Ahmet_Davuto%C4%9Flu_2022_(cropped).jpg",
+        "aciklama": "Gelecek Partisi Genel Başkanı Ahmet Davutoğlu",
+        "konu": "Ahmet Davutoğlu"
+      }
     },
     {
       "id": "2015-haber-447343",
@@ -1459,10 +1639,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/asiri-hiz-aysenin-sonu-oldu-mesaji-yurekleri-burktu-447343"
       },
-      "konular": [],
+      "konular": [
+        "Erzurum",
+        "Atatürk Üniversitesi",
+        "Trafik kazası"
+      ],
       "yayin": "2015-12-12T22:10:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Erzurum'da trafik kazası sonucu genç bir sağlık çalışanı hayatını kaybetti",
+      "ozet": "Erzurum Atatürk Üniversitesi Tıp Fakültesi Yakutiye Araştırma Hastanesi bünyesinde radyoloji teknisyeni olarak çalışan on dokuz yaşındaki Ayşe Yücel, kullandığı otomobilin karıştığı trafik kazası neticesinde yaşamını yitirdi. Yaşanan bu elim olay, çevresinde ve görev yaptığı kurumda büyük bir üzüntüye neden oldu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2014-haber-162085",
@@ -1475,10 +1662,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-konustu-dolar-firladi-162085"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Dolar",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2014-12-12T15:04:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan'ın faiz açıklaması sonrası döviz kuru yükseldi",
+      "ozet": "Cumhurbaşkanı Tayyip Erdoğan'ın faiz oranlarının düşürülmeye devam edileceğine dair yaptığı açıklamalar piyasalarda karşılık buldu. Bu değerlendirmelerin ardından döviz piyasasında hareketlilik yaşandı ve doların değeri artarak 2.31 lira seviyesine kadar yaklaştı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2014-haber-161995",
@@ -1491,10 +1685,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-mahkemesi-kac-ak-saray-icin-kararini-verdi-161995"
       },
-      "konular": [],
+      "konular": [
+        "Cumhurbaşkanlığı Külliyesi",
+        "Anayasa Mahkemesi",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2014-12-12T11:41:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa Mahkemesi Cumhurbaşkanlığı Sarayı Hakkında Kararını Açıkladı",
+      "ozet": "Anayasa Mahkemesi, Atatürk Orman Çiftliği arazisi üzerine inşa edilen ve Cumhurbaşkanlığı tarafından kullanılan yapıya ilişkin hukuki değerlendirmesini tamamladı. Mahkeme, söz konusu binanın yapım süreci ve maliyetiyle gündeme gelen tartışmaların ardından nihai kararını kamuoyuyla paylaştı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Presidential_Complex_Ankara.jpg/960px-Presidential_Complex_Ankara.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Presidential_Complex_Ankara.jpg/500px-Presidential_Complex_Ankara.jpg",
+        "genislik": 960,
+        "yukseklik": 718,
+        "orijinalGenislik": 1598,
+        "yazar": "Ex13",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Presidential_Complex_Ankara.jpg",
+        "aciklama": "Presidential Complex, Ankara",
+        "konu": "Cumhurbaşkanlığı Külliyesi"
+      }
     },
     {
       "id": "2013-haber-18335",
@@ -1507,10 +1721,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanin-evinin-yakininda-patlama-18335"
       },
-      "konular": [],
+      "konular": [
+        "Üsküdar",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2013-12-12T16:44:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Üsküdar'daki inşaat alanında meydana gelen patlama can kaybına yol açtı",
+      "ozet": "Üsküdar bölgesinde bulunan bir inşaatın temel kazısı sırasında dinamit patlaması yaşandı. Başbakanın konutuna yakın bir noktada gerçekleşen bu olay sonucunda bir işçi hayatını kaybetti. Yetkililer patlamanın ardından bölgede incelemelerde bulundu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2013-haber-18387",
@@ -1523,10 +1743,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/balbay-tbmmde-ilk-basin-toplantisini-duzenledi-18387"
       },
-      "konular": [],
+      "konular": [
+        "Mustafa Balbay",
+        "Türkiye Büyük Millet Meclisi",
+        "Cumhuriyet Halk Partisi"
+      ],
       "yayin": "2013-12-12T20:13:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Mustafa Balbay Türkiye Büyük Millet Meclisinde Basın Toplantısı Yaptı",
+      "ozet": "Tahliye edildikten sonra milletvekili yeminini gerçekleştiren Mustafa Balbay, meclis çatısı altında gazetecilerle bir araya geldi. İzmir milletvekili olarak görevine başlayan Balbay, serbest bırakılmasının ardından ilk kez basın mensuplarına açıklamalarda bulundu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mustafa_Balbay_at_42nd_Istanbul_Book_Fair_20251221.jpg/960px-Mustafa_Balbay_at_42nd_Istanbul_Book_Fair_20251221.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mustafa_Balbay_at_42nd_Istanbul_Book_Fair_20251221.jpg/500px-Mustafa_Balbay_at_42nd_Istanbul_Book_Fair_20251221.jpg",
+        "genislik": 960,
+        "yukseklik": 1440,
+        "orijinalGenislik": 2999,
+        "yazar": "Y. Caner Özyayıkçı",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Mustafa_Balbay_at_42nd_Istanbul_Book_Fair_20251221.jpg",
+        "aciklama": "42nd Istanbul Book Fair 2025",
+        "konu": "Mustafa Balbay"
+      }
     },
     {
       "id": "2012-haber-389962",
@@ -1539,10 +1779,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kuveytte-yeni-kabine-kuruldu-389962"
       },
-      "konular": [],
+      "konular": [
+        "Kuveyt",
+        "Sabah el-Ahmed el-Cabir es-Sabah"
+      ],
       "yayin": "2012-12-12T13:42:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kuveyt'te genel seçimlerin ardından yeni hükümet oluşturuldu",
+      "ozet": "Kuveyt Emiri Sabah el-Ahmed el-Cabir es-Sabah, ülkede gerçekleştirilen genel seçimlerin sonrasında yeni kabineyi belirledi. Seçim sürecinin tamamlanmasıyla birlikte yönetim kadrosunda değişikliğe gidilerek yeni hükümet yapısı resmen kuruldu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-390046",
@@ -1555,10 +1801,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sunnet-yasasi-federal-mecliste-kabul-edildi-390046"
       },
-      "konular": [],
+      "konular": [
+        "Sünnet",
+        "Almanya Federal Meclisi",
+        "Almanya"
+      ],
       "yayin": "2012-12-12T18:15:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Almanya Federal Meclisi sünnet düzenlemesini onayladı",
+      "ozet": "Almanya yönetimi tarafından hazırlanan ve erkek çocukların sünnet edilmesine ilişkin usulleri belirleyen yasal düzenleme Federal Meclis tarafından kabul edildi. Yapılan oylama sonucunda tasarı yasalaştı ve ülkedeki sünnet uygulamaları için hukuki bir çerçeve oluşturuldu.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2011-haber-304804",
@@ -1571,10 +1825,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kasimda-en-cok-kulce-altin-kazandirdi-304804"
       },
-      "konular": [],
+      "konular": [
+        "Altın",
+        "Yatırım",
+        "Ekonomi"
+      ],
       "yayin": "2011-12-12T09:08:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kasım ayında yatırımcısına en yüksek reel getiriyi külçe altın sağladı",
+      "ozet": "Kasım ayı içerisinde gerçekleştirilen finansal değerlendirmeler sonucunda, üretici fiyat endeksi baz alındığında en fazla kazandıran yatırım aracı külçe altın oldu. Söz konusu dönemde altın yüzde 2.27 oranında reel getiri elde etti. Üç aylık süreçte ise dolar, hem üretici hem de tüketici fiyat endekslerine göre yatırımcısına en az kaybettiren finansal enstrüman olarak kayıtlara geçti.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2011-haber-304784",
@@ -1587,10 +1848,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bursada-dogalgaz-patlamasi-3-yarali-304784"
       },
-      "konular": [],
+      "konular": [
+        "Osmangazi",
+        "Bursa",
+        "Doğalgaz"
+      ],
       "yayin": "2011-12-12T07:58:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Bursa Osmangazi'de Doğalgaz Kaynaklı Patlama Meydana Geldi",
+      "ozet": "Bursa'nın Osmangazi ilçesinde bulunan bir apartmanın üçüncü katında doğalgaz sıkışması nedeniyle patlama yaşandı. Olay sonucunda aralarında bir çocuğun da bulunduğu üç kişi yaralandı. Yaralılar çevredeki sağlık ekiplerinin müdahalesinin ardından tedavi altına alındı.",
+      "kategori": "Afet"
     }
   ],
   "haberYillari": [

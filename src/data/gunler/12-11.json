@@ -1091,7 +1091,7 @@
     "url": "https://tr.wikipedia.org/wiki/11_Aral%C4%B1k",
     "revid": 38171615
   },
-  "guncelleme": "2026-12-07T18:44:08.824Z",
+  "guncelleme": "2026-12-08T17:50:03.699Z",
   "haberler": [
     {
       "id": "2025-haber-2460500",
@@ -1104,10 +1104,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/4-kisiye-mezar-olan-hatay-daki-asel-apartmani-nin-yikilmasiyla-ilgili-dava-depremden-34-ay-sonra-acildi-2460500"
       },
-      "konular": [],
+      "konular": [
+        "2023 Kahramanmaraş depremleri",
+        "Hatay",
+        "Deprem"
+      ],
       "yayin": "2025-12-11T11:43:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Hatay'da yıkılan Asel Apartmanı davası depremden sonra başladı",
+      "ozet": "Hatay ilinde meydana gelen deprem felaketinde yerle bir olan ve dört vatandaşın hayatını kaybettiği Asel Apartmanı ile ilgili hukuki süreç başlatıldı. Söz konusu binanın yıkılmasına ilişkin dört sanığın yargılanacağı dava, deprem felaketinin üzerinden geçen otuz dört aylık sürenin ardından mahkemeye taşındı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2025-haber-2460558",
@@ -1120,10 +1127,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/chp-li-sezgin-tanrikulu-dicle-nehri-ndeki-kirliligi-meclis-gundemine-tasidi-2460558"
       },
-      "konular": [],
+      "konular": [
+        "Dicle Nehri",
+        "Sezgin Tanrıkulu",
+        "Bismil"
+      ],
       "yayin": "2025-12-11T15:04:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Dicle Nehri'ndeki kirlilik sorunu Türkiye Büyük Millet Meclisi'ne taşındı",
+      "ozet": "Diyarbakır'ın Bismil ilçesi sınırlarında yer alan Dicle Nehri'nde gözlemlenen köpüklenme ve çevre kirliliği konusu meclis gündemine getirildi. Milletvekili Sezgin Tanrıkulu, nehirde yaşanan kirliliğin yarattığı çevresel risklere dikkat çekerek konuyla ilgili yazılı soru önergesi sundu. Tanrıkulu, Çevre Bakanı Murat Kurum'un bu kirlilik sorununa yönelik soruları yanıtlamasını talep etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2278080",
@@ -1136,10 +1150,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/sgkya-rekor-butce-destegi-acik-desteklerle-kapatiliyor-2278080"
       },
-      "konular": [],
+      "konular": [
+        "Sosyal Güvenlik Kurumu",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2024-12-11T10:47:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Sosyal Güvenlik Kurumuna Yapılan Bütçe Transferlerinde Artış Yaşandı",
+      "ozet": "Sosyal Güvenlik Kurumuna aktarılan devlet desteği miktarı en yüksek seviyeye ulaştı. Kurumun bütçe açığı, sağlanan ek ödemeler ve devlet katkıları sayesinde öngörülen hedeflerin altında tutuldu. Yapılan bu mali transferler, kurumun finansal dengesinin korunması amacıyla gerçekleştirildi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2150552",
@@ -1152,10 +1172,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/butce-maratonu-basladi-meclis-karisti-ozel-kursuden-mudahale-etti-2150552"
       },
-      "konular": [],
+      "konular": [
+        "Özgür Özel",
+        "Türkiye Büyük Millet Meclisi",
+        "Cumhuriyet Halk Partisi"
+      ],
       "yayin": "2023-12-11T20:01:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM Genel Kurulu'nda 2024 yılı bütçe görüşmeleri başladı",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkanı Özgür Özel, meclis kürsüsünde yaptığı konuşmada partisinin 2024 yılı bütçesine karşı oy kullanacağını duyurdu. Özel, konuşmasında mevcut yönetim sistemine yönelik eleştirilerde bulununca iktidar partisi milletvekilleri tarafından tepkiyle karşılandı. Görüşmeler sırasında yaşanan sözlü tartışmalar genel kurulda gergin anlara neden oldu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2023-haber-2150399",
@@ -1168,10 +1195,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/erdogan-enflasyonun-atesi-dusuyor-2150399"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Enflasyon",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2023-12-11T14:47:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan enflasyon verilerine ilişkin değerlendirmelerde bulundu",
+      "ozet": "Toplu açılış programında katılımcılara hitap eden Cumhurbaşkanı Recep Tayyip Erdoğan, mevcut ekonomik tabloya dair açıklamalarda bulundu. Enflasyon oranlarındaki yükselişin ivme kaybettiğini ve düşüş eğilimine girdiğini ifade etti. Bu açıklamalarla birlikte ekonomi yönetiminin hedefleri hakkındaki görüşlerini paylaştı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2011026",
@@ -1184,10 +1218,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/fas-2022-fifa-dunya-kupasinda-gozunu-sampiyonluga-dikti-2011026"
       },
-      "konular": [],
+      "konular": [
+        "2022 FIFA Dünya Kupası",
+        "Fas millî futbol takımı"
+      ],
       "yayin": "2022-12-11T16:07:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Fas Milli Takımı Dünya Kupası'nda Yarı Finale Yükseldi",
+      "ozet": "Katar'da gerçekleştirilen turnuvada sergilediği performansla dikkatleri üzerine çeken Fas, yarı final aşamasına ulaşarak büyük bir başarıya imza attı. Turnuvanın sürpriz ekiplerinden biri olan Fas, elde ettiği bu sonuçla birlikte şampiyonluk hedefine odaklandı.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2021-haber-1891981",
@@ -1200,10 +1241,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/turkiye-muaythai-buyukler-dunya-sampiyonasinda-ucuncu-oldu-1891981"
       },
-      "konular": [],
+      "konular": [
+        "Muay Thai",
+        "Türkiye"
+      ],
       "yayin": "2021-12-11T22:52:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Muaythai Dünya Şampiyonasında Üçüncü Sırada Yer Aldı",
+      "ozet": "Dünya genelinden çok sayıda ülkenin katılımıyla düzenlenen Muaythai Büyükler ve 23 Yaş Altı Dünya Şampiyonası tamamlandı. Organizasyonda sergilediği performansla dikkat çeken Türkiye, toplamda doksan sekiz ülkenin yer aldığı genel klasman sıralamasında üçüncülük elde etti.",
+      "kategori": "Spor"
     },
     {
       "id": "2021-haber-1891864",
@@ -1216,10 +1263,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/son-dakika--abdde-kasirga-felaketi-en-az-50-kisi-hayatini-kaybetti-1891864"
       },
-      "konular": [],
+      "konular": [
+        "2021 Western Kentucky tornado",
+        "Kentucky",
+        "ABD"
+      ],
       "yayin": "2021-12-11T13:15:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD'nin Kentucky eyaletinde şiddetli hortum felaketi yaşandı",
+      "ozet": "Amerika Birleşik Devletleri'nin Kentucky bölgesini etkisi altına alan güçlü hortumlar büyük bir yıkıma yol açtı. Yaşanan doğal afet sonucunda en az elli kişinin yaşamını yitirdiği açıklandı. Bölgedeki arama ve kurtarma çalışmaları devam ederken can kaybı sayısının artmasından endişe ediliyor.",
+      "kategori": "Afet",
+      "gorsel": null
     },
     {
       "id": "2020-haber-1798005",
@@ -1232,10 +1287,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/millilerden-avrupa-tekvando-sampiyonasinda-3-madalya-1798005"
       },
-      "konular": [],
+      "konular": [
+        "Avrupa Tekvando Şampiyonası",
+        "Tekvando",
+        "Türkiye"
+      ],
       "yayin": "2020-12-11T20:31:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Avrupa Tekvando Şampiyonası'nda Türkiye'ye Üç Madalya",
+      "ozet": "Bosna Hersek'in başkenti Saraybosna'da gerçekleştirilen Avrupa Tekvando Şampiyonası'nda milli sporcularımız başarılı sonuçlar elde etti. Avrupa Tekvando Birliği tarafından organize edilen turnuvada Türkiye, dört kadın ve dört erkek sporcudan oluşan bir ekiple mücadele etti. Organizasyon sonunda milli tekvandocularımız toplamda üç madalya kazanarak yurda döndü.",
+      "kategori": "Spor"
     },
     {
       "id": "2020-haber-1797915",
@@ -1248,10 +1310,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogandan-ab-zirvesi-degerlendirmesi-akliselim-sahibi-ulkeler-bu-oyunu-bosa-cikardilar-1797915"
       },
-      "konular": [],
+      "konular": [
+        "Avrupa Birliği",
+        "Recep Tayyip Erdoğan",
+        "Türkiye-Avrupa Birliği ilişkileri"
+      ],
       "yayin": "2020-12-11T14:09:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanı Erdoğan'dan Avrupa Birliği Liderler Zirvesi Değerlendirmesi",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Avrupa Birliği Liderler Zirvesi'nde alınan kararlara ilişkin açıklamalarda bulundu. Zirve sonuçlarının bazı ülkelerin beklentilerini karşılamadığını belirten Erdoğan, söz konusu ülkelerin taleplerinin haklı bir temele dayanmadığını ifade etti. Aklıselim sahibi ülkelerin bu süreçte oyunları bozduğunu dile getiren Erdoğan, konunun mart ayındaki zirvede tekrar gündeme geleceğini belirtti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2019-haber-1707668",
@@ -1264,10 +1346,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-vekil-akpnin-medya-uygulamalarini-meclise-tasidi-1707668"
       },
-      "konular": [],
+      "konular": [
+        "Yüksel Mansur Kılınç",
+        "Türkiye Büyük Millet Meclisi",
+        "Medya"
+      ],
       "yayin": "2019-12-11T17:53:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Medya uygulamaları Türkiye Büyük Millet Meclisi gündemine getirildi",
+      "ozet": "Cumhuriyet Halk Partisi İstanbul Milletvekili Yüksel Mansur Kılınç, iktidar partisinin medya alanındaki faaliyetlerini meclis çatısı altında değerlendirmeye açtı. Söz konusu uygulamalar hakkında soru önergesi veren milletvekili, konunun detaylarının incelenmesi talebiyle resmi süreci başlattı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1707701",
@@ -1280,10 +1369,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fed-beklenen-faiz-kararini-acikladi-1707701"
       },
-      "konular": [],
+      "konular": [
+        "Federal Rezerv",
+        "ABD ekonomisi"
+      ],
       "yayin": "2019-12-11T22:07:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD Merkez Bankası faiz oranlarında değişikliğe gitmedi",
+      "ozet": "ABD Merkez Bankası, politika faizini mevcut yüzde 1.5 ile 1.75 aralığında sabit bırakma kararı aldı. Kurul üyelerinin oybirliğiyle vardığı bu kararın yanı sıra, gelecek yıl için yüzde 2 oranında bir büyüme beklentisi paylaşıldı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Above_Gotham.jpg/960px-Above_Gotham.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Above_Gotham.jpg/500px-Above_Gotham.jpg",
+        "genislik": 960,
+        "yukseklik": 625,
+        "orijinalGenislik": 5364,
+        "yazar": "Anthony Quintano",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Above_Gotham.jpg",
+        "aciklama": "Manhattan",
+        "konu": "ABD ekonomisi"
+      }
     },
     {
       "id": "2018-haber-1166748",
@@ -1296,10 +1404,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/balkondan-duserek-hayatini-kaybeden-sampiyon-dansci-gozyaslariyla-ugurlandi-1166748"
       },
-      "konular": [],
+      "konular": [
+        "Cem Demir",
+        "Bodrum",
+        "Dans"
+      ],
       "yayin": "2018-12-11T15:43:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Milli dansçı Cem Demir son yolculuğuna uğurlandı",
+      "ozet": "Adana'da bir arkadaşının evinin balkonundan düşerek yaşamını yitiren Türkiye Salsa Şampiyonu Cem Demir için cenaze töreni düzenlendi. Avrupa ve dünya dereceleri bulunan 25 yaşındaki dansçı, Muğla'nın Bodrum ilçesinde bulunan Karaburgaz Mezarlığı'nda toprağa verildi. Demir, bir yıl önce vefat eden annesinin yanına defnedildi.",
+      "kategori": "Toplum"
     },
     {
       "id": "2017-haber-883803",
@@ -1312,10 +1427,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/buyumede-baz-etkisi-rekoru-yuzde-111-883803"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye ekonomisi",
+        "Türkiye İstatistik Kurumu"
+      ],
       "yayin": "2017-12-11T10:06:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Türkiye ekonomisi üçüncü çeyrekte yüzde 11,1 oranında büyüdü",
+      "ozet": "Türkiye İstatistik Kurumu, yılın üçüncü çeyreğine ilişkin ekonomik büyüme verilerini kamuoyuyla paylaştı. Açıklanan verilere göre gayrisafi yurtiçi hasıla, zincirlenmiş hacim endeksi baz alınarak bir önceki yılın aynı dönemine kıyasla yüzde 11,1 seviyesinde artış gösterdi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/960px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/500px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 637,
+        "orijinalGenislik": 4437,
+        "yazar": "Acode37",
+        "lisans": "CC0",
+        "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:IFM_G%C3%B6rsel_(cropped).jpg",
+        "aciklama": "default",
+        "konu": "Türkiye ekonomisi"
+      }
     },
     {
       "id": "2017-haber-884367",
@@ -1328,10 +1462,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/polonyanin-yeni-basbakani-mateusz-morawiecki-gorevi-devraldi-884367"
       },
-      "konular": [],
+      "konular": [
+        "Mateusz Morawiecki",
+        "Andrzej Duda",
+        "Polonya"
+      ],
       "yayin": "2017-12-11T22:12:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Polonya'da Mateusz Morawiecki Başbakanlık Görevine Başladı",
+      "ozet": "Polonya'da hükümetin yeni lideri Mateusz Morawiecki, Cumhurbaşkanı Andrzej Duda ile bir araya geldi. Gerçekleşen devir teslim töreninin ardından Morawiecki resmen başbakanlık görevini üstlendi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg/960px-Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg/500px-Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1278,
+        "orijinalGenislik": 1899,
+        "yazar": "Kancelaria Premiera",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Mateusz_Morawiecki_Prezes_Rady_Ministr%C3%B3w_(cropped).jpg",
+        "aciklama": "Mateusz Morawiecki Prezes Rady Ministrów",
+        "konu": "Mateusz Morawiecki"
+      }
     },
     {
       "id": "2016-haber-643575",
@@ -1344,10 +1498,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/besiktastaki-patlamada-manisali-26-yasindaki-polis-memuru-ali-aksoy-sehit-oldu-643575"
       },
-      "konular": [],
+      "konular": [
+        "Aralık 2016 İstanbul saldırıları",
+        "Beşiktaş",
+        "İstanbul"
+      ],
       "yayin": "2016-12-11T11:50:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Beşiktaş saldırısında hayatını kaybeden polis memuru için yas tutuluyor",
+      "ozet": "İstanbul Beşiktaş'ta bulunan stadyumun yakınında gerçekleştirilen bombalı saldırı sonucunda yaşamını yitiren polis memuru Ali Aksoy'un memleketi Akhisar'da büyük bir üzüntü yaşandı. Saldırıda şehit düşen yirmi altı yaşındaki emniyet görevlisinin vefat haberi, Manisa'daki ailesine ve yakınlarına ulaştırıldı. Olayın ardından bölgede geniş çaplı incelemeler başlatıldı.",
+      "kategori": "Savaş",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Be%C5%9Fikta%C5%9F_District_Collage.jpg/960px-Be%C5%9Fikta%C5%9F_District_Collage.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Be%C5%9Fikta%C5%9F_District_Collage.jpg/500px-Be%C5%9Fikta%C5%9F_District_Collage.jpg",
+        "genislik": 960,
+        "yukseklik": 960,
+        "orijinalGenislik": 1000,
+        "yazar": "Junk2711",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Be%C5%9Fikta%C5%9F_District_Collage.jpg",
+        "aciklama": "Clockwise from top: Ortaköy Mosque, Arnavutköy, Levent and Etiler, part of Büyükdere Avenue, Akaretler Row Houses, Dolmabahçe Palace",
+        "konu": "Beşiktaş"
+      }
     },
     {
       "id": "2016-haber-643838",
@@ -1360,10 +1534,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-boke-meclise-sunulmus-olan-teklif-bir-padisahlik-teklifidir-643838"
       },
-      "konular": [],
+      "konular": [
+        "Selin Sayek Böke",
+        "Cumhuriyet Halk Partisi",
+        "Türkiye'de anayasa değişikliği"
+      ],
       "yayin": "2016-12-11T22:25:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "CHP Sözcüsü Böke Anayasa Değişikliği Teklifini Eleştirdi",
+      "ozet": "Cumhuriyet Halk Partisi Genel Sözcüsü Selin Böke, meclise getirilen anayasa değişikliği teklifine dair değerlendirmelerde bulundu. Böke, söz konusu düzenlemenin yönetim biçimini değiştirdiğini savunarak teklifi padişahlık sistemine benzettiğini ifade etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Selin_Sayek_B%C3%B6ke_in_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Selin_Sayek_B%C3%B6ke_in_2025_%28cropped%29.jpg",
+        "genislik": 861,
+        "yukseklik": 1148,
+        "orijinalGenislik": 861,
+        "yazar": "Cumhuriyet Halk Partisi",
+        "lisans": "CC BY 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Selin_Sayek_B%C3%B6ke_in_2025_(cropped).jpg",
+        "aciklama": "Selin Sayek Böke in 2025",
+        "konu": "Selin Sayek Böke"
+      }
     },
     {
       "id": "2015-haber-446602",
@@ -1376,10 +1570,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/1-tonluk-kaya-damdan-iceri-girdi-yerimizden-firladik-deprem-oldu-zannettik-446602"
       },
-      "konular": [],
+      "konular": [
+        "Yüksekova",
+        "Hakkari"
+      ],
       "yayin": "2015-12-11T11:24:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Hakkari'de dağdan kopan kaya parçası bir evin çatısını yıktı",
+      "ozet": "Hakkari'nin Yüksekova ilçesine bağlı Onbaşılar köyünde dağlık alandan kopan yaklaşık bir ton ağırlığındaki kaya kütlesi, on kişilik bir ailenin yaşadığı evin çatısını delerek içeri girdi. Mutfak ve oturma odasında ciddi hasara yol açan olay sırasında evde bulunan aile bireyleri büyük bir korku yaşadı. Şans eseri kimsenin yaralanmadığı veya hayatını kaybetmediği olay, bölge sakinleri tarafından deprem paniğiyle karıştırıldı.",
+      "kategori": "Afet"
     },
     {
       "id": "2015-haber-446615",
@@ -1392,10 +1592,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/14-kisinin-oldugu-olaylara-karartma-gaz-fisekleri-kayboldu-telsiz-konusmalari-silindi-446615"
       },
-      "konular": [],
+      "konular": [
+        "Diyarbakır",
+        "Türkiye'de insan hakları"
+      ],
       "yayin": "2015-12-11T11:39:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Diyarbakır'daki ölümlü olaylara ilişkin delillerin kaybolduğu açıklandı",
+      "ozet": "Diyarbakır'da dokuz yıl önce on dört kişinin hayatını kaybettiği olaylarla ilgili yürütülen süreçte önemli bulguların ortadan kaldırıldığı ortaya çıktı. Olay gününe ait tüm telsiz görüşmelerinin silindiği ve kullanılan gaz fişeklerinin kayıtlarda bulunamadığı belirtildi. Yaşanan bu durum, olayın aydınlatılmasına yönelik yürütülen incelemelerde ciddi bir eksiklik olarak kaydedildi.",
+      "kategori": "Toplum",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Diyarbak%C4%B1r_Surlar%C4%B1%2C_Diyarbak%C4%B1r_Turkey.jpg/960px-Diyarbak%C4%B1r_Surlar%C4%B1%2C_Diyarbak%C4%B1r_Turkey.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Diyarbak%C4%B1r_Surlar%C4%B1%2C_Diyarbak%C4%B1r_Turkey.jpg/500px-Diyarbak%C4%B1r_Surlar%C4%B1%2C_Diyarbak%C4%B1r_Turkey.jpg",
+        "genislik": 960,
+        "yukseklik": 720,
+        "orijinalGenislik": 4608,
+        "yazar": "İbrahimtrn00",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Diyarbak%C4%B1r_Surlar%C4%B1,_Diyarbak%C4%B1r_Turkey.jpg",
+        "aciklama": "Diyarbakır Surları m.s 346 yılında Bizans İmparatoru II. Constantinus döneminde yapılmıştır.",
+        "konu": "Diyarbakır"
+      }
     },
     {
       "id": "2014-haber-161751",
@@ -1408,10 +1627,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ibrahim-kalin-erdoganin-sozculugune-atandi-161751"
       },
-      "konular": [],
+      "konular": [
+        "İbrahim Kalın",
+        "Cumhurbaşkanlığı Sözcüsü",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2014-12-11T15:48:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanlığı Sözcülüğü görevine İbrahim Kalın getirildi",
+      "ozet": "Cumhurbaşkanlığı bünyesinde yürütülen yeniden yapılandırma faaliyetleri kapsamında yeni bir atama yapıldı. Bu doğrultuda Genel Sekreter Yardımcısı olarak görev yapan Büyükelçi İbrahim Kalın, Cumhurbaşkanlığı Sözcüsü olarak görevlendirildi. Söz konusu değişiklik, kurumun idari düzenlemeleri çerçevesinde gerçekleştirildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%C4%B0brahim_Kal%C4%B1n_%28cropped%29.jpg/960px-%C4%B0brahim_Kal%C4%B1n_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%C4%B0brahim_Kal%C4%B1n_%28cropped%29.jpg/500px-%C4%B0brahim_Kal%C4%B1n_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1323,
+        "orijinalGenislik": 2743,
+        "yazar": "Tahirselim2016",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0brahim_Kal%C4%B1n_(cropped).jpg",
+        "aciklama": "ibrahim kalin",
+        "konu": "İbrahim Kalın"
+      }
     },
     {
       "id": "2014-haber-161713",
@@ -1424,10 +1663,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sudamericanada-sampiyon-river-plate-161713"
       },
-      "konular": [],
+      "konular": [
+        "Copa Sudamericana",
+        "River Plate",
+        "Atletico Nacional"
+      ],
       "yayin": "2014-12-11T13:43:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Copa Sudamericana Kupası River Plate Takımının Oldu",
+      "ozet": "Güney Amerika futbolunun önemli organizasyonlarından biri olan Copa Sudamericana finalinde mutlu sona ulaşan taraf River Plate oldu. Arjantin ekibi, final mücadelesinde karşılaştığı Atletico Nacional takımını mağlup ederek turnuvayı şampiyonlukla tamamladı.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Atl%C3%A9tico_Nacional.png",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Atl%C3%A9tico_Nacional.png",
+        "genislik": 418,
+        "yukseklik": 600,
+        "orijinalGenislik": 418,
+        "yazar": "Atlético Nacional",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Nacional.png",
+        "aciklama": "Atlético Nacional",
+        "konu": "Atletico Nacional"
+      }
     },
     {
       "id": "2013-haber-17969",
@@ -1440,10 +1699,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kick-boks-sampiyonasinda-olum-soku-17969"
       },
-      "konular": [],
+      "konular": [
+        "Kick boks",
+        "Spor kazası"
+      ],
       "yayin": "2013-12-11T21:34:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kick boks müsabakasında sporcu hayatını kaybetti",
+      "ozet": "Düzenlenen kick boks şampiyonası sırasında bir sporcu müsabaka esnasında fenalaştı. Sporcunun başına aldığı darbeler neticesinde yaşamını yitirdiği ifade edildi.",
+      "kategori": "Spor"
     },
     {
       "id": "2013-haber-17917",
@@ -1456,10 +1721,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sosyal-medyadan-basbakana-hakarete-7-bin-tl-ceza-17917"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Türkiye Gençlik Birliği",
+        "Bandırma"
+      ],
       "yayin": "2013-12-11T16:48:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Sosyal medya paylaşımları nedeniyle adli para cezası verildi",
+      "ozet": "Balıkesir ilinin Bandırma ilçesinde yaşayan bir üniversite öğrencisi, sosyal medya hesapları üzerinden yaptığı paylaşımlar sebebiyle yargılandığı davada hüküm giydi. Mahkeme, dönemin başbakanına yönelik ifadeleri nedeniyle gence yedi bin seksen lira tutarında adli para cezası uygulanmasına karar verdi. Sanık hakkında verilen hükmün açıklanması ise geri bırakıldı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-389764",
@@ -1472,10 +1744,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/azeriler-kemal-sunali-meclise-tasidi-389764"
       },
-      "konular": [],
+      "konular": [
+        "Kemal Sunal",
+        "Azerbaycan Millî Meclisi",
+        "Azerbaycan"
+      ],
       "yayin": "2012-12-11T14:50:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Azerbaycan Parlamentosunda Kemal Sunal Filmleri Tartışıldı",
+      "ozet": "Azerbaycan televizyonlarında yabancı dilde yayın yapılmasına getirilen kısıtlamalar sonrasında Kemal Sunal filmleri meclis gündemine geldi. Ülkedeki kanallarda orijinal diliyle yayınlanmasına izin verilen tek sanatçı olan Sunal'ın filmleri, milletvekilleri tarafından değerlendirildi. Bu durum, televizyon yayıncılığındaki dil politikaları çerçevesinde parlamentoda özel bir konu olarak ele alındı.",
+      "kategori": "Sanat",
+      "gorsel": null
     },
     {
       "id": "2012-haber-389730",
@@ -1488,10 +1768,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/almanyanin-en-buyuk-celik-ureticisinde-rekor-zarar-389730"
       },
-      "konular": [],
+      "konular": [
+        "ThyssenKrupp",
+        "Çelik endüstrisi",
+        "Almanya"
+      ],
       "yayin": "2012-12-11T13:04:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ThyssenKrupp şirketinde büyük mali kayıp yaşandı",
+      "ozet": "Almanya merkezli çelik üreticisi ThyssenKrupp, bir yıllık faaliyet dönemini kapsayan mali raporunu paylaştı. Şirket, Eylül 2011 ile Eylül 2012 tarihleri arasındaki süreçte yaklaşık 5 milyar Avro tutarında zarar ettiğini duyurdu.",
+      "kategori": "Ekonomi",
+      "gorsel": null
     },
     {
       "id": "2011-haber-304640",
@@ -1504,10 +1792,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/zaman-gazetesinden-erdogana-agir-yazi-304640"
       },
-      "konular": [],
+      "konular": [
+        "Zaman (gazete)",
+        "Recep Tayyip Erdoğan",
+        "Şike"
+      ],
       "yayin": "2011-12-11T10:53:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Zaman gazetesinde şike yasası üzerine eleştirel bir köşe yazısı yayımlandı",
+      "ozet": "Zaman gazetesi yazarı A. Turan Alkan, Başbakan Recep Tayyip Erdoğan'ın futbolda şike yasasına yönelik tutumunu eleştiren bir makale kaleme aldı. Yazar, söz konusu yasal düzenleme hakkındaki yaklaşımı sorguladığı yazısında sert ifadeler kullandı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-304592",
@@ -1520,10 +1815,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmm-tarihinde-bir-ilk-304592"
       },
-      "konular": [],
+      "konular": [
+        "Muharrem İnce",
+        "Türkiye Büyük Millet Meclisi",
+        "Dokunulmazlık"
+      ],
       "yayin": "2011-12-11T08:14:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Muharrem İnce hakkında dokunulmazlık fezlekesi hazırlandı",
+      "ozet": "Pamukova Cumhuriyet Savcılığı tarafından hazırlanan fezleke Türkiye Büyük Millet Meclisi başkanlığına ulaştırıldı. Cumhuriyet Halk Partisi Grup Başkanvekili Muharrem İnce'nin iktidara yönelik eleştirileri nedeniyle dokunulmazlığının kaldırılması ve yargılanması talep edildi. Söz konusu gelişme meclis tarihinde bir ilk olarak kayıtlara geçti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Muharrem_%C4%B0nce_in_2023_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Muharrem_%C4%B0nce_in_2023_%28cropped%29.jpg",
+        "genislik": 587,
+        "yukseklik": 755,
+        "orijinalGenislik": 587,
+        "yazar": "Yıldız Yazıcıoğlu (VOA)",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Muharrem_%C4%B0nce_in_2023_(cropped).jpg",
+        "aciklama": "Muharrem İnce, Turkish politician and leader of Homeland Party.",
+        "konu": "Muharrem İnce"
+      }
     }
   ],
   "haberYillari": [

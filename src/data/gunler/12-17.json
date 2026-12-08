@@ -1592,7 +1592,7 @@
     "url": "https://tr.wikipedia.org/wiki/17_Aral%C4%B1k",
     "revid": 37155287
   },
-  "guncelleme": "2026-12-07T18:44:11.468Z",
+  "guncelleme": "2026-12-08T17:50:05.789Z",
   "haberler": [
     {
       "id": "2025-haber-2462362",
@@ -1605,10 +1605,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/galatasaray-mct-technic-fiba-sampiyonlar-ligi-nde-gule-oynaya-son-16-turunda-2462362"
       },
-      "konular": [],
+      "konular": [
+        "Galatasaray (basketbol takımı)",
+        "FIBA Şampiyonlar Ligi"
+      ],
       "yayin": "2025-12-17T23:41:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Galatasaray FIBA Şampiyonlar Ligi'nde Son 16 Turuna Yükseldi",
+      "ozet": "FIBA Şampiyonlar Ligi E Grubu mücadelesinin son haftasında Galatasaray MCT Technic, deplasmanda Igokea m:tel ile karşı karşıya geldi. Rakibini 82-65 skorla mağlup etmeyi başaran sarı kırmızılı ekip, bu sonuçla birlikte turnuvada son 16 turuna kalmaya hak kazandı.",
+      "kategori": "Spor"
     },
     {
       "id": "2025-haber-2462294",
@@ -1621,10 +1627,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/gulsah-durbay-hayatini-kaybetti-akp-den-sehzadeler-belediyesi-karari-2462294"
       },
-      "konular": [],
+      "konular": [
+        "Şehzadeler",
+        "Manisa",
+        "Belediye başkanı"
+      ],
       "yayin": "2025-12-17T18:52:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Şehzadeler Belediyesi yeni başkanını seçmek için toplanıyor",
+      "ozet": "Manisa Şehzadeler Belediye Başkanı Gülşah Durbay'ın vefatı sonrasında boşalan başkanlık koltuğu için süreç başladı. Belediye meclisi, yeni başkanın belirlenmesi amacıyla olağanüstü bir oturum gerçekleştirme kararı aldı. Yapılacak olan bu özel toplantı ile belediyenin yeni yönetimi belirlenecek.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2280143",
@@ -1637,10 +1650,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/avrupa-birligi-ekimde-ticaret-fazlasi-verdi-ihracat-ve-ithalatta-rekor-2280143"
       },
-      "konular": [],
+      "konular": [
+        "Avrupa Birliği",
+        "Dış ticaret",
+        "Euro Bölgesi"
+      ],
       "yayin": "2024-12-17T14:47:00+03:00",
       "puan": 17,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Avrupa Birliği dış ticaret verilerinde artış yaşandı",
+      "ozet": "Avrupa Birliği ekim ayında dış ticaret dengesinde 3,9 milyar Euro tutarında fazla verdi. Bu dönemde ihracat rakamları yüzde 0,9 oranında yükselirken ithalat tarafında yüzde 3 seviyesinde bir artış gözlemlendi. Aynı süreçte Euro Bölgesi de 6,8 milyar Euro değerinde ticaret fazlası elde ederek ekonomik verilerini açıkladı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2024-haber-2280182",
@@ -1653,10 +1673,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/2024-yili-tahvil-yili-oldu-600-milyar-dolarlik-rekor-giris-gerceklesti-2280182"
       },
-      "konular": [],
+      "konular": [
+        "Tahvil",
+        "Yatırım fonu",
+        "Ekonomi"
+      ],
       "yayin": "2024-12-17T15:50:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Küresel Tahvil Piyasalarında Rekor Sermaye Girişi Yaşandı",
+      "ozet": "Dünya genelindeki tahvil fonları, yatırımcıların yoğun ilgisiyle karşılaştı. Yıl içerisinde bu alana yönlendirilen sermaye miktarı 600 milyar dolar seviyesini geride bırakarak tarihi bir zirveye ulaştı. Söz konusu gelişme, finansal piyasalarda tahvil araçlarının tercih edildiği bir dönem olarak kayıtlara geçti.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/960px-Luchtfoto_van_Lower_Manhattan.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/500px-Luchtfoto_van_Lower_Manhattan.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 5616,
+        "yazar": "Daniele Pieroni",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Luchtfoto_van_Lower_Manhattan.jpg",
+        "aciklama": "Lower Manhattan gezien vanuit het zuidwesten.",
+        "konu": "Ekonomi"
+      }
     },
     {
       "id": "2023-haber-2152656",
@@ -1669,10 +1709,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/eczacibasili-yildiz-kadinlar-dunya-kulupler-sampiyonasinda-mvp-2152656"
       },
-      "konular": [],
+      "konular": [
+        "FIVB Kadınlar Dünya Kulüpler Şampiyonası",
+        "Tijana Boskovic",
+        "Eczacıbaşı (kadın voleybol takımı)"
+      ],
       "yayin": "2023-12-17T18:32:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Dünya Kulüpler Şampiyonası'nda En Değerli Oyuncu Tijana Boskovic Oldu",
+      "ozet": "FIVB Kadınlar Dünya Kulüpler Şampiyonası final mücadelesinde VakıfBank ile karşılaşan Eczacıbaşı Dynavit, rakibini üç iki skorla yenerek şampiyonluğa ulaştı. Turnuva boyunca gösterdiği performansla dikkat çeken Sırp voleybolcu Tijana Boskovic, organizasyonun en değerli oyuncusu unvanına layık görüldü.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tijana_Bo%C5%A1kovi%C4%87_19_Vak%C4%B1fBank_SK_WV_TWVL_20260416_%2810%29_%28cropped%29.jpg/960px-Tijana_Bo%C5%A1kovi%C4%87_19_Vak%C4%B1fBank_SK_WV_TWVL_20260416_%2810%29_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tijana_Bo%C5%A1kovi%C4%87_19_Vak%C4%B1fBank_SK_WV_TWVL_20260416_%2810%29_%28cropped%29.jpg/500px-Tijana_Bo%C5%A1kovi%C4%87_19_Vak%C4%B1fBank_SK_WV_TWVL_20260416_%2810%29_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1231,
+        "orijinalGenislik": 3549,
+        "yazar": "Zafer",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Tijana_Bo%C5%A1kovi%C4%87_19_Vak%C4%B1fBank_SK_WV_TWVL_20260416_(10)_(cropped).jpg",
+        "aciklama": "Tijana Bošković 19 VakıfBank SK WV TWVL 20260416",
+        "konu": "Tijana Boskovic"
+      }
     },
     {
       "id": "2023-haber-2152473",
@@ -1685,10 +1745,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/sampiyonluk-ihtimalleri-belli-oldu-fenerbahce-konferans-liginde-2152473"
       },
-      "konular": [],
+      "konular": [
+        "Fenerbahçe (futbol takımı)",
+        "UEFA Avrupa Konferans Ligi"
+      ],
       "yayin": "2023-12-17T10:17:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Fenerbahçe UEFA Avrupa Konferans Ligi favorileri arasında gösterildi",
+      "ozet": "Euro Club Index, UEFA Avrupa Konferans Ligi'nde son 16 turuna yükselen Fenerbahçe'nin şampiyonluk şansını değerlendirdi. Yapılan analizler sonucunda sarı lacivertli ekip, turnuvanın kupayı kazanmaya en yakın adayları arasında yer aldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2022-haber-2012957",
@@ -1701,10 +1767,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/erdogan-dunya-kupasinin-kapanis-torenine-katilacak-2012957"
       },
-      "konular": [],
+      "konular": [
+        "2022 FIFA Dünya Kupası",
+        "Recep Tayyip Erdoğan",
+        "Katar"
+      ],
       "yayin": "2022-12-17T18:11:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan Dünya Kupası Kapanış Töreninde Yer Alacak",
+      "ozet": "Katar ev sahipliğinde düzenlenen 2022 FIFA Dünya Kupası final müsabakası öncesinde gerçekleştirilecek olan kapanış törenine Cumhurbaşkanı Recep Tayyip Erdoğan katılım sağladı. Organizasyonun son gününde yapılacak etkinliklerde yer almak üzere bölgeye giden Erdoğan, turnuvanın final sürecini yakından takip etti.",
+      "kategori": "Spor"
     },
     {
       "id": "2021-haber-1893622",
@@ -1717,10 +1790,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika--2022-yili-butcesi-tbmmde-kabul-edildi-1893622"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Bütçe"
+      ],
       "yayin": "2021-12-17T23:28:00+03:00",
       "puan": 17,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "2022 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi Meclis'te Onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirilen görüşmelerin ardından 2022 yılına ait bütçe teklifi oylamaya sunuldu. Yapılan oylama sonucunda bütçe tasarısı kabul edilerek yasalaştı. Böylece gelecek yılın kamu harcamaları ve gelirlerine ilişkin yasal süreç tamamlanmış oldu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ledger.png/960px-Ledger.png",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ledger.png/500px-Ledger.png",
+        "genislik": 960,
+        "yukseklik": 504,
+        "orijinalGenislik": 1706,
+        "yazar": "RaphaelQS",
+        "lisans": "CC0",
+        "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+        "aciklama": "This is a german ledger from 1828",
+        "konu": "Bütçe"
+      }
     },
     {
       "id": "2021-haber-1893508",
@@ -1733,10 +1825,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/davutoglu-verdiginiz-zam-bir-gunde-425-tl-eridi-acilen-secim-karari-alin-1893508"
       },
-      "konular": [],
+      "konular": [
+        "Ahmet Davutoğlu",
+        "Gelecek Partisi",
+        "Türkiye'de siyaset"
+      ],
       "yayin": "2021-12-17T14:24:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Ahmet Davutoğlu erken seçim çağrısında bulundu",
+      "ozet": "Gelecek Partisi Genel Başkanı Ahmet Davutoğlu, ekonomik gelişmelere ilişkin değerlendirmelerde bulundu. Yapılan zamların kısa sürede değer kaybettiğini belirten Davutoğlu, mevcut durum karşısında erken seçim kararı alınması gerektiğini ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2020-haber-1799257",
@@ -1749,10 +1848,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bitcoin-22020-dolarlik-yeni-rekoru-gordu-1799257"
       },
-      "konular": [],
+      "konular": [
+        "Bitcoin",
+        "Kripto para"
+      ],
       "yayin": "2020-12-17T09:26:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Bitcoin piyasasında yeni fiyat rekoru kaydedildi",
+      "ozet": "Kripto para piyasasının en çok işlem gören birimi olan Bitcoin, bir gün içerisinde yüzde 13 oranını aşan bir yükseliş sergiledi. Bu artışla birlikte birim değeri 22 bin 20 dolar seviyesine ulaşarak kendi rekorunu tazeledi. Söz konusu yükselişin ardından dijital varlığın toplam piyasa hacmi 400 milyar dolar sınırını geride bıraktı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/960px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/500px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "genislik": 960,
+        "yukseklik": 960,
+        "orijinalGenislik": 2448,
+        "yazar": "Alexandr Gromov",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "aciklama": "Подготовка к отправке заказа: mining kit на основе чипа Golden Nonce.",
+        "konu": "Kripto para"
+      }
     },
     {
       "id": "2020-haber-1799436",
@@ -1765,10 +1883,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/avrupa-kadinlar-artistik-jimnastik-sampiyonasi-basladi-1799436"
       },
-      "konular": [],
+      "konular": [
+        "Avrupa Kadınlar Artistik Jimnastik Şampiyonası",
+        "Artistik jimnastik"
+      ],
       "yayin": "2020-12-17T16:52:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Avrupa Kadınlar Artistik Jimnastik Şampiyonası start aldı",
+      "ozet": "Avrupa Kadınlar Artistik Jimnastik Şampiyonası kapsamında düzenlenen müsabakalar resmen başladı. Organizasyonun açılış gününde sporcular, büyükler kategorisindeki eleme yarışmaları için podyumda yerlerini aldı. Jimnastikçiler şampiyonada finale kalabilmek adına performanslarını sergiledi.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gymnastics_brokenchopstick.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gymnastics_brokenchopstick.jpg",
+        "genislik": 741,
+        "yukseklik": 493,
+        "orijinalGenislik": 741,
+        "yazar": "brokenchopstick",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Gymnastics_brokenchopstick.jpg",
+        "aciklama": "pacificcoastclassicSKY",
+        "konu": "Artistik jimnastik"
+      }
     },
     {
       "id": "2019-haber-1709381",
@@ -1781,10 +1918,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kisa-kulvar-yuzme-sampiyonasinda-15-yeni-rekor-1709381"
       },
-      "konular": [],
+      "konular": [
+        "Yüzme",
+        "Spor"
+      ],
       "yayin": "2019-12-17T18:43:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kısa Kulvar Yüzme Şampiyonası'nda rekorlar kırıldı",
+      "ozet": "Kısa Kulvar Yüzme Şampiyonası kapsamında gerçekleştirilen müsabakalarda sporcular üstün performans sergiledi. Organizasyon süresince toplam on beş yeni rekor kaydedilerek yüzme branşında önemli bir başarıya imza atıldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2019-haber-1708708",
@@ -1797,10 +1940,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/iflas-karari-cikti-dev-firmanin-50-magazasi-kapandi-1708708"
       },
-      "konular": [],
+      "konular": [
+        "Beta Ayakkabı",
+        "İflas",
+        "Perakendecilik"
+      ],
       "yayin": "2019-12-17T14:13:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Beta Ayakkabı faaliyetlerini sonlandırarak mağazalarını kapattı",
+      "ozet": "Daha önce konkordato başvurusunda bulunan Beta Ayakkabı için mahkeme iflas kararı verdi. Bu gelişmenin ardından firmanın elli mağazası hizmet vermeyi durdurdu. Şirket yönetimi bundan sonraki süreçte fiziksel mağazacılık yerine internet üzerinden satış yapmaya ve ihracat faaliyetlerine odaklanacağını duyurdu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2018-haber-1172577",
@@ -1813,10 +1963,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/izmirde-secim-calismasi-yapan-akplilerin-uzerine-saksi-atmisti-karar-aciklandi-1172577"
       },
-      "konular": [],
+      "konular": [
+        "İzmir",
+        "Karşıyaka",
+        "Siyaset"
+      ],
       "yayin": "2018-12-17T10:36:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İzmir'deki seçim çalışmasına yönelik saldırı davasında karar verildi",
+      "ozet": "İzmir Karşıyaka'da referandum çalışmaları yürüten bir siyasi partinin üyelerine yönelik gerçekleştirilen saldırı ile ilgili yargılama süreci tamamlandı. Balkondan parti aracına saksı fırlattığı belirlenen anne ve oğlu hakkında mahkeme tarafından hüküm kuruldu. Olayın ardından başlatılan hukuki süreç neticesinde sanıkların durumu karara bağlandı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2018-haber-1173427",
@@ -1829,10 +1986,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/avusturya-anayasa-mahkemesinden-cifte-vatandaslik-karari-turkiye-kokenli-bir-kisinin-vatandasliktan-cikarilmasi-reddedildi-1173427"
       },
-      "konular": [],
+      "konular": [
+        "Avusturya Anayasa Mahkemesi",
+        "Çifte vatandaşlık",
+        "Avusturya"
+      ],
       "yayin": "2018-12-17T23:34:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Avusturya Anayasa Mahkemesi'nden çifte vatandaşlık kararı",
+      "ozet": "Avusturya Anayasa Mahkemesi, Türkiye kökenli bir bireyin vatandaşlıktan çıkarılmasına yönelik alınan kararı iptal etti. Mahkeme, söz konusu kişinin çifte vatandaş olduğuna dair sunulan listenin tek başına yeterli bir kanıt oluşturmadığına hükmetti. Bu kararla birlikte ilgili kişinin Avusturya vatandaşlığı üzerindeki kısıtlama kaldırılmış oldu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/UN-laissez-passer.jpg/960px-UN-laissez-passer.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/UN-laissez-passer.jpg/500px-UN-laissez-passer.jpg",
+        "genislik": 960,
+        "yukseklik": 1358,
+        "orijinalGenislik": 1040,
+        "yazar": "United Nations, The original uploader was Fisherjs at English Wikipedia.",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:UN-laissez-passer.jpg",
+        "aciklama": "Scan of Laissez-passer issued by the United Nations.",
+        "konu": "Çifte vatandaşlık"
+      }
     },
     {
       "id": "2017-haber-888121",
@@ -1845,10 +2022,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bitcoinden-yeni-rekor-degeri-20-bin-dolari-asti-888121"
       },
-      "konular": [],
+      "konular": [
+        "Bitcoin",
+        "Kripto para"
+      ],
       "yayin": "2017-12-17T21:26:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Bitcoin piyasasında değer artışı 20 bin dolar seviyesini geçti",
+      "ozet": "Dijital para birimi Bitcoin, piyasalardaki yükselişini sürdürerek önemli bir eşiği aştı. Kasım ayı sonunda 10 bin dolar seviyesine ulaşarak dikkat çeken sanal para, bu kez 20 bin doların üzerine çıkarak yeni bir rekor kaydetti.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/960px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/500px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "genislik": 960,
+        "yukseklik": 960,
+        "orijinalGenislik": 2448,
+        "yazar": "Alexandr Gromov",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "aciklama": "Подготовка к отправке заказа: mining kit на основе чипа Golden Nonce.",
+        "konu": "Kripto para"
+      }
     },
     {
       "id": "2017-haber-888163",
@@ -1861,10 +2057,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/otomobil-uretiminde-tarihi-rekor-888163"
       },
-      "konular": [],
+      "konular": [
+        "Otomotiv endüstrisi",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2017-12-17T23:26:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Türkiye otomobil üretiminde bir milyon sınırını geride bıraktı",
+      "ozet": "Türkiye genelinde gerçekleştirilen otomobil üretimi, yılın ilk on bir aylık döneminde önemli bir seviyeye ulaştı. Üretim faaliyetleri sonucunda toplam sayı bir milyon barajını aşarak kayıtlara geçti. Bu gelişme, otomotiv sektöründeki üretim kapasitesinin ulaştığı noktayı gözler önüne serdi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Workers_in_Fiat_factories%2C_Turin.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Workers_in_Fiat_factories%2C_Turin.jpg",
+        "genislik": 950,
+        "yukseklik": 908,
+        "orijinalGenislik": 950,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Workers_in_Fiat_factories,_Turin.jpg",
+        "aciklama": "Workers in Fiat factories, Turin",
+        "konu": "Otomotiv endüstrisi"
+      }
     },
     {
       "id": "2016-haber-647090",
@@ -1877,10 +2092,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/darica-hdp-binasina-ates-acildi-647090"
       },
-      "konular": [],
+      "konular": [
+        "Halkların Demokratik Partisi",
+        "Darıca",
+        "Kocaeli"
+      ],
       "yayin": "2016-12-17T22:38:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kocaeli Darıca'da siyasi parti binasına silahlı saldırı düzenlendi",
+      "ozet": "Kocaeli ilinin Darıca ilçesinde bulunan Halkların Demokratik Partisi ilçe başkanlığı binasına yönelik silahlı bir saldırı gerçekleştirildi. Kimliği henüz tespit edilemeyen kişi veya kişiler tarafından binaya ateş açıldı. Olayın ardından bölgede incelemeler başlatıldı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2016-haber-646990",
@@ -1893,10 +2115,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sarayda-teror-zirvesi-erdogan-ve-yildirim-gorustu-646990"
       },
-      "konular": [],
+      "konular": [
+        "2016 Kayseri saldırısı",
+        "Recep Tayyip Erdoğan",
+        "Binali Yıldırım"
+      ],
       "yayin": "2016-12-17T18:35:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanlığı Külliyesinde Kayseri Saldırısı Değerlendirildi",
+      "ozet": "Kayseri'de meydana gelen terör saldırısının ardından Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım bir araya geldi. İkili, yaşanan olayla ilgili gelişmeleri görüşmek üzere Cumhurbaşkanlığı Külliyesinde toplandı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2015-haber-449594",
@@ -1909,10 +2151,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/messi-depremi-yari-finalde-yok-449594"
       },
-      "konular": [],
+      "konular": [
+        "Lionel Messi",
+        "FC Barcelona",
+        "FIFA Dünya Kulüpler Kupası"
+      ],
       "yayin": "2015-12-17T11:34:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Barcelona takımında Lionel Messi kadro dışı kaldı",
+      "ozet": "FIFA Dünya Kulüpler Kupası yarı final mücadelesinde Guangzhou ile karşılaşacak olan Barcelona ekibinde Lionel Messi yer almadı. Yıldız futbolcu, Çin temsilcisiyle oynanacak olan kritik karşılaşmanın kadrosundan çıkarıldı.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/500px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "genislik": 960,
+        "yukseklik": 1440,
+        "orijinalGenislik": 3333,
+        "yazar": "Bryan Berlin",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "aciklama": "Lionel Messi during Argentina v Egypt at the 2026 FIFA World Cup",
+        "konu": "Lionel Messi"
+      }
     },
     {
       "id": "2015-haber-449867",
@@ -1925,10 +2187,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/hdpli-vekil-roketatar-parcasiyla-meclis-kursusunde-449867"
       },
-      "konular": [],
+      "konular": [
+        "Mehmet Ali Aslan",
+        "Halkların Demokratik Partisi",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2015-12-17T19:02:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Milletvekili Meclis kürsüsünde mühimmat parçaları sergiledi",
+      "ozet": "Batman milletvekili Mehmet Ali Aslan, Türkiye Büyük Millet Meclisi genel kurulunda yaptığı konuşma sırasında yanında getirdiği bazı mühimmat parçalarını gösterdi. Güneydoğu Anadolu Bölgesi'nde uygulanan sokağa çıkma yasaklarını protesto etmek amacıyla kürsüye çıkan Aslan, beraberinde getirdiği roketatar ve bazuka parçalarını kullanarak bölgedeki durumu eleştirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2014-haber-164837",
@@ -1941,10 +2210,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-koctan-davutogluna-fotokopi-basbakanligi-yapiyorsun-164837"
       },
-      "konular": [],
+      "konular": [
+        "Haluk Koç",
+        "Ahmet Davutoğlu",
+        "Cumhuriyet Halk Partisi"
+      ],
       "yayin": "2014-12-17T16:42:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Haluk Koçtan Ahmet Davutoğluna yönelik eleştiri",
+      "ozet": "Cumhuriyet Halk Partisi Sözcüsü Haluk Koç, Merkez Yönetim Kurulu toplantısı sırasında basın mensuplarının karşısına çıktı. Koç, açıklamasını gerçekleştirdiği sırada 17 Aralık soruşturmasında isimleri geçen bakanların maskeli fotoğraflarının yer aldığı görselleri kullandı. Konuşmasında Başbakan Ahmet Davutoğlunun yönetim tarzını eleştiren ifadeler kullandı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2014-haber-165049",
@@ -1957,10 +2233,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/besiktasta-olimpiyat-stadi-endisesi-165049"
       },
-      "konular": [],
+      "konular": [
+        "Ziraat Türkiye Kupası",
+        "Beşiktaş (futbol takımı)",
+        "Atatürk Olimpiyat Stadyumu"
+      ],
       "yayin": "2014-12-17T21:55:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Beşiktaş ve Çaykur Rizespor kupa maçı yeri belli oldu",
+      "ozet": "Beşiktaş ile Çaykur Rizespor arasında oynanacak Ziraat Türkiye Kupası mücadelesinin hangi stadyumda gerçekleşeceği konusu açıklığa kavuştu. Uzun süredir merakla beklenen karşılaşmanın Atatürk Olimpiyat Stadyumu'nda yapılmasına karar verildi. Müsabaka belirlenen tarihte akşam saatlerinde başlayacak.",
+      "kategori": "Spor"
     },
     {
       "id": "2013-haber-19899",
@@ -1973,10 +2256,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ilicak-basbakan-keske-dosyaya-sahip-ciksaydi-19899"
       },
-      "konular": [],
+      "konular": [
+        "17-25 Aralık yolsuzluk ve rüşvet soruşturması",
+        "Nazlı Ilıcak",
+        "Türkiye"
+      ],
       "yayin": "2013-12-17T17:28:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yolsuzluk operasyonu kapsamında gözaltılar gerçekleşti",
+      "ozet": "Ülke gündemine oturan rüşvet ve yolsuzluk soruşturması kapsamında aralarında tanınmış kişilerin de yer aldığı otuz yedi şüpheli gözaltına alındı. Konuyla ilgili değerlendirmelerde bulunan Nazlı Ilıcak, Başbakanın sürece yaklaşımına dair eleştirilerini dile getirdi. Operasyonun ardından kamuoyunda geniş yankı uyandıran gelişmeler yakından takip edildi.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2013-haber-19813",
@@ -1989,10 +2280,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ido-genel-mudurunden-istifa-karari-19813"
       },
-      "konular": [],
+      "konular": [
+        "İstanbul Deniz Otobüsleri",
+        "Ahmet Paksoy"
+      ],
       "yayin": "2013-12-17T13:42:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İDO Genel Müdürü Ahmet Paksoy görevinden ayrıldı",
+      "ozet": "İstanbul Deniz Otobüsleri Genel Müdürü Ahmet Paksoy, yürüttüğü görevinden istifa etme kararı aldı. Paksoy, kurumdaki yöneticilik görevini bırakacağını açıkladı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2012-haber-391054",
@@ -2005,10 +2302,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmmye-zirhli-arac-butcesi-391054"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Siyaset"
+      ],
       "yayin": "2012-12-17T08:15:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Büyük Millet Meclisi için yeni zırhlı araç alımı planlandı",
+      "ozet": "Meclis bünyesinde kullanılan iki zırhlı araçtan birinin kiralama süresi sona erdi, diğeri ise Başbakanlık tarafından geri talep edildi. Mevcut araçların eksilmesiyle ortaya çıkan ihtiyacı karşılamak amacıyla 2013 yılı bütçesine yeni bir zırhlı taşıt satın alınması için ödenek ayrıldı. Geçtiğimiz iki yıllık süreçte kiralama yöntemiyle sağlanan araçlar için toplamda 504 bin lira harcama yapılmıştı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-391276",
@@ -2021,10 +2324,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/brezilyada-bosanma-sayisinda-rekor-artis-391276"
       },
-      "konular": [],
+      "konular": [
+        "Brezilya",
+        "Boşanma"
+      ],
       "yayin": "2012-12-17T21:48:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Brezilya genelinde boşanma oranlarında tarihi yükseliş",
+      "ozet": "Güney Amerika ülkesi olan Brezilya'da evliliklerin sona erme oranlarında önemli bir yükseliş yaşandı. Yapılan resmi değerlendirmeler sonucunda, ülkede boşanma sayılarının önceki dönemlere kıyasla rekor düzeyde arttığı açıklandı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2011-haber-306174",
@@ -2037,10 +2346,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/6-uluslararasi-isci-filmleri-festivali-basladi-306174"
       },
-      "konular": [],
+      "konular": [
+        "İşçi Filmleri Festivali",
+        "Eskişehir"
+      ],
       "yayin": "2011-12-17T17:53:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Eskişehir'de Uluslararası İşçi Filmleri Festivali Başladı",
+      "ozet": "Eskişehir ev sahipliğinde düzenlenen altıncı Uluslararası İşçi Filmleri Festivali, gerçekleştirilen festival yürüyüşü ile resmen açıldı. Emek temalı yapımların izleyiciyle buluştuğu etkinlik, düzenlenen kortej yürüyüşünün ardından faaliyetlerine başladı.",
+      "kategori": "Sanat"
     },
     {
       "id": "2011-haber-306190",
@@ -2053,10 +2368,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/derbide-gulen-taraf-besiktas-306190"
       },
-      "konular": [],
+      "konular": [
+        "Beşiktaş (basketbol takımı)",
+        "Galatasaray (basketbol takımı)",
+        "Basketbol Süper Ligi"
+      ],
       "yayin": "2011-12-17T20:08:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Beşiktaş ve Galatasaray basketbol derbisinde kazanan taraf belli oldu",
+      "ozet": "Beko Basketbol Ligi kapsamında oynanan karşılaşmada Beşiktaş Milangaz ile Galatasaray Medical Park takımları tarihlerindeki yüzüncü randevularına çıktı. Çekişmeli geçen müsabakanın sonunda sahadan galibiyetle ayrılan taraf siyah-beyazlı ekip oldu.",
+      "kategori": "Spor"
     }
   ],
   "haberYillari": [
