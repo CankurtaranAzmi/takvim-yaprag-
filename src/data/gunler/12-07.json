@@ -458,7 +458,6 @@
       "baslik": "Nancy Grace Roman Uzay Teleskobu'ndan İlk Görüntüler",
       "ozet": "NASA, kısa süre önce uzaya gönderilen Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk yedi ham görüntüyü yayımlayarak uzay gözlemciliğinde yeni bir dönemin kapılarını araladı. Güneş-Dünya L2 yörüngesinde görev yapan bu gelişmiş kızılötesi teleskop, evrenin derinliklerini daha önce görülmemiş bir genişlikte ve netlikte incelemek üzere tasarlandı. Teleskop, adını NASA'nın ilk kadın yöneticilerinden ve modern astronominin öncülerinden Nancy Grace Roman'dan alıyor.\n\nRoman Uzay Teleskobu, özellikle sahip olduğu Geniş Alan Cihazı sayesinde Hubble Uzay Teleskobu'na kıyasla çok daha geniş bir görüş alanını yüksek çözünürlükle tarayabiliyor. Bu teknolojik kapasite, bilim insanlarının karanlık enerji, evrenin genişleme hızı ve güneş dışı gezegenlerin keşfi gibi temel kozmolojik sorulara yanıt aramasına olanak tanıyacak. Paylaşılan bu ilk görüntüler, teleskobun optik sistemlerinin ve bilimsel cihazlarının uzay ortamında başarıyla çalıştığını kanıtlıyor. Gelecek yıllarda bu teleskobun, evrenin yapısını ve gelişimini anlamamıza yardımcı olacak devasa miktarda veri sağlaması bekleniyor.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/ROMANNewModelV8RomanStill00049.png/960px-ROMANNewModelV8RomanStill00049.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/ROMANNewModelV8RomanStill00049.png/500px-ROMANNewModelV8RomanStill00049.png",
@@ -472,7 +471,7 @@
         "aciklama": "Nancy Grace Roman Space Telescope",
         "konu": "Nancy Grace Roman Uzay Teleskobu"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     }
   ],
   "dogumlar": [
@@ -985,15 +984,19 @@
     {
       "yil": 2025,
       "metin": "Racheal Carpani, Avustralyalı oyuncu (d. 1980)"
+    },
+    {
+      "yil": 2026,
+      "metin": "Erol Sayan, Türk ezgici, tanbur sanatçısı, müzik kuramcısı, yazar ve eğitimci (d. 1936)"
     }
   ],
   "ozelGunler": [],
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/7_Aral%C4%B1k",
-    "revid": 38789257
+    "revid": 38795659
   },
-  "guncelleme": "2026-12-08T17:50:02.191Z",
+  "guncelleme": "2026-12-09T20:10:42.223Z",
   "haberler": [
     {
       "id": "2025-haber-2459255",
@@ -1631,8 +1634,8 @@
       "yayin": "2014-12-07T10:38:00+03:00",
       "puan": 5,
       "durum": "elendi",
-      "baslik": "Russell Crowe ile Cumhurbaşkanı Erdoğan Arasındaki Diyalog",
-      "ozet": "Ünlü oyuncu Russell Crowe, Cumhurbaşkanı Recep Tayyip Erdoğan hakkında açıklamalarda bulundu. Crowe, gerçekleştirdiği değerlendirmelerde Erdoğan ile ilgili bazı ifadelere yer vererek dikkat çeken bir yaklaşım sergiledi.",
+      "baslik": "Russell Crowe Cumhurbaşkanı Erdoğan ile İlgili Açıklama Yaptı",
+      "ozet": "Ünlü oyuncu Russell Crowe, Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan hakkında bir değerlendirmede bulundu. Crowe, yaptığı açıklamada Erdoğan'ın tutumuna ve söylemlerine yönelik bazı ifadeler kullandı. Bu gelişme, oyuncunun o dönemde Türkiye ile kurduğu iletişim çerçevesinde kamuoyuna yansıdı.",
       "kategori": "Siyaset"
     },
     {
@@ -1677,7 +1680,7 @@
       "puan": 5,
       "durum": "elendi",
       "baslik": "Televizyon kanallarının yayın tercihlerinde farklılık yaşandı",
-      "ozet": "Çerkezköy'de düzenlenen toplu açılış töreninde Başbakan Tayyip Erdoğan'ın yaptığı konuşma birçok haber kanalı tarafından canlı olarak ekranlara getirildi. Aynı zaman diliminde S Haber kanalı ise siyasi gündem yerine hayvanlar alemini konu alan bir belgesel yayınlamayı tercih etti. Bu durum, kanalın yayın politikası ve o dönem yaşanan siyasi tartışmalarla ilişkilendirildi.",
+      "ozet": "Çerkezköy'de düzenlenen toplu açılış töreninde dönemin Başbakanı Recep Tayyip Erdoğan'ın yaptığı konuşma birçok haber kanalı tarafından canlı olarak ekranlara getirildi. Aynı zaman diliminde hükümet ile dershane tartışması yaşayan Gülen cemaatine yakınlığıyla bilinen S Haber kanalı ise bu yayını tercih etmek yerine hayvanlar alemini konu alan bir belgesel yayınlamayı seçti. Kanalın ekranlarında devekuşu, penguen ve fillerin yer aldığı görüntüler izleyiciye sunuldu.",
       "kategori": "Siyaset"
     },
     {
