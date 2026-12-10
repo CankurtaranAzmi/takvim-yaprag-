@@ -430,6 +430,20 @@
       "durum": "yayinda"
     },
     {
+      "id": "1975-rus-bilim-adami-andrey-saharov-nobel-baris",
+      "yil": 1975,
+      "metin": "Rus bilim adamı Andrey Saharov, Nobel Barış Ödülü’nü aldı.",
+      "konular": [
+        "Andrey Saharov",
+        "Nobel Barış Ödülü"
+      ],
+      "baslik": null,
+      "ozet": null,
+      "kategori": null,
+      "durum": "bekliyor",
+      "gorsel": null
+    },
+    {
       "id": "1975-rus-bilim-insani-andrey-saharov-nobel-baris",
       "yil": 1975,
       "metin": "Rus bilim insanı Andrey Saharov, Nobel Barış Ödülü’nü aldı.",
@@ -1240,7 +1254,7 @@
     },
     {
       "yil": 2007,
-      "metin": "Vitali Hakko, Türk iş insanı (d. 1913)"
+      "metin": "Vitali Hakko, Türk iş adamı (d. 1913)"
     },
     {
       "yil": 2010,
@@ -1260,7 +1274,7 @@
     },
     {
       "yil": 2016,
-      "metin": "Eric Hilton, Amerikalı otel zinciri sahibi iş insanı ve hayırsever (d. 1933)"
+      "metin": "Eric Hilton, Amerikalı otel zinciri sahibi iş adamı ve hayırsever (d. 1933)"
     },
     {
       "yil": 2016,
@@ -1325,9 +1339,9 @@
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/10_Aral%C4%B1k",
-    "revid": 38171433
+    "revid": 38799787
   },
-  "guncelleme": "2026-12-09T20:10:43.540Z",
+  "guncelleme": "2026-12-10T22:07:22.509Z",
   "haberler": [
     {
       "id": "2025-haber-2460407",
