@@ -440,8 +440,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1975-rus-bilim-insani-andrey-saharov-nobel-baris",
@@ -1331,6 +1331,10 @@
     {
       "yil": 2024,
       "metin": "Kreskin, Amerikalı mentalist (d. 1935)"
+    },
+    {
+      "yil": 2026,
+      "metin": "Ethel Caterham, İngiliz süper asırlık kişi (d. 1909)"
     }
   ],
   "ozelGunler": [
@@ -1339,9 +1343,9 @@
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/10_Aral%C4%B1k",
-    "revid": 38799787
+    "revid": 38806131
   },
-  "guncelleme": "2026-12-10T22:07:22.509Z",
+  "guncelleme": "2026-12-11T22:59:50.779Z",
   "haberler": [
     {
       "id": "2025-haber-2460407",
@@ -1632,8 +1636,8 @@
       "yayin": "2020-12-10T02:05:00+03:00",
       "puan": 13,
       "durum": "yazildi",
-      "baslik": "Hunter Biden Hakkında Vergi Konulu Bir Soruşturma Başlatıldı",
-      "ozet": "Amerika Birleşik Devletleri başkanlığına seçilen Joe Biden'ın oğlu Hunter Biden'ın mali kayıtları incelemeye alındı. Söz konusu soruşturmanın Hunter Biden'ın vergi yükümlülükleri ile ilgili olduğu açıklandı. Konuyla ilgili yasal süreç başlatılarak detaylı bir araştırma yürütülmesine karar verildi.",
+      "baslik": "Hunter Biden Hakkında Vergi Soruşturması Başlatıldı",
+      "ozet": "Amerika Birleşik Devletleri başkanlığına seçilen Joe Biden'ın oğlu Hunter Biden'ın mali kayıtları inceleme altına alındı. Söz konusu soruşturmanın vergi yükümlülükleri çerçevesinde yürütüldüğü açıklandı.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/R._Hunter_Biden_at_Center_for_Strategic_%26_International_Studies_%281%29.jpg",
@@ -2074,7 +2078,7 @@
       "puan": 7,
       "durum": "yazildi",
       "baslik": "Birleşmiş Milletler Filipinler için yardım çağrısında bulundu",
-      "ozet": "Birleşmiş Milletler, Filipinler'in güney bölgesinde büyük yıkıma yol açan Bopha tayfununun yaralarını sarmak amacıyla harekete geçti. Kurum, bölgedeki hasarın giderilmesi ve ihtiyaçların karşılanması için uluslararası topluma 65 milyon dolarlık yardım yapılması çağrısı yaptı.",
+      "ozet": "Birleşmiş Milletler, Filipinler'in güney bölgesinde büyük yıkıma yol açan Bopha tayfununun yaralarını sarmak amacıyla harekete geçti. Uluslararası topluma seslenen kuruluş, bölgedeki hasarın giderilmesi ve ihtiyaçların karşılanması için 65 milyon dolarlık bir yardım desteği talep etti.",
       "kategori": "Afet",
       "gorsel": null
     },
