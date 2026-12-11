@@ -996,7 +996,7 @@
     "url": "https://tr.wikipedia.org/wiki/7_Aral%C4%B1k",
     "revid": 38795659
   },
-  "guncelleme": "2026-12-10T22:07:20.812Z",
+  "guncelleme": "2026-12-11T22:59:49.641Z",
   "haberler": [
     {
       "id": "2025-haber-2459255",
@@ -1009,16 +1009,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/tbmm-de-14-gunluk-butce-mesaisi-yarin-basliyor-2459255"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Devlet bütçesi"
-      ],
+      "konular": [],
       "yayin": "2025-12-07T12:08:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Mecliste 2026 yılı bütçe görüşmeleri süreci başlıyor",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, yeni yılın merkezi yönetim bütçe kanun teklifini değerlendirmek üzere toplanıyor. Yarın itibarıyla başlayacak olan bütçe mesaisi, herhangi bir ara verilmeden toplamda on dört gün boyunca devam edecek. Görüşmelerin yirmi bir Aralık tarihinde tamamlanması planlanıyor.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2459289",
@@ -1031,17 +1025,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/avrupa-parlamentosu-uyesi-van-brempt-ten-chp-konferansinda-carpici-sozler-erdogan-hukumetine-cesaret-veren-uluslararasi-iklim-var-2459289"
       },
-      "konular": [
-        "Avrupa Parlamentosu",
-        "Cumhuriyet Halk Partisi",
-        "Türkiye-Avrupa Birliği ilişkileri"
-      ],
+      "konular": [],
       "yayin": "2025-12-07T14:09:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Avrupa Parlamentosu temsilcisinden Türkiye ve Avrupa Birliği ilişkileri üzerine değerlendirme",
-      "ozet": "İstanbul'da gerçekleştirilen bir konferansta konuşan Avrupa Parlamentosu Sosyalistler ve Demokratlar Grubu Başkan Yardımcısı Kathleen Van Brempt, Türkiye ile Avrupa Birliği arasındaki ilişkilerin geleceğine dair görüşlerini paylaştı. Van Brempt, Türkiye'deki demokratik süreçlerin mevcut durumuna ve uluslararası siyasi atmosferin bu konudaki etkilerine yönelik tespitlerde bulundu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2276730",
@@ -1054,17 +1041,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/erdoganin-gorevden-alma-ve-atama-kararlari-resmi-gazetede-yayimlandi-2276730"
       },
-      "konular": [
-        "Resmi Gazete",
-        "Recep Tayyip Erdoğan",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2024-12-07T00:06:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Resmi Gazete'de yeni atama ve görevden alma kararları yayımlandı",
-      "ozet": "Cumhurbaşkanı tarafından imzalanan çeşitli atama ve görevden alma kararları Resmi Gazete aracılığıyla kamuoyuna duyuruldu. Söz konusu düzenlemeler kapsamında birçok farklı pozisyonda değişikliğe gidildi. Yapılan bu idari işlemler yürürlüğe girerek resmiyet kazandı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2276983",
@@ -1077,17 +1057,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/ali-koc-kisa-ve-net-konustu-bu-sezon-sampiyon-olacagiz-2276983"
       },
-      "konular": [
-        "Ali Koç",
-        "Fenerbahçe (futbol takımı)",
-        "Beşiktaş (futbol takımı)"
-      ],
+      "konular": [],
       "yayin": "2024-12-07T22:20:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Fenerbahçe Başkanı Ali Koç'tan Beşiktaş Derbisi Sonrası Açıklama",
-      "ozet": "Fenerbahçe Kulübü Başkanı Ali Koç, Beşiktaş ile oynanan ve mağlubiyetle sonuçlanan derbi müsabakasının ardından basın mensuplarına kısa bir değerlendirmede bulundu. Karşılaşmanın ardından stadyumdan ayrılırken konuşan Koç, maçın sonucuna dair görüşlerini paylaştı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2149101",
@@ -1100,30 +1073,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/erdogan-micotakis-zirvesi-basladi-2149101"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Kiryakos Miçotakis",
-        "Türkiye-Yunanistan ilişkileri"
-      ],
+      "konular": [],
       "yayin": "2023-12-07T13:19:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Türkiye ve Yunanistan liderleri Atina'da bir araya geldi",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, resmi temaslarda bulunmak üzere Yunanistan'ın başkenti Atina'ya gitti. Erdoğan, Yunanistan Başbakanı Kiryakos Miçotakis ile görüşmelerini gerçekleştirmek amacıyla Maksimou Sarayı'na ulaştı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2148979",
@@ -1136,17 +1089,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-zirveye-yakin-seyrediyor-dolar-ve-avro-ne-kadar-oldu-7-aralik-2148979"
       },
-      "konular": [
-        "Döviz kuru",
-        "Ekonomi",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2023-12-07T09:31:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Döviz piyasalarında güncel fiyatlar ve ekonomik görünüm",
-      "ozet": "Dolar ve avro kurları güne yatay bir seyirle başladı. Dolar 28,92 lira seviyesinden işlem görürken avro ise 31,18 lira değerinde alıcı buldu. Piyasalar, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Yunanistan'a gerçekleştirdiği resmi ziyareti yakından izledi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2009637",
@@ -1159,30 +1105,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/abd-senatosu-secimleri-georgiada-secimi-demokratlar-kazandi-2009637"
       },
-      "konular": [
-        "Raphael Warnock",
-        "Georgia",
-        "ABD Senatosu"
-      ],
+      "konular": [],
       "yayin": "2022-12-07T07:06:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Georgia eyaletindeki senato seçimini Raphael Warnock kazandı",
-      "ozet": "Amerika Birleşik Devletleri'nin Georgia eyaletinde gerçekleştirilen ara seçimlerin ikinci turu sonuçlandı. Kasım ayında yapılan ilk oylamada adayların yeterli çoğunluğa ulaşamaması üzerine tekrarlanan seçimde, Demokrat aday Raphael Warnock galip geldi. Böylece eyaletteki senato yarışı neticelenmiş oldu.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Raphael_Warnock_official_photo.jpg/960px-Raphael_Warnock_official_photo.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Raphael_Warnock_official_photo.jpg/500px-Raphael_Warnock_official_photo.jpg",
-        "genislik": 960,
-        "yukseklik": 1200,
-        "orijinalGenislik": 2250,
-        "yazar": "U.S. Senate Photographic Studio, Rebecca Hammel",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Raphael_Warnock_official_photo.jpg",
-        "aciklama": "Official headshot of United States Senator Raphael Warnock (D-GA).",
-        "konu": "Raphael Warnock"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2009740",

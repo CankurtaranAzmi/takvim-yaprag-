@@ -1592,7 +1592,7 @@
     "url": "https://tr.wikipedia.org/wiki/17_Aral%C4%B1k",
     "revid": 37155287
   },
-  "guncelleme": "2026-12-10T22:07:25.681Z",
+  "guncelleme": "2026-12-11T22:59:53.348Z",
   "haberler": [
     {
       "id": "2025-haber-2462362",
@@ -1681,8 +1681,8 @@
       "yayin": "2024-12-17T15:50:00+03:00",
       "puan": 12,
       "durum": "yazildi",
-      "baslik": "Küresel Tahvil Piyasalarında Rekor Sermaye Girişi Yaşandı",
-      "ozet": "Dünya genelindeki tahvil fonları, yatırımcıların yoğun ilgisiyle karşılaştı. Yıl içerisinde bu alana yönlendirilen sermaye miktarı 600 milyar dolar seviyesini geride bırakarak tarihi bir zirveye ulaştı. Söz konusu gelişme, finansal piyasalarda tahvil araçlarının tercih edildiği bir dönem olarak kayıtlara geçti.",
+      "baslik": "Küresel tahvil piyasalarında rekor sermaye girişi yaşandı",
+      "ozet": "Küresel tahvil fonları, yatırımcıların yoğun ilgisiyle karşılaştı. Yıl içerisinde bu fonlara yönelen kaynak miktarı 600 milyar dolar seviyesini geride bırakarak tarihi bir rekora ulaştı.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/960px-Luchtfoto_van_Lower_Manhattan.jpg",
@@ -1889,10 +1889,23 @@
       ],
       "yayin": "2020-12-17T16:52:00+03:00",
       "puan": 10,
-      "durum": "elendi",
+      "durum": "yazildi",
       "baslik": "Avrupa Kadınlar Artistik Jimnastik Şampiyonası start aldı",
-      "ozet": "Avrupa genelindeki kadın jimnastikçilerin katılımıyla düzenlenen şampiyona, ilk gün müsabakalarıyla resmen başladı. Organizasyon kapsamında sporcular, büyükler kategorisindeki eleme yarışlarında hünerlerini sergilemek üzere podyumda yerlerini aldılar.",
-      "kategori": "Spor"
+      "ozet": "Avrupa Kadınlar Artistik Jimnastik Şampiyonası kapsamında düzenlenen müsabakalar resmen başladı. Organizasyonun açılış gününde sporcular, büyükler kategorisindeki eleme yarışmaları için podyumda yerlerini aldı. Jimnastikçiler şampiyonada finale kalabilmek adına performanslarını sergiledi.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gymnastics_brokenchopstick.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gymnastics_brokenchopstick.jpg",
+        "genislik": 741,
+        "yukseklik": 493,
+        "orijinalGenislik": 741,
+        "yazar": "brokenchopstick",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Gymnastics_brokenchopstick.jpg",
+        "aciklama": "pacificcoastclassicSKY",
+        "konu": "Artistik jimnastik"
+      }
     },
     {
       "id": "2019-haber-1709381",
@@ -2205,8 +2218,8 @@
       "yayin": "2014-12-17T16:42:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Haluk Koçtan Ahmet Davutoğluna yönelik eleştiri",
-      "ozet": "Cumhuriyet Halk Partisi Sözcüsü Haluk Koç, Merkez Yönetim Kurulu toplantısı sırasında basın mensuplarının karşısına çıktı. Koç, açıklamasını gerçekleştirdiği sırada 17 Aralık soruşturmasında isimleri geçen bakanların maskeli fotoğraflarının yer aldığı görselleri kullandı. Konuşmasında Başbakan Ahmet Davutoğlunun yönetim tarzını eleştiren ifadeler kullandı.",
+      "baslik": "CHP Sözcüsü Haluk Koçtan Başbakan Davutoğluna Eleştiri",
+      "ozet": "Cumhuriyet Halk Partisi Sözcüsü Haluk Koç, gerçekleştirdiği basın toplantısında Başbakan Ahmet Davutoğluna yönelik sert ifadeler kullandı. Toplantı sırasında 17 Aralık sürecinde isimleri gündeme gelen bakanların maskeli fotoğraflarının yer aldığı görselleri kullanan Koç, hükümetin icraatlarını eleştirerek kendi değerlendirmelerini paylaştı.",
       "kategori": "Siyaset"
     },
     {
