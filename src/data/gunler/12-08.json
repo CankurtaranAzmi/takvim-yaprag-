@@ -1052,7 +1052,7 @@
     "url": "https://tr.wikipedia.org/wiki/8_Aral%C4%B1k",
     "revid": 38790137
   },
-  "guncelleme": "2026-12-11T22:59:50.022Z",
+  "guncelleme": "2026-12-12T21:44:46.824Z",
   "haberler": [
     {
       "id": "2025-haber-2459635",
@@ -1065,30 +1065,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-valiligi-nin-sokakta-kopek-beslenmesine-yonelik-kisitlamasina-karsi-dava-acildi-2459635"
       },
-      "konular": [
-        "Sokak hayvanları",
-        "İstanbul Barosu",
-        "İstanbul Valiliği"
-      ],
+      "konular": [],
       "yayin": "2025-12-08T16:13:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "İstanbul Barosu sokak hayvanları genelgesine karşı dava süreci başlattı",
-      "ozet": "İstanbul Barosu Hayvan Hakları Merkezi, kent genelinde sokak hayvanlarının beslenmesini kısıtlayan valilik kararına karşı yargı yoluna başvurdu. Söz konusu genelgenin hukuki dayanağının bulunmadığını belirten baro temsilcileri, kararın iptali için gerekli işlemleri başlattıklarını bildirdi. Uygulamanın yürürlüğe girmesi durumunda hayvanların yaşam haklarının olumsuz etkileneceği vurgulandı.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Davut_G%C3%BCl_%28cropped%29.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Davut_G%C3%BCl_%28cropped%29.jpg",
-        "genislik": 627,
-        "yukseklik": 803,
-        "orijinalGenislik": 627,
-        "yazar": "Yasin Akgül",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Davut_G%C3%BCl_(cropped).jpg",
-        "aciklama": "Gaziantep Valisi Davut Gül.",
-        "konu": "İstanbul Valiliği"
-      }
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2459732",
@@ -1101,17 +1081,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-macaristan-la-ticaret-hacmi-hedefimiz-10-milyar-dolar-2459732"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Viktor Orban",
-        "Türkiye-Macaristan ilişkileri"
-      ],
+      "konular": [],
       "yayin": "2025-12-08T21:06:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Türkiye ve Macaristan Arasında Ticaret Hedefi Belirlendi",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Macaristan Başbakanı Viktor Orban ile gerçekleştirdiği görüşmenin ardından düzenlenen basın toplantısında konuştu. İki ülke arasındaki ekonomik ilişkileri değerlendiren Erdoğan, ticaret hacmi için 10 milyar dolarlık bir hedef belirlediklerini açıkladı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2277037",
@@ -1124,16 +1097,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmmde-butce-maratonu-yarin-basliyor-2277037"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Bütçe"
-      ],
+      "konular": [],
       "yayin": "2024-12-08T09:38:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "TBMM Genel Kurulunda Bütçe Görüşmeleri Süreci Başlıyor",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulunda 2025 yılı bütçe kanun teklifi ile 2023 yılı kesin hesap kanun teklifinin ele alınacağı görüşmeler başlıyor. Söz konusu oturumlarda bütçe tasarısı üzerindeki değerlendirmeler yapılacak ve siyasi partiler kendi görüşlerini ifade edecekler. Meclis gündemine gelen bu mali düzenlemelerle ilgili süreç, milletvekillerinin katılımıyla gerçekleştirilecek.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2149531",
@@ -1146,16 +1113,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tbmm-genel-kurulunda-butce-mesaisi-basliyor-2149531"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Türkiye Cumhuriyeti bütçesi"
-      ],
+      "konular": [],
       "yayin": "2023-12-08T17:01:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "TBMM Genel Kurulu bütçe görüşmeleri için hazırlıklarını tamamladı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, 2024 yılına ait merkezi yönetim bütçe kanun teklifini değerlendirmek üzere bir araya geliyor. Söz konusu bütçe görüşmelerinin önümüzdeki hafta pazartesi günü itibarıyla başlaması planlandı. Meclis çatısı altında gerçekleştirilecek olan bu oturumlarda bütçe tasarısının detayları ele alınacak.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2149554",
@@ -1168,17 +1129,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/halkbank-kulupler-dunya-sampiyonasinda-yari-finalde-2149554"
       },
-      "konular": [
-        "Halkbank (erkek voleybol takımı)",
-        "FIVB Erkekler Kulüpler Dünya Şampiyonası",
-        "Voleybol"
-      ],
+      "konular": [],
       "yayin": "2023-12-08T17:46:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Halkbank Kulüpler Dünya Şampiyonası'nda Yarı Finale Çıktı",
-      "ozet": "Brezilya'da düzenlenen FIVB Erkekler Kulüpler Dünya Şampiyonası'nda mücadele eden Halkbank, turnuvadaki başarısını sürdürdü. Rakibi Sada Cruzeiro ile karşı karşıya gelen temsilcimiz, sahadan galibiyetle ayrılarak adını yarı finale yazdırdı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2009982",
@@ -1191,16 +1145,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/euro-ve-dolar-ne-kadar-oldu-8-aralik-2022-2009982"
       },
-      "konular": [
-        "Döviz kuru",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2022-12-08T09:52:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Döviz piyasalarında güncel veriler ve küresel eğilimler",
-      "ozet": "Dolar kuru uzun süredir devam eden yatay hareketliliğini koruyarak 18,6 seviyelerinde dengelendi. Küresel piyasalarda risk iştahının azaldığı gözlemlenirken, euro dolar paritesi yüzde 0,7 oranında değer kazanarak 1 seviyesinin üzerine çıktı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2009935",
@@ -1213,17 +1161,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/cumhurbaskani-kararlari-resmi-gazetede-yayimlandi-2009935"
       },
-      "konular": [
-        "Resmi Gazete",
-        "Kamulaştırma",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2022-12-08T07:08:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Resmi Gazete'de orman sınırları ve kamulaştırma kararları yayımlandı",
-      "ozet": "Resmi Gazete aracılığıyla duyurulan yeni kararlara göre Sakarya, Kocaeli, Zonguldak, Rize ve Balıkesir illerindeki belirli bölgeler orman sınırları dışına çıkarıldı. Aynı zamanda Rize'nin İyidere ilçesinde yer alan bazı taşınmazlar için acele kamulaştırma yapılmasına hükmedildi. Söz konusu düzenlemeler yürürlüğe girdi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1891140",
