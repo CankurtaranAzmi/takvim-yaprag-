@@ -998,7 +998,7 @@
     "url": "https://tr.wikipedia.org/wiki/14_Aral%C4%B1k",
     "revid": 37116431
   },
-  "guncelleme": "2026-12-11T22:59:52.240Z",
+  "guncelleme": "2026-12-12T21:44:48.969Z",
   "haberler": [
     {
       "id": "2025-haber-2461299",
@@ -1035,15 +1035,15 @@
         "url": "https://www.cumhuriyet.com.tr/turkiye/chp-11-yargi-paketi-ne-dustugu-serhte-adalet-krizini-anlatti-asil-ihtiyac-anayasaya-sadakat-2461153"
       },
       "konular": [
+        "11. Yargı Paketi",
         "Cumhuriyet Halk Partisi",
-        "Yargı",
-        "Türkiye'de siyaset"
+        "Yargı bağımsızlığı"
       ],
       "yayin": "2025-12-14T04:00:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "CHP 11. Yargı Paketi Hakkındaki Görüşlerini Açıkladı",
-      "ozet": "Cumhuriyet Halk Partisi, 11. Yargı Paketi üzerine hazırladığı muhalefet şerhinde mevcut yargı sistemindeki sorunlara dikkat çekti. Siyasetin yargı üzerindeki etkisinin çok partili düzeni zayıflattığını belirten parti, yüksek mahkeme kararlarının uygulanmaması nedeniyle bir adalet krizi yaşandığını ifade etti. Ayrıca metinde, toplumun farklı kesimlerine yönelik yargılamaların hukuki süreçleri olumsuz etkilediği vurgulandı.",
+      "baslik": "CHP 11. Yargı Paketi için hazırladığı muhalefet şerhini sundu",
+      "ozet": "Cumhuriyet Halk Partisi, 11. Yargı Paketi üzerine hazırladığı muhalefet şerhinde yargı bağımsızlığına yönelik endişelerini dile getirdi. Siyasetin yargı üzerindeki etkisinin çok partili sistemi zayıflattığını savunan parti, yüksek yargı kararlarının uygulanmamasının bir adalet krizine yol açtığını ifade etti. Ayrıca şerhte, öğrencilere, gazetecilere ve siyasetçilere yönelik halkı kin ve düşmanlığa tahrik suçlamalarının yargı süreçlerindeki olumsuz etkilerine dikkat çekilerek anayasal sadakatin önemi vurgulandı.",
       "kategori": "Siyaset"
     },
     {
@@ -1419,15 +1419,16 @@
         "url": "https://www.cumhuriyet.com.tr/haber/avrupada-rekorlardan-huzne-geri-donus-1170008"
       },
       "konular": [
-        "Beşiktaş (futbol takımı)",
-        "UEFA Avrupa Ligi"
+        "UEFA Avrupa Ligi",
+        "Beşiktaş (futbol takımı)"
       ],
       "yayin": "2018-12-14T11:41:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Beşiktaş UEFA Avrupa Ligi gruplarında elendi",
-      "ozet": "Beşiktaş, UEFA Avrupa Ligi grup aşamasındaki mücadelesini tamamlayarak turnuvaya veda etti. Avrupa kupalarında beklentileri karşılayamayan siyah beyazlı ekip, grup maçları sonunda organizasyonun dışında kaldı.",
-      "kategori": "Spor"
+      "durum": "yazildi",
+      "baslik": "Beşiktaş Avrupa Ligi grup aşamasında turnuvaya veda etti",
+      "ozet": "Beşiktaş mücadele ettiği UEFA Avrupa Ligi gruplarından çıkamayarak turnuva dışı kaldı. Daha önce Avrupa sahalarında başarılı sonuçlar alan ekip, bu sezon beklentileri karşılayamadı ve grup aşamasında elenerek taraftarlarını üzdü.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2017-haber-886297",
@@ -1641,13 +1642,14 @@
       },
       "konular": [
         "Türkiye ekonomisi",
+        "Recep Tayyip Erdoğan",
         "Bankacılık"
       ],
       "yayin": "2013-12-14T04:00:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Ekonomik büyüme verilerinin kaynağı bankacılık sektörü oldu",
-      "ozet": "Ülke ekonomisinin yüzde dört virgül dört oranında büyüme kaydettiği açıklandı. Söz konusu büyüme rakamlarının temelinde bankacılık faaliyetlerinden elde edilen gelirlerin etkili olduğu değerlendirildi.",
+      "baslik": "Ekonomik büyüme verilerinde bankacılık sektörünün etkisi öne çıktı",
+      "ozet": "Türkiye ekonomisinin yılın üçüncü çeyreğinde kaydettiği yüzde 4,4 oranındaki büyüme rakamları açıklandı. Söz konusu büyüme verilerinin büyük ölçüde bankacılık sektöründeki faaliyetlerden kaynaklandığı belirtildi. Dönemin Başbakanı Recep Tayyip Erdoğan tarafından eleştirilen faiz lobisi kavramı ile bankaların ekonomik performans üzerindeki rolü tartışma konusu oldu.",
       "kategori": "Ekonomi"
     },
     {
@@ -1773,8 +1775,8 @@
       "yayin": "2011-12-14T17:48:00+03:00",
       "puan": 9,
       "durum": "yazildi",
-      "baslik": "İntibak Yasası Bakanlar Kurulu gündemine taşındı",
-      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Faruk Çelik, hazırlanan İntibak Yasası ile ilgili gerekli imzaları attığını duyurdu. Söz konusu düzenleme, değerlendirilmek üzere Bakanlar Kurulu'na iletildi.",
+      "baslik": "İntibak Yasası düzenlemesi Bakanlar Kurulu gündemine taşındı",
+      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Faruk Çelik, emekli maaşlarındaki eşitsizlikleri gidermeyi amaçlayan İntibak Yasası'na ilişkin imzalarını tamamladığını belirtti. Hazırlanan tasarı, değerlendirilmek üzere Bakanlar Kurulu'na iletildi.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Faruk_%C3%87elik_%28cropped%29.jpg/960px-Faruk_%C3%87elik_%28cropped%29.jpg",
