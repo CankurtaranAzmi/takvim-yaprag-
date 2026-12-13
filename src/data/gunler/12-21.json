@@ -1134,7 +1134,7 @@
     "url": "https://tr.wikipedia.org/wiki/21_Aral%C4%B1k",
     "revid": 37823912
   },
-  "guncelleme": "2026-12-12T21:44:51.457Z",
+  "guncelleme": "2026-12-13T21:02:08.700Z",
   "haberler": [
     {
       "id": "2025-haber-2463402",
@@ -1275,14 +1275,13 @@
       },
       "konular": [
         "Asgari ücret",
-        "Recep Tayyip Erdoğan",
-        "Türkiye Büyük Millet Meclisi"
+        "Recep Tayyip Erdoğan"
       ],
       "yayin": "2022-12-21T13:38:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan asgari ücret açıklamasının tarihini duyurdu",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, milyonlarca çalışanı yakından ilgilendiren yeni asgari ücret rakamının ertesi gün kamuoyuna duyurulacağını belirtti. Türkiye Büyük Millet Meclisinde gerçekleştirdiği grup toplantısının ardından basın mensuplarının sorularını yanıtlayan Erdoğan, konuyla ilgili değerlendirmelerde bulundu.",
+      "baslik": "Cumhurbaşkanı Erdoğan asgari ücret açıklaması için tarih verdi",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, milyonlarca çalışanın yakından takip ettiği asgari ücret tutarının ertesi gün ilan edileceğini belirtti. Türkiye Büyük Millet Meclisi çatısı altında gerçekleşen grup toplantısının ardından basın mensuplarının sorularını yanıtlayan Erdoğan, süreçle ilgili değerlendirmelerde bulundu.",
       "kategori": "Ekonomi"
     },
     {
@@ -1334,15 +1333,15 @@
       },
       "konular": [
         "Asgari ücret",
-        "Türkiye Büyük Millet Meclisi",
-        "Türkiye ekonomisi"
+        "Türkiye Büyük Millet Meclisi"
       ],
       "yayin": "2021-12-21T01:31:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Asgari ücretin vergi dışı bırakılmasına dair düzenleme onaylandı",
-      "ozet": "Ücretli çalışanların maaşlarının asgari ücret seviyesine kadar olan kısmından gelir ve damga vergisi kesilmemesini öngören yasal düzenleme komisyonda kabul edildi. Söz konusu tasarı ile çalışanların vergi yükünün hafifletilmesi amaçlandı. İlgili komisyon tarafından onaylanan teklif, asgari ücret tutarını vergi muafiyeti kapsamına aldı.",
-      "kategori": "Ekonomi"
+      "durum": "yazildi",
+      "baslik": "Asgari ücretin vergi dışı bırakılmasına yönelik düzenleme onaylandı",
+      "ozet": "Çalışanların maaşlarının asgari ücret seviyesine kadar olan kısmından gelir ve damga vergisi kesilmemesini öngören yasal düzenleme komisyon aşamasını tamamladı. İlgili kanun teklifi, ücretli çalışanların vergi yükünü hafifletmeyi amaçlayan maddeleriyle birlikte kabul edildi.",
+      "kategori": "Ekonomi",
+      "gorsel": null
     },
     {
       "id": "2021-haber-1894343",
@@ -1679,23 +1678,10 @@
       ],
       "yayin": "2015-12-21T23:48:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
+      "durum": "elendi",
       "baslik": "Yalçın Akdoğan'dan Donald Trump'ın İslam Karşıtı Söylemlerine Tepki",
-      "ozet": "Başbakan Yardımcısı Yalçın Akdoğan, Amerika Birleşik Devletleri başkan adaylarından Donald Trump'ın seçim kampanyası sürecinde kullandığı İslam karşıtı ifadeleri sert bir dille eleştirdi. Akdoğan, söz konusu siyasetçinin yürüttüğü propaganda dilinin kabul edilemez olduğunu belirterek tepkisini dile getirdi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1200,
-        "orijinalGenislik": 1638,
-        "yazar": "Daniel Torok",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
-        "konu": "Donald Trump"
-      }
+      "ozet": "Başbakan Yardımcısı Yalçın Akdoğan, Amerika Birleşik Devletleri'ndeki başkan adaylarından Donald Trump'ı hedef alan açıklamalarda bulundu. Akdoğan, Trump'ın seçim kampanyası sürecinde kullandığı İslam karşıtı ifadeleri sert bir dille eleştirdi ve bu söylemlerin yobazca bir tutum olduğunu ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2014-haber-168703",
@@ -1761,8 +1747,8 @@
       "yayin": "2013-12-21T18:09:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Erdal Kalkan'ın yolsuzluk operasyonuna dair paylaşımları dikkat çekti",
-      "ozet": "İzmir milletvekili Erdal Kalkan, yürütülen rüşvet ve yolsuzluk soruşturması ile ilgili sosyal medya hesabı üzerinden değerlendirmelerde bulundu. Kalkan'ın konu hakkındaki açıklamaları ve paylaştığı iletiler kamuoyunda tartışmalara yol açtı.",
+      "baslik": "Erdal Kalkan'ın sosyal medya paylaşımları tartışma yarattı",
+      "ozet": "İzmir Milletvekili Erdal Kalkan, yürütülen yolsuzluk ve rüşvet soruşturmasına dair sosyal medya hesabı üzerinden çeşitli değerlendirmelerde bulundu. Kalkan'ın yaptığı bu paylaşımlar, parti yönetimi ve Recep Tayyip Erdoğan nezdinde tepkiyle karşılandı.",
       "kategori": "Siyaset"
     },
     {
