@@ -12,7 +12,6 @@
       "baslik": "Doğa Bilimci ve Siyasetçi Bernard Germain de Lacépède'in Doğumu",
       "ozet": "Fransız doğa tarihçisi ve siyasetçi Bernard Germain de Lacépède, 18. yüzyılın ikinci yarısında Agen'de dünyaya geldi. Yaşamı boyunca doğa bilimlerine olan tutkusuyla tanınan Lacépède, özellikle zooloji alanındaki çalışmalarıyla dönemin bilim dünyasında önemli bir yer edindi. Kariyerinin ilerleyen dönemlerinde sadece bilimsel araştırmalarıyla değil, aynı zamanda Fransız siyasetindeki aktif rolüyle de dikkat çekti.\n\nLacépède, doğa tarihi üzerine yazdığı kapsamlı eserlerle tanınır ve bu alandaki gözlemleriyle biyoloji biliminin gelişimine katkıda bulunmuştur. Bilimsel çalışmalarının yanı sıra siyasi kariyerinde de çeşitli görevler üstlenerek Fransa'nın toplumsal ve idari süreçlerinde etkili oldu. 1825 yılındaki vefatına kadar hem bilimsel hem de siyasi kimliğiyle dönemin Fransa'sında iz bırakan isimlerden biri olarak kabul edilir.",
       "kategori": "Bilim",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Joseph_Ducreux_-_Portrait_de_Bernard-Germain_de_Lac%C3%A9p%C3%A8de_%281756-1825%29%2C_naturaliste_et_homme_politique_-_P2618_-_Mus%C3%A9e_Carnavalet.jpg/960px-Joseph_Ducreux_-_Portrait_de_Bernard-Germain_de_Lac%C3%A9p%C3%A8de_%281756-1825%29%2C_naturaliste_et_homme_politique_-_P2618_-_Mus%C3%A9e_Carnavalet.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Joseph_Ducreux_-_Portrait_de_Bernard-Germain_de_Lac%C3%A9p%C3%A8de_%281756-1825%29%2C_naturaliste_et_homme_politique_-_P2618_-_Mus%C3%A9e_Carnavalet.jpg/500px-Joseph_Ducreux_-_Portrait_de_Bernard-Germain_de_Lac%C3%A9p%C3%A8de_%281756-1825%29%2C_naturaliste_et_homme_politique_-_P2618_-_Mus%C3%A9e_Carnavalet.jpg",
@@ -26,7 +25,7 @@
         "aciklama": null,
         "konu": "Bernard Germain de Lacépède"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1769-ernst-moritz-arndt-alman-sair-ve-siyasetci",
@@ -39,8 +38,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1780-mary-somerville-ingiliz-bilim-insani-ve-polimat",
@@ -53,7 +52,6 @@
       "baslik": "Bilimin Öncü Kadınlarından Mary Somerville Doğdu",
       "ozet": "Mary Somerville, 18. yüzyılın sonunda İskoçya'da dünyaya gelen ve döneminin kısıtlı imkanlarına rağmen matematik, astronomi ve fizik alanlarında derinleşen bir bilim insanıydı. Yaşadığı çağda kadınların akademik dünyada yer almasının oldukça zor olduğu bir ortamda, çalışmalarıyla hem bilimsel çevrelerin takdirini kazandı hem de kendisinden sonra gelen kadınlar için önemli bir rol model haline geldi. Özellikle matematiksel analiz ve astronomi üzerine yaptığı çalışmalar, dönemin önde gelen bilim insanları tarafından büyük bir hayranlıkla karşılanmıştır.\n\nSomerville, sadece bilimsel başarılarıyla değil, aynı zamanda toplumsal haklar konusundaki duruşuyla da tarihe geçmiştir. Royal Astronomical Society'ye aday gösterilen ilk kadınlardan biri olma unvanını taşıyan Somerville, Neptün gezegeninin keşfine giden süreçte de önemli katkılarda bulunmuştur. Bilimsel çalışmalarının yanı sıra kadınların oy hakkı gibi temel haklar için verilen mücadelelere de aktif destek vermiş, entelektüel birikimini toplumsal ilerleme için kullanmıştır. Onun yaşamı, bir kadının bilim dünyasında nasıl çığır açabileceğine dair en güçlü örneklerden biri olarak kabul edilir.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Thomas_Phillips_-_Mary_Fairfax%2C_Mrs_William_Somerville%2C_1780_-_1872._Writer_on_science_-_Google_Art_Project.jpg/960px-Thomas_Phillips_-_Mary_Fairfax%2C_Mrs_William_Somerville%2C_1780_-_1872._Writer_on_science_-_Google_Art_Project.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Thomas_Phillips_-_Mary_Fairfax%2C_Mrs_William_Somerville%2C_1780_-_1872._Writer_on_science_-_Google_Art_Project.jpg/500px-Thomas_Phillips_-_Mary_Fairfax%2C_Mrs_William_Somerville%2C_1780_-_1872._Writer_on_science_-_Google_Art_Project.jpg",
@@ -67,7 +65,7 @@
         "aciklama": null,
         "konu": "Mary Somerville"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1785-etienne-constantin-de-gerlache-hollanda-birlesik-kralliginda",
@@ -80,7 +78,6 @@
       "baslik": "Belçika'nın İlk Başbakanı Étienne Constantin de Gerlache",
       "ozet": "Étienne Constantin de Gerlache, 18. yüzyılın sonunda doğmuş ve ilerleyen yıllarda Belçika'nın siyasi tarihinde kilit bir figür haline gelmiş bir hukukçu ve devlet adamıdır. Paris'te aldığı hukuk eğitiminin ardından Liège'e yerleşerek kariyerine başlayan de Gerlache, Hollanda Birleşik Krallığı döneminde muhalefetin önde gelen isimlerinden biri olarak dikkat çekmiştir. Özellikle 1830 yılında yaşanan siyasi çalkantılar sırasında, Katolik ve liberal gruplar arasındaki ittifakı destekleyerek Belçika'nın bağımsızlık sürecine giden yolda önemli bir rol oynamıştır.\n\nDe Gerlache, Belçika'nın bağımsızlığını kazanmasının ardından kurulan yeni devletin ilk Başbakanı olarak görev yapmıştır. Siyasi kariyeri boyunca sadece yürütme organında değil, yasama ve yargı alanlarında da derin izler bırakmıştır. Belçika Temsilciler Meclisi'nin başkanlığını üstlenmiş ve Saxe-Coburg'lu Leopold'un Belçika Kralı olarak tahta davet edilmesinde öncü bir rol oynamıştır. Ayrıca, uzun yıllar boyunca Yargıtay Başkanlığı görevini yürüterek ülkenin hukuk sisteminin temellerinin atılmasına katkıda bulunmuştur. Hem bir siyasetçi hem de bir hukukçu olarak, modern Belçika devletinin kurumsal yapısının şekillenmesinde belirleyici bir etkisi olmuştur.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/EtienneDeGerlache.jpg/960px-EtienneDeGerlache.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/EtienneDeGerlache.jpg/500px-EtienneDeGerlache.jpg",
@@ -94,7 +91,7 @@
         "aciklama": "Etienne-Constantin baron de Gerlache (De Meersman F. sculp.)",
         "konu": "Étienne Constantin de Gerlache"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1791-charles-babbage-ingiliz-matematikci-o-1871",
@@ -107,7 +104,6 @@
       "baslik": "Modern Bilgisayarın Mucidi Charles Babbage Doğdu",
       "ozet": "Charles Babbage, 18. yüzyılın sonunda İngiltere'de dünyaya gelen ve bilim dünyasında çığır açan çalışmalarıyla tanınan bir matematikçi, filozof ve mühendistir. Yaşadığı dönemde matematiksel hesaplamaların insanlar tarafından manuel olarak yapılması ve bu süreçte sıkça hatalar oluşması, Babbage'ı bu süreci otomatikleştirecek mekanik çözümler aramaya itmiştir. Bu arayış, onun modern bilgisayar biliminin temellerini atan vizyoner fikirlerini geliştirmesini sağlamıştır.\n\nBabbage'ın en önemli katkılarından biri, polinom fonksiyonlarını hesaplamak üzere tasarladığı fark makinesidir. Kendi döneminde tam olarak tamamlanamasa da, 20. yüzyılın sonunda orijinal tasarımlarına sadık kalınarak inşa edilen bu cihaz, Babbage'ın mühendislik dehasını kanıtlamıştır. Bugün bilgisayar biliminin babası olarak anılan Babbage, programlanabilir hesaplama makineleri üzerine geliştirdiği teorilerle, günümüz dijital dünyasının teknolojik altyapısının atası kabul edilmektedir.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Babbage_-_1860.jpg/960px-Charles_Babbage_-_1860.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Babbage_-_1860.jpg/500px-Charles_Babbage_-_1860.jpg",
@@ -121,7 +117,7 @@
         "aciklama": "Charles Babbage",
         "konu": "Charles Babbage"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1798-amariah-brigham-amerikali-psikiyatrist-o-1849",
@@ -133,8 +129,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1847-stephen-sauvestre-fransiz-mimar-o-1919",
@@ -146,7 +142,6 @@
       "baslik": "Eyfel Kulesi'nin Mimarı Stephen Sauvestre Doğdu",
       "ozet": "Modern mimarlık tarihinin en ikonik yapılarından biri olan Eyfel Kulesi'nin tasarımında kilit rol oynayan Fransız mimar Stephen Sauvestre, 1847 yılının bugün dünyaya geldi. Kariyeri boyunca pek çok önemli projeye imza atan Sauvestre, özellikle 19. yüzyılın sonlarında Paris'te düzenlenen Dünya Fuarı için hazırlanan çalışmalarla tanınmaktadır. Mimari estetik ile mühendislik çözümlerini bir araya getirme konusundaki yeteneği, onu döneminin önde gelen isimlerinden biri haline getirmiştir.\n\nSauvestre'nin en bilinen başarısı, Gustave Eiffel ile birlikte yürüttüğü Eyfel Kulesi projesidir. Kulenin başlangıçtaki teknik çizimlerine estetik dokunuşlar katarak yapının bugünkü zarif görünümüne kavuşmasında büyük pay sahibi olmuştur. Özellikle kulenin kaide kısmındaki kemerli yapılar ve dekoratif unsurlar, onun mimari vizyonunun bir yansımasıdır. Ölümüne kadar mimarlık dünyasına katkılarını sürdüren Sauvestre, bugün Paris'in simgesi haline gelen bu devasa yapının tasarım sürecindeki en önemli figürlerden biri olarak hatırlanmaktadır.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Dessin_Stephen_Sauvestre.JPG",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Dessin_Stephen_Sauvestre.JPG",
@@ -160,7 +155,7 @@
         "aciklama": "portrait de Stephen Sauvestre",
         "konu": "Stephen Sauvestre"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1861-emil-wiechert-alman-jeofizikci-o-1928",
@@ -173,9 +168,8 @@
       "baslik": "Modern Jeofiziğin Öncüsü: Emil Wiechert",
       "ozet": "Emil Johann Wiechert, 19. yüzyılın sonu ve 20. yüzyılın başında bilim dünyasına yaptığı katkılarla tanınan Alman bir bilim insanıdır. Özellikle yer bilimleri alanındaki çalışmalarıyla tanınan Wiechert, dünyada jeofizik profesörü unvanını alan ilk kişi olma özelliğini taşır. Bilimsel kariyeri boyunca hem atom fiziği hem de yerin iç yapısı üzerine derinlemesine araştırmalar yürütmüştür.\n\nWiechert'in en önemli başarılarından biri, Yerküre'nin katmanlı yapısına dair ilk doğrulanabilir bilimsel modeli ortaya koymasıdır. Bu çalışma, gezegenimizin iç yapısının anlaşılmasında devrim niteliğinde bir adım olmuştur. Ayrıca elektronun keşfi sürecinde de önemli rol oynayan bilim insanı, atom altı parçacıklar üzerine yaptığı çalışmalarla modern fiziğin temellerine katkıda bulunmuştur. Bugün Ay yüzeyindeki bir kratere ismi verilerek onurlandırılan Wiechert, jeofiziğin bağımsız bir disiplin olarak gelişmesinde ve yer bilimlerinin fiziksel prensiplerle açıklanmasında öncü bir rol oynamıştır.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": null,
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1864-yun-chi-ho-koreli-egitimci-bagimsiz-aktivist-ve",
@@ -188,8 +182,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1865-amerikali-james-h-nason-suzme-kahve-makinasinin",
@@ -215,9 +209,8 @@
       "baslik": "Aston Villa Efsanesi John Devey'in Doğumu",
       "ozet": "İngiliz futbolunun erken dönem yıldızlarından biri olan John Henry George Devey, 26 Aralık 1866 tarihinde Birmingham'da dünyaya geldi. Spor kariyerine damga vuran isim, özellikle Aston Villa formasıyla sergilediği performansla futbol tarihine adını yazdırdı. 1891 yılında katıldığı Aston Villa'da uzun yıllar kaptanlık görevini üstlenen Devey, çok yönlü oyun tarzıyla forvet hattının hem sağında hem de merkezinde etkili oldu. İngiltere milli takım formasını da iki kez giyme başarısı gösteren sporcu, kariyeri boyunca hem futbol hem de kriket sahalarında aktif bir yaşam sürdürdü.\n\nDevey'in kariyerindeki en parlak dönem, Aston Villa ile yaşadığı büyük başarılarla şekillendi. 1893-94 sezonunda attığı 20 golle takımının şampiyonluğunda başrol oynayan Devey, sekiz yıl boyunca kaptanlığını yaptığı kulübüyle toplamda beş lig şampiyonluğu ve iki Federasyon Kupası zaferi yaşadı. 1896-97 sezonunda elde edilen lig ve kupa dublesi, onun kulüp tarihindeki yerini sağlamlaştırdı. Futbolun yanı sıra Warwickshire kriket takımında da profesyonel olarak yer alan Devey, 1902 yılında aktif spor hayatını noktaladı ve 1940 yılına kadar süren yaşamını 11 Ekim'de tamamladı.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": null,
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1873-norman-angell-ingiliz-ekonomist-ve-nobel-baris",
@@ -232,7 +225,6 @@
       "baslik": "Nobel Barış Ödüllü Ekonomist ve Yazar Norman Angell Doğdu",
       "ozet": "Sir Ralph Norman Angell, 19. yüzyılın sonlarında İngiltere'de dünyaya gelen ve özellikle uluslararası ilişkiler ile barış çalışmaları üzerine yoğunlaşan önemli bir düşünürdür. Kariyeri boyunca ekonomi ve siyaset alanında ürettiği fikirlerle dikkat çeken Angell, savaşın ekonomik açıdan yıkıcı etkilerini savunduğu çalışmalarıyla tanınmıştır. Özellikle 1910 yılında yayımlanan ve savaşın kazananı olmayacağını savunduğu The Great Illusion adlı eseri, döneminin uluslararası siyaset anlayışını derinden etkilemiştir. Angell, bu eseriyle savaşın ekonomik bir mantığı olmadığını ve devletlerin birbirine olan bağımlılığının barışı zorunlu kıldığını savunmuştur. Angell'in barışın tesisi ve uluslararası iş birliğinin geliştirilmesi yönündeki çabaları, 1933 yılında Nobel Barış Ödülü ile onurlandırılmıştır. Hayatı boyunca barışçıl bir dünya düzeni için kalem oynatan ve aktif bir siyasi yaşam süren Angell, 1967 yılındaki vefatına kadar entelektüel katkılarını sürdürmüştür. Onun fikirleri, günümüzde dahi küresel ekonomi ve uluslararası çatışmaların çözümü üzerine yapılan tartışmalarda önemli bir referans noktası olmaya devam etmektedir.",
       "kategori": "Ekonomi",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Norman_Angell_01.jpg/960px-Norman_Angell_01.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Norman_Angell_01.jpg/500px-Norman_Angell_01.jpg",
@@ -246,7 +238,7 @@
         "aciklama": "English writer and politician Norman Angell (1872-1967), Nobel Peace Prize laureate in 1933.",
         "konu": "Norman Angell"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1879-armen-tigranyan-ermeni-besteci-ve-orkestra-sefi",
@@ -259,7 +251,6 @@
       "baslik": "Ermeni Müziğinin Önemli İsmi Armen Tigranyan Doğdu",
       "ozet": "Ermeni klasik müziğinin en önemli figürlerinden biri olan Armen Tigranyan, 1879 yılında Gümrü'de dünyaya geldi. Hayatı boyunca bestelediği eserlerle Ermeni müzik kültürünün gelişmesine büyük katkılarda bulunan Tigranyan, özellikle opera alanındaki çalışmalarıyla tanınmaktadır. Sanatçı, Ermenistan topraklarında sahnelenen ilk opera eseri olma özelliğini taşıyan Anoush operasını bestelemesiyle müzik tarihinde kalıcı bir yer edinmiştir. 1912 yılında Gümrü'de ilk kez izleyiciyle buluşan bu eser, Ermeni operasının temel taşlarından biri kabul edilir. Tigranyan, kariyeri boyunca orkestra şefliği yaparak da müzik dünyasında aktif bir rol oynamıştır. Sanat yaşamının son dönemlerinde, 1950 yılında prömiyeri gerçekleştirilen Davit Bek operası, onun bestecilik kariyerinin önemli bir parçası olmuştur. Ölümünden kısa bir süre önce tamamladığı bu eser, sanatçının müzikal mirasının bir yansıması olarak değerlendirilir. Tigranyan, 1950 yılında Tiflis'te hayata veda etmiştir. Eserleri, Ermeni halkının kültürel kimliğini yansıtan ve ulusal müzik geleneğini modern formlarla birleştiren yapısıyla günümüzde de değerini korumaktadır.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Armen_Tigranyan_portrait.jpg/960px-Armen_Tigranyan_portrait.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Armen_Tigranyan_portrait.jpg/500px-Armen_Tigranyan_portrait.jpg",
@@ -273,7 +264,7 @@
         "aciklama": "Արմեն Տիգրանյան (Թիֆլիս, 1924)",
         "konu": "Armen Tigranyan"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1880-elton-mayo-avustralyali-psikolog-sosyolog-ve-organizasyon",
@@ -288,7 +279,6 @@
       "baslik": "Endüstriyel Psikolojinin Öncüsü: Elton Mayo",
       "ozet": "George Elton Mayo, 1880 yılında Avustralya'da doğmuş ve modern yönetim biliminin temellerini atan en önemli isimlerden biri haline gelmiştir. Kariyerinin büyük bir kısmını Harvard Üniversitesi'nde geçiren Mayo, özellikle iş yerindeki verimlilik ve insan ilişkileri üzerine yaptığı çalışmalarla tanınır. Akademik hayatına Queensland Üniversitesi'nde başlayan Mayo, daha sonra Amerika Birleşik Devletleri'ne geçerek endüstriyel psikoloji alanında çığır açan araştırmalara imza atmıştır.\n\nMayo'nun en bilinen katkısı, literatüre \"Hawthorne çalışmaları\" olarak geçen araştırmalarıdır. Bu çalışmalar, iş yerindeki verimliliğin sadece fiziksel çalışma koşullarına veya maaş gibi maddi unsurlara bağlı olmadığını, çalışanların psikolojik durumlarının, grup içi etkileşimlerinin ve kendilerine gösterilen ilginin verimlilik üzerinde belirleyici bir rol oynadığını ortaya koymuştur. Bu bulgular, yönetim biliminde \"İnsan İlişkileri Hareketi\"nin doğmasına öncülük etmiş ve iş dünyasında çalışan odaklı bir yaklaşımın benimsenmesini sağlamıştır. Mayo'nun teorileri, günümüzde hala modern organizasyonel davranış ve yönetim stratejilerinin temel taşlarından biri olarak kabul edilmektedir.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Elton_Mayo.jpeg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Elton_Mayo.jpeg",
@@ -302,7 +292,7 @@
         "aciklama": "Portrait of Elton Mayo.",
         "konu": "Elton Mayo"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1883-maurice-utrillo-fransiz-oyuncu-o-1955",
@@ -315,7 +305,6 @@
       "baslik": "Montmartre'ın Ressamı: Maurice Utrillo",
       "ozet": "Maurice Utrillo, 19. yüzyılın sonunda Paris'in sanat merkezi Montmartre'da doğdu. Ressam Suzanne Valadon'un oğlu olan Utrillo, genç yaşta alkol bağımlılığıyla mücadele etmeye başladı. Annesi, onu bu zorlu süreçten uzaklaştırmak ve hayata bağlamak amacıyla resim sanatına yönlendirdi. Bu teşvik, Utrillo'nun sanat dünyasında kendine özgü bir yer edinmesini sağlayan dönüm noktası oldu.\n\nUtrillo, özellikle Montmartre'ın dar sokaklarını, eski binalarını ve Paris'in kendine has atmosferini yansıtan eserleriyle tanındı. Sanatçı, yoğun alkol bağımlılığına rağmen üretkenliğini hiç kaybetmedi ve kısa sürede yüzlerce tabloya imza attı. Özellikle 1900'lerin başında gerçekleştirdiği çalışmalar, onun modern sanat tarihindeki yerini sağlamlaştırdı. Annesinin desteğiyle başlayan bu sanatsal yolculuk, Utrillo'yu dönemin en özgün manzara ressamlarından biri haline getirdi.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Maurice_Utrillo%2C_par_Suzanne_Valadon.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Maurice_Utrillo%2C_par_Suzanne_Valadon.jpg",
@@ -329,7 +318,7 @@
         "aciklama": "Suzanne Valadon, Portrait of the painter Maurice Utrillo.",
         "konu": "Maurice Utrillo"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1890-rainer-von-fieandt-finlandiya-basbakani-o-1972",
@@ -342,7 +331,6 @@
       "baslik": "Finlandiya Başbakanı Rainer von Fieandt'ın Doğumu",
       "ozet": "Berndt Rainer von Fieandt, 26 Aralık 1890 tarihinde Finlandiya'da dünyaya geldi. İlerleyen yıllarda ülkesinin siyasi ve ekonomik hayatında önemli roller üstlenen von Fieandt, özellikle bankacılık alanındaki uzmanlığıyla tanınan bir isim haline geldi. Siyasi partilere üye olmamasıyla bilinen von Fieandt, teknokrat kimliğiyle öne çıkan bir figür olarak dikkat çekti.\n\nVon Fieandt, 1957 ile 1958 yılları arasında Finlandiya Başbakanı olarak görev yaptı. Görev süresi, Finlandiya'nın siyasi açıdan hassas olduğu bir döneme denk gelmiştir. Parti bağımsızlığı sayesinde farklı siyasi gruplar arasında denge unsuru olmaya çalışan von Fieandt, ülkesinin idari süreçlerinde pragmatik bir yaklaşım sergilemiştir. 1972 yılında hayatını kaybeden von Fieandt, Finlandiya'nın modern siyasi tarihinde tarafsız bir yönetici profiliyle hatırlanmaktadır.",
       "kategori": "Siyaset",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Rainer_von_Fieandt.jpg/960px-Rainer_von_Fieandt.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Rainer_von_Fieandt.jpg/500px-Rainer_von_Fieandt.jpg",
@@ -356,7 +344,7 @@
         "aciklama": "Rainer von Fieandt",
         "konu": "Rainer von Fieandt"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1890-konstandinos-yeorgakopulos-yunan-avukat-siyasetci-ve-basbakan",
@@ -368,7 +356,6 @@
       "baslik": "Yunanistan'ın Eski Başbakanı Konstandinos Yeorgakopulos Doğdu",
       "ozet": "Yunan siyasetçi ve hukukçu Konstandinos Yeorgakopulos, 1890 yılında Tripoliçe'de dünyaya geldi. Atina Üniversitesi'nde hukuk eğitimi aldıktan sonra kariyerine askeri mahkemelerde hâkim olarak başlayan Yeorgakopulos, uzun yıllar akademik alanda öğretim görevlisi olarak hizmet verdi. Siyasi yaşamına 1928 yılında Halkın Partisi ile adım atan Yeorgakopulos, 1930'lu yıllarda çeşitli hükûmetlerde sekreterlik ve Eğitim Bakanlığı gibi kritik görevler üstlendi. Siyasi kariyerinin yanı sıra insani yardım alanında da aktif rol oynayan Yeorgakopulos, 1948 yılından itibaren Yunan Kızıl Haç'ın başkanlığını yürüterek toplumsal çalışmalara önemli katkılarda bulundu. 1958 yılında Yunanistan'da kurulan geçiş dönemi hükûmetinde Başbakanlık ve İçişleri Bakanlığı görevlerini üstlendi. Siyasi ve akademik hayatı boyunca devletin farklı kademelerinde sorumluluk alan Yeorgakopulos, 1973 yılında Atina'da hayata veda etti. Yunan siyasi tarihinde hem bürokratik tecrübesi hem de Kızıl Haç bünyesindeki çalışmalarıyla hatırlanan bir isim olmuştur.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Konstantinos_Georgakopoulos_%28cropped%29.jpg/960px-Konstantinos_Georgakopoulos_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Konstantinos_Georgakopoulos_%28cropped%29.jpg/500px-Konstantinos_Georgakopoulos_%28cropped%29.jpg",
@@ -382,7 +369,7 @@
         "aciklama": "Konstantinos Georgakopoulos, minister of Religion and National Education, 1936-1937, later on Prime Minister of caretaker government 1958",
         "konu": "Konstandinos Yeorgakopulos"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1891-henry-miller-amerikali-yazar-o-1980",
@@ -395,7 +382,6 @@
       "baslik": "Modern Edebiyatın Aykırı İsmi Henry Miller Doğdu",
       "ozet": "Yirminci yüzyıl edebiyatının en özgün ve tartışmalı isimlerinden biri olan Henry Miller, 1891 yılında New York'ta dünyaya geldi. Yaşamı boyunca geleneksel edebiyat kalıplarını reddeden Miller, eserlerinde roman, otobiyografi, felsefe ve mistik öğeleri harmanlayarak kendine has bir anlatım dili geliştirdi. Kendi hayatından yola çıkarak kurguladığı metinleri, dönemin edebi anlayışına meydan okuyan bir cesaretle kaleme aldı.\n\nMiller, özellikle otobiyografik unsurları gerçeküstücü bir yaklaşımla birleştirmesiyle tanınır. Eserlerinde bireyin iç dünyasını, toplumsal normlarla olan çatışmasını ve varoluşsal sancılarını çıplak bir dille ifade etmiştir. Yazdığı kitaplar, yayımlandıkları dönemde içerikleri nedeniyle büyük tartışmalara yol açsa da, Miller'ın edebiyat dünyasındaki etkisi zamanla geniş bir kabul gördü. Modern edebiyatın sınırlarını zorlayan ve otobiyografik kurgu türünde çığır açan yazar, 1980 yılındaki vefatına kadar üretmeye devam ederek dünya edebiyatında kalıcı bir iz bıraktı.",
       "kategori": "Edebiyat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Henry_Miller_1940.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Henry_Miller_1940.jpg",
@@ -409,7 +395,7 @@
         "aciklama": null,
         "konu": "Henry Miller"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1893-mao-zedung-cinli-devrimci-siyasetci-ve-cin",
@@ -422,7 +408,6 @@
       "baslik": "Modern Çin'in Mimarı Mao Zedung'un Doğumu",
       "ozet": "Yirminci yüzyılın en etkili ve tartışmalı siyasi figürlerinden biri olan Mao Zedung, 26 Aralık 1893 tarihinde Çin'in Hunan eyaletinde doğdu. İlerleyen yıllarda Çin Komünist Partisi'nin kurucu lideri olarak öne çıkan Mao, ülkesinin siyasi kaderini kökten değiştiren bir figür haline geldi. 1949 yılında Çin Halk Cumhuriyeti'nin kuruluşunu ilan ederek, Çin'i uzun süren iç savaşların ardından tek bir çatı altında birleştiren isim oldu. Destekçileri tarafından modern Çin devletinin mimarı olarak görülürken, uyguladığı politikalar dünya tarihinde derin izler bırakmıştır.\n\nMao'nun liderliği, Büyük İleri Atılım ve Kültür Devrimi gibi geniş çaplı toplumsal ve ekonomik dönüşüm projeleriyle şekillenmiştir. Bu süreçler, Çin toplumunda büyük değişimlere yol açarken, aynı zamanda hem ülke içinde hem de uluslararası arenada yoğun tartışmaları beraberinde getirmiştir. Ölümünden sonra dahi etkisi süren Mao Zedung, Marksizm'in Çin'e özgü bir yorumunu geliştirerek siyasi literatürde kendine has bir yer edinmiştir. Bugün Çin'in modernleşme sürecindeki rolü ve ideolojik mirası, tarihçiler ve siyaset bilimciler tarafından farklı açılardan değerlendirilmeye devam etmektedir.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mao_Tse_Tung.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mao_Tse_Tung.jpg",
@@ -436,7 +421,7 @@
         "aciklama": "This is an official portrait of Mao Tse-Tung (aka Mao Zedong), chairman of the Chinese Communist Party, taken on November 10, 1950, in Beijing, China.",
         "konu": "Mao Zedung"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1894-falih-rifki-atay-turk-yazar-ve-gazeteci",
@@ -448,8 +433,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1897-pyotr-gluhov-sovyet-yazar-o-1979",
@@ -462,8 +447,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1898-marie-curie-ve-pierre-curie-radyumu-kesfettiklerini",
@@ -503,7 +488,6 @@
       "baslik": "Holokost Döneminde Hayat Kurtaran Diplomat: Stefan Ryniewicz",
       "ozet": "Stefan Ryniewicz, 1903 yılında bugün doğan ve İkinci Dünya Savaşı sırasında üstlendiği insani görevlerle tanınan Polonyalı bir diplomattır. Kariyerinin en kritik döneminde, 1938 ile 1945 yılları arasında Bern'deki Polonya Elçiliği'nde müsteşar ve misyon şef yardımcısı olarak görev yapmıştır. Ryniewicz, tarihe Ładoś Grubu olarak geçen ve Yahudileri Holokost'tan kurtarmak amacıyla Latin Amerika pasaportları düzenleyen gizli operasyonun kilit isimlerinden biri olmuştur.\n\nDiplomatik yeteneklerini hayat kurtarmak için kullanan Ryniewicz, diğer ülke temsilcilerini ikna ederek bu insani yardım ağının genişlemesine büyük katkı sağlamıştır. Yahudi örgütleriyle koordinasyonu yürüten ve İsviçreli yetkililerle müzakereler yapan Ryniewicz, özellikle baskı altındaki aktivistlerin korunması için diplomatik kanalları aktif bir şekilde kullanmıştır. Savaşın ardından hayatının geri kalanını Buenos Aires'te geçiren Ryniewicz, sadece bir diplomat olarak değil, aynı zamanda insanlık onurunu savunan bir figür olarak hatırlanmaktadır.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Stefan_Ryniewicz_drawing.jpg/960px-Stefan_Ryniewicz_drawing.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Stefan_Ryniewicz_drawing.jpg/500px-Stefan_Ryniewicz_drawing.jpg",
@@ -517,7 +501,7 @@
         "aciklama": "Stefan Ryniewicz (1903-1987) - Polish diplomat, participant of the Berne Group",
         "konu": "Stefan Ryniewicz"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1904-alejo-carpentier-kubali-yazar-o-1980",
@@ -530,8 +514,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1908-jack-johnson-sidney-avustralyada-tommy-burnsu-yenerek",
@@ -573,8 +557,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1914-richard-widmark-amerikali-oyuncu-o-2008",
@@ -587,7 +571,6 @@
       "baslik": "Amerikalı Sinema Oyuncusu Richard Widmark'ın Doğumu",
       "ozet": "Amerikalı oyuncu Richard Widmark, 26 Aralık 1914 tarihinde dünyaya gelmiştir. Kariyerine radyo ve tiyatro sahnelerinde başlayan Widmark, daha sonra Hollywood'un en tanınmış karakter oyuncularından biri haline gelerek uzun yıllar sürecek başarılı bir sanat yaşamına adım atmıştır. Özellikle sinema dünyasında sergilediği performanslarla geniş kitlelerin beğenisini kazanmış ve oyunculuk yeteneğiyle döneminin önemli yapımlarında yer almıştır. Widmark, 2008 yılındaki vefatına kadar süren kariyeri boyunca hem dramatik hem de aksiyon türündeki rolleriyle sinema tarihindeki yerini sağlamlaştırmıştır. Onun oyunculuk tarzı, canlandırdığı karakterlere kattığı derinlik ve özgün yorumlarla hatırlanmaktadır.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Richard_Widmark13.JPG/960px-Richard_Widmark13.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Richard_Widmark13.JPG/500px-Richard_Widmark13.JPG",
@@ -601,7 +584,7 @@
         "aciklama": "L'acteur américain Richard Widmark au Festival du cinéma américain à Deauville (Normandie, France) en septembre 1991.",
         "konu": "Richard Widmark"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1918-ali-sen-turk-oyuncu-o-1989",
@@ -613,8 +596,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1918-george-yorgo-rallis-yunan-siyasetci-o-2006",
@@ -627,7 +610,6 @@
       "baslik": "Yunanistan'ın Eski Başbakanı Yorgo Rallis'in Doğumu",
       "ozet": "Yorgo Rallis, 20. yüzyıl Yunan siyasetinin önemli figürlerinden biri olarak 1918 yılında Atina'da doğdu. Hukuk eğitimi aldıktan sonra siyasete atılan Rallis, ülkesinin demokratikleşme sürecinde ve Avrupa ile entegrasyonunda aktif roller üstlendi. Kariyeri boyunca çeşitli bakanlık görevlerinde bulunan Rallis, özellikle merkez sağ siyasetin temsilcilerinden biri olarak tanındı.\n\nRallis, 1980 ile 1981 yılları arasında Yunanistan Başbakanı olarak görev yaptı. Görev süresi, Yunanistan'ın Avrupa Ekonomik Topluluğu'na tam üyelik sürecinin tamamlandığı kritik bir döneme denk geldi. Siyasi yaşamı boyunca uzlaşmacı kişiliği ve parlamenter demokrasiye olan bağlılığıyla bilinen Rallis, 2006 yılındaki vefatına kadar Yunan kamuoyunda saygın bir isim olarak kalmaya devam etti.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%BE%D1%81_%D0%A0%D0%B0%D0%BB%D0%BB%D0%B8%D1%81_%D0%B2_%D0%9B%D1%8E%D0%BA%D1%81%D0%B5%D0%BC%D0%B1%D1%83%D1%80%D0%B3%D0%B5_%2829-06-1981%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%BE%D1%81_%D0%A0%D0%B0%D0%BB%D0%BB%D0%B8%D1%81_%D0%B2_%D0%9B%D1%8E%D0%BA%D1%81%D0%B5%D0%BC%D0%B1%D1%83%D1%80%D0%B3%D0%B5_%2829-06-1981%29.jpg",
@@ -641,7 +623,7 @@
         "aciklama": "Прибытие премьер-министра Греции Георгиоса Раллиса (слева) и министра иностранных дел Греции Константина Мицотакиса.",
         "konu": "Yorgo Rallis"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1919-ilita-daurova-sovyet-pilot-o-1999",
@@ -653,8 +635,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1921-steve-allen-amerikali-televizyoncu-radyocu-muzisyen-besteci",
@@ -666,7 +648,6 @@
       "baslik": "Televizyon Talk Şov Formatının Öncüsü: Steve Allen",
       "ozet": "Amerikalı televizyoncu, müzisyen ve komedyen Steve Allen, 26 Aralık 1921 tarihinde dünyaya geldi. Kariyerine radyo yayıncılığı ile adım atan Allen, ilerleyen yıllarda televizyon dünyasının en etkili isimlerinden biri haline geldi. Özellikle 1954 yılında başlattığı ve gece geç saatlerde yayınlanan ilk talk şov programı olan The Tonight Show'un yaratıcısı ve ilk sunucusu olarak televizyon tarihine geçti. Bu format, günümüzde dünya genelinde yaygın olarak kullanılan gece şovlarının temelini oluşturmuştur.\n\nAllen, sadece bir sunucu değil, aynı zamanda çok yönlü bir sanatçıydı. Kendi tahminlerine göre 8.500'den fazla şarkı besteleyen üretken bir müzisyen ve piyanistti. Televizyon kariyeri boyunca The Steve Allen Show ve Meeting of Minds gibi pek çok başarılı yapımda hem sunucu hem de yazar olarak yer aldı. 1964 yılında En İyi Orijinal Caz Bestesi dalında Grammy Ödülü kazanan Allen, yaşamı boyunca edebiyat ve televizyon dünyasına sayısız katkıda bulundu. 2000 yılındaki vefatına kadar üretmeye devam eden sanatçı, modern Amerikan televizyonculuğunun en önemli figürlerinden biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Steve_Allen_-_press_photo.JPG",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Steve_Allen_-_press_photo.JPG",
@@ -680,7 +661,7 @@
         "aciklama": "Original press photo of Steve Allen.",
         "konu": "Steve Allen"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1922-norman-orentreich-amerikali-cilt-uzmani-dermatolog-ve",
@@ -693,8 +674,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1923-kismi-genel-af-kanunu-kabul-edildi",
@@ -717,8 +698,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1924-janos-aczel-macar-kanadali-matematikci-o-2020",
@@ -732,8 +713,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1924-baki-tamer-turk-karakter-tiyatro-dizi-ve",
@@ -745,8 +726,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1925-uluslararasi-saat-ve-takvimin-kullanimi-tbmmde-kabul",
@@ -786,8 +767,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1926-earle-brown-amerikali-besteci-o-2002",
@@ -800,7 +781,6 @@
       "baslik": "Modern Müziğin Yenilikçi İsmi: Earle Brown",
       "ozet": "Modern klasik müziğin önemli figürlerinden biri olan Earle Brown, 26 Aralık 1926 tarihinde Amerika Birleşik Devletleri'nin Massachusetts eyaletinde dünyaya geldi. Müzik eğitimini Boston ve Denver'da tamamlayan Brown, kariyeri boyunca özellikle deneysel müzik alanındaki çalışmalarıyla tanındı. John Cage gibi dönemin öncü isimleriyle yakın iş birlikleri kurarak, geleneksel müzik anlayışının sınırlarını zorlayan eserlere imza attı. \n\nBrown, 12 ton müziği sonrası gelişen yeni Amerikan okulunun en özgün temsilcilerinden biri olarak kabul edilir. Bestelerinde tını ve ses üzerine yaptığı yenilikçi araştırmalar, müziğe şiirsel bir derinlik kazandırdı. Ayrıca Time Records'un yöneticiliğini üstlenerek çağdaş müziğin geniş kitlelere ulaşması ve kaydedilmesi konusunda önemli katkılarda bulundu. 2002 yılında hayatını kaybeden sanatçı, geride bıraktığı deneysel kompozisyon teknikleriyle günümüz müzik dünyasını etkilemeye devam etmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/David_Arden_%28left%29_with_Earle_Brown_in_recording_session_in_1995.jpg/960px-David_Arden_%28left%29_with_Earle_Brown_in_recording_session_in_1995.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/David_Arden_%28left%29_with_Earle_Brown_in_recording_session_in_1995.jpg/500px-David_Arden_%28left%29_with_Earle_Brown_in_recording_session_in_1995.jpg",
@@ -814,7 +794,7 @@
         "aciklama": "David Arden (left) in recording session with Earle Brown",
         "konu": "Earle Brown"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1926-ali-cevan-iranli-fizikci-o-2016",
@@ -827,8 +807,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1927-heyecan-basaran-turk-tiyatro-ve-sinema-oyuncusu",
@@ -840,8 +820,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1929-kathleen-crowley-amerikali-oyuncu-o-2017",
@@ -853,7 +833,6 @@
       "baslik": "Amerikalı Oyuncu Kathleen Crowley'nin Doğumu",
       "ozet": "Amerikalı oyuncu ve güzellik yarışması katılımcısı Kathleen Crowley, 26 Aralık 1929 tarihinde New Jersey'nin Green Bank kasabasında dünyaya geldi. Sanat dünyasına adım atmadan önce 1949 yılında New Jersey Güzeli seçilerek dikkatleri üzerine çeken Crowley, aynı yıl düzenlenen Miss Amerika yarışmasında altıncı olarak ulusal çapta tanınırlık kazandı. Bu başarı, onun eğlence sektöründeki kariyerinin başlangıcı için önemli bir basamak oluşturdu.\n\nCrowley, 1950'li ve 1960'lı yıllar boyunca Amerikan televizyonlarının ve sinemasının aranan yüzlerinden biri haline geldi. Özellikle döneminin popüler yapımlarından olan Maverick dizisindeki performansıyla geniş kitlelerce tanındı. Uzun yıllar süren oyunculuk kariyerini 1970 yılında noktalayan Crowley, yaşamının geri kalanını gözlerden uzak bir şekilde sürdürdü. 2017 yılında hayatını kaybeden sanatçı, döneminin televizyon kültüründe iz bırakan isimler arasında yer almaktadır.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kathleen_Crowley_1960.JPG/960px-Kathleen_Crowley_1960.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kathleen_Crowley_1960.JPG/500px-Kathleen_Crowley_1960.JPG",
@@ -867,7 +846,7 @@
         "aciklama": "Publicity photo of actress Kathleen Crowley from the television program Maverick.",
         "konu": "Kathleen Crowley"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1929-taarak-mehta-hint-oyun-ve-kose-yazari",
@@ -880,7 +859,6 @@
       "baslik": "Hint Mizah Edebiyatının Önemli İsmi Taarak Mehta Doğdu",
       "ozet": "Hint edebiyatının ve mizah dünyasının tanınmış isimlerinden biri olan Taarak Mehta, 26 Aralık 1929 tarihinde Hindistan'ın Gujarat eyaletine bağlı Ahmedabad şehrinde dünyaya geldi. Kariyeri boyunca kaleme aldığı eserlerle geniş kitlelere ulaşan Mehta, özellikle Gujarati dilinde yazdığı köşe yazıları ve tiyatro oyunlarıyla tanınmıştır. Yazarın en bilinen çalışması olan Duniya Ne Undha Chasma adlı köşe yazısı, toplumsal konuları mizahi bir dille ele alarak okuyucular arasında büyük bir popülarite kazanmıştır.\n\nMehta, sadece köşe yazarlığıyla değil, aynı zamanda tiyatro alanındaki çalışmalarıyla da Hint kültürüne önemli katkılarda bulunmuştur. Komedi türündeki tiyatro eserlerini kaleme alması ve mevcut eserleri bu türe uyarlaması, onun edebiyat dünyasındaki çok yönlü kişiliğini ortaya koymaktadır. Uzun yıllar boyunca sürdürdüğü yazarlık kariyeri, onu Hindistan'da mizah edebiyatının en saygın figürlerinden biri haline getirmiştir. 2017 yılında hayatını kaybeden Mehta, geride bıraktığı eserlerle Hint edebiyatında kalıcı bir iz bırakmıştır.",
       "kategori": "Edebiyat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tarak_Mehta.jpg/960px-Tarak_Mehta.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tarak_Mehta.jpg/500px-Tarak_Mehta.jpg",
@@ -894,7 +872,7 @@
         "aciklama": "Taarak Mehta and poet Chinu Modi in the inaugural session of 2015 edition.",
         "konu": "Taarak Mehta"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1930-jean-ferrat-fransiz-sarkici-ve-sarki-sozu",
@@ -907,8 +885,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1930-donald-moffat-ingiliz-amerikali-oyuncu-o-2018",
@@ -920,7 +898,6 @@
       "baslik": "Karakter Oyuncusu Donald Moffat'ın Doğumu",
       "ozet": "İngiliz asıllı Amerikalı tiyatro ve sinema oyuncusu Donald Moffat, 26 Aralık 1930 tarihinde İngiltere'nin Devon bölgesindeki Plymouth kentinde doğdu. Uzun yıllar süren kariyeri boyunca hem sahnede hem de beyaz perdede sergilediği performanslarla tanınan Moffat, özellikle karakter oyunculuğundaki başarısıyla dikkat çekti. Broadway sahnelerinde gösterdiği yeteneğiyle iki kez Tony Ödülü'ne aday gösterilerek tiyatro dünyasındaki saygınlığını kanıtladı.\n\nSinema ve televizyon dünyasında ise çok yönlü bir oyuncu profili çizdi. Bilimkurgu klasiği Logan's Run dizisindeki rolleri ve çeşitli sinema filmlerindeki unutulmaz performanslarıyla geniş kitlelerce tanındı. 2018 yılında hayatını kaybedene kadar sanat hayatını sürdüren Moffat, hem İngiliz tiyatro geleneğinden gelen disiplini hem de Amerikan sinemasının dinamiklerini birleştiren bir sanatçı olarak hatırlanmaktadır.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Donald_Moffat_-_CBS_New_Season_Portrait_Gallery_1977.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Donald_Moffat_-_CBS_New_Season_Portrait_Gallery_1977.jpg",
@@ -934,7 +911,7 @@
         "aciklama": "Donald Moffat press photo for the Logan's Run series",
         "konu": "Donald Moffat"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1930-krishna-bose-hint-siyasetci-egitimci-ve-yazar",
@@ -946,8 +923,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1932-samsun-sivas-demiryolu-hatti-acildi",
@@ -988,7 +965,6 @@
       "baslik": "Susam Sokağı'nın Efsanevi İsmi Caroll Spinney Doğdu",
       "ozet": "Amerikalı sanatçı Caroll Spinney, 26 Aralık 1933 tarihinde dünyaya gelmiş ve ilerleyen yıllarda televizyon tarihinin en ikonik karakterlerine hayat vererek geniş kitlelerin sevgisini kazanmıştır. Kariyeri boyunca hem oyunculuk hem de seslendirme alanında önemli işlere imza atan Spinney, özellikle çocukların dünyasında derin izler bırakan çalışmalarıyla tanınır. Sanatçı, 2019 yılındaki vefatına kadar süren uzun meslek hayatında, kukla sanatını ve seslendirmeyi birleştirerek karakterlere ruh katan nadir yeteneklerden biri olmuştur. Spinney'nin sanatsal mirası, televizyon dünyasında kukla karakterlerin sadece birer nesne değil, duyguları olan birer figür olarak kabul edilmesinde büyük rol oynamıştır. Onun çalışmaları, nesiller boyu süren bir eğlence ve eğitim geleneğinin temel taşlarından biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/10.9.10CarollSpinneyByLuigiNovi1.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/10.9.10CarollSpinneyByLuigiNovi1.jpg",
@@ -1002,7 +978,7 @@
         "aciklama": "Puppeteer Caroll Spinney at the New York Comic Convention in Manhattan, October 9, 2010. Photo by Luigi Novi. This photo may be used, modified and published for any purpose, only if a easily visible c",
         "konu": "Caroll Spinney"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1934-menemende-yapilan-kubilay-aniti-torenle-acildi",
@@ -1042,7 +1018,6 @@
       "baslik": "Din Felsefesinin Önemli İsmi Richard Swinburne Doğdu",
       "ozet": "Analitik felsefe geleneğinin en etkili figürlerinden biri kabul edilen Richard Swinburne, 20. yüzyılın ikinci yarısında din felsefesinin akademik dünyada yeniden canlanmasında kilit bir rol oynamıştır. Oxford Üniversitesi'nde uzun yıllar profesörlük yapan Swinburne, özellikle Tanrı'nın varlığına dair geliştirdiği rasyonel ve mantıksal argümanlarla tanınır. Kariyeri boyunca metafizik, epistemoloji ve bilim felsefesi gibi alanlarda derinlemesine çalışmalar yürüterek, inanç ile akıl arasındaki ilişkiyi analitik bir çerçevede yeniden ele almıştır.\n\nSwinburne'ün çalışmaları, din felsefesinin sadece teolojik bir konu değil, aynı zamanda titiz bir mantıksal analiz gerektiren akademik bir disiplin olduğunu savunması bakımından büyük önem taşır. Tanrı'nın varlığını olasılık teorileri ve bilimsel yöntemlerle desteklemeye çalışan yaklaşımı, çağdaş felsefe çevrelerinde hem geniş bir kabul görmüş hem de yoğun tartışmalara konu olmuştur. Elli yılı aşkın süredir sürdürdüğü akademik çalışmalarıyla, modern dönemde dinin felsefi temellerini savunan en güçlü seslerden biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Richard_Swinburne.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Richard_Swinburne.jpg",
@@ -1056,7 +1031,7 @@
         "aciklama": "Richard Swinburne in Vrin Bookshop in Paris / à la Librairie Vrin à Paris",
         "konu": "Richard Swinburne"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1934-mari-hulman-george-amerikali-hayirsever-is-insani",
@@ -1068,7 +1043,6 @@
       "baslik": "Hayırsever İş İnsanı Mari Hulman George'un Doğumu",
       "ozet": "Mari Hulman George, 20. yüzyılın ikinci yarısında Amerika Birleşik Devletleri'nde iş dünyası ve hayırseverlik faaliyetleriyle tanınan önemli bir figürdür. 1934 yılında Indiana'da dünyaya gelen George, özellikle otomobil yarışları dünyasındaki etkisi ve sosyal sorumluluk projelerine verdiği destekle hatırlanmaktadır. Hayatı boyunca toplumsal kalkınmaya yönelik pek çok girişimin öncülüğünü yapmış, özellikle eğitim ve sağlık alanlarında gerçekleştirdiği bağışlarla geniş kitlelere ulaşmıştır. İş dünyasındaki profesyonel duruşunun yanı sıra, hayırsever kimliğiyle de toplumda derin bir iz bırakmıştır. 2018 yılındaki vefatına kadar aktif bir yaşam süren George, özellikle Indianapolis bölgesindeki kültürel ve sportif etkinliklerin desteklenmesinde kilit bir rol oynamıştır. Onun mirası, bugün hala çeşitli vakıflar ve sosyal projeler aracılığıyla yaşatılmaya devam etmektedir.",
       "kategori": "Toplum",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mari_Hulman_George_-_2015_500_Festival_-_Stierch.jpg/960px-Mari_Hulman_George_-_2015_500_Festival_-_Stierch.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mari_Hulman_George_-_2015_500_Festival_-_Stierch.jpg/500px-Mari_Hulman_George_-_2015_500_Festival_-_Stierch.jpg",
@@ -1082,7 +1056,7 @@
         "aciklama": "Mari Hulman George at the 2015 500 Festival in Indianapolis, Indiana",
         "konu": "Mari Hulman George"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1935-gnassingbe-eyadema-togo-devlet-baskani-o-2005",
@@ -1094,7 +1068,6 @@
       "baslik": "Togo'nun Uzun Süreli Lideri Gnassingbé Eyadéma Doğdu",
       "ozet": "Togo siyasi tarihinin en etkili ve tartışmalı figürlerinden biri olan Gnassingbé Eyadéma, 26 Aralık 1935 tarihinde Pya'da dünyaya geldi. Çiftçi bir ailenin çocuğu olarak hayata başlayan Eyadéma, gençlik yıllarında Fransa sömürge ordusuna katılarak Birinci Çinhindi Savaşı ve Cezayir Savaşı gibi önemli çatışmalarda görev aldı. Bu süreçte kazandığı askeri tecrübe ve rütbeler, ülkesinin bağımsızlığını kazanmasının ardından Togo ordusunda hızla yükselmesinin önünü açtı.\n\nEyadéma, 1963 yılındaki askeri darbede aktif rol oynadıktan sonra 1967 yılında yönetimi tamamen devralarak kendisini devlet başkanı ilan etti. 2005 yılındaki ölümüne kadar yaklaşık 38 yıl boyunca ülkesini yöneten Eyadéma, Afrika'nın en uzun süre iktidarda kalan liderlerinden biri oldu. Görev süresi boyunca hem askeri gücünü kullanarak otoritesini pekiştirdi hem de çeşitli siyasi krizlerle karşı karşıya kaldı. Onun liderliği, Togo'nun bağımsızlık sonrası dönemindeki siyasi yapısının şekillenmesinde belirleyici bir rol oynamıştır.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Gnassingbe_Eyadema_detail1_DF-SC-84-10025.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Gnassingbe_Eyadema_detail1_DF-SC-84-10025.jpg",
@@ -1108,7 +1081,7 @@
         "aciklama": "President Gnassingbe Eyadema of Togo departs after a state visit.",
         "konu": "Gnassingbé Eyadéma"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1937-john-horton-conway-ingiliz-matematikci-o-2020",
@@ -1120,7 +1093,6 @@
       "baslik": "Matematik Dünyasının Önemli İsmi John Horton Conway Doğdu",
       "ozet": "Modern matematiğin en üretken ve özgün isimlerinden biri olan John Horton Conway, 1937 yılında İngiltere'nin Liverpool şehrinde dünyaya geldi. Kariyeri boyunca matematiksel düşünceyi oyunlar ve teoriler üzerinden yeniden yorumlayan Conway, özellikle kombinasyonal oyun teorisi, düğüm teorisi ve sayı teorisi gibi alanlarda çığır açan çalışmalara imza attı. Akademik dünyada sadece karmaşık problemleri çözmesiyle değil, aynı zamanda matematiği herkes için eğlenceli ve anlaşılır kılma çabasıyla da tanındı.\n\nConway'in çalışmaları, teorik matematiğin sınırlarını genişletirken aynı zamanda bilgisayar bilimleri ve oyun teorisi gibi disiplinler arası alanlarda da derin izler bıraktı. Özellikle kendi geliştirdiği ve basit kurallarla karmaşık sistemlerin nasıl oluşabileceğini gösteren Hayat Oyunu (Game of Life) adlı hücresel otomat modeli, popüler kültürde ve bilimsel araştırmalarda geniş yankı uyandırdı. 2020 yılındaki vefatına kadar geçen süreçte, matematiksel keşifleri ve öğretim tarzıyla pek çok nesil matematikçiye ilham kaynağı olmayı sürdürdü.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/John_H_Conway_2005_%28cropped%29.jpg/960px-John_H_Conway_2005_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/John_H_Conway_2005_%28cropped%29.jpg/500px-John_H_Conway_2005_%28cropped%29.jpg",
@@ -1134,7 +1106,7 @@
         "aciklama": "\"John H. Conway at conference on Combinatorial Game Theory at Banff International Research Station, June, 2005\"",
         "konu": "John Horton Conway"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1937-abdulbaki-hermassi-tunuslu-siyasetci-o-2021",
@@ -1146,8 +1118,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1938-cumhuriyet-halk-partisi-olaganustu-kurultayi-toplandi-kurultayda",
@@ -1187,8 +1159,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1939-phil-spector-amerikali-album-yapimcisi-ve-sarki",
@@ -1203,7 +1175,6 @@
       "baslik": "Müzik Dünyasının Tartışmalı İsmi: Phil Spector",
       "ozet": "Müzik endüstrisinde devrim yaratan yapım teknikleriyle tanınan Phil Spector, 1939 yılında New York'un Bronx bölgesinde doğdu. Kariyeri boyunca geliştirdiği ve \"Wall of Sound\" olarak adlandırılan yoğun, katmanlı ses prodüksiyonu tekniği, popüler müzik tarihinde önemli bir dönüm noktası kabul edilir. Birçok sanatçı ve grup için hazırladığı kayıtlarla 1960'lı yılların müzik anlayışını şekillendiren Spector, döneminin en etkili yapımcılarından biri haline geldi.\n\nAncak Spector'ın profesyonel başarılarla dolu kariyeri, ilerleyen yıllarda yaşadığı kişisel sorunlar ve karıştığı trajik olaylarla gölgelendi. 2003 yılında oyuncu Lana Clarkson'ın ölümüyle sonuçlanan olay, Spector'ın hayatındaki en büyük kırılma noktası oldu. Uzun süren yargılamalar sonucunda 2009 yılında suçlu bulunarak hapis cezasına çarptırılan Spector, 2021 yılında cezaevinde hayatını kaybetti. Müzik dünyasındaki teknik yenilikleri ve tartışmalı yaşamıyla, popüler kültürün hem hayranlık hem de eleştiri odağında kalan figürlerinden biri olarak tarihe geçti.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Phil_Spector_in_1965.jpg/960px-Phil_Spector_in_1965.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Phil_Spector_in_1965.jpg/500px-Phil_Spector_in_1965.jpg",
@@ -1217,7 +1188,7 @@
         "aciklama": "Phil Spector, head-and-shoulders portrait, facing front",
         "konu": "Phil Spector"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1939-eduard-kukan-slovak-diplomat-ve-siyasetci-o",
@@ -1229,7 +1200,6 @@
       "baslik": "Slovak Diplomasisinin Önemli İsmi Eduard Kukan",
       "ozet": "Slovakya'nın modern siyasi tarihinde önemli bir yere sahip olan diplomat ve siyasetçi Eduard Kukan, 26 Aralık 1939'da Trnovec nad Váhom'da doğdu. Eğitimini Moskova ve Prag'da tamamladıktan sonra kariyerine Çekoslovakya Dışişleri Bakanlığı bünyesinde adım atan Kukan, uzun yıllar boyunca ülkesini uluslararası arenada temsil etti. Özellikle Etiyopya Büyükelçiliği ve Birleşmiş Milletler nezdindeki daimi temsilcilik görevleriyle dikkat çeken Kukan, Balkanlar ve Kosova gibi kritik bölgelerde BM özel temsilcisi olarak yürüttüğü çalışmalarla uluslararası diplomasideki etkinliğini kanıtladı.\n\nKukan, Slovakya'nın bağımsızlık sürecinin ardından 1994 ve 1998-2006 yılları arasında Dışişleri Bakanı olarak görev yaparak ülkesinin dış politikasının şekillenmesinde kilit rol oynadı. Siyasi kariyerinin son dönemlerinde ise 2009-2019 yılları arasında Avrupa Parlamentosu milletvekili olarak Avrupa Birliği düzeyinde çalışmalarını sürdürdü. Uzun yıllar süren diplomatik ve siyasi hizmetlerinin ardından 2022 yılında Bratislava'da hayatını kaybeden Kukan, hem ülkesinin Avrupa ile bütünleşme sürecindeki katkılarıyla hem de uluslararası krizlerin çözümündeki arabulucu kimliğiyle hatırlanmaktadır.",
       "kategori": "Siyaset",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Eduard_Kukan%2CSlowakia-MIP-Europaparlament-by-Leila-Paul-1.jpg/960px-Eduard_Kukan%2CSlowakia-MIP-Europaparlament-by-Leila-Paul-1.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Eduard_Kukan%2CSlowakia-MIP-Europaparlament-by-Leila-Paul-1.jpg/500px-Eduard_Kukan%2CSlowakia-MIP-Europaparlament-by-Leila-Paul-1.jpg",
@@ -1243,7 +1213,7 @@
         "aciklama": "Abgeordnete/r Europaparlament",
         "konu": "Eduard Kukan"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1940-edward-c-prescott-amerikali-ekonomist-ve-nobel",
@@ -1257,8 +1227,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1940-teruki-miyamoto-japon-eski-milli-futbolcu-o",
@@ -1271,8 +1241,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1941-sener-sen-turk-oyuncu",
@@ -1284,7 +1254,6 @@
       "baslik": "Türk Sinemasının Efsane İsmi Şener Şen Doğdu",
       "ozet": "Türk tiyatro ve sinemasının en önemli isimlerinden biri olan Şener Şen, 26 Aralık 1941 tarihinde Adana'da dünyaya geldi. Sanat hayatına tiyatro sahnelerinde başlayan Şen, uzun yıllar boyunca farklı oyunlarda yer alarak oyunculuk yeteneğini geliştirdi. Sinemaya geçişiyle birlikte özellikle 1970'li yıllardan itibaren Türk izleyicisinin gönlünde taht kuran unutulmaz karakterlere hayat verdi. Özellikle Kemal Sunal ile birlikte rol aldığı komedi filmlerindeki performanslarıyla geniş kitlelerce tanınan sanatçı, zamanla dramatik rollerdeki başarısıyla da oyunculuk yelpazesini genişletti. Zengin bir karakter yelpazesine sahip olan Şener Şen, canlandırdığı her rolle Türk sinemasının kült figürlerinden biri haline geldi. Eşkıya, Muhsin Bey ve Züğürt Ağa gibi başyapıt niteliğindeki filmlerde sergilediği oyunculuk, onun sadece bir komedyen değil, aynı zamanda derinlikli bir karakter oyuncusu olduğunu kanıtladı. Bugün hala Türk sinemasının en saygın isimlerinden biri olarak kabul edilen Şen, hem tiyatro hem de sinema dünyasına kattığı değerlerle kültürel mirasımızda önemli bir yer tutmaktadır.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%C5%9Eener_%C5%9Een.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%C5%9Eener_%C5%9Een.jpg",
@@ -1298,7 +1267,7 @@
         "aciklama": "Şener Şen",
         "konu": "Şener Şen"
       },
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "1941-daniel-schmid-isvicreli-yonetmen-o-2006",
@@ -1311,8 +1280,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1942-riza-naci-iranli-azeri-oyuncu",
@@ -1326,7 +1295,6 @@
       "baslik": "İran Sinemasının İkonik İsmi: Rıza Naci",
       "ozet": "İranlı Azeri oyuncu Rıza Naci, 26 Aralık 1942 tarihinde doğdu. Gençlik yıllarında tiyatro ile oyunculuk kariyerine adım atan Naci, askerlik görevi sırasında dahi sahne çalışmalarını sürdürerek sanat tutkusunu devam ettirdi. Uzun yıllar süren tiyatro deneyiminin ardından sinema dünyasına girişi, yönetmen Majid Majidi ile yolları kesiştiğinde gerçekleşti. 1997 yapımı Cennetin Çocukları filminde, yönetmenin özellikle aradığı Azeri aksanına sahip karakteri canlandırmak üzere yaklaşık 2.500 aday arasından seçilmesi, kariyerindeki dönüm noktası oldu. Bu performansıyla oyunculuk yeteneğini geniş kitlelere kanıtladı. Naci, Majid Majidi ile olan başarılı iş birliğini daha sonraki projelerde de sürdürdü. Özellikle 2008 yılında rol aldığı Serçelerin Şarkısı filmindeki etkileyici performansı, ona Berlin Film Festivali'nde Gümüş Ayı ödülünü kazandırdı. İran sinemasının ikonik figürlerinden biri haline gelen Naci, hem yerel hem de uluslararası platformlarda kazandığı başarılarla İran sinemasının dünya çapında tanınmasına önemli katkılarda bulunmuştur.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Reza_Naji.jpg/960px-Reza_Naji.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Reza_Naji.jpg/500px-Reza_Naji.jpg",
@@ -1340,7 +1308,7 @@
         "aciklama": "Reza Naji is an Iranian actor and an iconic figure of Iranian cinema.",
         "konu": "Rıza Naci"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1943-ekmeleddin-ihsanoglu-turk-bilim-tarihi-profesoru-akademisyen",
@@ -1356,7 +1324,6 @@
       "baslik": "Bilim Tarihçisi ve Diplomat Ekmeleddin İhsanoğlu'nun Doğumu",
       "ozet": "Ekmeleddin İhsanoğlu, 26 Aralık 1943 tarihinde Kahire'de doğmuş; akademik kariyerini bilim tarihi ve kimya alanlarında şekillendirmiş önemli bir Türk bilim insanıdır. Uzun yıllar boyunca bilim tarihi üzerine yaptığı çalışmalarla tanınan İhsanoğlu, İslam dünyası ile Batı arasındaki kültürel ve bilimsel ilişkiler üzerine derinlikli araştırmalar yürütmüştür. Akademik birikimini uluslararası arenaya da taşıyan İhsanoğlu, 2004 ile 2014 yılları arasında İslam İşbirliği Teşkilatı'nın genel sekreterliği görevini üstlenerek küresel düzeyde diplomatik faaliyetlerde bulunmuştur.\n\nAkademik ve diplomatik başarılarının yanı sıra Türkiye'nin siyasi tarihinde de aktif rol almıştır. 2014 yılındaki cumhurbaşkanlığı seçimlerinde çatı aday olarak gösterilmesi, kamuoyunda geniş yer bulmuştur. Bilim ve eğitim tarihine sunduğu katkılar nedeniyle çok sayıda ödüle layık görülen İhsanoğlu, aynı zamanda Devlet Üstün Hizmet Madalyası sahibidir. Çok dilli yapısı ve entelektüel birikimiyle hem Türkiye'de hem de uluslararası platformlarda saygın bir yere sahip olan İhsanoğlu, Türk bilim dünyasının önemli temsilcilerinden biri olarak kabul edilmektedir.",
       "kategori": "Toplum",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ekmeleddin_%C4%B0hsano%C4%9Flu_%281%29_%28cropped%29.jpg/960px-Ekmeleddin_%C4%B0hsano%C4%9Flu_%281%29_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ekmeleddin_%C4%B0hsano%C4%9Flu_%281%29_%28cropped%29.jpg/500px-Ekmeleddin_%C4%B0hsano%C4%9Flu_%281%29_%28cropped%29.jpg",
@@ -1370,7 +1337,7 @@
         "aciklama": "Dr Ekmeleddin İhsanoğlu, Secretary General Organisation of the Islamic Countries at the London Conference on Somaliap",
         "konu": "Ekmeleddin İhsanoğlu"
       },
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "1943-carlo-benetton-italyan-bilyoner-is-insani-o",
@@ -1382,8 +1349,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1944-galsan-cinag-tiva-asilli-mogol-yazar",
@@ -1397,7 +1364,6 @@
       "baslik": "Tıva Asıllı Yazar ve Kam Galsan Çinag'ın Doğumu",
       "ozet": "Tıva Türkleri asıllı Moğolistanlı yazar, şair ve kam Galsan Çinag, 26 Aralık 1944 tarihinde dünyaya gelmiştir. Asıl adı Şınıkbay oglu Çuruk Uvaa olan sanatçı, özellikle Almanca kaleme aldığı eserleriyle tanınmaktadır. Edebiyat dünyasındaki çalışmalarının yanı sıra, Moğolistan'da yaşayan Altay Tuvalarının boy beyliği görevini de uzun yıllar üstlenmiştir. Galsan Çinag, hem edebi kimliğiyle hem de kültürel mirası koruma konusundaki çabalarıyla dikkat çeken bir figürdür. Eserlerinde genellikle kendi köklerine, göçebe yaşam tarzına ve Tıva kültürünün derinliklerine odaklanarak, bu kadim gelenekleri modern edebiyat aracılığıyla geniş kitlelere ulaştırmayı başarmıştır. Aynı zamanda bir kam olarak da bilinen Çinag, kültürel kimliğini ve toplumsal sorumluluklarını sanatıyla birleştirerek özgün bir anlatı dili oluşturmuştur.",
       "kategori": "Edebiyat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Galsan_tschinag.JPG",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Galsan_tschinag.JPG",
@@ -1411,7 +1377,7 @@
         "aciklama": "Mongolian novelist and shaman Galsan Chinag.",
         "konu": "Galsan Çinag"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1944-ekber-kargercem-iranli-milli-futbolcu-o-2025",
@@ -1424,7 +1390,6 @@
       "baslik": "İranlı Millî Futbolcu Ekber Kargercem'in Doğumu",
       "ozet": "İran futbolunun önemli isimlerinden biri olan Ekber Kargercem, 26 Aralık 1944 tarihinde doğdu. Kariyeri boyunca defans hattındaki başarılı performansıyla tanınan Kargercem, İran millî takımının formasını giyerek ülkesini uluslararası arenada temsil etti. Futbolculuk döneminde sergilediği disiplinli oyun tarzı ve savunmadaki yetenekleriyle İran futbol camiasında kendine yer edindi. Kargercem, uzun yıllar boyunca hem kulüp düzeyinde hem de millî takım seviyesinde İran futbolunun gelişimine katkı sağlayan sporcular arasında yer aldı. 2025 yılında hayatını kaybeden Kargercem, İran spor tarihindeki izlerini geride bırakarak anılmaya devam etmektedir.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Akbar_Kargarjam_5.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Akbar_Kargarjam_5.jpg",
@@ -1438,7 +1403,7 @@
         "aciklama": "Akbar Kargarjam",
         "konu": "Ekber Kargercem"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1946-yusuke-omi-japon-eski-milli-futbolcu",
@@ -1451,8 +1416,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1946-joseph-sifakis-fransiz-yunan-bilgisayar-bilimcisi",
@@ -1465,7 +1430,6 @@
       "baslik": "Bilgisayar Biliminin Öncü İsmi Joseph Sifakis",
       "ozet": "Modern bilgisayar biliminin en önemli isimlerinden biri olan Joseph Sifakis, 26 Aralık 1946 tarihinde Yunanistan'da doğdu. Akademik kariyerine Atina Ulusal Teknik Üniversitesi'nde elektrik mühendisliği eğitimi alarak başlayan Sifakis, daha sonra çalışmalarını Fransa'da sürdürerek bilgisayar sistemlerinin güvenilirliği ve tasarımı üzerine yoğunlaştı. Özellikle karmaşık yazılım ve donanım sistemlerinin hatasız çalışmasını sağlayan yöntemler geliştirmesiyle tanınmaktadır.\n\nSifakis'in kariyerindeki en büyük dönüm noktası, Edmund M. Clarke ve E. Allen Emerson ile birlikte geliştirdiği model denetimi (model checking) tekniğidir. Bu yöntem, bilgisayar sistemlerinin tasarım aşamasında olası hataların matematiksel olarak tespit edilmesine olanak tanıyarak, günümüzde kullandığımız kritik yazılımların güvenliğini artırmıştır. Bu çığır açıcı çalışmaları sayesinde 2007 yılında bilgisayar biliminin Nobel'i olarak kabul edilen Turing Ödülü'ne layık görülmüştür. Sifakis, bugün hala karmaşık sistemlerin modellenmesi ve doğrulanması konusundaki teorik katkılarıyla bilişim dünyasına yön vermeye devam etmektedir.",
       "kategori": "Bilim",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Joseph_Sifakis_img_0966.jpg/960px-Joseph_Sifakis_img_0966.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Joseph_Sifakis_img_0966.jpg/500px-Joseph_Sifakis_img_0966.jpg",
@@ -1479,7 +1443,7 @@
         "aciklama": "Joseph Sifakis, 2007 Turing award recipient, during a reception in his honor organized by the Grenoble metropolitan community at the Stade des Alpes",
         "konu": "Joseph Sifakis"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1947-kunio-okawara-japon-mekanik-tasarimci",
@@ -1492,7 +1456,6 @@
       "baslik": "Anime Dünyasının Efsanevi Mekanik Tasarımcısı: Kunio Okawara",
       "ozet": "Kunio Okawara, Japon anime sektöründe mekanik tasarımcılığı bir meslek dalı haline getiren öncü isim olarak kabul edilir. 1947 yılında Tokyo'da doğan Okawara, özellikle robot temalı animasyonların görsel dünyasını şekillendiren çalışmalarıyla tanınır. Kariyeri boyunca ortaya koyduğu tasarımlar, sadece birer çizim olmanın ötesine geçerek Japon popüler kültürünün küresel çapta tanınan ikonları haline gelmiştir. Özellikle Gundam serisi ve Cesur Serileri gibi yapımlarda imzasını taşıyan robot tasarımları, türün estetik anlayışını kökten değiştirmiştir. Okawara, Süper Robot ve Gerçek Robot olarak adlandırılan iki farklı tasarım ekolünün gelişiminde de kilit rol oynamıştır. Onun çalışmaları, mekanik detayların animasyon karakterlerine nasıl entegre edilebileceği konusunda endüstri için bir standart oluşturmuştur. Bugün hala aktif olarak çalışmalarını sürdüren sanatçı, anime dünyasında mekanik tasarımın babası olarak anılmakta ve eserleriyle dünya çapında geniş bir hayran kitlesine hitap etmeye devam etmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Okawara_Kunio_%22The_World_of_Gundam%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822431137765%29.jpg/960px-Okawara_Kunio_%22The_World_of_Gundam%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822431137765%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Okawara_Kunio_%22The_World_of_Gundam%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822431137765%29.jpg/500px-Okawara_Kunio_%22The_World_of_Gundam%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822431137765%29.jpg",
@@ -1506,7 +1469,7 @@
         "aciklama": "第28回 東京国際映画祭 オープニングセレモニー 大河原邦男 (ガンダムとその世界)",
         "konu": "Kunio Okawara"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1947-george-konrote-fijili-siyasetci-ve-emekli-tumgeneral",
@@ -1518,8 +1481,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1947-dominique-baratelli-fransiz-eski-kaleci",
@@ -1532,7 +1495,6 @@
       "baslik": "Fransız Futbolunun Başarılı İsmi: Dominique Baratelli",
       "ozet": "Fransız futbol tarihinin önemli kalecilerinden biri olan Dominique Baratelli, 26 Aralık 1947 tarihinde hayata gözlerini açtı. Profesyonel futbol kariyerine 1967 yılında Ajaccio formasıyla adım atan Baratelli, yetenekleriyle kısa sürede dikkatleri üzerine çekmeyi başardı. Kariyerinin ilerleyen dönemlerinde Nice ve Paris Saint-Germain gibi Fransa'nın köklü kulüplerinde görev alarak futbol dünyasında kalıcı bir iz bıraktı. Kulüp düzeyindeki başarılarının yanı sıra uluslararası arenada da ülkesini başarıyla temsil eden Baratelli, Fransa millî takımı formasını 21 kez terletme onuruna erişti. Kalecilik mevkisindeki çevikliği ve oyun bilgisiyle döneminin öne çıkan isimlerinden biri oldu. Aktif futbol hayatını noktaladıktan sonra futboldan kopmayan Baratelli, tecrübelerini yeni nesillere aktarmak amacıyla antrenörlük kariyerine yöneldi. Bugün hâlâ Cagnes-sur-Mer bölgesinde antrenörlük yaparak futbolun içinde kalmaya devam etmektedir. Spor dünyasındaki uzun soluklu kariyeri, onu Fransız futbolunun unutulmaz figürlerinden biri haline getirmiştir.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Dominique_Baratelli_en_1975.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Dominique_Baratelli_en_1975.jpg",
@@ -1546,7 +1508,7 @@
         "aciklama": "Dominique Baratelli en 1975, 'Panini Football 1975 - 1976' figurina n°76.",
         "konu": "Dominique Baratelli"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1947-peter-sattmann-alman-oyuncu-ve-muzisyen-o",
@@ -1558,8 +1520,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1947-anne-gazeau-secret-fransiz-buyukelci",
@@ -1571,8 +1533,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1948-ali-kirca-turk-haber-sunucusu-ve-yazar",
@@ -1584,8 +1546,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1949-jose-ramos-horta-dogu-timorun-2-cumhurbaskani-ve",
@@ -1598,7 +1560,6 @@
       "baslik": "Doğu Timor'un Nobel Ödüllü Lideri José Ramos-Horta",
       "ozet": "José Ramos-Horta, Güneydoğu Asya ülkesi Doğu Timor'un bağımsızlık mücadelesinin en önemli figürlerinden biri olarak tanınan bir siyasetçidir. 1949 yılında doğan Ramos-Horta, ülkesinin Endonezya işgali altında olduğu uzun yıllar boyunca sürgünde kalarak uluslararası platformlarda Doğu Timor'un sesini duyurmaya çalışmıştır. Barışçıl çözüm arayışları ve diplomatik çabaları sayesinde 1996 yılında Nobel Barış Ödülü'ne layık görülmüştür. Ülkesinin 2002 yılında bağımsızlığını kazanmasının ardından siyasi kariyerine devam eden Ramos-Horta, başbakanlık ve cumhurbaşkanlığı gibi en üst düzey görevlerde bulunmuştur. Özellikle 2007 yılında seçildiği cumhurbaşkanlığı göreviyle, ülkesinin genç demokrasisinin şekillenmesinde kritik bir rol oynamıştır. 2008 yılında evine düzenlenen bir suikast girişimi sonucu ağır yaralanmasına rağmen siyasi faaliyetlerini sürdürmüş ve Doğu Timor'un modernleşme sürecinde aktif bir figür olmaya devam etmiştir. Ramos-Horta, hem ülkesinin bağımsızlık sembolü hem de uluslararası alanda barışın savunucusu olarak kabul edilmektedir.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jos%C3%A9_Ramos-Horta_%282023%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jos%C3%A9_Ramos-Horta_%282023%29.jpg",
@@ -1612,7 +1573,7 @@
         "aciklama": "02.01.2023– Presidente Lula recebe cumprimentos de autoridades estrangeiras após seu discurso de posse no Palácio do Planalto. Foto: Ricardo Stuckert",
         "konu": "José Ramos-Horta"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1950-raca-pervez-esref-pakistanin-17-basbakani",
@@ -1625,7 +1586,6 @@
       "baslik": "Pakistan'ın 17. Başbakanı Raca Pervez Eşref'in Doğumu",
       "ozet": "Pakistanlı siyasetçi Raca Pervez Eşref, 26 Aralık 1950 tarihinde Sind eyaletinin Sanghar şehrinde dünyaya geldi. Pakistan Halk Partisi'nin önde gelen isimlerinden biri olan Eşref, uzun yıllar süren siyasi kariyerinin ardından 2012 ile 2013 yılları arasında ülkesinin 17. Başbakanı olarak görev yaptı. Başbakanlık koltuğuna oturmadan önce, Yusuf Rıza Gilani hükümetinde Su ve Enerji Bakanı olarak kabinede yer alarak enerji politikaları üzerinde etkili oldu. Rawalpindi bölgesiyle olan güçlü siyasi bağları, onun Pakistan Halk Partisi içerisindeki yükselişinde önemli bir rol oynadı. Eşref'in başbakanlık dönemi, Pakistan'ın siyasi tarihinde hem iç politika dinamikleri hem de enerji krizi gibi temel sorunlarla mücadele edilen bir süreç olarak kayıtlara geçti. Görev süresi boyunca karşılaştığı zorluklar ve yürüttüğü politikalar, ülkenin parlamenter sistemindeki güç dengelerini yansıtan önemli bir kesit oluşturdu.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/PPP-Hoarding.JPG/960px-PPP-Hoarding.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/PPP-Hoarding.JPG/500px-PPP-Hoarding.JPG",
@@ -1639,7 +1599,7 @@
         "aciklama": "PPP-Hoarding in Gujar Khan, Punjab, Pakistan.",
         "konu": "Raca Pervez Eşref"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1951-john-scofield-amerikali-caz-gitaristi-ve-besteci",
@@ -1653,7 +1613,6 @@
       "baslik": "Caz Müziğinin Önemli İsmi John Scofield Doğdu",
       "ozet": "Caz dünyasının en üretken ve özgün isimlerinden biri olan John Scofield, 1951 yılında Amerika Birleşik Devletleri'nin Ohio eyaletinde dünyaya geldi. Müzik kariyerine Berklee College of Music'te aldığı eğitimle başlayan Scofield, kısa sürede caz sahnesinin dikkat çeken gitaristlerinden biri haline geldi. Kariyeri boyunca Miles Davis, Herbie Hancock ve Pat Metheny gibi caz tarihinin dev isimleriyle aynı sahneyi paylaşarak müzikal yetkinliğini kanıtladı.\n\nScofield'ı diğer gitaristlerden ayıran en önemli özellik, bebop geleneğinden beslenirken aynı zamanda caz füzyon, funk, blues ve soul gibi farklı türleri kendi tarzında harmanlayabilme yeteneğidir. Modern Amerikan müziğinin sınırlarını genişleten çalışmalarıyla tanınan sanatçı, sadece bir icracı değil, aynı zamanda çok yönlü bir besteci olarak da caz literatürüne önemli katkılarda bulunmuştur. Bugün dünya çapında caz gitarının yaşayan efsanelerinden biri olarak kabul edilen Scofield, doğaçlama teknikleri ve kendine has tonuyla yeni nesil müzisyenlere ilham vermeye devam etmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/John_Scofield-8615.jpg/960px-John_Scofield-8615.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/John_Scofield-8615.jpg/500px-John_Scofield-8615.jpg",
@@ -1667,7 +1626,7 @@
         "aciklama": "Jazz guitarist John Scofield at the Moers Festival 2021",
         "konu": "John Scofield"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1952-aleksandr-ankvab-abhazya-eski-cumhurbaskani",
@@ -1680,7 +1639,6 @@
       "baslik": "Abhaz Siyasetçi Aleksandr Ankvab'ın Doğumu",
       "ozet": "Abhazya siyasetinin önemli figürlerinden biri olan Aleksandr Zolotinska-ipa Ankvab, 26 Aralık 1952 tarihinde doğdu. Kariyerine iş dünyasında başlayan Ankvab, ilerleyen yıllarda Abhazya'nın idari ve siyasi yapısında kilit roller üstlendi. Özellikle 2000'li yılların başından itibaren bölgedeki siyasi süreçlerin merkezinde yer alan isimlerden biri haline geldi. Sergey Bagapş döneminde başbakanlık görevini üstlenen Ankvab, Bagapş'ın vefatının ardından devlet başkanlığı görevini devraldı ve 2011 yılında yapılan seçimleri kazanarak bu görevi resmen sürdürdü. Siyasi kariyeri boyunca bölgedeki karmaşık statü ve yönetim süreçleri içerisinde aktif bir rol oynadı. Görev süresi boyunca çeşitli güvenlik sorunlarıyla da karşı karşıya kalan Ankvab, özellikle kendisine yönelik düzenlenen çok sayıda suikast girişimiyle de gündeme gelmişti. Abhazya'nın iç siyasi dengelerinde Aitaira partisi bünyesinde yürüttüğü çalışmalarla tanınan Ankvab, bölgenin yakın dönem siyasi tarihinde iz bırakan isimlerden biri olarak kabul edilmektedir.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%BA%D0%B2%D0%B0%D0%B1_03_%28cropped%29.jpg/960px-%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%BA%D0%B2%D0%B0%D0%B1_03_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%BA%D0%B2%D0%B0%D0%B1_03_%28cropped%29.jpg/500px-%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%BA%D0%B2%D0%B0%D0%B1_03_%28cropped%29.jpg",
@@ -1694,7 +1652,7 @@
         "aciklama": "Кандидат на пост Президента Республики Абхазия Александр Анкваб.",
         "konu": "Aleksandr Ankvab"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1952-riki-sorsa-fin-sarkici-o-2016",
@@ -1707,7 +1665,6 @@
       "baslik": "Fin Müziğinin Tanınan İsmi Riki Sorsa Doğdu",
       "ozet": "Finlandiya müzik dünyasının önemli isimlerinden biri olan Richard Esko Sorsa, 26 Aralık 1952 tarihinde dünyaya geldi. Sanat hayatına The Zoo adlı müzik grubunun solisti olarak adım atan Sorsa, kendine has tarzı ve sahne performansıyla kısa sürede dikkatleri üzerine çekmeyi başardı. Müzik kariyerindeki en belirgin dönüm noktalarından biri, 1981 yılında Dublin'de düzenlenen 26. Eurovision Şarkı Yarışması'nda Finlandiya'yı temsil etmesi oldu. Yarışmada seslendirdiği Reggae OK adlı parçayla geniş kitlelere ulaşan sanatçı, ülkesinin müzik kültürünü uluslararası platformda temsil eden isimler arasında yerini aldı.\n\nUzun yıllar boyunca sürdürdüğü başarılı kariyeriyle Fin popüler müziğinde kalıcı bir iz bırakan Riki Sorsa, 2016 yılında hayatını kaybetti. Sanatçı, hem grup çalışmalarıyla hem de solo projeleriyle Finlandiya'nın müzikal mirasına katkıda bulunmuş bir figür olarak hatırlanmaktadır. Onun müzikal yolculuğu, Finlandiya'nın yerel müzik sahnesinden uluslararası arenaya uzanan bir başarı hikayesi olarak değerlendirilmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Riki_Sorsa-71.jpg/960px-Riki_Sorsa-71.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Riki_Sorsa-71.jpg/500px-Riki_Sorsa-71.jpg",
@@ -1721,7 +1678,7 @@
         "aciklama": "Riki Sorsa, Finnish singer",
         "konu": "Riki Sorsa"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1952-bob-flanagan-amerikali-performans-sanatcisi-komedyen-yazar",
@@ -1733,8 +1690,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1953-toomas-hendrik-ilves-eston-siyasetci-ve-diplomat",
@@ -1746,7 +1703,6 @@
       "baslik": "Estonya'nın Eski Cumhurbaşkanı Toomas Hendrik Ilves Doğdu",
       "ozet": "Eston siyasetçi ve diplomat Toomas Hendrik Ilves, 26 Aralık 1953 tarihinde İsveç'in başkenti Stockholm'de dünyaya geldi. İlerleyen yıllarda ülkesinin siyasi hayatında önemli bir figür haline gelen Ilves, Estonya'nın bağımsızlık sonrası döneminde dış politika ve devlet yönetimi süreçlerinde aktif rol üstlendi. Eğitimini Amerika Birleşik Devletleri'nde tamamlayan Ilves, Estonya'nın Avrupa Birliği ve NATO ile entegrasyonu sürecinde kritik görevlerde bulundu.\n\nIlves, 2006 ile 2016 yılları arasında Estonya Cumhurbaşkanı olarak görev yaptı. Cumhurbaşkanlığı süresince özellikle dijitalleşme, siber güvenlik ve Avrupa Birliği ile ilişkiler konularında ülkesinin vizyonunu şekillendiren isimlerden biri oldu. Estonya'nın modern bir teknoloji toplumu haline gelmesinde ve uluslararası arenada tanınırlığının artmasında önemli katkıları bulunan Ilves, görev süresi boyunca demokratik değerlerin korunması ve bölgesel güvenlik konularındaki kararlı duruşuyla dikkat çekti.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/L%C3%A4%C3%A4nemeremaade_N%C3%B5ukogu_%28LMN%29_teemaline_avalik_arutelu_20.jaanuar_2025_-_8_%28cropped%29.jpg/960px-L%C3%A4%C3%A4nemeremaade_N%C3%B5ukogu_%28LMN%29_teemaline_avalik_arutelu_20.jaanuar_2025_-_8_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/L%C3%A4%C3%A4nemeremaade_N%C3%B5ukogu_%28LMN%29_teemaline_avalik_arutelu_20.jaanuar_2025_-_8_%28cropped%29.jpg/500px-L%C3%A4%C3%A4nemeremaade_N%C3%B5ukogu_%28LMN%29_teemaline_avalik_arutelu_20.jaanuar_2025_-_8_%28cropped%29.jpg",
@@ -1760,7 +1716,7 @@
         "aciklama": "Läänemeremaade Nõukogu (LMN) teemaline avalik arutelu_20.jaanuar 2025",
         "konu": "Toomas Hendrik Ilves"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1953-leonel-fernandez-dominik-cumhuriyeti-cumhurbaskani",
@@ -1773,8 +1729,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1953-necmettin-pamir-turk-beyin-cerrahi",
@@ -1786,8 +1742,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1954-tony-rosato-kanadali-oyuncu-komedyen-ve-seslendirme",
@@ -1799,8 +1755,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1955-zlatko-lagumdzija-bosnali-siyasetci",
@@ -1814,7 +1770,6 @@
       "baslik": "Bosnalı Siyasetçi Zlatko Lagumdžija'nın Doğumu",
       "ozet": "Bosna-Hersek siyasetinin önemli figürlerinden biri olan Zlatko Lagumdžija, 26 Aralık 1955 tarihinde Saraybosna'da doğdu. Akademik kariyerinin yanı sıra uzun yıllar boyunca ülkesinin siyasi arenasında aktif bir rol üstlenen Lagumdžija, özellikle Bosna-Hersek'in geçiş dönemi politikalarında belirleyici isimlerden biri olmuştur.\n\nLagumdžija, 1997 ile 2014 yılları arasında Sosyal Demokrat Parti'nin genel başkanlığını yürüterek Bosna siyasetinde uzun süreli bir etki bırakmıştır. Kariyeri boyunca üstlendiği kritik görevler arasında 2001-2002 yılları arasında yürüttüğü Bosna-Hersek Bakanlar Kurulu Başkanlığı ve farklı dönemlerde üstlendiği Dışişleri Bakanlığı görevleri bulunmaktadır. Ülkesinin uluslararası ilişkilerinde ve iç siyasi dengelerinin kurulmasında aktif rol oynayan Lagumdžija, Bosna-Hersek'in modern siyasi tarihinde iz bırakan isimler arasında yer almaktadır.",
       "kategori": "Siyaset",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Zlatko_Lagumd%C5%BEija_%282013-02-15%29_%28cropped%29.jpg/960px-Zlatko_Lagumd%C5%BEija_%282013-02-15%29_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Zlatko_Lagumd%C5%BEija_%282013-02-15%29_%28cropped%29.jpg/500px-Zlatko_Lagumd%C5%BEija_%282013-02-15%29_%28cropped%29.jpg",
@@ -1828,7 +1783,7 @@
         "aciklama": "Zlatko Lagumdžija, Minister of Foreign Affairs of Bosnia and Herzegovina",
         "konu": "Zlatko Lagumdžija"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1956-david-sedaris-amerikali-mizahci-yazar-ve-komedyen",
@@ -1844,7 +1799,6 @@
       "baslik": "Modern Mizahın Önemli İsmi David Sedaris",
       "ozet": "Çağdaş Amerikan edebiyatının ve mizah dünyasının en özgün kalemlerinden biri olan David Sedaris, 1956 yılında dünyaya geldi. Kariyerine 1992 yılında radyo programlarında seslendirdiği denemelerle başlayan Sedaris, özellikle gözlem yeteneği ve günlük yaşamın absürtlüklerini ele alış biçimiyle geniş bir okuyucu kitlesine ulaştı. Kendi yaşamından kesitleri ironik ve samimi bir dille aktardığı eserleri, onu sadece bir yazar değil, aynı zamanda önemli bir radyo figürü haline getirdi.\n\nSedaris'in edebi başarısı, toplumsal normları ve aile içi ilişkileri mizahi bir süzgeçten geçirerek okuyucuya sunmasından kaynaklanır. Barrel Fever, Naked ve Me Talk Pretty One Day gibi eserleriyle dünya çapında tanınan yazar, mizahın sadece güldürmek değil, aynı zamanda hayatın çelişkilerini ortaya koymak için güçlü bir araç olduğunu kanıtlamıştır. Günümüzde eserleri pek çok dile çevrilen Sedaris, modern mizah anlayışının şekillenmesinde ve deneme türünün popülerleşmesinde önemli bir rol oynamaya devam etmektedir.",
       "kategori": "Edebiyat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/David_Sedaris_%28June_2008%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/David_Sedaris_%28June_2008%29.jpg",
@@ -1858,7 +1812,7 @@
         "aciklama": "David Sedaris at WBUR studios in June 2008.",
         "konu": "David Sedaris"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1956-beppe-severgnini-italyan-yazar-ve-gazeteci",
@@ -1871,7 +1825,6 @@
       "baslik": "İtalyan Gazeteci ve Yazar Beppe Severgnini'nin Doğumu",
       "ozet": "İtalyan basın dünyasının tanınan isimlerinden biri olan Giuseppe Severgnini, bilinen adıyla Beppe Severgnini, 26 Aralık 1956 tarihinde İtalya'nın Crema kentinde doğdu. Kariyerine gazetecilik alanında başlayan Severgnini, özellikle İtalyan toplumunu ve kültürünü analiz eden çalışmalarıyla uluslararası düzeyde dikkat çekti. Uzun yıllardır İtalya'nın en köklü gazetelerinden biri olan Corriere della Sera bünyesinde görev yapmaktadır. Severgnini, kaleme aldığı kitaplar ve köşe yazılarıyla İtalyan kimliğini, günlük yaşamını ve Avrupa'daki yerini mizahi ve eleştirel bir dille okuyucularına aktarmasıyla tanınır. Gazetecilik faaliyetlerinin yanı sıra televizyon programlarında da yer alarak medya dünyasındaki etkisini sürdürmektedir. Modern İtalyan toplumunun gözlemcisi olarak kabul edilen yazar, eserlerinde İtalyanların karakteristik özelliklerini ve kültürel dinamiklerini derinlemesine inceleyerek geniş bir okuyucu kitlesine ulaşmıştır.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Severgnini.JPG",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Severgnini.JPG",
@@ -1885,7 +1838,7 @@
         "aciklama": "Italian author Beppe Severgnini. The picture was taken in Nuremberg, Germany.",
         "konu": "Beppe Severgnini"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1957-dokuz-subayin-isyan-muharrikligi-kiskirticiligi-yapmak-ve",
@@ -1911,7 +1864,6 @@
       "baslik": "Formula 1'in Efsanevi Tasarımcısı Adrian Newey Doğdu",
       "ozet": "Modern motor sporları dünyasının en etkili isimlerinden biri olan Adrian Newey, 1958 yılında İngiltere'de doğdu. Kariyeri boyunca Formula 1 ve Indycar gibi prestijli serilerde aerodinamik uzmanı, yarış mühendisi ve teknik yönetici olarak görev yapan Newey, otomobil tasarımı konusundaki dehasıyla sporun çehresini değiştiren figürlerden biri haline geldi. Özellikle hava akışını yönetme konusundaki yenilikçi yaklaşımları, çalıştığı takımların pistlerde büyük bir hakimiyet kurmasını sağladı.\n\nNewey, tasarladığı araçlarla dünya şampiyonluklarına ulaşan birçok pilotun başarısında kilit rol oynadı. Williams, McLaren ve Red Bull Racing gibi takımlarda üstlendiği teknik liderlik görevleri, onu Formula 1 tarihinin en çok şampiyonluk gören tasarımcılarından biri yaptı. Mühendislik disiplinini yaratıcı aerodinamik çözümlerle birleştiren Newey, günümüzde de Aston Martin Formula 1 Takımı bünyesinde çalışmalarını sürdürerek motor sporları dünyasındaki etkisini devam ettirmektedir.",
       "kategori": "Spor",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Adrian_Newey_2011_Sebastian_Vettel_in_Yokohama.jpg/960px-Adrian_Newey_2011_Sebastian_Vettel_in_Yokohama.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Adrian_Newey_2011_Sebastian_Vettel_in_Yokohama.jpg/500px-Adrian_Newey_2011_Sebastian_Vettel_in_Yokohama.jpg",
@@ -1925,7 +1877,7 @@
         "aciklama": "Adrian Newey (the chief technical officer of Red Bull Racing) at Nissan Global Headquarters Gallery.",
         "konu": "Adrian Newey"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1958-boris-isacenko-beyaz-rus-eski-okcu-o",
@@ -1937,8 +1889,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1959-chuck-mosley-amerikali-sarkici-o-2017",
@@ -1951,7 +1903,6 @@
       "baslik": "Faith No More'un Özgün Sesi Chuck Mosley Doğdu",
       "ozet": "Amerikalı şarkıcı Chuck Mosley, 26 Aralık 1959 tarihinde dünyaya gelmiştir. Müzik kariyeri boyunca özellikle kendine has vokal tarzı ve sahne performansıyla tanınan Mosley, rock dünyasında kendine özgü bir yer edinmiştir. Sanatçı, müzikal ifade biçimlerini geniş bir yelpazede kullanarak dinleyiciyle bağ kurmayı başarmış, pek çok farklı müzik türünün iç içe geçtiği dönemlerde önemli çalışmalara imza atmıştır.\n\nMosley, özellikle Faith No More grubunun ilk dönemlerindeki vokalleriyle geniş kitlelerce tanınmıştır. Grubun erken dönem albümlerinde sergilediği alışılmadık vokal teknikleri ve müzikal yaklaşımı, alternatif rock türünün şekillenmesinde etkili olan unsurlar arasında değerlendirilir. Kariyeri boyunca farklı projelerde yer alarak müzikal arayışını sürdüren Mosley, 2017 yılındaki vefatına kadar kendine has tarzını korumuş ve müzik dünyasında iz bırakmış isimlerden biri olmuştur.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Chuck_Mosley.jpg/960px-Chuck_Mosley.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Chuck_Mosley.jpg/500px-Chuck_Mosley.jpg",
@@ -1965,7 +1916,7 @@
         "aciklama": "Chuck Mosley performing at Looney Tunes Records in Babylon, NY, on July 18, 2016.",
         "konu": "Chuck Mosley"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1959-gultekin-tetik-turk-yonetmen-goruntu-yonetmeni-yapimci",
@@ -1981,7 +1932,6 @@
       "baslik": "Türk Sinemasının Çok Yönlü İsmi: Gültekin Tetik",
       "ozet": "Gültekin Tetik, Türk sinema dünyasında yönetmenlik, görüntü yönetmenliği ve yapımcılık gibi farklı alanlarda üstlendiği rollerle tanınan bir isimdir. Sanat hayatına profesyonel fotoğrafçılıkla başlayan Tetik, görsel anlatım konusundaki yetkinliğini sinema projelerine de taşımıştır. Kariyeri boyunca hem kamera arkasında teknik bir uzman olarak hem de yaratıcı bir yönetmen olarak pek çok yapımda emeği geçmiştir.\n\nSinema çalışmalarının yanı sıra toplumsal alanda da aktif bir kimliğe sahip olan Tetik, Türkiye Yeşiller Partisi'nin kurucuları arasında yer alarak siyasi ve çevreci bir duruş sergilemiştir. Sanatın görsel gücünü toplumsal meselelerle birleştiren yaklaşımı, onu Türkiye'deki kültür ve sanat çevrelerinde özgün bir figür haline getirmiştir. Hem teknik birikimi hem de çok yönlü kariyeriyle Türk sinemasının gelişimine katkı sağlayan isimlerden biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/G%C3%BCltekin_web.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/G%C3%BCltekin_web.jpg",
@@ -1995,7 +1945,7 @@
         "aciklama": "Gültekin Tetik",
         "konu": "Gültekin Tetik"
       },
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "1960-cem-uzan-turk-siyasetci-ve-is-insani",
@@ -2007,8 +1957,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1960-aziz-buderbala-fasli-milli-futbolcu",
@@ -2021,7 +1971,6 @@
       "baslik": "Fas Futbolunun Efsane İsmi Aziz Buderbala Doğdu",
       "ozet": "Fas futbol tarihinin en önemli isimlerinden biri olarak kabul edilen Aziz Buderbala, 26 Aralık 1960 tarihinde dünyaya geldi. Orta saha pozisyonunda sergilediği teknik becerileri ve oyun zekasıyla tanınan Buderbala, kariyeri boyunca hem kulüp düzeyinde hem de millî takımda önemli başarılara imza attı. Özellikle 1986 FIFA Dünya Kupası'nda Fas millî takımı formasıyla gösterdiği performans, onun uluslararası arenada tanınmasını sağlayan dönüm noktalarından biri oldu. Fas'ın futbol kültüründe derin bir iz bırakan oyuncu, ülkesinin spor tarihindeki yerini sağlamlaştırdı. Buderbala'nın yeteneği ve spora katkıları, yıllar sonra bile takdir görmeye devam etmektedir. 2006 yılında Afrika Futbol Konfederasyonu tarafından hazırlanan ve kıtanın son 50 yıldaki en iyi 200 futbolcusunu içeren listeye seçilmesi, onun futbol dünyasındaki saygın konumunu tescilleyen önemli bir başarı olarak kayıtlara geçmiştir.",
       "kategori": "Spor",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Aziz_Bouderbala%2C_Lalla_plus_-_Feb_12%2C_2018.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Aziz_Bouderbala%2C_Lalla_plus_-_Feb_12%2C_2018.jpg",
@@ -2035,7 +1984,7 @@
         "aciklama": "Aziz Bouderbala, Lalla plus - Feb 12, 2018",
         "konu": "Aziz Buderbala"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1961-john-lynch-kuzey-irlandali-oyuncu",
@@ -2047,7 +1996,6 @@
       "baslik": "Kuzey İrlandalı Başarılı Oyuncu John Lynch'in Doğumu",
       "ozet": "Kuzey İrlandalı sinema ve tiyatro oyuncusu John Lynch, 26 Aralık 1961 tarihinde Corrinshego'da dünyaya geldi. İrlandalı bir baba ve İtalyan asıllı bir annenin çocuğu olarak büyüyen Lynch, eğitimini Londra'daki Central School of Speech and Drama bünyesinde tamamladı. Sanat dünyasına oldukça erken yaşlarda adım atan oyuncu, henüz çocuk yaşta başladığı kariyerini profesyonel bir seviyeye taşıyarak dikkatleri üzerine çekti.\n\nLynch'in geniş kitlelerce tanınması, 1984 yılında vizyona giren ve başrolünü Helen Mirren ile paylaştığı Cal filmi sayesinde gerçekleşti. Bu yapım, onun oyunculuk kariyerinde önemli bir dönüm noktası oldu. Kendisi gibi oyuncu olan kız kardeşi Susan Lynch ile birlikte sanat camiasında yer alan John Lynch, kariyeri boyunca sergilediği performanslarla hem İngiliz hem de uluslararası sinemada kendine sağlam bir yer edindi.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/John_Lynch_20.08.2015.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/John_Lynch_20.08.2015.png",
@@ -2061,7 +2009,7 @@
         "aciklama": "John Lynch screenshot from the video John Lynch - La déchirure de l'eau, uploaded by the licensee librairie mollat on 20 August 2015.",
         "konu": "John Lynch (oyuncu)"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1962-james-kottak-amerikali-davulcu-o-2024",
@@ -2075,7 +2023,6 @@
       "baslik": "Scorpions Grubunun Unutulmaz Davulcusu James Kottak",
       "ozet": "Hard rock dünyasının tanınan isimlerinden biri olan Amerikalı davulcu James Kottak, 26 Aralık 1962 tarihinde dünyaya geldi. Müzik kariyeri boyunca pek çok önemli grupta yer alan Kottak, özellikle Alman rock grubu Scorpions ile gerçekleştirdiği uzun süreli çalışmalarla geniş kitlelerce tanındı. Sahne enerjisi ve teknik becerisiyle dikkat çeken sanatçı, Scorpions'ın dünya çapındaki turnelerinde grubun ritim kurgusunun merkezinde yer aldı. Kottak, 2008 yılında Scorpions ile Türkiye'de verdiği konserde sergilediği perküsyon şovuyla da Türk müzikseverlerin hafızasında yer edinmiştir.\n\nScorpions öncesinde Kingdom Come, Warrant, Montrose ve McAuley Schenker Group gibi çeşitli gruplarda görev alarak rock müziğin farklı alanlarında deneyim kazandı. Modern davulculuk tekniklerini benimseyen ve bas gitarla kurduğu uyumla şarkıların ritmik yapısını güçlendiren Kottak, rock müziğin ritim anlayışına önemli katkılarda bulundu. 2024 yılının başında hayatını kaybeden sanatçı, geride bıraktığı diskografi ve sahne performanslarıyla rock müzik tarihinde kendine özgü bir yer edindi.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/James_Kottak_%28cropped%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/James_Kottak_%28cropped%29.jpg",
@@ -2089,7 +2036,7 @@
         "aciklama": "James Kottak, drummer of German rock band Scorpions, in Madrid in 2014.",
         "konu": "James Kottak"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1962-jean-marc-ferreri-fransiz-milli-futbolcu",
@@ -2102,8 +2049,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1962-carina-jaarnek-isvecli-sarkici-o-2016",
@@ -2115,7 +2062,6 @@
       "baslik": "İsveçli Müzisyen Carina Jaarnek'in Doğumu",
       "ozet": "İsveçli şarkıcı Carina Jaarnek, 26 Aralık 1962 tarihinde Ångermanland bölgesindeki Säbrå'da dünyaya geldi. Müzik kariyeri boyunca özellikle 1970'li ve 1980'li yılların popüler parçalarını yorumlamasıyla tanınan Jaarnek, kendi adını taşıyan orkestrasını kurarak geniş kitlelere ulaşmayı başardı. Sanatçı, repertuvarında Elvis Presley gibi efsanevi isimlerin eserlerine de yer vererek İsveç müzik sahnesinde kendine özgü bir yer edindi.\n\nKendi gibi müzisyen olan kız kardeşi Towe ile birlikte sanat dünyasında aktif bir rol üstlenen Jaarnek, uzun yıllar boyunca sahne performanslarıyla dinleyicileriyle buluştu. Niels Kvist Borg ile evli olan ve iki çocuk annesi olan sanatçı, müzikal mirasını geride bırakarak 2016 yılında hayata veda etti. İsveç'in sevilen seslerinden biri olarak hatırlanan Jaarnek, özellikle orkestrasıyla gerçekleştirdiği çalışmalarla döneminin müzik kültürüne katkıda bulunmuştur.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Carina_Jaarnek_2013.jpg/960px-Carina_Jaarnek_2013.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Carina_Jaarnek_2013.jpg/500px-Carina_Jaarnek_2013.jpg",
@@ -2129,7 +2075,7 @@
         "aciklama": "Winbergs Sing Along with Carina Jaarnek in Vaxholm July 2013",
         "konu": "Carina Jaarnek"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1963-lars-ulrich-danimarka-asilli-amerikali-muzisyen-ve",
@@ -2144,7 +2090,6 @@
       "baslik": "Metallica'nın Kurucusu Lars Ulrich'in Doğumu",
       "ozet": "Heavy metal dünyasının en etkili isimlerinden biri olan Lars Ulrich, 26 Aralık 1963 tarihinde Danimarka'nın Gentofte şehrinde dünyaya geldi. Gençlik yıllarında profesyonel tenisçi olma hedefiyle yaşayan Ulrich, 1980 yılında bu kariyerini ilerletmek amacıyla ailesiyle birlikte Amerika Birleşik Devletleri'nin Los Angeles şehrine taşındı. Ancak Amerika'ya yerleşmesi, hayatının akışını değiştiren müzikal tutkusunu keşfetmesine vesile oldu.\n\nTenis kariyerini bir kenara bırakarak bateriye yönelen Ulrich, yerel bir gazeteye verdiği ilan aracılığıyla James Hetfield ile tanıştı. Bu tesadüfi karşılaşma, müzik tarihinin en önemli gruplarından biri olan Metallica'nın temellerinin atılmasını sağladı. Grubun kurucu ortağı ve davulcusu olarak Ulrich, sadece teknik becerisiyle değil, aynı zamanda grubun vizyonunu şekillendiren besteci ve prodüktör kimliğiyle de heavy metal türünün dünya çapında geniş kitlelere ulaşmasında kritik bir rol oynadı.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lars_Ulrich_2025_Marvel_Stadium_%286%29.jpg/960px-Lars_Ulrich_2025_Marvel_Stadium_%286%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lars_Ulrich_2025_Marvel_Stadium_%286%29.jpg/500px-Lars_Ulrich_2025_Marvel_Stadium_%286%29.jpg",
@@ -2158,7 +2103,7 @@
         "aciklama": "Lars Ulrich with Metallica at Marvel Stadium in Melbourne, Australia on November 8, 2025 during the band's M72 World Tour.",
         "konu": "Lars Ulrich"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1963-valeriu-chiveri-moldovali-diplomat",
@@ -2171,7 +2116,6 @@
       "baslik": "Moldovalı Diplomat Valeriu Chiveri'nin Doğumu",
       "ozet": "Moldovalı diplomat Valeriu Chiveri, 26 Aralık 1963 tarihinde dünyaya gelmiştir. Kariyeri boyunca ülkesinin uluslararası arenadaki temsilinde önemli roller üstlenen Chiveri, özellikle dış ilişkiler ve diplomasi alanındaki çalışmalarıyla tanınmaktadır. Chiveri, Moldova'nın Avusturya Büyükelçisi olarak görev yapmış ve ülkesinin uluslararası kuruluşlarla olan ilişkilerinin geliştirilmesinde aktif bir rol oynamıştır. 2010 yılında Uluslararası Atom Enerjisi Kurumu (IAEA) nezdinde görev alarak Moldova'yı temsil eden Chiveri, diplomatik kariyerini ülkesinin dış politika hedefleri doğrultusunda şekillendirmiştir. Moldova'nın bağımsızlık sonrası dönemde Avrupa ile kurduğu diplomatik köprülerde katkısı bulunan isimlerden biri olarak öne çıkmaktadır.",
       "kategori": "Toplum",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ambassador_Valeriu_Chiveri_%2801410530%29_%284820586691%29.jpg/960px-Ambassador_Valeriu_Chiveri_%2801410530%29_%284820586691%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ambassador_Valeriu_Chiveri_%2801410530%29_%284820586691%29.jpg/500px-Ambassador_Valeriu_Chiveri_%2801410530%29_%284820586691%29.jpg",
@@ -2185,7 +2129,7 @@
         "aciklama": "Presentation of credentials of the new Resident Representative of Moldova, Ambassador Valeriu Chiveri, to IAEA Director General Yukiya Amano. IAEA, Vienna, Austria, 23 July 2010 Copyright: IAEA Imageb",
         "konu": "Valeriu Chiveri"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1964-yevgeniya-dobrovolskaya-sovyet-rus-oyuncu-o-2025",
@@ -2197,8 +2141,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1965-mazinho-oliveira-brezilyali-milli-futbolcu",
@@ -2211,8 +2155,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1965-eldar-hasanov-azerbaycan-ulusal-kahramani-o-1994",
@@ -2225,7 +2169,6 @@
       "baslik": "Azerbaycan Ulusal Kahramanı Eldar Hasanov'un Doğumu",
       "ozet": "Azerbaycan'ın bağımsızlık mücadelesi ve toprak bütünlüğünün korunması sürecinde gösterdiği üstün cesaretle tanınan Eldar Hasanov, 26 Aralık 1965 tarihinde doğdu. Hasanov, Azerbaycan'ın yakın tarihindeki en önemli onur nişanlarından biri olan Azerbaycan'ın Millî Kahramanı unvanına layık görülmüş isimlerden biridir. Bu unvan, ülkenin egemenliği ve güvenliği için olağanüstü hizmetlerde bulunan kişilere verilmektedir.\n\nEldar Hasanov, özellikle Karabağ Savaşı döneminde gösterdiği askeri başarılar ve fedakarlıklarla Azerbaycan halkının hafızasında yer edinmiştir. 1994 yılında hayatını kaybeden Hasanov, ülkesinin zorlu dönemlerinde sergilediği kararlı duruşuyla anılmaktadır. Azerbaycan'ın Millî Kahramanı unvanı, 1992 yılında ihdas edilmiş olup, Hasanov gibi vatan savunmasında kritik roller üstlenen kahramanları onurlandırmak amacıyla verilmeye devam etmektedir.",
       "kategori": "Toplum",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Gold_Star_medal_of_Azerbaijan.png/960px-Gold_Star_medal_of_Azerbaijan.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Gold_Star_medal_of_Azerbaijan.png/500px-Gold_Star_medal_of_Azerbaijan.png",
@@ -2239,7 +2182,7 @@
         "aciklama": "Gold Star medal of National Hero of Azerbaijan",
         "konu": "Azerbaycan Ulusal Kahramanı"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1968-istanbul-universitesinde-ogrenciler-rektorluk-binasini-isgal-ettiler",
@@ -2264,8 +2207,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1968-selim-ozer-turk-eski-milli-futbolcu",
@@ -2278,8 +2221,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1969-thomas-linke-alman-milli-futbolcu",
@@ -2292,7 +2235,6 @@
       "baslik": "Alman Futbolunun Başarılı Savunmacısı Thomas Linke",
       "ozet": "Alman futbolunun önemli savunma oyuncularından biri olan Thomas Linke, 26 Aralık 1969 tarihinde Sömmerda'da dünyaya geldi. Profesyonel futbol kariyerine 1988 yılında Rot-Weiß Erfurt kulübünde adım atan Linke, disiplinli oyun tarzı ve defansif yetenekleriyle kısa sürede dikkatleri üzerine çekti. Kariyerinin ilerleyen dönemlerinde Schalke 04 ve Bayern Münih gibi Almanya'nın köklü kulüplerinde forma giyerek futbol dünyasında kalıcı bir iz bıraktı. Özellikle Bayern Münih formasıyla elde ettiği başarılar, onun Alman futbol tarihindeki yerini sağlamlaştırdı. Linke, sadece kulüp düzeyinde değil, aynı zamanda Almanya millî takımında da görev alarak ülkesini uluslararası arenada temsil etti. Futbolculuk kariyerini Red Bull Salzburg ve Bayern Münih II takımlarında noktalayan Linke, emekliliğinin ardından da futbol dünyasıyla bağını koparmayarak çeşitli görevlerde bulunmaya devam etti. Onun kariyeri, Doğu Almanya'dan başlayıp Avrupa'nın zirvesine uzanan bir başarı hikayesi olarak kabul edilmektedir.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Thomas_Linke.JPG/960px-Thomas_Linke.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Thomas_Linke.JPG/500px-Thomas_Linke.JPG",
@@ -2306,7 +2248,7 @@
         "aciklama": "Thomas Linke bei einem Benefizspiel",
         "konu": "Thomas Linke"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1971-jared-leto-amerikali-oyuncu-ve-muzisyen",
@@ -2319,7 +2261,6 @@
       "baslik": "Çok Yönlü Sanatçı Jared Leto'nun Doğumu",
       "ozet": "Jared Joseph Leto, 26 Aralık 1971 tarihinde Amerika Birleşik Devletleri'nde dünyaya gelmiştir. Kariyerine oyunculukla başlayan Leto, hem büyük bütçeli Hollywood yapımlarında hem de bağımsız sinema projelerinde yer alarak geniş bir hayran kitlesi edinmiştir. Özellikle 1990'lı yılların ortalarından itibaren dikkat çeken performanslarıyla sinema dünyasında kendine sağlam bir yer edinmiş, yeteneğiyle pek çok prestijli ödüle layık görülmüştür.\n\nOyunculuk kariyerinin yanı sıra müzisyen kimliğiyle de tanınan Leto, sanatın farklı dallarında aktif bir figür olarak öne çıkmaktadır. Requiem for a Dream gibi kült yapımlardaki rolleriyle eleştirmenlerden tam not alan sanatçı, karakter dönüşümleri ve seçici rol tercihleriyle modern sinemanın en çok konuşulan isimlerinden biri haline gelmiştir. Hem müzik hem de sinema alanındaki çalışmalarıyla dünya çapında tanınan bir figür olan Leto, günümüzde de sanatsal faaliyetlerini sürdürmeye devam etmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jared_Leto_by_Gage_Skidmore_2.jpg/960px-Jared_Leto_by_Gage_Skidmore_2.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jared_Leto_by_Gage_Skidmore_2.jpg/500px-Jared_Leto_by_Gage_Skidmore_2.jpg",
@@ -2333,7 +2274,7 @@
         "aciklama": "Jared Leto speaking at the 2025 San Diego Comic-Con International in San Diego, California.",
         "konu": "Jared Leto"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1971-cecile-bois-fransiz-oyuncu",
@@ -2345,7 +2286,6 @@
       "baslik": "Fransız Oyuncu Cécile Bois'nın Doğum Günü",
       "ozet": "Fransız sinema ve televizyon dünyasının tanınan isimlerinden biri olan Cécile Bois, 26 Aralık 1971 tarihinde Fransa'nın Gironde bölgesine bağlı Lormont şehrinde doğdu. Kariyerine genç yaşlarda adım atan Bois, özellikle televizyon projelerindeki performanslarıyla geniş kitlelerce tanınan bir oyuncu haline geldi. Oyunculuk yeteneği ve canlandırdığı karakterlere kattığı derinlikle Fransız izleyicisinin beğenisini kazanan sanatçı, uzun yıllara yayılan kariyeri boyunca pek çok farklı yapımda yer alarak yetkinliğini kanıtladı. Özellikle polisiye ve dram türündeki dizilerdeki başrol performanslarıyla dikkat çeken Bois, Fransa'nın güncel kültür sanat dünyasında önemli bir yere sahiptir. Sanatçının doğum günü, onun kariyerindeki başarıları ve Fransız televizyonculuğuna katkıları vesilesiyle anılmaktadır.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/C%C3%A9cile_Bois_2016_2.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/C%C3%A9cile_Bois_2016_2.jpg",
@@ -2359,7 +2299,7 @@
         "aciklama": "Cécile Bois à l'enregistrement de \"Vivement dimanche\"",
         "konu": "Cécile Bois"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1972-yazar-fakir-baykurt-ve-7-arkadasi-sekizer",
@@ -2384,7 +2324,6 @@
       "baslik": "Başarılı Avusturyalı Oyuncu Julia Koschitz'in Doğum Günü",
       "ozet": "Belçika'nın başkenti Brüksel'de dünyaya gelen Julia Koschitz, kariyerini Avusturya ve Almanya sinema dünyasında şekillendirmiş başarılı bir oyuncudur. Sanat hayatına adım attığı günden bu yana hem televizyon yapımlarında hem de sinema filmlerinde sergilediği performanslarla dikkatleri üzerine çekmeyi başarmıştır. Özellikle Almanca konuşulan ülkelerdeki izleyiciler tarafından yakından tanınan Koschitz, çok yönlü oyunculuk yeteneğiyle çeşitli türlerdeki projelerde yer alarak geniş bir hayran kitlesi edinmiştir.\n\nKoschitz, oyunculuk kariyeri boyunca birçok ödüllü yapımda rol alarak yeteneğini kanıtlamış ve Avrupa televizyon sektörünün aranan isimlerinden biri haline gelmiştir. Dramatik rollerdeki başarısının yanı sıra karakter oyunculuğundaki derinliğiyle de eleştirmenlerden tam not almıştır. Bugün, hem tiyatro hem de kamera önü çalışmalarıyla sanat dünyasındaki varlığını sürdüren oyuncu, modern Avrupa sinemasının önemli temsilcilerinden biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019_BR_Filmbrunch_-_Julia_Koschitz_-_by_2eight_-_DSC6728.jpg/960px-2019_BR_Filmbrunch_-_Julia_Koschitz_-_by_2eight_-_DSC6728.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019_BR_Filmbrunch_-_Julia_Koschitz_-_by_2eight_-_DSC6728.jpg/500px-2019_BR_Filmbrunch_-_Julia_Koschitz_-_by_2eight_-_DSC6728.jpg",
@@ -2398,7 +2337,7 @@
         "aciklama": "BR,Bayerischer Rundfunk,Bayerisches Fernsehen,Filmbrunch 2019,Julia Koschitz,Literaturhaus München",
         "konu": "Julia Koschitz"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1975-sovyetler-birligi-dunyanin-ilk-supersonik-tasima-ucagi",
@@ -2436,8 +2375,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1975-ed-stafford-ingiliz-kasif-yazar-ve-asker",
@@ -2452,9 +2391,8 @@
       "baslik": "Amazon'un Kâşifi Ed Stafford'ın Doğumu",
       "ozet": "İngiliz kâşif, yazar ve asker Ed Stafford, 26 Aralık 1975 tarihinde İngiltere'nin Peterborough kentinde dünyaya geldi. Gençlik yıllarından itibaren doğaya ve keşiflere duyduğu yoğun ilgi, onun kariyerini şekillendiren temel unsur oldu. Eğitim hayatını Uppingham School'da tamamladıktan sonra Exeter Üniversitesi'nde coğrafya eğitimi alarak, doğa bilimleri ve çevresel koşullar üzerine akademik bir temel oluşturdu. Bu eğitim süreci, onun ileride gerçekleştireceği zorlu keşif gezileri için gerekli olan disiplin ve liderlik becerilerini kazanmasına yardımcı oldu.\n\nStafford, dünya çapında özellikle Amazon Nehri'ni baştan sona yürüyerek geçen ilk ve tek insan olmasıyla tanınmaktadır. Bu olağanüstü başarısı, ona Guinness Dünya Rekorları'nda yer kazandırmıştır. Sadece bir kâşif olarak değil, aynı zamanda yaşadığı deneyimleri kaleme alan bir yazar olarak da tanınan Stafford, doğa ile insan arasındaki ilişkiyi gözlemleyen ve bu gözlemlerini geniş kitlelerle paylaşan bir figür haline gelmiştir. Askeri geçmişi ve coğrafi bilgisi, onu modern dönemin en dikkat çekici macera odaklı isimlerinden biri yapmıştır.",
       "kategori": "Keşif",
-      "durum": "yayinda",
       "gorsel": null,
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1975-selma-gecer-turk-halk-muzigi-ses-sanatcisi",
@@ -2468,7 +2406,6 @@
       "baslik": "Türk Halk Müziği Sanatçısı Selma Geçer'in Doğumu",
       "ozet": "Türk halk müziği dünyasının tanınan isimlerinden biri olan Selma Geçer, 26 Aralık 1975 tarihinde Ankara'da dünyaya gelmiştir. Müzikle iç içe bir aile ortamında büyüyen Geçer, babası Ali Geçer'in zurna ve bağlama icracılığı yaptığı bir çevrede yetişmiş, bu sayede küçük yaşlardan itibaren geleneksel müzik kültürüne aşina olmuştur. Ailedeki diğer kardeşlerinin de müzikle uğraşması, onun sanat yolculuğunda önemli bir temel oluşturmuştur.\n\nProfesyonel müzik kariyerine 1994 yılında TRT Türk Halk Müziği Gençlik Korosu sınavlarını kazanarak adım atan sanatçı, burada usta isimlerden eğitim alarak deneyim kazanmıştır. 1995 yılında TRT ekranlarında yayınlanan Türkü Türkü Türkiyem programıyla geniş kitlelerce tanınmaya başlamış ve yaklaşık on yıl süren bu süreçte Türk halk müziğinin geniş kitlelere ulaşmasına katkı sağlamıştır. Müzik çalışmalarının yanı sıra halk oyunlarına da ilgi duyan Geçer, kariyeri boyunca hem yurt içinde hem de yurt dışında çeşitli konserlerde yer alarak kültürel mirasın temsilciliğini üstlenmiştir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Selmagecer.JPG/960px-Selmagecer.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Selmagecer.JPG/500px-Selmagecer.JPG",
@@ -2482,7 +2419,7 @@
         "aciklama": null,
         "konu": "Selma Geçer"
       },
-      "bolge": "turkiye"
+      "durum": "elendi"
     },
     {
       "id": "1977-fatih-akyel-turk-futbolcu",
@@ -2494,8 +2431,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1977-ebru-sacar-turk-tiyatro-sinema-ve-dizi",
@@ -2507,8 +2444,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1978-noom-diawara-malili-fransiz-oyuncu",
@@ -2520,7 +2457,6 @@
       "baslik": "Oyuncu Noom Diawara'nın Doğum Günü",
       "ozet": "Fransız sinemasının tanınan isimlerinden biri olan Noom Diawara, 26 Aralık 1978 tarihinde dünyaya gelmiştir. Malili bir aileden gelen Diawara, kariyeri boyunca hem tiyatro hem de sinema dünyasında kendine özgü bir yer edinmeyi başarmıştır. Özellikle komedi türündeki performanslarıyla geniş kitlelerin beğenisini kazanan oyuncu, Fransa'nın kültürel çeşitliliğini yansıtan projelerde aktif rol almaktadır. Diawara, oyunculuk yeteneğinin yanı sıra senaryo yazarlığı ve sahne çalışmalarıyla da sanat dünyasındaki etkinliğini sürdürmektedir. Özellikle yer aldığı başarılı yapımlar, onun Fransız popüler kültüründeki yerini sağlamlaştırmış ve uluslararası alanda da tanınmasına olanak tanımıştır. Sanatçının kariyeri, modern Fransız sinemasının çok kültürlü yapısını temsil eden önemli örneklerden biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Noom_Diawara_avp_2014.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Noom_Diawara_avp_2014.jpg",
@@ -2534,7 +2470,7 @@
         "aciklama": "Noom Diawara à l'avant-première de \"Qu'est-ce qu'on a fait au bon Dieu ?\" à Enghien-les-Bains",
         "konu": "Noom Diawara"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1978-efe-baltacigil-turk-cellist",
@@ -2547,7 +2483,6 @@
       "baslik": "Dünyaca Ünlü Türk Çellist Efe Baltacıgil'in Doğumu",
       "ozet": "Türk müzik dünyasının yetiştirdiği en önemli çellistlerden biri olan Efe Baltacıgil, 26 Aralık 1978 tarihinde İstanbul'da doğdu. Müzik eğitimine Türkiye'de başlayan sanatçı, yeteneğiyle kısa sürede dikkat çekerek kariyerini uluslararası platformlara taşıdı. Klasik müzik dünyasında kendine sağlam bir yer edinen Baltacıgil, özellikle orkestra performansları ve solistlik kariyeriyle tanınmaktadır.\n\nBaltacıgil, müzikal yolculuğunu uzun yıllardır yurt dışında sürdürmektedir. 2011 yılından itibaren Seattle Senfoni Orkestrası'nda baş çellist olarak görev alarak, Türk müzisyenlerin dünya çapındaki orkestralarda ulaştığı başarıların önemli bir temsilcisi haline gelmiştir. Hem oda müziği hem de senfonik eserlerdeki teknik ustalığı ve yorumuyla dünya genelinde pek çok prestijli sahnede yer alan sanatçı, günümüzde klasik müzik dünyasının saygın isimleri arasında yer almaktadır.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cello_front_side.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cello_front_side.jpg",
@@ -2561,7 +2496,7 @@
         "aciklama": "Cello, front and side view",
         "konu": "Viyolonsel"
       },
-      "bolge": "turkiye"
+      "durum": "yayinda"
     },
     {
       "id": "1979-fabian-carini-uruguayli-milli-futbolcu",
@@ -2574,8 +2509,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1979-adem-dursun-turk-futbolcu",
@@ -2588,8 +2523,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1980-jo-jung-suk-guney-koreli-oyuncu",
@@ -2602,7 +2537,6 @@
       "baslik": "Güney Koreli Oyuncu Jo Jung-suk'un Doğumu",
       "ozet": "Güney Koreli oyuncu Jo Jung-suk, 26 Aralık 1980 tarihinde Seul'de doğdu. Kariyerine tiyatro sahnelerinde başlayan sanatçı, zamanla televizyon ve sinema dünyasında Güney Kore'nin en tanınan yüzlerinden biri haline geldi. Özellikle televizyon dizilerindeki performanslarıyla geniş bir hayran kitlesi edinen oyuncu, oyunculuk yeteneği ve karizmatik duruşuyla dikkat çekmektedir.\n\nJo Jung-suk, özellikle Oh My Ghostess gibi popüler yapımlarda sergilediği başarılı oyunculukla uluslararası düzeyde de tanınırlık kazandı. Güney Kore eğlence sektörünün önemli bir figürü olarak kabul edilen sanatçı, hem dramatik hem de komedi türündeki projelerde gösterdiği çok yönlü performanslarla sektördeki yerini sağlamlaştırmıştır. Bugün Güney Kore sinemasının ve televizyon dünyasının önde gelen isimlerinden biri olarak kariyerini sürdürmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Jo_Jung-suk_in_June_2024_02.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Jo_Jung-suk_in_June_2024_02.png",
@@ -2616,7 +2550,7 @@
         "aciklama": "[4K] 조정석·이주명·한선화·신승호 이 조합 찬성행😍 I 영화 ‘파일럿’ 제작보고회 포토타임",
         "konu": "Jo Jung-suk"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1980-li-hongli-cinli-halterci",
@@ -2629,8 +2563,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1981-shu-aib-walters-guney-afrikali-futbolcu",
@@ -2643,8 +2577,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1982-time-dergisi-yilin-adami-listesine-ilk-kez",
@@ -2672,7 +2606,6 @@
       "baslik": "Japon Sinemasının Başarılı İsmi Shun Oguri'nin Doğumu",
       "ozet": "Shun Oguri, 26 Aralık 1982 tarihinde Japonya'nın Kodaira şehrinde dünyaya gelmiş, kariyerine çocuk yaşlarda adım atmış önemli bir Japon oyuncu ve seslendirme sanatçısıdır. Uzun yıllara yayılan kariyeri boyunca hem televizyon dizilerinde hem de sinema filmlerinde canlandırdığı karakterlerle geniş bir hayran kitlesine ulaşmıştır. Özellikle dramatik rollerdeki başarısı ve çok yönlü oyunculuk yeteneği ile Japonya'nın en tanınmış sanatçılarından biri haline gelmiştir.\n\nOyunculuğunun yanı sıra seslendirme sanatçılığı alanında da önemli işlere imza atan Oguri, animasyon dünyasında karakterlere ses vererek performansını farklı bir boyuta taşımıştır. Seslendirme, bir oyuncunun beden dilini kullanmadan sadece ses tonu, vurgu ve duygu aktarımıyla bir karaktere hayat vermesini gerektiren zorlu bir sanat dalıdır. Shun Oguri, bu alandaki yetkinliğiyle hem kurgusal karakterlere derinlik kazandırmış hem de Japon eğlence sektöründeki yerini sağlamlaştırmıştır. Bugün hem beyaz perdede hem de seslendirme stüdyolarında aktif olarak çalışmalarını sürdüren sanatçı, Japon popüler kültürünün uluslararası alanda tanınan yüzlerinden biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Shun_Oguri_portrait_from_TIFF_2026.jpg/960px-Shun_Oguri_portrait_from_TIFF_2026.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Shun_Oguri_portrait_from_TIFF_2026.jpg/500px-Shun_Oguri_portrait_from_TIFF_2026.jpg",
@@ -2686,7 +2619,7 @@
         "aciklama": "Shun Oguri at the screening of \"Bad Lieutenant: Tokyo\" at the 2026 Toronto International Film Festival.",
         "konu": "Shun Oguri"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1982-david-logan-polonyali-milli-basketbolcu",
@@ -2699,8 +2632,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1982-roxanne-pallett-ingiliz-oyuncu-ve-sarkici",
@@ -2712,7 +2645,6 @@
       "baslik": "İngiliz Oyuncu ve Şarkıcı Roxanne Pallett'in Doğumu",
       "ozet": "İngiliz oyuncu ve şarkıcı Roxanne Pallett, 26 Aralık 1982 tarihinde İngiltere'nin Cumbria bölgesindeki Carlisle şehrinde dünyaya geldi. Kariyerine televizyon dünyasında adım atan Pallett, özellikle 2005 ile 2008 yılları arasında ITV kanalında yayınlanan popüler pembe dizi Emmerdale'de canlandırdığı Jo Stiles karakteriyle geniş kitlelerce tanındı. Oyunculuk kariyerini televizyon dizileriyle sınırlı tutmayan sanatçı, Lake Placid 3, Wrong Turn 6: Last Resort ve Devil's Tower gibi çeşitli korku filmlerinde de rol alarak sinema dünyasında kendine yer edindi.\n\nOyunculuğunun yanı sıra televizyon ekranlarında sıkça görülen bir isim olan Pallett, kariyeri boyunca pek çok reality şov programında yer alarak popüler kültürdeki görünürlüğünü artırdı. Celebrity Stars in Their Eyes, Dancing on Ice ve Celebrity Big Brother gibi izlenme oranları yüksek yapımlarda boy gösteren sanatçı, hem oyunculuk performansları hem de katıldığı bu tür televizyon projeleriyle İngiliz medya sektöründe dikkat çeken figürlerden biri haline geldi.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Roxanne_Pallett_%28cropped%29.jpg/960px-Roxanne_Pallett_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Roxanne_Pallett_%28cropped%29.jpg/500px-Roxanne_Pallett_%28cropped%29.jpg",
@@ -2726,7 +2658,7 @@
         "aciklama": "Roxanne at the Star Ball Manchester",
         "konu": "Roxanne Pallett"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1983-alexander-wang-amerikali-moda-tasarimcisi",
@@ -2738,7 +2670,6 @@
       "baslik": "Moda Dünyasının Modern İsmi: Alexander Wang",
       "ozet": "Modern moda dünyasının önde gelen isimlerinden biri olan Alexander Wang, 26 Aralık 1983 tarihinde doğdu. Kariyerine kendi adını taşıyan markasını 2005 yılında kurarak başlayan Wang, kısa sürede özgün tarzıyla dikkatleri üzerine çekmeyi başardı. Özellikle 2008 yılında kazandığı CFDA/Vogue Moda Fonu ödülü, tasarımcının uluslararası arenada tanınmasını sağlayan dönüm noktalarından biri oldu. Tasarımlarında kentsel yaşamın dinamiklerini yansıtan Wang, siyah rengi merkezine alan estetik anlayışıyla moda dünyasında kendine has bir yer edindi.\n\nWang'in yeteneği, sadece kendi markasıyla sınırlı kalmadı. 2012 ile 2015 yılları arasında köklü moda evi Balenciaga'da yaratıcı yönetmen olarak görev alarak, geleneksel lüks moda anlayışına kendi modern dokunuşlarını kattı. Sokak modası ile yüksek modayı birleştiren yaklaşımı, günümüz giyim tarzları üzerinde önemli bir etki yarattı. Bugün hem kendi markasıyla hem de sektöre kattığı yenilikçi vizyonla, çağdaş moda tasarımının en etkili figürlerinden biri olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Alexander_Wang_Photo_by_Ed_Kavishe_Fashion_Wire_Press.jpg/960px-Alexander_Wang_Photo_by_Ed_Kavishe_Fashion_Wire_Press.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Alexander_Wang_Photo_by_Ed_Kavishe_Fashion_Wire_Press.jpg/500px-Alexander_Wang_Photo_by_Ed_Kavishe_Fashion_Wire_Press.jpg",
@@ -2752,7 +2683,7 @@
         "aciklama": "Alexander Wang at the 2009 Victoria's Secret Fashion Show.",
         "konu": "Alexander Wang"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1983-hideo-okamoto-japon-eski-futbolcu",
@@ -2765,8 +2696,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1983-jean-emmanuel-effa-owona-kamerunlu-futbolcu",
@@ -2778,8 +2709,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1984-alex-schwazer-italyan-yurume-sporcusu",
@@ -2793,7 +2724,6 @@
       "baslik": "Olimpiyat Şampiyonu Yürüyüşçü Alex Schwazer",
       "ozet": "İtalyan atlet Alex Schwazer, 26 Aralık 1984 tarihinde İtalya'nın Sterzing kentinde doğdu. Kariyerine yürüme branşında başlayan Schwazer, özellikle uzun mesafe yarışlarındaki başarısıyla uluslararası arenada dikkat çeken bir isim haline geldi. Sporcunun kariyerindeki en önemli dönüm noktalarından biri, 2008 Pekin Yaz Olimpiyatları'nda 50 kilometre yürüyüş branşında elde ettiği altın madalya oldu. Bu yarışta sergilediği performansla aynı zamanda yeni bir Olimpiyat rekorunun da sahibi oldu. Dünya Şampiyonaları'nda da madalyalar kazanan Schwazer, 2005 ve 2007 yıllarında podyuma çıkarak İtalyan atletizminin önemli temsilcilerinden biri olduğunu kanıtladı. 2010 yılında ise 20 kilometre yürüyüşte kırdığı İtalya rekoru ile uzun yıllar geçilemeyen dereceleri geride bırakarak formunu koruduğunu gösterdi. Spor hayatı boyunca hem ulusal hem de uluslararası düzeyde birçok başarıya imza atan Schwazer, yürüme sporunun dünyadaki tanınmış figürlerinden biri olarak kabul edilmektedir.",
       "kategori": "Spor",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Alex-Schwazer2.jpg/960px-Alex-Schwazer2.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Alex-Schwazer2.jpg/500px-Alex-Schwazer2.jpg",
@@ -2807,7 +2737,7 @@
         "aciklama": "Alex Schwazer in action during the 20km racewalking italian championship in Borgo Valsugana",
         "konu": "Alex Schwazer"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1984-ahmed-barusso-ganali-futbolcu",
@@ -2820,7 +2750,6 @@
       "baslik": "Ganalı Futbolcu Ahmed Barusso'nun Doğumu",
       "ozet": "Ganalı eski orta saha oyuncusu Ahmed Apimah Barusso, 26 Aralık 1984 tarihinde doğdu. Futbol kariyerine henüz 18 yaşındayken İtalya'nın Manfredonia takımında başlayan Barusso, burada geçirdiği üç sezon boyunca iki şampiyonluk yaşayarak dikkatleri üzerine çekti. 2006-2007 sezonunda Serie B ekiplerinden Rimini'ye transfer olması, kariyerindeki yükselişin önemli bir adımı oldu. Rimini'de sergilediği başarılı performans sayesinde İtalya'nın köklü kulüplerinden AS Roma'nın transfer listesine girdi ve bu kulüple profesyonel sözleşme imzaladı. Barusso, kariyerinin ilerleyen dönemlerinde farklı takımlara kiralık olarak gönderildi. Bu süreçte 2008 yılında Türkiye'ye gelerek Galatasaray forması giydi. Sarı-kırmızılı ekipte geçirdiği dönemde UEFA Kupası'nda Bayer Leverkusen'e karşı attığı golle hatırlanan oyuncu, sezon sonunda Roma'ya geri döndü. Gana millî takımı ile 2008 Afrika Uluslar Kupası'nda da mücadele eden Barusso, orta sahadaki fiziksel gücü ve oyun tarzıyla kariyeri boyunca çeşitli İtalyan kulüplerinde görev aldı.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ahmed_Barusso_Colorno_2019.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ahmed_Barusso_Colorno_2019.jpg",
@@ -2834,7 +2763,7 @@
         "aciklama": "Ahmed Barusso in Colorno before the game with Bagnolese on 17 November 2019",
         "konu": "Ahmed Barusso"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1985-kunimitsu-sekiguchi-japon-milli-futbolcu",
@@ -2847,8 +2776,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1985-beth-behrs-amerikali-aktris-ve-yazar",
@@ -2860,7 +2789,6 @@
       "baslik": "2 Broke Girls Dizisinin Yıldızı Beth Behrs Doğdu",
       "ozet": "Televizyon dünyasının sevilen isimlerinden biri olan Beth Behrs, 26 Aralık 1985 tarihinde Amerika Birleşik Devletleri'nde dünyaya geldi. Kariyerine 2009 yılında rol aldığı American Pie Presents: The Book of Love filmiyle adım atan Behrs, geniş kitlelerce tanınmasını sağlayan asıl çıkışını CBS kanalında yayınlanan 2 Broke Girls dizisindeki Caroline Channing karakteriyle gerçekleştirdi. Altı sezon boyunca devam eden bu yapım, ona çeşitli ödül adaylıkları kazandırarak oyunculuk kariyerinde önemli bir yer edindi.\n\nBehrs, oyunculuk yeteneğinin yanı sıra seslendirme sanatçılığı ve yazarlık gibi farklı alanlarda da faaliyet göstermektedir. Canavarlar Üniversitesi gibi animasyon projelerinde seslendirme yapmış, The Neighbourhood gibi popüler sitcomlarda rol almıştır. Sanat çalışmalarının dışında sosyal sorumluluk projelerine de büyük önem veren Behrs, cinsel saldırı mağdurlarına destek sağlamak amacıyla kurulan SheHerdPower Vakfı'nın kurucusudur. Hem ekran önündeki performansları hem de toplumsal duyarlılığıyla tanınan sanatçı, günümüzde hem oyunculuk hem de yazarlık kariyerini sürdürmeye devam etmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Beth_Behrs_at_the_38th_People%27s_Choice_Award_%28cropped%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Beth_Behrs_at_the_38th_People%27s_Choice_Award_%28cropped%29.jpg",
@@ -2874,7 +2802,7 @@
         "aciklama": "Kat Dennings and Beth Behrs on the red carpet at the 38th People's Choice Awards on January 11, 2012, at the Nokia Theatre in Los Angeles, California. (JJ Duncan/ Zimbio.com)",
         "konu": "Beth Behrs"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1985-christoph-schechinger-alman-oyuncu",
@@ -2886,8 +2814,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1986-dunyanin-nufusu-5-milyara-ulasti",
@@ -2911,8 +2839,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1986-kit-harington-ingiliz-televizyon-ve-sinema-oyuncusu",
@@ -2924,8 +2852,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1986-mukerrem-selen-soyder-turk-model-ve-2007",
@@ -2937,8 +2865,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1986-hugo-lloris-fransiz-kaleci",
@@ -2952,7 +2880,6 @@
       "baslik": "Fransız Kaleci Hugo Lloris'in Doğumu",
       "ozet": "Fransız futbolunun modern dönemdeki en başarılı kalecilerinden biri olarak kabul edilen Hugo Lloris, 26 Aralık 1986 tarihinde Fransa'nın Nice kentinde doğdu. Kariyerine ülkesinde başlayan Lloris, uzun yıllar boyunca hem kulüp düzeyinde hem de Fransa Milli Takımı'nda gösterdiği performansla dünya futbolunun önde gelen isimleri arasına adını yazdırdı. Özellikle refleksleri, oyun kurma becerisi ve liderlik vasıflarıyla tanınan Lloris, uzun süre Fransa Milli Takımı'nın kaptanlığını üstlenerek ülkesinin uluslararası arenadaki başarılarında kilit rol oynadı.\n\nFutbolun en özelleşmiş mevkisi olan kalecilik pozisyonunda, sadece topu kurtarmakla kalmayıp aynı zamanda savunmayı organize etme ve oyunun yönünü belirleme konularındaki yeteneğiyle öne çıktı. Kariyerinin büyük bir bölümünü Avrupa'nın üst düzey liglerinde geçiren Lloris, modern kalecilik anlayışının temsilcilerinden biri olarak kabul edilir. Sahadaki soğukkanlı duruşu ve kritik anlardaki müdahaleleriyle hem taraftarların hem de futbol otoritelerinin takdirini kazanan Lloris, futbol dünyasında kalıcı bir iz bırakmıştır.",
       "kategori": "Spor",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lloris_2018_%28cropped%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lloris_2018_%28cropped%29.jpg",
@@ -2966,7 +2893,7 @@
         "aciklama": "Lloris at the 2018 World Cup",
         "konu": "Hugo Lloris"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1986-yuta-mikado-japon-futbolcu",
@@ -2979,8 +2906,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1986-joe-alexander-amerikali-profesyonel-basketbolcu",
@@ -2993,7 +2920,6 @@
       "baslik": "Basketbolcu Joe Alexander'ın Doğumu",
       "ozet": "Amerikalı profesyonel basketbolcu Joe Alexander, 26 Aralık 1986 tarihinde dünyaya geldi. Kariyerine Amerika Birleşik Devletleri'nde başlayan Alexander, basketbol yetenekleriyle dikkat çekerek profesyonel spor dünyasında kendine yer edindi. Özellikle üniversite yıllarındaki performansıyla spor otoritelerinin ilgisini çeken oyuncu, daha sonraki yıllarda kariyerini farklı liglerde sürdürerek uluslararası bir basketbolcu kimliği kazandı.\n\nAlexander, profesyonel kariyeri boyunca İsrail Basketbol Ligi gibi çeşitli liglerde mücadele ederek deneyim kazandı. Hapoel Holon gibi takımlarda forma giyen oyuncu, saha içindeki atletizmi ve oyun kurma becerileriyle tanınmaktadır. Bir sporcu olarak kariyerini farklı coğrafyalarda devam ettirmesi, onun basketbol dünyasındaki çok yönlülüğünü ve uyum sağlama yeteneğini göstermektedir. Joe Alexander, günümüzde basketbol kariyerine katkı sağlamaya devam eden profesyonel bir sporcu olarak anılmaktadır.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Joe_Alexander.JPG",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Joe_Alexander.JPG",
@@ -3007,7 +2933,7 @@
         "aciklama": "Joe Alexander at the 2008 NCAA Tournament",
         "konu": "Joe Alexander"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1986-dario-bottinelli-arjantinli-futbolcu",
@@ -3020,8 +2946,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1986-charles-templon-fransiz-sinema-dizi-ve-tiyatro",
@@ -3033,7 +2959,6 @@
       "baslik": "Fransız Oyuncu Charles Templon'un Doğumu",
       "ozet": "Fransız sinema, dizi ve tiyatro dünyasının tanınan isimlerinden biri olan Charles Templon, 26 Aralık 1986 tarihinde Fransa'nın başkenti Paris'te doğdu. Sanat hayatına genç yaşlarda adım atan Templon, kariyeri boyunca hem beyaz perdede hem de televizyon ekranlarında çeşitli projelerde yer alarak oyunculuk yeteneğini sergileme fırsatı buldu. Özellikle Fransız izleyicisi tarafından yakından takip edilen yapımlardaki performanslarıyla dikkat çeken sanatçı, tiyatro sahnelerinde de aktif bir rol üstlenerek çok yönlü bir kariyer profili çizdi. Modern Fransız oyunculuk geleneğinin bir temsilcisi olarak, yer aldığı projelerle sanat dünyasındaki yerini sağlamlaştıran Templon, günümüzde de farklı disiplinlerdeki çalışmalarını sürdürmeye devam etmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Charles_Templon_2018.jpg/960px-Charles_Templon_2018.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Charles_Templon_2018.jpg/500px-Charles_Templon_2018.jpg",
@@ -3047,7 +2972,7 @@
         "aciklama": "Charles Templon en 2018",
         "konu": "Charles Templon"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1987-emin-sermiti-tunuslu-futbolcu",
@@ -3060,7 +2985,6 @@
       "baslik": "Tunuslu Futbolcu Emin Şermiti'nin Doğumu",
       "ozet": "Tunuslu futbolcu Emin Şermiti, 26 Aralık 1987 tarihinde dünyaya gelmiştir. Kariyerine ülkesinde başlayan Şermiti, özellikle hücum hattındaki yetenekleriyle dikkat çekerek uluslararası arenada Tunus futbolunu temsil eden isimlerden biri haline gelmiştir. Futbol hayatı boyunca Avrupa'nın çeşitli liglerinde ve farklı kulüplerde forma giyerek deneyim kazanmış, özellikle FC Zürich gibi takımlardaki performansıyla tanınmıştır. Tunus millî takımının da formasını terleten oyuncu, ülkesinin futbol tarihinde önemli bir yere sahip olmuştur. Şermiti'nin kariyeri, Tunuslu oyuncuların Avrupa futboluna entegrasyonu ve uluslararası düzeyde rekabet edebilme kapasiteleri açısından örnek teşkil eden bir süreç olarak değerlendirilebilir. Profesyonel futbolculuk kariyerini farklı coğrafyalarda sürdüren Şermiti, hem kulüp düzeyindeki başarıları hem de millî formayla sergilediği oyunla futbolseverlerin hafızasında yer edinmiştir.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Amine_Chermiti_-_Hertha_BSC_Berlin_%282%29.jpg/960px-Amine_Chermiti_-_Hertha_BSC_Berlin_%282%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Amine_Chermiti_-_Hertha_BSC_Berlin_%282%29.jpg/500px-Amine_Chermiti_-_Hertha_BSC_Berlin_%282%29.jpg",
@@ -3074,7 +2998,7 @@
         "aciklama": "de:Amine Chermiti – de:Hertha BSC Berlin (2)",
         "konu": "Emin Şermiti"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1987-wallace-reis-brezilyali-futbolcu",
@@ -3087,8 +3011,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1988-kultur-ve-sanat-buyuk-odulu-sinema-alanindaki",
@@ -3126,8 +3050,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1988-etien-velikonja-sloven-milli-futbolcu",
@@ -3140,7 +3064,6 @@
       "baslik": "Sloven Futbolcu Etien Velikonja'nın Doğumu",
       "ozet": "Slovenya futbolunun tanınan isimlerinden biri olan Etien Velikonja, 26 Aralık 1988 tarihinde dünyaya geldi. Kariyerine forvet pozisyonunda başlayan Velikonja, ülkesinin futbol sahnesinde önemli bir figür haline gelerek hem yerel liglerde hem de uluslararası arenada yeteneklerini sergileme fırsatı buldu. Futbol hayatı boyunca farklı kulüplerde görev alarak hücum hattındaki etkinliğiyle dikkat çeken oyuncu, Slovenya millî takımının formasını da terleterek ülkesini temsil etti. Profesyonel kariyerini forvet olarak sürdüren Velikonja, özellikle gol yollarındaki becerisi ve oyun zekasıyla tanınmıştır. Kariyerinin ilerleyen dönemlerinde farklı Avrupa liglerinde de şansını deneyen futbolcu, Slovenya futbolunun gelişimine katkı sağlayan isimler arasında yer almaktadır. Spor kariyerini noktalayan Velikonja, bugün hem Slovenya'da hem de forma giydiği diğer ülkelerde futbolseverler tarafından hatırlanan bir sporcu olarak anılmaktadır.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Etien_Velikonja_2013.jpg/960px-Etien_Velikonja_2013.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Etien_Velikonja_2013.jpg/500px-Etien_Velikonja_2013.jpg",
@@ -3154,7 +3077,7 @@
         "aciklama": "14/01/13 Cardiff DVP v Barnet, Cardiff City Stadium, Cardiff, Wales",
         "konu": "Etien Velikonja"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1989-yohan-blake-jamaikali-kisa-mesafe-kosucusu",
@@ -3166,7 +3089,6 @@
       "baslik": "Dünyaca Ünlü Jamaikalı Atlet Yohan Blake Doğdu",
       "ozet": "Atletizm dünyasının en hızlı isimlerinden biri olarak kabul edilen Yohan Blake, 26 Aralık 1989 tarihinde Jamaika'nın St James bölgesinde dünyaya geldi. Kariyeri boyunca 100 ve 200 metre branşlarında gösterdiği üstün performansla dikkatleri üzerine çeken Blake, özellikle kısa mesafe koşularındaki hızıyla spor tarihine adını yazdırdı. Genç yaşta başladığı atletizm kariyerinde kısa sürede dünya çapında bir başarı grafiği yakaladı.\n\nBlake'in kariyerindeki en önemli dönüm noktalarından biri, 2011 Dünya Atletizm Şampiyonası'nda 100 metrede elde ettiği birincilik oldu. Bu başarısının ardından 2012 Yaz Olimpiyatları'nda sergilediği performansla gümüş madalyaya uzanan atlet, 9.75 saniyelik derecesiyle kişisel rekorunu egale etti. Daha sonra katıldığı Diamond League yarışlarında 9.69 saniyelik derecesiyle Tyson Gay gibi önemli rakiplerini geride bırakarak dünyanın en hızlı atletleri arasındaki yerini sağlamlaştırdı. Blake, günümüzde de atletizm dünyasında hız ve disiplin denince akla gelen ilk isimlerden biri olmaya devam etmektedir.",
       "kategori": "Spor",
-      "durum": "yayinda",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yohan_Blake_Daegu_2011.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yohan_Blake_Daegu_2011.jpg",
@@ -3180,7 +3102,7 @@
         "aciklama": "Yohan Blake during 2011 World championships Athletics in Daegu",
         "konu": "Yohan Blake"
       },
-      "bolge": "dunya"
+      "durum": "yayinda"
     },
     {
       "id": "1989-keita-tanaka-japon-futbolcu",
@@ -3192,7 +3114,6 @@
       "baslik": "Japon Futbolcu Keita Tanaka'nın Doğum Günü",
       "ozet": "Japonya'nın futbol dünyasında yer alan profesyonel oyuncu Keita Tanaka, 26 Aralık 1989 tarihinde doğdu. Kariyeri boyunca Japonya'nın çeşitli kulüplerinde orta saha ve hücum bölgelerinde görev alan Tanaka, ülkesindeki futbol liglerinde edindiği tecrübelerle tanınmaktadır. Japon futbolunun disiplinli yapısını yansıtan oyun tarzıyla dikkat çeken Tanaka, profesyonel kariyerini farklı takımlarda sürdürerek spor hayatına devam etmiştir. Tanaka'nın futbol yolculuğu, Japonya'daki yerel liglerin rekabetçi ortamında şekillenmiş ve oyuncunun teknik becerilerinin gelişmesine katkı sağlamıştır. Sporcunun kariyeri, Japon futbolunun gelişim sürecinde yer alan birçok profesyonel oyuncu gibi, disiplin ve istikrar üzerine kurulu bir çizgide ilerlemiştir.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Keita_Tanaka.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Keita_Tanaka.png",
@@ -3206,7 +3127,7 @@
         "aciklama": "Keita Tanaka",
         "konu": "Keita Tanaka"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1989-koray-sanli-turk-futbolcu",
@@ -3218,8 +3139,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1989-helder-tavares-yesil-burunlu-milli-futbolcu",
@@ -3231,8 +3152,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1990-aaron-ramsey-ingiliz-futbolcu",
@@ -3244,8 +3165,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1990-denis-cerisev-rus-milli-futbolcu",
@@ -3257,8 +3178,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1990-andy-biersack-amerikali-sarkici-ve-piyanist",
@@ -3270,7 +3191,6 @@
       "baslik": "Black Veil Brides Grubunun Kurucusu Andy Biersack Doğdu",
       "ozet": "Amerikalı müzisyen ve vokalist Andrew Dennis Biersack, 26 Aralık 1990 tarihinde Ohio eyaletinin Cincinnati şehrinde dünyaya geldi. Müzik kariyerine genç yaşlarda başlayan Biersack, özellikle rock müziği dünyasında geniş bir hayran kitlesine ulaşan Black Veil Brides grubunun kurucu üyelerinden biri olarak tanınmaktadır. 2006 yılında Delhi, Ohio'da temelleri atılan grup, Biersack'in kendine has vokal tarzı ve sahne performansıyla kısa sürede dikkatleri üzerine çekmeyi başardı.\n\nBiersack, Black Veil Brides'ın kuruluşundan bu yana grupta yer alan tek orijinal üye olma özelliğini taşımaktadır. Grubun hem vokalistliğini üstlenen hem de şarkı yazım süreçlerinde aktif rol oynayan sanatçı, modern rock ve metalcore türlerini harmanlayan tarzıyla müzik dünyasında önemli bir figür haline gelmiştir. Müzikal çalışmalarının yanı sıra piyanist kimliğiyle de bilinen Biersack, grubunun başarısında ve müzikal kimliğinin şekillenmesinde merkezi bir rol oynamıştır.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Black_Veil_Brides_January_2013_30_cropped.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Black_Veil_Brides_January_2013_30_cropped.jpg",
@@ -3284,7 +3204,7 @@
         "aciklama": "Concierto de la banda Black Veil Brides el 25 de enero de 2013 en Nueva York. En la imagen: Andy Biersack.",
         "konu": "Andy Biersack"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1990-takamitsu-tomiyama-japon-futbolcu",
@@ -3296,8 +3216,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1990-gakuji-ota-japon-futbolcu",
@@ -3309,8 +3229,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1990-jon-bellion-amerikali-sarkici-sarki-yazari-yapimci-ve",
@@ -3322,7 +3242,6 @@
       "baslik": "Amerikalı Müzisyen Jon Bellion'un Doğumu",
       "ozet": "Modern pop ve hip-hop müziğinin çok yönlü isimlerinden biri olan Jon Bellion, 26 Aralık 1990 tarihinde Amerika Birleşik Devletleri'nin New York eyaletine bağlı Long Island bölgesinde dünyaya geldi. Müzik kariyerine genç yaşlarda adım atan Bellion, sadece kendi şarkılarını seslendirmekle kalmayıp aynı zamanda başarılı bir yapımcı ve söz yazarı olarak da sektörde kendine sağlam bir yer edindi. Kariyerinin ilk dönemlerinde yayınladığı mixtape çalışmalarıyla dikkatleri üzerine çeken sanatçı, kendine has prodüksiyon tarzı ve türler arası geçişleri ustalıkla kullanan müzikal kimliğiyle tanınmaktadır. Visionary Music Group bünyesinde çalışmalarını sürdüren Bellion, özellikle dijital platformlarda geniş bir dinleyici kitlesine ulaşmayı başarmıştır. Sanatçı, hem solo projeleriyle hem de diğer müzisyenler için hazırladığı bestelerle çağdaş müzik dünyasında etkili bir figür haline gelmiştir. Kendi şarkı yazma sürecindeki titizliği ve sahne performanslarındaki enerjisiyle bilinen Bellion, günümüzde popüler müziğin üretim aşamalarında önemli bir yaratıcı güç olarak kabul edilmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Jon_Bellion_live_in_Long_Island%2C_New_York_2019.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Jon_Bellion_live_in_Long_Island%2C_New_York_2019.jpg",
@@ -3336,7 +3255,7 @@
         "aciklama": "Jon Bellion closes his tour performing Good Things Fall Apart from his collaboration with Illenium on his Glory Sound Prep Tour in his hometown of Long Island, New York on August 10th, 2019!",
         "konu": "Jon Bellion"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1990-cory-jefferson-amerikali-profesyonel-basketbolcu",
@@ -3348,7 +3267,6 @@
       "baslik": "Basketbolcu Cory Jefferson'ın Doğum Günü",
       "ozet": "Amerikalı profesyonel basketbolcu Cory Allen Jefferson, 26 Aralık 1990 tarihinde dünyaya gelmiştir. Uzun yıllardır profesyonel basketbol kariyerini sürdüren Jefferson, özellikle 2,06 metrelik boyu ve fiziksel özellikleriyle dikkat çeken bir sporcudur. Kariyeri boyunca farklı liglerde ve takımlarda forma giyerek basketbol dünyasında kendine yer edinmiştir. Basketbol sahalarındaki performansı ve fiziksel avantajlarıyla tanınan Jefferson, profesyonel spor hayatına çeşitli ülkelerde devam etmiştir. Özellikle Liga ACB gibi Avrupa'nın önemli liglerinde mücadele ederek uluslararası bir kariyer profili çizmiştir. Sporcunun basketbol dünyasındaki varlığı, özellikle uzun forvet pozisyonundaki katkılarıyla takip edilmektedir.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cory_Jefferson_34_AX_Armani_Exchange_Olimpia_Milan_20171130.jpg/960px-Cory_Jefferson_34_AX_Armani_Exchange_Olimpia_Milan_20171130.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cory_Jefferson_34_AX_Armani_Exchange_Olimpia_Milan_20171130.jpg/500px-Cory_Jefferson_34_AX_Armani_Exchange_Olimpia_Milan_20171130.jpg",
@@ -3362,7 +3280,7 @@
         "aciklama": "Cory Jefferson 34 AX Armani Exchange Olimpia Milan 20171130",
         "konu": "Cory Jefferson"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1991-sosyaldemokrat-halkci-parti-milletvekili-mahmut-alinak-gecenlerde",
@@ -3401,7 +3319,6 @@
       "baslik": "Amerikalı Oyuncu Eden Sher'in Doğum Günü",
       "ozet": "Amerikalı oyuncu Eden Rebecca Sher, 26 Aralık 1991 tarihinde Kaliforniya'nın Los Angeles şehrinde dünyaya geldi. Kariyerine genç yaşta adım atan Sher, televizyon dünyasında özellikle komedi türündeki yapımlarda gösterdiği performanslarla tanınan bir isim haline geldi. Oyunculuk yeteneğiyle geniş kitlelerin beğenisini kazanan sanatçı, özellikle ABC kanalında uzun yıllar yayınlanan The Middle adlı sitcom dizisinde canlandırdığı Sue Heck karakteriyle hafızalara kazındı. Bu rol, onun hem eleştirmenlerden olumlu not almasını sağladı hem de geniş bir hayran kitlesine ulaşmasına yardımcı oldu. The Middle öncesinde Sons and Daughters dizisinde hayat verdiği Carrie Fenton karakteriyle de dikkatleri üzerine çeken Sher, televizyon kariyerini başarıyla sürdürdü. Farklı projelerde yer alarak oyunculuk yelpazesini genişleten sanatçı, günümüzde de çeşitli yapımlarda yer almaya ve eğlence sektöründeki çalışmalarına devam etmektedir.",
       "kategori": "Sanat",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Eden_Sher_at_the_2025_Edinburgh_Festival_Fringe-02_%28cropped%29.jpg/960px-Eden_Sher_at_the_2025_Edinburgh_Festival_Fringe-02_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Eden_Sher_at_the_2025_Edinburgh_Festival_Fringe-02_%28cropped%29.jpg/500px-Eden_Sher_at_the_2025_Edinburgh_Festival_Fringe-02_%28cropped%29.jpg",
@@ -3415,7 +3332,7 @@
         "aciklama": "Eden Sher at the 2025 Edinburgh Festival Fringe",
         "konu": "Eden Sher"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1992-ankara-haydarpasa-hattindaki-ilk-elektrikli-tren-hizmete-girdi",
@@ -3453,7 +3370,6 @@
       "baslik": "Polonyalı Güreşçi Arkadiusz Kułynycz'in Doğumu",
       "ozet": "Polonyalı grekoromen stil güreşçisi Arkadiusz Kułynycz, 26 Aralık 1992 tarihinde dünyaya geldi. Kariyerini 87 kilogram kategorisinde sürdüren Kułynycz, uluslararası arenada elde ettiği başarılarla dikkat çeken bir sporcudur. Özellikle teknik becerisi ve disiplinli çalışma tarzıyla tanınan sporcu, Polonya güreşinin modern dönemdeki önemli temsilcilerinden biri olarak kabul edilmektedir. Kułynycz, kariyeri boyunca katıldığı pek çok turnuvada ülkesini başarıyla temsil ederek madalya kürsüsünde yer almayı başarmıştır. 2019 yılında düzenlenen Avrupa Oyunları'nda sergilediği performansla bronz madalyanın sahibi olan güreşçi, bu başarısını 2021 Dünya Güreş Şampiyonası'nda da tekrarlayarak uluslararası düzeydeki istikrarını kanıtlamıştır. Grekoromen stilin zorlu rekabet ortamında, özellikle 87 kilogramda gösterdiği mücadeleci kimliğiyle tanınan Kułynycz, günümüzde de aktif spor kariyerine devam etmektedir. Sporcunun elde ettiği bu dereceler, hem Polonya'daki güreş camiası için hem de uluslararası güreş otoriteleri nezdinde önemli bir yere sahiptir.",
       "kategori": "Spor",
-      "durum": "elendi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Arkadiusz_Ku%C5%82ynycz_2.JPG/960px-Arkadiusz_Ku%C5%82ynycz_2.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Arkadiusz_Ku%C5%82ynycz_2.JPG/500px-Arkadiusz_Ku%C5%82ynycz_2.JPG",
@@ -3467,7 +3383,7 @@
         "aciklama": "Picture from the 2021 World Wrestling Championships in Oslo, Norway – Day 8",
         "konu": "Arkadiusz Kułynycz"
       },
-      "bolge": "dunya"
+      "durum": "elendi"
     },
     {
       "id": "1993-mert-demir-turk-sarkici-soz-yazari-yapimci",
@@ -3479,8 +3395,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1994-37-aydinin-madimak-otelinde-yakilmasiyla-ilgili-sivas",
@@ -3533,8 +3449,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1996-tbmm-susurluk-komisyonuna-bilgi-veren-milli-istihbarat",
@@ -3563,8 +3479,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2003-iranin-kirman-eyaletinde-6-6-buyuklugunde-deprem",
@@ -3603,8 +3519,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2004-hint-okyanusu-tabaninda-meydana-gelen-9-1",
@@ -4008,7 +3924,7 @@
     "url": "https://tr.wikipedia.org/wiki/26_Aral%C4%B1k",
     "revid": 38772900
   },
-  "guncelleme": "2026-12-16T02:00:17.942Z",
+  "guncelleme": "2026-12-16T16:49:51.510Z",
   "haberler": [
     {
       "id": "2025-haber-2464646",
@@ -4022,15 +3938,15 @@
         "url": "https://www.cumhuriyet.com.tr/turkiye/akp-yeni-yilin-ilk-haftasinda-site-aidatlariyla-ilgili-torba-kanun-teklifini-tbmm-ye-sunmaya-hazirlaniyor-mahkemeler-icin-e-tebligat-teklifi-2464646"
       },
       "konular": [
-        "Türkiye Büyük Millet Meclisi",
         "Adalet ve Kalkınma Partisi",
-        "Siyaset"
+        "Türkiye Büyük Millet Meclisi",
+        "Aidat"
       ],
       "yayin": "2025-12-26T09:44:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Meclise sunulacak yeni torba kanun teklifinin detayları belli oldu",
-      "ozet": "İktidar partisi, yeni yılın ilk günlerinde Türkiye Büyük Millet Meclisi Başkanlığına yeni bir yasal düzenleme sunmayı planladı. Hazırlanan torba kanun teklifi kapsamında, konut sitelerinde uygulanan aidat bedellerinin aşırı yükselmesinin engellenmesi ve denetim altına alınması hedeflendi. Ayrıca teklif içerisinde mahkemelerin işleyişine yönelik e-tebligat sistemini kapsayan düzenlemelere de yer verildi.",
+      "baslik": "Yeni yasama döneminde aidat düzenlemesi ve e-tebligat gündemde",
+      "ozet": "İktidar partisi, yeni yılın ilk günlerinde Türkiye Büyük Millet Meclisi'ne sunulmak üzere kapsamlı bir kanun teklifi hazırladı. Söz konusu düzenleme, konut sitelerindeki aidat bedellerinin aşırı yükselmesini engellemeye yönelik denetim mekanizmalarını içeriyor. Ayrıca yargı süreçlerini hızlandırmak amacıyla mahkemeler için e-tebligat sistemine geçişi kolaylaştıracak maddeler de teklif metninde yer alıyor.",
       "kategori": "Siyaset"
     },
     {
@@ -4113,13 +4029,13 @@
       },
       "konular": [
         "Türkiye Büyük Millet Meclisi",
-        "Devlet bütçesi"
+        "Türkiye ekonomisi"
       ],
       "yayin": "2023-12-26T09:21:00+03:00",
       "puan": 17,
       "durum": "elendi",
       "baslik": "2024 Yılı Merkezi Yönetim Bütçesi Türkiye Büyük Millet Meclisinde Onaylandı",
-      "ozet": "Gelecek yılın merkezi yönetim bütçesine dair hazırlanan kanun teklifi ile önceki yıla ait kesin hesap teklifi Türkiye Büyük Millet Meclisi Genel Kurulunda yapılan görüşmelerin ardından kabul edildi. Kabul edilen bütçe planlamasında bir trilyon iki yüz milyar lirayı aşan tutarda faiz ödemesi öngörülürken üç trilyon altı yüz milyar lira seviyesinde yeni borçlanma yapılması kararlaştırıldı.",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulunda yapılan görüşmeler sonucunda 2024 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2022 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi kabul edildi. Kabul edilen bütçe planlamasına göre gelecek yıl için bir trilyon iki yüz milyar liranın üzerinde faiz ödemesi yapılması öngörüldü. Ayrıca bütçe kapsamında üç trilyon altı yüz milyar liralık yeni borçlanma yetkisi de onaylanmış oldu.",
       "kategori": "Siyaset"
     },
     {
@@ -4165,7 +4081,7 @@
       "puan": 11,
       "durum": "elendi",
       "baslik": "Cumhurbaşkanı Erdoğan Dünya Kupası Finali Hakkındaki Gözlemlerini Paylaştı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Katar'da düzenlenen Dünya Kupası final müsabakasında yaşananlara dair değerlendirmelerde bulundu. Karşılaşma sırasında Fransa Cumhurbaşkanı Emmanuel Macron ile gerçekleştirdiği görüşmeye değinen Erdoğan, maçın ardından rakibini teselli ettiğini ifade etti.",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Katar'da düzenlenen Dünya Kupası final müsabakasında yaşananlara dair değerlendirmelerde bulundu. Maçın ardından Fransa Cumhurbaşkanı Emmanuel Macron ile gerçekleştirdiği görüşmeye değinen Erdoğan, karşılaşma sonrası yaşanan süreçte Macron'a yönelik teselli edici ifadeler kullandığını belirtti.",
       "kategori": "Siyaset"
     },
     {
@@ -4188,7 +4104,7 @@
       "puan": 9,
       "durum": "yazildi",
       "baslik": "FIFA Kadınlar Dünya Kupası'nda Filistinli Hakem Görev Alacak",
-      "ozet": "Avustralya ve Yeni Zelanda'nın ev sahipliğinde gerçekleştirilecek olan FIFA Kadınlar Dünya Kupası'nda önemli bir gelişme yaşandı. Turnuvada düdük çalacak isimler arasında yer alan Filistinli hakem Heba Saadia, bu organizasyonda görev yapan ilk Filistinli hakem olarak tarihe geçti. Söz konusu atama, turnuva tarihinde bir ilk olma özelliği taşıyor.",
+      "ozet": "Avustralya ve Yeni Zelanda'nın ev sahipliğinde gerçekleştirilecek olan FIFA Kadınlar Dünya Kupası'nda önemli bir gelişme yaşandı. Turnuvada düdük çalacak isimler arasında yer alan Filistinli hakem Heba Saadia, bu organizasyonda görev yapan ilk Filistinli hakem olma unvanını kazandı. Söz konusu atama, turnuva tarihinde bir ilk olarak kayıtlara geçti.",
       "kategori": "Spor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Malang_Diedhiou.jpg",
@@ -4239,28 +4155,28 @@
         "url": "https://www.cumhuriyet.com.tr/haber/prof-dr-ovgun-ahmet-ercan-istanbul-depreminin-buyuklugu-64-olacak-1801527"
       },
       "konular": [
-        "Marmara Denizi",
-        "Deprem",
-        "Övgün Ahmet Ercan"
+        "Marmara Depremi",
+        "Övgün Ahmet Ercan",
+        "Sismoloji"
       ],
       "yayin": "2020-12-26T08:49:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "Jeofizik uzmanından Marmara depremi hakkında açıklama",
-      "ozet": "Jeofizik Yüksek Mühendisi Prof. Dr. Övgün Ahmet Ercan, Marmara Bölgesi'ndeki sarsıntı döngüsüne dair değerlendirmelerde bulundu. Bölgede meydana gelen depremlerin periyoduna değinen Ercan, olası bir sarsıntının büyüklüğünün 6.4 seviyesinde gerçekleşebileceği öngörüsünü paylaştı.",
+      "baslik": "Prof. Dr. Ahmet Ercan Marmara Depremi İçin Tahminini Açıkladı",
+      "ozet": "Jeofizik Yüksek Mühendisi Prof. Dr. Övgün Ahmet Ercan, Marmara bölgesindeki sismik hareketliliğe dair değerlendirmelerde bulundu. Bölgede yaklaşık otuz yıllık periyotlarla 6.2 büyüklüğünde sarsıntılar meydana geldiğini ifade eden Ercan, beklenen İstanbul depreminin şiddetinin 6.4 seviyesinde olacağını öngördüğünü belirtti.",
       "kategori": "Bilim",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2010_satellite_picture_of_the_Sea_of_Marmara.jpg/960px-2010_satellite_picture_of_the_Sea_of_Marmara.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2010_satellite_picture_of_the_Sea_of_Marmara.jpg/500px-2010_satellite_picture_of_the_Sea_of_Marmara.jpg",
-        "genislik": 960,
-        "yukseklik": 720,
-        "orijinalGenislik": 2400,
-        "yazar": "NASA",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
+        "genislik": 640,
+        "yukseklik": 480,
+        "orijinalGenislik": 640,
+        "yazar": "Bilinmeyen yazar",
         "lisans": "Public domain",
         "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:2010_satellite_picture_of_the_Sea_of_Marmara.jpg",
-        "aciklama": "2010 satellite picture of the Sea of Marmara",
-        "konu": "Marmara Denizi"
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Izmit_eart3.jpg",
+        "aciklama": null,
+        "konu": "Marmara Depremi"
       }
     },
     {
@@ -4283,7 +4199,7 @@
       "puan": 7,
       "durum": "elendi",
       "baslik": "Muğla çiftçisinin sorunları Türkiye Büyük Millet Meclisi gündemine taşındı",
-      "ozet": "Muğla Ziraat Odaları tarafından hazırlanan rapor, bölgedeki üreticilerin beklentilerini ve yaşadıkları sıkıntıları içeriyordu. Cumhuriyet Halk Partisi Muğla Milletvekili Süleyman Girgin, bu talepleri Türkiye Büyük Millet Meclisi Genel Kurulu kürsüsünde Tarım ve Orman Bakanına iletti.",
+      "ozet": "Muğla Ziraat Odaları tarafından hazırlanan rapor doğrultusunda bölgedeki üreticilerin beklentileri ve yaşadığı sıkıntılar meclis kürsüsünde ifade edildi. Cumhuriyet Halk Partisi Muğla Milletvekili Süleyman Girgin, çiftçilerin taleplerini Tarım ve Orman Bakanlığına ileterek çözüm bulunması çağrısında bulundu.",
       "kategori": "Siyaset"
     },
     {
@@ -4370,13 +4286,14 @@
       },
       "konular": [
         "Türkiye Büyük Millet Meclisi",
-        "Karayolları Trafik Kanunu"
+        "Karayolları Trafik Kanunu",
+        "Siyaset"
       ],
       "yayin": "2018-12-26T23:27:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "TBMM Genel Kurulunda yedi yasal düzenleme maddesi onaylandı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulunda görüşülen kanun teklifi üzerinde çalışmalar devam etti. Karayolları Trafik Kanunu ile çeşitli mevzuat değişikliklerini içeren teklifin ilk bölümündeki yedi madde milletvekillerinin oylarıyla kabul edilerek yasalaştı.",
+      "baslik": "TBMM Genel Kurulunda Yeni Yasal Düzenlemelerin İlk Maddeleri Onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, Karayolları Trafik Kanunu ve çeşitli kanunlarda değişiklik öngören teklifin görüşmelerine devam etti. Oturum kapsamında teklifin ilk bölümünde yer alan yedi madde milletvekillerinin oylarıyla kabul edildi. Söz konusu düzenleme ile trafik mevzuatında ve ilgili diğer kanunlarda birtakım yeniliklerin hayata geçirilmesi hedeflendi.",
       "kategori": "Siyaset"
     },
     {
@@ -4392,14 +4309,13 @@
       },
       "konular": [
         "Güvenlik korucusu",
-        "Resmî Gazete",
-        "Türkiye"
+        "Resmî Gazete"
       ],
       "yayin": "2018-12-26T07:33:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Güvenlik korucularının aylık tazminat ödemelerinde artış yapıldı",
-      "ozet": "Resmi Gazete üzerinde yayımlanan Cumhurbaşkanlığı kararı ile yirmi altı ilde hizmet veren güvenlik korucularının maaşlarına ek ödeme getirildi. Söz konusu düzenleme kapsamında koruculara aylık yüz otuz beş lira tutarında ilave tazminat verilmesi kararlaştırıldı.",
+      "baslik": "Güvenlik korucularına yönelik ek tazminat kararı yürürlüğe girdi",
+      "ozet": "Resmi Gazete aracılığıyla duyurulan yeni düzenleme kapsamında yirmi altı ilde hizmet veren güvenlik korucularına aylık ek ödeme yapılması kararlaştırıldı. Cumhurbaşkanı tarafından onaylanan bu karar doğrultusunda söz konusu personele her ay yüz otuz beş lira tutarında ilave tazminat verilmesi sağlandı.",
       "kategori": "Siyaset"
     },
     {
@@ -4563,7 +4479,7 @@
       "puan": 6,
       "durum": "elendi",
       "baslik": "Maltepe'deki kentsel dönüşüm yıkımında teknik aksaklık yaşandı",
-      "ozet": "Maltepe ilçesinde depreme karşı güvenli olmadığı gerekçesiyle boşaltılan bir sitedeki blokların yıkım süreci planlandığı gibi ilerlemedi. Patlayıcı madde kullanılarak gerçekleştirilmek istenen yıkım işlemi başarısızlıkla sonuçlanınca ilgili bakan alandan ayrıldı. Bölge sakinleri ise binaların sağlam olduğunu savunarak duruma tepki gösterdi.",
+      "ozet": "Maltepe'de depreme karşı güvenli olmadığı gerekçesiyle yıkılması planlanan bir sitedeki blok, gerçekleştirilen dinamitli patlatma işlemine rağmen ayakta kaldı. Yıkım alanına gelen yetkili bakan, işlemin başarısız olması üzerine bölgeden ayrıldı. Bölge sakinleri ise binaların sağlam olduğunu savunarak yıkım kararına tepki gösterdi.",
       "kategori": "Toplum"
     },
     {
