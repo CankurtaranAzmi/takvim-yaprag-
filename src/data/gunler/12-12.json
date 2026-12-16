@@ -1146,7 +1146,7 @@
     "url": "https://tr.wikipedia.org/wiki/12_Aral%C4%B1k",
     "revid": 38810968
   },
-  "guncelleme": "2026-12-16T02:00:10.115Z",
+  "guncelleme": "2026-12-16T16:49:46.526Z",
   "haberler": [
     {
       "id": "2025-haber-2460916",
@@ -1159,10 +1159,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/yozgat-belediyesi-meclis-toplantisinda-akp-ve-yrp-li-uyeler-arasinda-arbede-2460916"
       },
-      "konular": [],
+      "konular": [
+        "Yozgat Belediyesi",
+        "Yozgat"
+      ],
       "yayin": "2025-12-12T18:55:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Yozgat Belediye Meclisi toplantısında gerginlik yaşandı",
+      "ozet": "Yozgat Belediyesi aralık ayı meclis toplantısının ikinci oturumunda üyeler arasında tartışma çıktı. Taşınmazların kiralanması ve arsa satışları için encümene yetki verilmesi konusunun görüşüldüğü sırada taraflar arasında yaşanan anlaşmazlık nedeniyle oturumda arbede meydana geldi. Geçtiğimiz hafta yapılan ilk toplantıda da aynı gündem maddesi nedeniyle tartışmalar yaşanmıştı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2025-haber-2460893",
@@ -1175,10 +1181,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/hayata-donus-davasinda-zaman-asimi-kararina-itiraz-2460893"
       },
-      "konular": [],
+      "konular": [
+        "Hayata Dönüş Operasyonu",
+        "Bayrampaşa Cezaevi",
+        "İstanbul"
+      ],
       "yayin": "2025-12-12T17:33:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Bayrampaşa Cezaevi operasyonu davasında zaman aşımı kararına itiraz edildi",
+      "ozet": "Geçmişte Bayrampaşa Cezaevi'nde gerçekleşen ve on iki kişinin hayatını kaybetmesiyle sonuçlanan operasyona ilişkin davada verilen zaman aşımı kararı yargıya taşındı. Olayda yaralanan yirmi dokuz kişinin de bulunduğu süreçte, mahkemenin aldığı hukuki karara karşı yapılan itiraz başvurusu değerlendirme aşamasına geçti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "genislik": 960,
+        "yukseklik": 494,
+        "orijinalGenislik": 2048,
+        "yazar": "Alexxx Malev",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
+        "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
+        "konu": "İstanbul"
+      }
     },
     {
       "id": "2024-haber-2278375",
@@ -1191,10 +1217,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/3-bakanligin-butceleri-tbmmde-kabul-edildi-2278375"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Bütçe"
+      ],
       "yayin": "2024-12-12T00:51:00+03:00",
       "puan": 19,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Üç bakanlığın gelecek yılki bütçe planları mecliste onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirilen oturumlar neticesinde üç bakanlığın bütçe tasarıları oylamaya sunuldu. Yapılan değerlendirmelerin ardından Enerji ve Tabii Kaynaklar Bakanlığı, Ulaştırma ve Altyapı Bakanlığı ile Sağlık Bakanlığı'nın 2025 yılına ait bütçeleri kabul edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2278422",
@@ -1207,10 +1239,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/sampiyonlar-ligine-kenan-yildiz-damgasi-juventus-tarihine-gecti-2278422"
       },
-      "konular": [],
+      "konular": [
+        "Kenan Yıldız",
+        "Juventus FC",
+        "UEFA Şampiyonlar Ligi"
+      ],
       "yayin": "2024-12-12T10:07:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Kenan Yıldız Juventus formasıyla Şampiyonlar Ligi tarihinde yerini aldı",
+      "ozet": "Juventus, UEFA Şampiyonlar Ligi mücadelesinde kendi evinde Manchester City ekibini iki golle geçmeyi başardı. Karşılaşmada görev alan milli oyuncu Kenan Yıldız, yaptığı asist katkısıyla kulüp tarihine adını yazdırdı. Genç futbolcunun sergilediği performans, Juventus'un Avrupa kupalarındaki önemli başarılarından biri olarak kayıtlara geçti.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2023-haber-2150643",
@@ -1223,10 +1263,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-tlde-yeni-zirve-29u-gecti-dolar-ve-avro-ne-kadar-oldu-12-2150643"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Türk lirası",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-12T09:39:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz kurlarında yeni seviyeler kaydedildi",
+      "ozet": "Dolar kuru, bir süredir devam eden kademeli artış eğiliminin ardından 29 seviyesinin üzerine çıkarak yeni bir zirveye ulaştı. Aynı süreçte avro ise piyasalarda 31,26 bandında değerlenerek güne sınırlı bir yükselişle başladı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2150831",
@@ -1239,10 +1286,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/olimpiyat-sampiyonuna-cinsel-saldiri-suclamasi-2150831"
       },
-      "konular": [],
+      "konular": [
+        "Somluck Khamsing",
+        "Tayland",
+        "Boks"
+      ],
       "yayin": "2023-12-12T15:07:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Eski Olimpiyat şampiyonu boksöre yönelik cinsel saldırı suçlaması",
+      "ozet": "Taylandlı eski Olimpiyat madalyalı boksör Somluck Khamsing hakkında ciddi bir iddia ortaya atıldı. On yedi yaşındaki bir genç kız, sporcunun kendisine cinsel saldırıda bulunduğunu belirterek şikayetçi oldu. Yerel makamlar tarafından konuyla ilgili başlatılan süreç kamuoyuna yansıdı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2022-haber-2011309",
@@ -1255,10 +1309,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/dunya-kupasinda-sampiyonluk-oranlari-guncellendi-2011309"
       },
-      "konular": [],
+      "konular": [
+        "2022 FIFA Dünya Kupası",
+        "Futbol"
+      ],
       "yayin": "2022-12-12T15:37:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Dünya Kupası şampiyonluk bahis oranları yeniden belirlendi",
+      "ozet": "Dünya Kupası turnuvasında sona yaklaşılırken şampiyonluk tahminlerine yönelik bahis oranlarında değişikliğe gidildi. Turnuvayı kazanması beklenen takımlar için güncellenen yeni oranlar kamuoyu ile paylaşıldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2021-haber-1891996",
@@ -1271,10 +1331,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasinin-faiz-karari-oncesinde-endiselendiren-sozler-ucak-gibi-cakildigini-gorecegiz-1891996"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Atilla Yeşilada",
+        "Faiz"
+      ],
       "yayin": "2021-12-12T07:58:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Ekonomist Atilla Yeşilada'dan Merkez Bankası Faiz Kararı Öncesi Uyarı",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası tarafından açıklanacak faiz kararı öncesinde piyasalarda beklenti ve tedirginlik hakim oldu. Ekonomist Atilla Yeşilada, karar haftasına girilirken ekonomik gidişata dair karamsar bir tablo çizdi. Yeşilada, önümüzdeki günlerde yaşanabilecek olası gelişmelere ilişkin dikkat çekici değerlendirmelerde bulundu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2020-haber-1798145",
@@ -1287,10 +1354,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/survivor-yarismasinin-eski-sampiyonu-turabi-gercekten-cok-acili-bir-surec-1798145"
       },
-      "konular": [],
+      "konular": [
+        "Turabi Çamkıran",
+        "Survivor Türkiye",
+        "COVID-19 pandemisi"
+      ],
       "yayin": "2020-12-12T15:31:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Turabi Çamkıran koronavirüs testinin pozitif çıktığını duyurdu",
+      "ozet": "Survivor yarışmasıyla tanınan Turabi Çamkıran, kişisel sosyal medya hesabı üzerinden yaptığı paylaşımda koronavirüse yakalandığını takipçilerine bildirdi. Yaşadığı sağlık sürecinin oldukça zorlu ve acı verici olduğunu belirten Çamkıran, hastalığıyla ilgili kamuoyuna bilgilendirmede bulundu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2020-haber-1798183",
@@ -1303,10 +1377,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/direnis-devlet-filmi-meclis-gundeminde-halkin-butcesi-sarayin-cevirdigi-filmlere-dayanmiyor-1798183"
       },
-      "konular": [],
+      "konular": [
+        "Tekin Bingöl",
+        "Türkiye Büyük Millet Meclisi",
+        "Cumhurbaşkanlığı"
+      ],
       "yayin": "2020-12-12T18:21:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanlığı yapımı film projeleri meclis gündemine taşındı",
+      "ozet": "Cumhuriyet Halk Partisi Ankara Milletvekili Tekin Bingöl, Cumhurbaşkanlığı tarafından hazırlanan Direniş Devlet ve Medeniyetler Beşiği Anadolu isimli film projelerini meclis gündemine getirdi. Bingöl, söz konusu yapımların gerçekleri gizlemek amacıyla çekildiğini öne sürdü. Ayrıca halkın ekonomik zorluklar yaşadığı bir dönemde bu tür harcamaların yapılmasını eleştirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1707916",
