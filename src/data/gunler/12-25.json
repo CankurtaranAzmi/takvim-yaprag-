@@ -1034,7 +1034,7 @@
     "url": "https://tr.wikipedia.org/wiki/25_Aral%C4%B1k",
     "revid": 36578641
   },
-  "guncelleme": "2026-12-15T00:53:33.651Z",
+  "guncelleme": "2026-12-16T02:00:15.744Z",
   "haberler": [
     {
       "id": "2025-haber-2464606",
@@ -1050,15 +1050,27 @@
       "konular": [
         "İstanbul İl Milli Eğitim Müdürlüğü",
         "Laiklik",
-        "Eğitim politikası"
+        "Eğitim"
       ],
       "yayin": "2025-12-25T23:00:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Lise öğrencilerinin cuma namazına yönlendirilmesi kararına yargı yolu",
-      "ozet": "İstanbul İl Milli Eğitim Müdürlüğü tarafından lise öğrencilerinin cuma namazına katılımı için kolaylık sağlanması amacıyla gönderilen talimat yazısı hukuki sürece taşındı. Laiklik Meclisi temsilcisi tarafından yapılan şikayet üzerine savcılık soruşturma talebinde bulunmuş ancak valilik makamı buna izin vermemişti. Valiliğin soruşturma izni vermeyen kararına karşı dava açıldı.",
+      "baslik": "İl Milli Eğitim Müdürlüğünün Namaz Talimatına Yönelik Yargı Süreci Başladı",
+      "ozet": "İstanbul İl Milli Eğitim Müdürlüğünün lise öğrencilerinin cuma namazına gidebilmesi için ilçe müdürlüklerine gönderdiği talimat üzerine bir şikayet yapıldı. Savcılık makamı konuyla ilgili soruşturma izni talep etmesine rağmen valilik tarafından izin verilmemişti. Bu kararın ardından valiliğin soruşturmaya onay vermemesi üzerine yargı yoluna başvuruldu ve sürece dair dava açıldı.",
       "kategori": "Siyaset",
-      "gorsel": null
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg/960px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg/500px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 3456,
+        "yazar": "Harrison Keely",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_02.jpg",
+        "aciklama": "A college professor teaching in a university classroom full of students",
+        "konu": "Eğitim"
+      }
     },
     {
       "id": "2025-haber-2464461",
@@ -1268,16 +1280,16 @@
         "url": "https://www.cumhuriyet.com.tr/haber/erdoganin-danismani-once-merkez-bankasini-hedef-aldi-sonra-paylasimini-sildi-1801279"
       },
       "konular": [
-        "Cemil Ertem",
         "Türkiye Cumhuriyet Merkez Bankası",
-        "Ekonomi"
+        "Cemil Ertem",
+        "Recep Tayyip Erdoğan"
       ],
       "yayin": "2020-12-25T08:05:00+03:00",
       "puan": 11,
       "durum": "elendi",
       "baslik": "Cumhurbaşkanlığı Ekonomi Başdanışmanı'nın Merkez Bankası Paylaşımı",
       "ozet": "Cumhurbaşkanı Ekonomi Başdanışmanı Cemil Ertem, Merkez Bankası tarafından açıklanacak faiz kararı öncesinde sosyal medya hesabı üzerinden bir değerlendirme paylaştı. Söz konusu paylaşım kamuoyunda dikkat çekerken, Ertem kısa bir süre sonra bu gönderiyi hesabından kaldırdı.",
-      "kategori": "Siyaset"
+      "kategori": "Ekonomi"
     },
     {
       "id": "2020-haber-1801478",
@@ -1476,13 +1488,13 @@
       "konular": [
         "Anayasa Mahkemesi",
         "Passolig",
-        "Yargı paketi"
+        "Türkiye'de hukuk"
       ],
       "yayin": "2014-12-25T17:28:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "Anayasa Mahkemesi yargı paketi ve Passolig düzenlemesini incelemeye aldı",
-      "ozet": "Anayasa Mahkemesi, içerisinde makul şüphe kavramının da yer aldığı yargı paketinin bazı bölümlerinin iptali için yapılan başvuruyu değerlendirmeye başladı. Yüksek mahkeme aynı zamanda spor müsabakalarında uygulanan Passolig sisteminin iptaline yönelik talebi de esastan görüşme kararı aldı. Bu iki düzenleme hakkındaki hukuki inceleme süreci resmen başlatılmış oldu.",
+      "baslik": "Anayasa Mahkemesi Yargı Paketi ve Passolig Düzenlemesini İncelemeye Aldı",
+      "ozet": "Anayasa Mahkemesi, içerisinde makul şüphe kavramının da yer aldığı yargı paketinin bazı maddeleri ile Passolig uygulamasının iptal edilmesi talebini gündemine aldı. Yüksek mahkeme, yapılan başvuruyu esastan görüşme kararı verdi. Söz konusu yasal düzenlemelerin anayasaya uygunluğu önümüzdeki süreçte mahkeme heyeti tarafından değerlendirilecek.",
       "kategori": "Siyaset",
       "gorsel": null
     },
