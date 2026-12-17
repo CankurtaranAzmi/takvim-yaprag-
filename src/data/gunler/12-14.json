@@ -1002,7 +1002,7 @@
     "url": "https://tr.wikipedia.org/wiki/14_Aral%C4%B1k",
     "revid": 38824380
   },
-  "guncelleme": "2026-12-16T16:49:47.239Z",
+  "guncelleme": "2026-12-17T12:35:05.546Z",
   "haberler": [
     {
       "id": "2025-haber-2461299",
@@ -1232,8 +1232,8 @@
       "yayin": "2021-12-14T04:00:00+03:00",
       "puan": 15,
       "durum": "elendi",
-      "baslik": "Milletvekili Ayhan Barut hakkında soru önergesi nedeniyle dava süreci başladı",
-      "ozet": "Cumhuriyet Halk Partisi Adana Milletvekili Ayhan Barut, Tarım ve Orman Bakan Yardımcısı Ayşe Ayşin Işıkgece ile ilgili iddiaları Türkiye Büyük Millet Meclisi gündemine taşıdı. Hazırladığı soru önergesi sebebiyle Barut hakkında hukuki süreç başlatıldı. Söz konusu dava, milletvekilinin meclis çalışmaları kapsamında sunduğu soru önergesi gerekçe gösterilerek açıldı.",
+      "baslik": "Milletvekili Ayhan Barut hakkında soru önergesi gerekçesiyle dava açıldı",
+      "ozet": "Adana Milletvekili Ayhan Barut, Tarım ve Orman Bakan Yardımcısı Ayşe Ayşin Işıkgece ile ilgili iddiaları gündeme taşıyan bir soru önergesini Türkiye Büyük Millet Meclisi Başkanlığına sunmuştu. Bu girişimin ardından Barut hakkında hukuki süreç başlatıldı. Söz konusu dava, milletvekilinin önerge aracılığıyla yönelttiği sorular ve dile getirdiği iddialar nedeniyle gündeme geldi.",
       "kategori": "Siyaset"
     },
     {
@@ -1256,7 +1256,7 @@
       "puan": 10,
       "durum": "yazildi",
       "baslik": "Konut ve Kira Fiyatlarındaki Artış Vatandaşları Zorluyor",
-      "ozet": "Türk lirasının değer kaybı ve konut piyasasındaki hareketlilik, barınma maliyetlerinin yükselmesine neden oldu. Kira ve ev fiyatlarındaki artışlar vatandaşların bütçesini zorlarken, gayrimenkul yatırımlarının döviz bazında cazip hale gelmesi yabancıların konut alımlarına olan ilgisini artırdı. Bu durum piyasadaki dengeleri değiştirerek konut erişimini daha güç bir hale getirdi.",
+      "ozet": "Türk lirasının değer kaybı ve konut piyasasındaki hareketlilik, barınma maliyetlerinin yükselmesine neden oldu. Artan kira bedelleri ve ev fiyatları karşısında vatandaşlar güçlük yaşarken, gayrimenkul sektöründe yabancı yatırımcıların ilgisinin yoğunlaştığı gözlemlendi. Döviz bazında cazip hale gelen konut piyasası, yerel halkın erişim imkanlarını kısıtlayan bir süreci beraberinde getirdi.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/960px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
@@ -1591,10 +1591,23 @@
       ],
       "yayin": "2015-12-14T10:38:00+03:00",
       "puan": 11,
-      "durum": "elendi",
+      "durum": "yazildi",
       "baslik": "Dolar kurunda yükseliş eğilimi devam ediyor",
-      "ozet": "Amerika Birleşik Devletleri merkez bankasının faiz oranlarını yükselteceğine dair beklentiler piyasalarda etkisini gösterdi. Bu durumun etkisiyle dolar kuru değer kazanarak üç lira seviyesine oldukça yaklaştı. Yatırımcılar ve piyasa takipçileri söz konusu faiz kararına yönelik gelişmeleri yakından izlemeye başladı.",
-      "kategori": "Ekonomi"
+      "ozet": "Amerika Birleşik Devletleri merkez bankasının faiz oranlarını yükselteceğine dair oluşan beklentiler piyasaları etkiledi. Bu durumun etkisiyle dolar kuru değer kazanarak üç lira seviyesine oldukça yaklaştı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/960px-USDnotes.png",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/500px-USDnotes.png",
+        "genislik": 960,
+        "yukseklik": 837,
+        "orijinalGenislik": 2380,
+        "yazar": "derivative work: Hidro (talk) USDnotes.jpg: The original uploader was Andyhi18 at English Wikipedia.",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:USDnotes.png",
+        "aciklama": "Includes new banknotes",
+        "konu": "Dolar"
+      }
     },
     {
       "id": "2014-haber-162465",
@@ -1632,14 +1645,14 @@
       },
       "konular": [
         "Türkiye ekonomisi",
-        "Bankacılık",
-        "Recep Tayyip Erdoğan"
+        "Recep Tayyip Erdoğan",
+        "Bankacılık"
       ],
       "yayin": "2013-12-14T04:00:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Ekonomik Büyüme Verilerinde Bankacılık Sektörünün Etkisi Görüldü",
-      "ozet": "Ülke ekonomisinde açıklanan yüzde 4,4 oranındaki büyüme rakamlarının kaynağına ilişkin değerlendirmeler yapıldı. Söz konusu büyüme verisinin, daha önce eleştirilere konu olan bankacılık kesiminin faaliyetlerinden kaynaklandığı belirtildi. Ekonomik performansın arkasındaki ana unsurlar arasında finans kuruluşlarının sağladığı katkı öne çıktı.",
+      "baslik": "Ekonomik büyüme verilerinde bankacılık sektörünün etkisi öne çıktı",
+      "ozet": "Türkiye ekonomisinin yılın üçüncü çeyreğinde kaydettiği yüzde 4,4 oranındaki büyüme rakamları açıklandı. Söz konusu büyüme verilerinin büyük ölçüde bankacılık sektöründeki faaliyetlerden kaynaklandığı belirtildi. Dönemin Başbakanı Recep Tayyip Erdoğan tarafından eleştirilen faiz lobisi kavramı ile bankaların ekonomik performans üzerindeki rolü tartışma konusu oldu.",
       "kategori": "Ekonomi"
     },
     {
@@ -1660,8 +1673,8 @@
       "yayin": "2013-12-14T15:44:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Başbakanlık Otobüsünde Noel Temalı Süsleme",
-      "ozet": "Başbakan Recep Tayyip Erdoğan'ın kullandığı otobüsün içerisinde yer alan Noel temalı bir bebek figürü dikkatleri üzerine çekti. Söz konusu süsleme, otobüsün iç mekanında görüldü ve kamuoyunun ilgisini çekti.",
+      "baslik": "Başbakanlık Otobüsünde Noel Temalı Süsleme Dikkat Çekti",
+      "ozet": "Başbakan Recep Tayyip Erdoğan'ın kullandığı otobüsün içerisinde yer alan Noel temalı bir bebek figürü gözlerden kaçmadı. Söz konusu süsleme, otobüsün içindeki detaylar arasında yer alarak dikkatleri üzerine çekti.",
       "kategori": "Toplum"
     },
     {

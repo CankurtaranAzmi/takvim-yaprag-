@@ -1115,7 +1115,7 @@
     "url": "https://tr.wikipedia.org/wiki/16_Aral%C4%B1k",
     "revid": 38839695
   },
-  "guncelleme": "2026-12-16T16:49:47.969Z",
+  "guncelleme": "2026-12-17T12:35:06.425Z",
   "haberler": [
     {
       "id": "2025-haber-2461936",
@@ -1323,7 +1323,7 @@
       "puan": 16,
       "durum": "elendi",
       "baslik": "Eyüpsultan Belediyesine Ait İki Arsa İhale Yoluyla Satıldı",
-      "ozet": "Eyüpsultan Belediyesi mülkiyetinde bulunan Kemerburgaz bölgesindeki iki arazi, düzenlenen ihale sonucunda el değiştirdi. Söz konusu taşınmazlar, toplamda 1 milyar 774 milyon lira bedelle Pasifik İnşaat şirketine devredildi. Şirketin sahibi olan Fatih Erdoğan, aynı zamanda Ankara Milletvekili Asuman Erdoğan'ın eşidir.",
+      "ozet": "Eyüpsultan Belediyesi mülkiyetinde bulunan Kemerburgaz bölgesindeki iki arazi, düzenlenen ihale sonucunda el değiştirdi. Söz konusu taşınmazlar, toplamda bir milyar yedi yüz yetmiş dört milyon lira bedelle Pasifik İnşaat şirketine devredildi. Şirketin sahibi olan Fatih Erdoğan, aynı zamanda Ankara milletvekili Asuman Erdoğan'ın eşidir.",
       "kategori": "Ekonomi"
     },
     {
@@ -1641,10 +1641,23 @@
       ],
       "yayin": "2016-12-16T21:44:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "TBMM Başkanvekili Hamzaçebi Silivri Cezaevinde Ziyaretlerde Bulundu",
-      "ozet": "Türkiye Büyük Millet Meclisi Başkanvekili Akif Hamzaçebi, Silivri Cezaevinde tutuklu bulunan gazetecileri ziyaret etti. Gerçekleştirdiği görüşmelerin ardından izlenimlerini paylaşan Hamzaçebi, basının özgür olduğu bir ortamda demokrasinin daha sağlam temellere oturacağını ifade etti.",
-      "kategori": "Siyaset"
+      "durum": "yazildi",
+      "baslik": "TBMM Başkanvekili Akif Hamzaçebi Silivri Cezaevini Ziyaret Etti",
+      "ozet": "Türkiye Büyük Millet Meclisi Başkanvekili Akif Hamzaçebi, Silivri Cezaevinde tutuklu bulunan gazetecilerle bir araya geldi. Görüşmenin ardından gözlemlerini paylaşan Hamzaçebi, basının özgürce görev yapabildiği bir ortamın demokrasinin gücü açısından taşıdığı öneme dikkat çekti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/SilivriPrison02.JPG/960px-SilivriPrison02.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/SilivriPrison02.JPG/500px-SilivriPrison02.JPG",
+        "genislik": 960,
+        "yukseklik": 635,
+        "orijinalGenislik": 3692,
+        "yazar": "CeeGee",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:SilivriPrison02.JPG",
+        "aciklama": "Silivri Prison in Silivri, Istanbul Turkey",
+        "konu": "Silivri Cezaevi"
+      }
     },
     {
       "id": "2015-haber-449010",
