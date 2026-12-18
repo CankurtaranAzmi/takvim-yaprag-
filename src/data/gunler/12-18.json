@@ -567,6 +567,19 @@
       "kategori": "Spor",
       "gorsel": null,
       "durum": "yayinda"
+    },
+    {
+      "id": "2024-eksi-sozlukte-bysk-linclendi",
+      "yil": 2024,
+      "metin": "Ekşi Sözlük'te BYSK linçlendi.",
+      "konular": [
+        "Ekşi Sözlük"
+      ],
+      "baslik": null,
+      "ozet": null,
+      "kategori": null,
+      "durum": "bekliyor",
+      "gorsel": null
     }
   ],
   "dogumlar": [
@@ -692,7 +705,7 @@
     },
     {
       "yil": 1939,
-      "metin": "Harold E. Varmus, Amerikalı Nobel Ödülü sahibi bilim insanı"
+      "metin": "Harold E. Varmus, Amerikalı Nobel Ödülü sahibi bilim adamı"
     },
     {
       "yil": 1943,
@@ -970,7 +983,7 @@
     },
     {
       "yil": 1995,
-      "metin": "Konrad Zuse, Alman inşaat mühendisi, mucit ve namlı iş insanı (d. 1910)"
+      "metin": "Konrad Zuse, Alman inşaat mühendisi, mucit ve namlı iş adamı (d. 1910)"
     },
     {
       "yil": 1997,
@@ -1129,9 +1142,9 @@
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/18_Aral%C4%B1k",
-    "revid": 36542184
+    "revid": 38845902
   },
-  "guncelleme": "2026-12-17T12:35:07.338Z",
+  "guncelleme": "2026-12-18T12:11:06.953Z",
   "haberler": [
     {
       "id": "2025-haber-2462612",
@@ -1231,8 +1244,8 @@
       "yayin": "2024-12-18T09:20:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "NBA Sezon İçi Turnuvası'nda Kupa Milwaukee Bucks'ın Oldu",
-      "ozet": "NBA tarafından düzenlenen sezon içi turnuvasının final mücadelesi gerçekleşti. Oklahoma City Thunder ile karşı karşıya gelen Milwaukee Bucks, rakibini 97-81 skorla mağlup etmeyi başardı. Bu galibiyetle birlikte Milwaukee Bucks, turnuvayı şampiyon olarak tamamladı.",
+      "baslik": "NBA Kupası finalinde kazanan taraf Milwaukee Bucks oldu",
+      "ozet": "Sezon içi turnuva kapsamında düzenlenen NBA Kupası final mücadelesi tamamlandı. Oklahoma City Thunder ile karşı karşıya gelen Milwaukee Bucks, rakibini 97-81 skorla mağlup ederek şampiyonluğa ulaştı.",
       "kategori": "Spor"
     },
     {
@@ -1549,8 +1562,8 @@
       "yayin": "2018-12-18T14:47:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Müslüm Filmi Vizyonda Büyük Bir İzleyici Kitlesine Ulaştı",
-      "ozet": "Müslüm Gürses'in hayatını konu alan biyografik yapım, gösterime girdiği yedi haftalık süreç içerisinde önemli bir izlenme oranına ve gişe başarısına erişti. Sanatçının yaşam öyküsünü beyaz perdeye taşıyan film, izleyicilerden yoğun ilgi gördü.",
+      "baslik": "Müslüm filmi gösterimde ulaştığı rakamlarla gişe başarısı yakaladı",
+      "ozet": "Müslüm Gürses'in hayat hikayesini konu alan yapım, vizyonda kaldığı yedi haftalık süreç içerisinde önemli bir izleyici kitlesine ulaştı. Film, elde ettiği hasılat rakamlarıyla sinema dünyasında dikkat çekici bir başarıya imza attı.",
       "kategori": "Sanat"
     },
     {
