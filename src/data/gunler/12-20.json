@@ -1058,7 +1058,7 @@
     "url": "https://tr.wikipedia.org/wiki/20_Aral%C4%B1k",
     "revid": 38560438
   },
-  "guncelleme": "2026-12-17T12:35:08.256Z",
+  "guncelleme": "2026-12-18T12:11:07.697Z",
   "haberler": [
     {
       "id": "2025-haber-2462939",
@@ -1178,13 +1178,14 @@
       },
       "konular": [
         "Döviz kuru",
-        "Türkiye Cumhuriyet Merkez Bankası"
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Ekonomi"
       ],
       "yayin": "2023-12-20T10:13:00+03:00",
       "puan": 12,
       "durum": "elendi",
-      "baslik": "Döviz kurlarında yeni gün başlangıcı ve piyasalardaki son durum",
-      "ozet": "Dolar kuru uzun süredir devam eden kademeli artış eğilimiyle 29,1 seviyesine ulaşarak güne yeni bir zirveyle başladı. Aynı süreçte Avro ise 31,91 lira seviyesinden işlem gördü. Yatırımcılar ve piyasa takipçileri, Merkez Bankası tarafından açıklanacak olan güncel faiz kararına odaklandı.",
+      "baslik": "Döviz piyasalarında güncel fiyatlar ve beklentiler",
+      "ozet": "Dolar kuru uzun süredir devam eden kademeli artış eğilimiyle 29,1 seviyesine ulaşarak güne başladı. Avro ise piyasalarda 31,91 değerinden işlem gördü. Yatırımcılar, Merkez Bankası tarafından açıklanacak olan faiz kararı öncesinde piyasadaki ekonomik verileri yakından izledi.",
       "kategori": "Ekonomi"
     },
     {
@@ -1474,8 +1475,8 @@
       "yayin": "2018-12-20T23:00:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "VakıfBank Avrupa Arenasında Deplasmanda Galip Geldi",
-      "ozet": "VakıfBank Kadın Voleybol Takımı, CEV Şampiyonlar Ligi A Grubu kapsamındaki ikinci karşılaşmasında Maritza Plovdiv ile karşı karşıya geldi. Rakibini üç set sonunda mağlup etmeyi başaran temsilcimiz, deplasmandan net bir skorla galibiyetle ayrıldı. Karşılaşmanın setleri 16-25, 16-25 ve 21-25 şeklinde sonuçlandı.",
+      "baslik": "VakıfBank Avrupa arenasında deplasmanda galip geldi",
+      "ozet": "VakıfBank Kadın Voleybol Takımı, CEV Şampiyonlar Ligi A Grubu kapsamındaki ikinci karşılaşmasında rakibi Maritza Plovdiv ile karşı karşıya geldi. Deplasman mücadelesinden üstün ayrılan temsilcimiz, üç seti de kazanarak sahadan 3-0 mağlup etmeyi başardı. Bu sonuçla gruptaki puan durumunu geliştiren voleybolcular, turnuvadaki başarılı gidişatını sürdürdü.",
       "kategori": "Spor"
     },
     {
@@ -1648,10 +1649,23 @@
       ],
       "yayin": "2014-12-20T15:27:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Bernie Ecclestone Hakkında Açılan Tazminat Davası",
-      "ozet": "Alman kuruluşu Bayern LB Bankası, Formula 1 dünyasının önde gelen ismi Bernie Ecclestone aleyhine hukuki bir süreç başlattı. Banka yönetimi, söz konusu kişi hakkında tazminat talebiyle dava açtığını duyurdu.",
-      "kategori": "Ekonomi"
+      "durum": "yazildi",
+      "baslik": "Bernie Ecclestone Hakkında Tazminat Davası Süreci Başladı",
+      "ozet": "Alman Bayern LB Bankası, Formula 1'in eski yöneticisi Bernie Ecclestone'a karşı hukuki bir adım attı. Banka yönetimi, söz konusu isim hakkında tazminat talebiyle dava açtığını duyurdu. Bu gelişme, taraflar arasındaki mali anlaşmazlıkların yargıya taşınmasıyla sonuçlandı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bernie_Ecclestone_2012_Bahrain_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bernie_Ecclestone_2012_Bahrain_%28cropped%29.jpg",
+        "genislik": 489,
+        "yukseklik": 589,
+        "orijinalGenislik": 489,
+        "yazar": "Ryan Bayona",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Bernie_Ecclestone_2012_Bahrain_(cropped).jpg",
+        "aciklama": "Bernie Ecclestone at the 2012 Bahrain Grand Prix.",
+        "konu": "Bernie Ecclestone"
+      }
     },
     {
       "id": "2014-haber-167655",

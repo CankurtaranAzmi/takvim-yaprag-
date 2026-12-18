@@ -1002,7 +1002,7 @@
     "url": "https://tr.wikipedia.org/wiki/14_Aral%C4%B1k",
     "revid": 38824380
   },
-  "guncelleme": "2026-12-17T12:35:05.546Z",
+  "guncelleme": "2026-12-18T12:11:05.507Z",
   "haberler": [
     {
       "id": "2025-haber-2461299",
@@ -1232,8 +1232,8 @@
       "yayin": "2021-12-14T04:00:00+03:00",
       "puan": 15,
       "durum": "elendi",
-      "baslik": "Milletvekili Ayhan Barut hakkında soru önergesi gerekçesiyle dava açıldı",
-      "ozet": "Adana Milletvekili Ayhan Barut, Tarım ve Orman Bakan Yardımcısı Ayşe Ayşin Işıkgece ile ilgili iddiaları gündeme taşıyan bir soru önergesini Türkiye Büyük Millet Meclisi Başkanlığına sunmuştu. Bu girişimin ardından Barut hakkında hukuki süreç başlatıldı. Söz konusu dava, milletvekilinin önerge aracılığıyla yönelttiği sorular ve dile getirdiği iddialar nedeniyle gündeme geldi.",
+      "baslik": "Milletvekili Ayhan Barut hakkında soru önergesi nedeniyle dava süreci başladı",
+      "ozet": "Cumhuriyet Halk Partisi Adana Milletvekili Ayhan Barut, Tarım ve Orman Bakan Yardımcısı Ayşe Ayşin Işıkgece ile ilgili iddiaları Türkiye Büyük Millet Meclisi gündemine taşıdı. Hazırladığı soru önergesi sebebiyle Barut hakkında hukuki süreç başlatıldı. Söz konusu dava, milletvekilinin meclis çalışmaları kapsamında sunduğu soru önergesi gerekçe gösterilerek açıldı.",
       "kategori": "Siyaset"
     },
     {
@@ -1291,8 +1291,8 @@
       "yayin": "2020-12-14T12:25:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "İstanbul depremi ve tsunami riski uzmanlar tarafından ele alındı",
-      "ozet": "Düzenlenen bir panelde Japon uzmanlar ile Türk yetkililer bir araya gelerek İstanbul'da yaşanabilecek bir depremin olası etkilerini görüştü. Toplantıda Türkiye genelindeki yapı stokunun büyük bir kısmının güncel deprem yönetmeliğine uygun olmadığına dikkat çekildi. Ayrıca bölgedeki tsunami tehlikesi de bilimsel veriler ışığında detaylı bir şekilde değerlendirildi.",
+      "baslik": "İstanbul depremi ve tsunami riski üzerine uzman değerlendirmesi yapıldı",
+      "ozet": "Düzenlenen panelde Japon uzmanların katılımıyla İstanbul'un deprem ve tsunami riski masaya yatırıldı. Türkiye genelindeki yapı stokunun büyük bir kısmının güncel deprem yönetmeliklerine uygun olmadığına dikkat çekildi. Ayrıca olası bir sarsıntı sonrası yaşanabilecek tsunami tehlikesinin boyutları üzerine fikir alışverişinde bulunuldu.",
       "kategori": "Afet",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2004_Indian_Ocean_earthquake_Maldives_tsunami_wave.jpg",
@@ -1377,17 +1377,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kredi-cekip-gittikleri-sampiyonada-ucuncu-oldular-1708164"
       },
-      "konular": [
-        "Atlı cirit",
-        "Erzurum",
-        "Spor"
-      ],
+      "konular": [],
       "yayin": "2019-12-14T09:56:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Erzurum Sancak Atlıspor Kulübü Türkiye Şampiyonasında Derece Elde Etti",
-      "ozet": "Erzurum Sancak Atlıspor Kulübü üyeleri, Ankara'da gerçekleştirilen Türkiye şampiyonasına katılabilmek için banka kredisine başvurdu. Finansal destek sağlayan sporcular, turnuvayı üçüncü sırada tamamlayarak başarı kazandı. Kulüp Başkanı Saffet Fidan, yaşanan süreci ve elde edilen sonucu kamuoyuyla paylaştı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1170066",
@@ -1400,16 +1393,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chp-parti-meclisi-tarihi-one-alindi-1170066"
       },
-      "konular": [
-        "Cumhuriyet Halk Partisi",
-        "Parti Meclisi"
-      ],
+      "konular": [],
       "yayin": "2018-12-14T12:10:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Cumhuriyet Halk Partisi Parti Meclisi Toplantısı Öne Çekildi",
-      "ozet": "Cumhuriyet Halk Partisi yönetimi, yaklaşan yerel seçimlere ilişkin hazırlıkları görüşmek üzere Parti Meclisi toplantısını daha erken bir tarihe aldı. Söz konusu toplantının 18 Aralık Salı günü gerçekleştirilmesi kararlaştırıldı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1170008",
@@ -1422,16 +1409,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/avrupada-rekorlardan-huzne-geri-donus-1170008"
       },
-      "konular": [
-        "Beşiktaş (futbol takımı)",
-        "UEFA Avrupa Ligi"
-      ],
+      "konular": [],
       "yayin": "2018-12-14T11:41:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Beşiktaş UEFA Avrupa Ligi gruplarında elendi",
-      "ozet": "Beşiktaş, UEFA Avrupa Ligi grup aşamasındaki mücadelesini tamamlayarak turnuvaya veda etti. Avrupa kupalarında beklentileri karşılayamayan siyah beyazlı ekip, grup maçları sonunda organizasyonun dışında kaldı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-886297",
@@ -1444,17 +1425,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskani-basdanismani-istifa-etti-886297"
       },
-      "konular": [
-        "Bülent Gedikli",
-        "Adalet ve Kalkınma Partisi",
-        "Siyaset"
-      ],
+      "konular": [],
       "yayin": "2017-12-14T17:27:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Başdanışmanı Bülent Gedikli görevinden ayrıldı",
-      "ozet": "Adalet ve Kalkınma Partisi kurucuları arasında yer alan Bülent Gedikli, yürüttüğü Cumhurbaşkanı başdanışmanlığı görevini bıraktığını duyurdu. Gedikli, yaptığı açıklama ile söz konusu pozisyondaki çalışmalarını sonlandırdığını kamuoyuna bildirdi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-886098",
@@ -1467,17 +1441,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/merkez-bankasi-faiz-kararini-acikladi-dolar-firladi-886098"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Faiz",
-        "Döviz"
-      ],
+      "konular": [],
       "yayin": "2017-12-14T14:05:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Merkez Bankası faiz oranlarında değişikliğe gitti",
-      "ozet": "Merkez Bankası Para Politikası Kurulu yılın son toplantısını gerçekleştirerek politika faizini yüzde 8 seviyesinde koruma kararı aldı. Kurul aynı zamanda piyasa fonlamasında kullanılan Geç Likidite Penceresi faiz oranını yüzde 12.75 düzeyine yükseltti. Kararın açıklanmasının ardından döviz piyasasında hareketlilik gözlendi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-645250",
@@ -1490,17 +1457,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/akpnin-eski-adayi-bergama-milli-egitim-muduru-besiktas-saldirisi-icin-chpyi-sucladi-645250"
       },
-      "konular": [
-        "Beşiktaş saldırısı (2016)",
-        "Bergama",
-        "Nuri Kiraz"
-      ],
+      "konular": [],
       "yayin": "2016-12-14T12:16:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Bergama Milli Eğitim Müdürü'nün Beşiktaş Saldırısı Hakkındaki Açıklaması",
-      "ozet": "Bergama Milli Eğitim Müdürü Nuri Kiraz, Beşiktaş'ta gerçekleşen terör saldırısının ardından sosyal medya hesabı üzerinden bir paylaşımda bulundu. Kiraz, yaptığı değerlendirmede yaşanan olaydan dolayı Cumhuriyet Halk Partisi'ni sorumlu tutan ifadeler kullandı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-645610",
@@ -1513,30 +1473,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fed-faiz-kararini-acikladi-dolar-ve-avro-once-yukseldi-sonra-duruldu-645610"
       },
-      "konular": [
-        "Federal Rezerv Sistemi",
-        "Faiz oranı",
-        "Döviz"
-      ],
+      "konular": [],
       "yayin": "2016-12-14T22:04:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "ABD Merkez Bankası faiz oranlarında değişikliğe gitti",
-      "ozet": "ABD Merkez Bankası FED, merakla beklenen faiz kararını kamuoyuyla paylaştı. Kararın açıklanmasının ardından döviz piyasalarında dolar ve avro değer kazanmaya başladı. Günün ilerleyen saatlerinde ise bu yükseliş ivmesi yavaşlayarak yerini durağan bir seyre bıraktı.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Malawi_interest_rates.JPG",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Malawi_interest_rates.JPG",
-        "genislik": 648,
-        "yukseklik": 486,
-        "orijinalGenislik": 648,
-        "yazar": "Brian Dell Bdell555",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Malawi_interest_rates.JPG",
-        "aciklama": "Advertised interest rates inside the Malawi Savings Bank branch in Ncahlo, Malawi on 30 Sept 2008.",
-        "konu": "Faiz oranı"
-      }
+      "durum": "haber"
     },
     {
       "id": "2015-haber-447771",
@@ -1549,29 +1489,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/suudi-arabistanda-ilk-kez-bir-kadin-belediye-meclisine-secildi-447771"
       },
-      "konular": [
-        "Suudi Arabistan'da kadın hakları",
-        "Suudi Arabistan"
-      ],
+      "konular": [],
       "yayin": "2015-12-14T10:06:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Suudi Arabistan yerel seçimlerinde ilk kadın üye meclise girdi",
-      "ozet": "Suudi Arabistan genelinde gerçekleştirilen seçimlerde kadınlar tarihlerinde ilk defa sandık başına giderek oy kullanma hakkını değerlendirdi. Seçim sonuçlarına göre bir kadın aday belediye meclisi üyeliğine seçilerek ülkede bir ilke imza attı. Bu gelişme, kadınların siyasi katılımı açısından önemli bir adım olarak kayıtlara geçti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Saudi_in_niqab.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Saudi_in_niqab.jpg",
-        "genislik": 583,
-        "yukseklik": 850,
-        "orijinalGenislik": 583,
-        "yazar": "THX_9151bs",
-        "lisans": "CC BY 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Saudi_in_niqab.jpg",
-        "aciklama": "سعودية بالعباية والنقاب",
-        "konu": "Suudi Arabistan'da kadın hakları"
-      }
+      "durum": "haber"
     },
     {
       "id": "2015-haber-447797",
@@ -1584,30 +1505,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-yeni-bir-rekora-kosuyor-447797"
       },
-      "konular": [
-        "Dolar",
-        "Ekonomi",
-        "ABD Merkez Bankası"
-      ],
+      "konular": [],
       "yayin": "2015-12-14T10:38:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Dolar kurunda yükseliş eğilimi devam ediyor",
-      "ozet": "Amerika Birleşik Devletleri merkez bankasının faiz oranlarını yükselteceğine dair oluşan beklentiler piyasaları etkiledi. Bu durumun etkisiyle dolar kuru değer kazanarak üç lira seviyesine oldukça yaklaştı.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/960px-USDnotes.png",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/USDnotes.png/500px-USDnotes.png",
-        "genislik": 960,
-        "yukseklik": 837,
-        "orijinalGenislik": 2380,
-        "yazar": "derivative work: Hidro (talk) USDnotes.jpg: The original uploader was Andyhi18 at English Wikipedia.",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:USDnotes.png",
-        "aciklama": "Includes new banknotes",
-        "konu": "Dolar"
-      }
+      "durum": "haber"
     },
     {
       "id": "2014-haber-162465",
@@ -1620,17 +1521,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fenerbahceli-atlet-avrupa-sampiyonu-oldu-162465"
       },
-      "konular": [
-        "Avrupa Kros Şampiyonası",
-        "Emine Hatun Tuna",
-        "Fenerbahçe (spor kulübü)"
-      ],
+      "konular": [],
       "yayin": "2014-12-14T11:40:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Avrupa Kros Şampiyonası'nda altın madalya kazanan isim belli oldu",
-      "ozet": "Avrupa Kros Şampiyonası kapsamında düzenlenen 3000 metre genç kızlar kategorisinde yarışan Fenerbahçeli sporcu Emine Hatun Tuna, rakiplerini geride bırakarak birinciliğe ulaştı. Başarılı performansıyla dikkat çeken atlet, yarışmayı ilk sırada tamamlayarak altın madalyanın sahibi oldu.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-18719",
@@ -1643,17 +1537,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/44luk-buyume-erdoganin-faiz-lobisinden-geldi-18719"
       },
-      "konular": [
-        "Türkiye ekonomisi",
-        "Recep Tayyip Erdoğan",
-        "Bankacılık"
-      ],
+      "konular": [],
       "yayin": "2013-12-14T04:00:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Ekonomik büyüme verilerinde bankacılık sektörünün etkisi öne çıktı",
-      "ozet": "Türkiye ekonomisinin yılın üçüncü çeyreğinde kaydettiği yüzde 4,4 oranındaki büyüme rakamları açıklandı. Söz konusu büyüme verilerinin büyük ölçüde bankacılık sektöründeki faaliyetlerden kaynaklandığı belirtildi. Dönemin Başbakanı Recep Tayyip Erdoğan tarafından eleştirilen faiz lobisi kavramı ile bankaların ekonomik performans üzerindeki rolü tartışma konusu oldu.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-18929",
@@ -1666,16 +1553,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanlik-otobusunde-noel-bebek-18929"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2013-12-14T15:44:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Başbakanlık Otobüsünde Noel Temalı Süsleme Dikkat Çekti",
-      "ozet": "Başbakan Recep Tayyip Erdoğan'ın kullandığı otobüsün içerisinde yer alan Noel temalı bir bebek figürü gözlerden kaçmadı. Söz konusu süsleme, otobüsün içindeki detaylar arasında yer alarak dikkatleri üzerine çekti.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-390620",
@@ -1688,16 +1569,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gures-turkiye-sampiyonasi-390620"
       },
-      "konular": [
-        "Türkiye Güreş Şampiyonası",
-        "Güreş"
-      ],
+      "konular": [],
       "yayin": "2012-12-14T18:13:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Türkiye Güreş Şampiyonası'nda Kadınlar Kategorisi Tamamlandı",
-      "ozet": "Türkiye Güreş Şampiyonası kapsamında düzenlenen kadınlar müsabakaları sona erdi. Organizasyonda dereceye giren sporculara madalyaları takdim edildi. Şampiyona, kadın güreşçilerin performanslarını sergilediği karşılaşmalarla tamamlanmış oldu.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-390604",
@@ -1710,18 +1585,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/irakta-kurt-yonetimi-basbakan-maliki-gerilimi-390604"
       },
-      "konular": [
-        "Irak Kürt Bölgesel Yönetimi",
-        "Nuri el-Maliki",
-        "Irak"
-      ],
+      "konular": [],
       "yayin": "2012-12-14T16:03:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Irak merkezi yönetimi ile bölgesel yönetim arasında toprak anlaşmazlığı",
-      "ozet": "Irak Kürt Bölgesel Yönetimi ile Bağdat hükümeti arasında idari sınırların belirlenmesi konusunda uzun süredir devam eden bir uyuşmazlık yaşandı. Anayasal hükümlerin yorumlanması noktasında ortaya çıkan bu görüş ayrılığı, iki taraf arasındaki siyasi gerilimi tırmandırdı. Taraflar, tartışmalı bölgelerin statüsü ve yönetimi hususunda uzlaşma sağlamakta zorlandı.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2011-haber-305408",
@@ -1734,30 +1601,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tunusta-basbakan-resmen-atandi-305408"
       },
-      "konular": [
-        "Hammadi Cibali",
-        "Ennahda Hareketi",
-        "Tunus"
-      ],
+      "konular": [],
       "yayin": "2011-12-14T17:05:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Tunus'ta yeni hükümeti kurma görevi Hammadi Cibali'ye verildi",
-      "ozet": "Tunus Cumhurbaşkanı Monsef Marzuki, hükümeti oluşturma yetkisini Ennahda Partisi Genel Sekreteri Hammadi Cibali'ye devretti. Kurucu mecliste çoğunluğu elinde bulunduran partinin genel sekreteri olan Cibali, bu atama ile resmen başbakanlık görevine getirildi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hamadi_Jebali_-_World_Economic_Forum_Annual_Meeting_2012-1.jpg/960px-Hamadi_Jebali_-_World_Economic_Forum_Annual_Meeting_2012-1.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hamadi_Jebali_-_World_Economic_Forum_Annual_Meeting_2012-1.jpg/500px-Hamadi_Jebali_-_World_Economic_Forum_Annual_Meeting_2012-1.jpg",
-        "genislik": 960,
-        "yukseklik": 1280,
-        "orijinalGenislik": 1904,
-        "yazar": "World Economic Forum",
-        "lisans": "CC BY-SA 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Hamadi_Jebali_-_World_Economic_Forum_Annual_Meeting_2012-1.jpg",
-        "aciklama": "DAVOS/SWITZERLAND, 27JAN12 - Hammadi Jebali, Prime Minister of Tunisia speaks during the session 'The Future of Tunisia' at the Annual Meeting 2012 of the World Economic Forum at the congress centre i",
-        "konu": "Hammadi Cibali"
-      }
+      "durum": "haber"
     },
     {
       "id": "2011-haber-305392",
@@ -1770,30 +1617,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/intibak-yasasi-bakanlar-kurulunda-305392"
       },
-      "konular": [
-        "İntibak Yasası",
-        "Faruk Çelik",
-        "Türkiye Cumhuriyeti Çalışma ve Sosyal Güvenlik Bakanlığı"
-      ],
+      "konular": [],
       "yayin": "2011-12-14T17:48:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "İntibak Yasası Bakanlar Kurulu gündemine taşındı",
-      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Faruk Çelik, hazırlanan İntibak Yasası ile ilgili gerekli imzaları attığını duyurdu. Söz konusu düzenleme, değerlendirilmek üzere Bakanlar Kurulu'na iletildi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Faruk_%C3%87elik_%28cropped%29.jpg/960px-Faruk_%C3%87elik_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Faruk_%C3%87elik_%28cropped%29.jpg/500px-Faruk_%C3%87elik_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1254,
-        "orijinalGenislik": 1507,
-        "yazar": "Elke Wetzig (Elya)",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Faruk_%C3%87elik_(cropped).jpg",
-        "aciklama": "Faruk Çelik, Ministry of State in the cabinet of Turkey",
-        "konu": "Faruk Çelik"
-      }
+      "durum": "haber"
     }
   ],
   "haberYillari": [
