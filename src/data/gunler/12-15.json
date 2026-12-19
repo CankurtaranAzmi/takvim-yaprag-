@@ -1053,7 +1053,7 @@
     "url": "https://tr.wikipedia.org/wiki/15_Aral%C4%B1k",
     "revid": 38830528
   },
-  "guncelleme": "2026-12-18T12:11:05.851Z",
+  "guncelleme": "2026-12-19T11:38:05.977Z",
   "haberler": [
     {
       "id": "2025-haber-2461678",
@@ -1229,15 +1229,15 @@
         "url": "https://www.cumhuriyet.com.tr/ekonomi/tuik-acikladi-tarimda-uretici-enflasyonu-rekor-yeniledi-2012173"
       },
       "konular": [
-        "Tarım",
         "Türkiye İstatistik Kurumu",
-        "Enflasyon"
+        "Enflasyon",
+        "Tarım"
       ],
       "yayin": "2022-12-15T10:19:00+03:00",
       "puan": 12,
       "durum": "elendi",
-      "baslik": "Tarım ürünleri üretici fiyatlarında yıllık artış rekor seviyeye ulaştı",
-      "ozet": "Türkiye İstatistik Kurumu tarafından paylaşılan verilere göre tarımsal üretim maliyetlerindeki yükseliş devam etti. Kasım ayında tarım ürünleri üretici fiyat endeksindeki yıllık artış oranı yüzde 169,45 olarak gerçekleşti. Bu oran, veri setindeki en yüksek seviye olarak kayıtlara geçti.",
+      "baslik": "Tarım ürünlerinde üretici fiyat endeksi rekor seviyeye ulaştı",
+      "ozet": "Türkiye İstatistik Kurumu tarafından paylaşılan verilere göre tarımsal üretim maliyetlerindeki yükseliş eğilimi devam etti. Kasım ayında tarım ürünleri üretici fiyatlarında kaydedilen artış oranı yüzde 169,45 seviyesine çıkarak yeni bir rekor kırdı.",
       "kategori": "Ekonomi"
     },
     {
@@ -1259,8 +1259,8 @@
       "yayin": "2020-12-15T15:35:00+03:00",
       "puan": 13,
       "durum": "elendi",
-      "baslik": "CHP Milletvekili Kılınç'tan seçim bağışları hakkında iddia",
-      "ozet": "İstanbul Milletvekili Yüksel Mansur Kılınç, 2018 yılındaki Cumhurbaşkanlığı seçim sürecinde Recep Tayyip Erdoğan'ın kampanya hesabına bağışta bulunan bazı kişilerin FETÖ ile bağlantılı olduğunu savundu. Kılınç, bu kişiler hakkındaki soruşturma dosyalarının daha sonra kapatıldığını iddia ederek konuya ilişkin açıklamalarda bulundu.",
+      "baslik": "CHP Milletvekili Kılınç'tan seçim bağışlarına ilişkin iddialar",
+      "ozet": "İstanbul Milletvekili Yüksel Mansur Kılınç, 2018 yılındaki Cumhurbaşkanlığı seçim sürecinde Recep Tayyip Erdoğan adına yürütülen bağış kampanyasına FETÖ ile bağlantılı kişilerin destek sağladığını savundu. Söz konusu kişilere yönelik açılan soruşturma dosyalarının ise daha sonra kapatıldığını ileri sürdü. Kılınç, bu konu hakkındaki iddialarını kamuoyu ile paylaştı.",
       "kategori": "Siyaset"
     },
     {
@@ -1283,7 +1283,7 @@
       "puan": 10,
       "durum": "elendi",
       "baslik": "Trabzonspor Ziraat Türkiye Kupası mücadelesine başlıyor",
-      "ozet": "Ziraat Türkiye Kupası'nın son şampiyonu unvanını taşıyan Trabzonspor, turnuva kapsamındaki karşılaşmasında kendi evinde Adana Demirspor ile karşı karşıya geldi. İki ekip arasındaki bu müsabaka, tarafların on iki yıl aradan sonra kupada tekrar bir araya gelmesi bakımından dikkat çekti.",
+      "ozet": "Ziraat Türkiye Kupası'nın son şampiyonu unvanını taşıyan Trabzonspor, turnuvanın yeni turunda kendi sahasında Adana Demirspor ile karşılaşmaya hazırlanıyor. TFF 1. Lig temsilcisi olan rakibiyle daha önce 12 yıl önce yine kupa kapsamında karşı karşıya gelen bordo mavili ekip, bu müsabaka ile turnuvadaki yolculuğunu sürdürdü.",
       "kategori": "Spor"
     },
     {
@@ -1366,16 +1366,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-burasi-paris-mi-1171270"
       },
-      "konular": [
-        "Recep Tayyip Erdogan",
-        "Denizli"
-      ],
+      "konular": [],
       "yayin": "2018-12-15T16:16:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Cumhurbaskani Erdogan Denizli'de Toplu Acilis Torenine Katildi",
-      "ozet": "Cumhurbaskani Recep Tayyip Erdogan, Denizli'de bulunan 15 Temmuz Delikliçinar Meydani'nda duzenlenen toplu acilis toreninde bir konusma yapti. Etkinlik kapsaminda kentteki cesitli yatirimlarin acilisi gerceklestirildi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-887114",
@@ -1388,17 +1382,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ridvan-dilmenden-erdogan-guzellemesi-o-parkasiz-deniz-gezmistir-887114"
       },
-      "konular": [
-        "Rıdvan Dilmen",
-        "Recep Tayyip Erdoğan",
-        "Deniz Gezmiş"
-      ],
+      "konular": [],
       "yayin": "2017-12-15T22:32:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Rıdvan Dilmen'den Cumhurbaşkanı Erdoğan Hakkında Benzetme",
-      "ozet": "Bir televizyon programına katılan spor yorumcusu Rıdvan Dilmen, Cumhurbaşkanı Recep Tayyip Erdoğan ve ailesine duyduğu sevgiyi dile getirdi. Dilmen, konuşması sırasında Erdoğan'ı Deniz Gezmiş ile kıyaslayan bir benzetmede bulundu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-886736",
@@ -1411,30 +1398,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/iyi-parti-cumhurbaskanligi-secimi-icin-ittifak-teklifinde-bulundu-886736"
       },
-      "konular": [
-        "İYİ Parti",
-        "Nuri Okutan",
-        "Türkiye'de seçimler"
-      ],
+      "konular": [],
       "yayin": "2017-12-15T13:00:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "İYİ Parti Cumhurbaşkanlığı Seçimi İçin İttifak Önerisini Paylaştı",
-      "ozet": "Şişli Belediyesi ve TÜSES iş birliğiyle düzenlenen Ortadoğu Konferansı kapsamında bir konuşma gerçekleştirildi. Etkinlikte söz alan İYİ Parti temsilcisi Nuri Okutan, yaklaşan Cumhurbaşkanlığı seçimleri sürecine dair partisinin ittifak konusundaki görüşlerini ve teklifini kamuoyuna açıkladı. Toplantı, bölgedeki barış ve birlikte yaşama imkanlarının tartışılması amacıyla organize edildi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Atat%C3%BCrk_Airport_ballot_box_2.JPG/960px-Atat%C3%BCrk_Airport_ballot_box_2.JPG",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Atat%C3%BCrk_Airport_ballot_box_2.JPG/500px-Atat%C3%BCrk_Airport_ballot_box_2.JPG",
-        "genislik": 960,
-        "yukseklik": 540,
-        "orijinalGenislik": 3840,
-        "yazar": "Sakhalinio",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Airport_ballot_box_2.JPG",
-        "aciklama": "Turkish general election, November 2015 ballot box at Istanbul Atatürk Airport",
-        "konu": "Türkiye'de seçimler"
-      }
+      "durum": "haber"
     },
     {
       "id": "2016-haber-646185",
@@ -1447,17 +1414,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/hdpli-bestastan-meclis-baskanina-apartman-yoneticisi-olsaniz-646185"
       },
-      "konular": [
-        "Meral Danış Beştaş",
-        "İsmail Kahraman",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2016-12-15T23:12:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Milletvekili tutuklamaları üzerine Meclis Başkanına eleştiri",
-      "ozet": "Halkların Demokratik Partisi milletvekili Meral Danış Beştaş, tutuklu bulunan on iki milletvekilinin durumuna dikkat çekti. Beştaş, bu konuyla ilgili olarak Türkiye Büyük Millet Meclisi Başkanı İsmail Kahraman'a yönelik eleştirilerde bulundu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-646152",
@@ -1470,17 +1430,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gizli-hizmet-rekor-kirdi-35-milyar-tl-646152"
       },
-      "konular": [
-        "Örtülü ödenek",
-        "Maliye Bakanlığı",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2016-12-15T21:03:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Örtülü ödenek harcamalarında kasım ayı rekoru",
-      "ozet": "Maliye Bakanlığı tarafından açıklanan bütçe uygulama verilerine göre, kasım ayında gizli hizmet giderleri kapsamında yapılan harcamalar yılın en yüksek seviyesine ulaştı. Söz konusu dönemde gerçekleştirilen harcama miktarı 228 milyon lirayı aştı. Bu rakam, daha önce nisan ayında kaydedilen 210 milyon liralık harcama tutarını geride bırakarak yılın zirvesine yerleşti.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2015-haber-448785",
@@ -1493,17 +1446,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ssk-ve-bagkur-emeklilerinin-alacaklari-zam-kabul-edildi-448785"
       },
-      "konular": [
-        "Emeklilik",
-        "Türkiye Büyük Millet Meclisi",
-        "Sosyal Güvenlik Kurumu"
-      ],
+      "konular": [],
       "yayin": "2015-12-15T20:56:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "SSK ve BAĞKUR emeklilerine yönelik maaş artışı yasalaştı",
-      "ozet": "Türkiye Büyük Millet Meclisi genel kurulunda yapılan görüşmeler sonucunda SSK ve BAĞKUR emeklilerinin aylıklarına seyyanen yüz lira tutarında zam yapılması kararlaştırıldı. İlgili düzenleme meclis çatısı altında kabul edilerek yürürlüğe girdi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2014-haber-162817",
@@ -1516,17 +1462,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-konustu-dolar-firladi-162817"
       },
-      "konular": [
-        "Dolar",
-        "Recep Tayyip Erdoğan",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2014-12-15T15:34:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Döviz piyasasında siyasi gelişmelere bağlı hareketlilik yaşandı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın 14 Aralık operasyonları hakkındaki açıklamalarının ardından ülkede siyasi gerilim arttı. Bu durumun piyasalara yansımasıyla birlikte dolar kuru, yılın başından beri görülen en yüksek seviyeye ulaştı. Döviz fiyatları 2.34 lira sınırını aşarak yükselişini sürdürdü.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2014-haber-162788",
@@ -1539,16 +1478,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/sampiyonlar-liginde-eslesmeler-belli-oldu-162788"
       },
-      "konular": [
-        "UEFA Şampiyonlar Ligi",
-        "Nyon"
-      ],
+      "konular": [],
       "yayin": "2014-12-15T14:02:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "UEFA Şampiyonlar Ligi İkinci Tur Eşleşmeleri Belirlendi",
-      "ozet": "İsviçre'nin Nyon şehrinde düzenlenen kura çekimi töreniyle birlikte Şampiyonlar Ligi'nde yoluna devam eden takımların ikinci turdaki rakipleri belli oldu. Organizasyonda yer alan kulüplerin bir üst tura geçmek için mücadele edeceği eşleşmeler gerçekleştirilen kura töreninin ardından netleşmiş oldu.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-19163",
@@ -1561,17 +1494,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdoganin-en-begendigi-iki-belediye-de-chpli-19163"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Cumhuriyet Halk Partisi",
-        "Belediye"
-      ],
+      "konular": [],
       "yayin": "2013-12-15T15:40:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Başbakan Erdoğan iki CHP'li belediyeyi örnek gösterdi",
-      "ozet": "Dönemin Başbakanı Recep Tayyip Erdoğan, modern şehircilik uygulamaları konusunda değerlendirmelerde bulundu. Erdoğan, başarılı bulduğu ve örnek teşkil ettiğini belirttiği iki belediyenin Cumhuriyet Halk Partisi yönetiminde olduğunu ifade etti.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-19135",
@@ -1584,16 +1510,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/beren-ve-kenana-rekor-teklif-19135"
       },
-      "konular": [
-        "Beren Saat",
-        "Kenan Doğulu"
-      ],
+      "konular": [],
       "yayin": "2013-12-15T13:51:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Beren Saat ve Kenan Doğulu çiftine yüksek bedelli reklam teklifleri",
-      "ozet": "Ünlü oyuncu Beren Saat ve müzisyen Kenan Doğulu, reklam kampanyalarında yer almaları için çeşitli firmalardan oldukça yüksek tutarlı teklifler aldı. Markaların bu iş birliği için bütçelerini geniş tuttuğu ve ikiliye yönelik yoğun bir ilgi gösterildiği belirtildi.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-390772",
@@ -1606,17 +1526,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yildizlar-latin-turkiye-sampiyonasi-basladi-390772"
       },
-      "konular": [
-        "Dans sporu",
-        "Türkiye Dans Sporları Federasyonu",
-        "Ankara"
-      ],
+      "konular": [],
       "yayin": "2012-12-15T19:58:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Ankara'da Yıldızlar Latin Dans Şampiyonası Düzenlendi",
-      "ozet": "Türkiye Dans Sporları Federasyonu tarafından organize edilen Yıldızlar Latin Türkiye Şampiyonası başkentte start aldı. Dansçıların performanslarını sergilediği etkinlik, spor camiasının katılımıyla Ankara'da gerçekleştirildi.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-390750",
@@ -1629,18 +1542,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yeni-anayasada-baskanlik-sistemi-tartismasi-390750"
       },
-      "konular": [
-        "Anayasa Uzlaşma Komisyonu",
-        "Türkiye'de başkanlık sistemi",
-        "Türkiye siyaseti"
-      ],
+      "konular": [],
       "yayin": "2012-12-15T11:09:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Anayasa Uzlaşma Komisyonu'nda Başkanlık Sistemi Görüşmeleri",
-      "ozet": "Anayasa Uzlaşma Komisyonu bünyesinde yeni anayasa çalışmaları kapsamında başkanlık sistemi tartışmaları devam etti. Cumhuriyet Halk Partisi ve Milliyetçi Hareket Partisi temsilcileri, söz konusu önerinin geri çekilmesi durumunda sürecin daha hızlı ilerleyeceğini ifade etti. Barış ve Demokrasi Partisi ise konunun tüm detaylarıyla ele alınması gerektiğini belirtti.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2011-haber-305520",
@@ -1653,29 +1558,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/atasoy-yasam-savasini-kaybetti-305520"
       },
-      "konular": [
-        "Sönmez Atasoy",
-        "Tiyatro"
-      ],
+      "konular": [],
       "yayin": "2011-12-15T07:06:00+03:00",
       "puan": 5,
-      "durum": "yazildi",
-      "baslik": "Tiyatro ve sinema oyuncusu Sönmez Atasoy hayatını kaybetti",
-      "ozet": "Geçirdiği kalp rahatsızlığı sebebiyle bir haftadır tedavi altında tutulan sanatçı Sönmez Atasoy, hastanede yapılan tüm müdahalelere rağmen kurtarılamadı. Uzun yıllar boyunca sahne ve ekranlarda yer alan oyuncunun vefatı sanat camiasında üzüntüyle karşılandı.",
-      "kategori": "Sanat",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Maly_Theatre_foto_2.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Maly_Theatre_foto_2.jpg",
-        "genislik": 800,
-        "yukseklik": 533,
-        "orijinalGenislik": 800,
-        "yazar": "Зимин Василий Геннадиевич",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Maly_Theatre_foto_2.jpg",
-        "aciklama": "A scene from the play Maly Theatre «Weddings, a wedding!!»",
-        "konu": "Tiyatro"
-      }
+      "durum": "haber"
     }
   ],
   "haberYillari": [

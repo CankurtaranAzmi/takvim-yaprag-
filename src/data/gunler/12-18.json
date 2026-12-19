@@ -567,19 +567,6 @@
       "kategori": "Spor",
       "gorsel": null,
       "durum": "yayinda"
-    },
-    {
-      "id": "2024-eksi-sozlukte-bysk-linclendi",
-      "yil": 2024,
-      "metin": "Ekşi Sözlük'te BYSK linçlendi.",
-      "konular": [
-        "Ekşi Sözlük"
-      ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
     }
   ],
   "dogumlar": [
@@ -1142,9 +1129,9 @@
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/18_Aral%C4%B1k",
-    "revid": 38845902
+    "revid": 38846385
   },
-  "guncelleme": "2026-12-18T12:11:06.953Z",
+  "guncelleme": "2026-12-19T11:38:07.086Z",
   "haberler": [
     {
       "id": "2025-haber-2462612",
@@ -1432,7 +1419,7 @@
       "puan": 11,
       "durum": "yazildi",
       "baslik": "İstanbuldaki tarihi eserlerin depreme karşı güçlendirilmesi çağrısı",
-      "ozet": "İstanbul Mimarlık Fakültesi bünyesinde görev yapan Prof. Dr. Oğuz Cem Çelik, beklenen büyük İstanbul depremi öncesinde tarihi yapıların durumuna dikkat çekti. Çelik, kültürel miras niteliğindeki binaların olası bir sarsıntıya karşı dayanıklı hale getirilmesi için acil önlemler alınması gerektiğini vurguladı.",
+      "ozet": "İstanbul Teknik Üniversitesi Mimarlık Fakültesi öğretim üyesi Prof. Dr. Oğuz Cem Çelik, olası büyük bir İstanbul depremi öncesinde tarihi yapıların durumuna dikkat çekti. Çelik, kültürel miras niteliğindeki bu binaların sarsıntıya karşı dayanıklı hale getirilmesi için gerekli önlemlerin ivedilikle alınması gerektiğini vurguladı.",
       "kategori": "Bilim",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Istanbul_asv2020-02_img69_Ma%C3%A7ka_Armory.jpg/960px-Istanbul_asv2020-02_img69_Ma%C3%A7ka_Armory.jpg",
@@ -1562,8 +1549,8 @@
       "yayin": "2018-12-18T14:47:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Müslüm filmi gösterimde ulaştığı rakamlarla gişe başarısı yakaladı",
-      "ozet": "Müslüm Gürses'in hayat hikayesini konu alan yapım, vizyonda kaldığı yedi haftalık süreç içerisinde önemli bir izleyici kitlesine ulaştı. Film, elde ettiği hasılat rakamlarıyla sinema dünyasında dikkat çekici bir başarıya imza attı.",
+      "baslik": "Müslüm Filmi Vizyonda Büyük Bir İzleyici Kitlesine Ulaştı",
+      "ozet": "Müslüm Gürses'in hayatını konu alan biyografik yapım, gösterime girdiği yedi haftalık süreç içerisinde önemli bir izlenme oranına ve gişe başarısına erişti. Sanatçının yaşam öyküsünü beyaz perdeye taşıyan film, izleyicilerden yoğun ilgi gördü.",
       "kategori": "Sanat"
     },
     {
