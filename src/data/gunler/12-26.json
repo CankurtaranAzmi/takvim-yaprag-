@@ -3924,7 +3924,7 @@
     "url": "https://tr.wikipedia.org/wiki/26_Aral%C4%B1k",
     "revid": 38772900
   },
-  "guncelleme": "2026-12-18T12:11:09.823Z",
+  "guncelleme": "2026-12-19T11:38:09.995Z",
   "haberler": [
     {
       "id": "2025-haber-2464646",
@@ -3990,8 +3990,8 @@
       "yayin": "2024-12-26T13:39:00+03:00",
       "puan": 14,
       "durum": "elendi",
-      "baslik": "Sosyal medya paylaşımı nedeniyle bir kişi tutuklandı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan tarafından yapılan asgari ücret açıklamasına sosyal medya üzerinden yanıt veren Kadir İpek hakkında tutuklama kararı verildi. Söz konusu paylaşımın ardından başlatılan hukuki süreç neticesinde şahıs cezaevine gönderildi.",
+      "baslik": "Sosyal medyadaki asgari ücret paylaşımı sonrası bir kişi tutuklandı",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan tarafından yapılan asgari ücret konulu paylaşıma sosyal medya üzerinden karşılık veren Kadir İpek hakkında adli işlem başlatıldı. Yapılan değerlendirmelerin ardından ilgili şahıs tutuklanarak cezaevine gönderildi.",
       "kategori": "Siyaset"
     },
     {
@@ -4155,28 +4155,28 @@
         "url": "https://www.cumhuriyet.com.tr/haber/prof-dr-ovgun-ahmet-ercan-istanbul-depreminin-buyuklugu-64-olacak-1801527"
       },
       "konular": [
-        "Deprem",
+        "Marmara Depremi",
         "Övgün Ahmet Ercan",
-        "Marmara Denizi"
+        "Sismoloji"
       ],
       "yayin": "2020-12-26T08:49:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "Jeofizik uzmanı Övgün Ahmet Ercan Marmara depremi için öngörüsünü paylaştı",
-      "ozet": "Jeofizik Yüksek Mühendisi Prof. Dr. Övgün Ahmet Ercan, Marmara bölgesindeki sismik hareketliliğe dair değerlendirmelerde bulundu. Uzman isim, bölgede yaklaşık her otuz senede bir 6.2 büyüklüğünde sarsıntı yaşandığını ifade ederek, beklenen İstanbul depreminin şiddetinin 6.4 seviyesinde gerçekleşeceğini öngördüğünü açıkladı.",
+      "baslik": "Prof. Dr. Ahmet Ercan Marmara Depremi İçin Tahminini Açıkladı",
+      "ozet": "Jeofizik Yüksek Mühendisi Prof. Dr. Övgün Ahmet Ercan, Marmara bölgesindeki sismik hareketliliğe dair değerlendirmelerde bulundu. Bölgede yaklaşık otuz yıllık periyotlarla 6.2 büyüklüğünde sarsıntılar meydana geldiğini ifade eden Ercan, beklenen İstanbul depreminin şiddetinin 6.4 seviyesinde olacağını öngördüğünü belirtti.",
       "kategori": "Bilim",
       "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Quake_epicenters_1963-98_notitle.png",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Quake_epicenters_1963-98_notitle.png",
-        "genislik": 800,
-        "yukseklik": 420,
-        "orijinalGenislik": 800,
-        "yazar": "NASA",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
+        "genislik": 640,
+        "yukseklik": 480,
+        "orijinalGenislik": 640,
+        "yazar": "Bilinmeyen yazar",
         "lisans": "Public domain",
         "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Quake_epicenters_1963-98_notitle.png",
-        "aciklama": "Quake epicenters: Preliminary Determination of Epicenters, 358,214 Events, 1963 - 1998",
-        "konu": "Deprem"
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Izmit_eart3.jpg",
+        "aciklama": null,
+        "konu": "Marmara Depremi"
       }
     },
     {
@@ -4309,14 +4309,13 @@
       },
       "konular": [
         "Güvenlik korucusu",
-        "Resmî Gazete",
-        "Türkiye"
+        "Türkiye Cumhuriyeti Cumhurbaşkanlığı"
       ],
       "yayin": "2018-12-26T07:33:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Güvenlik korucularının aylık tazminat ödemelerinde artış yapıldı",
-      "ozet": "Resmi Gazete üzerinde yayımlanan Cumhurbaşkanlığı kararı ile yirmi altı ilde hizmet veren güvenlik korucularının maaşlarına ek ödeme getirildi. Söz konusu düzenleme kapsamında koruculara aylık yüz otuz beş lira tutarında ilave tazminat verilmesi kararlaştırıldı.",
+      "baslik": "Güvenlik korucularına ek tazminat ödemesi kararı yürürlüğe girdi",
+      "ozet": "Yirmi altı farklı ilde hizmet veren güvenlik korucularının aylık gelirlerinde artış yapıldı. Cumhurbaşkanlığı tarafından onaylanan ve Resmi Gazete aracılığıyla duyurulan karara göre söz konusu personele her ay yüz otuz beş lira tutarında ek tazminat verilmesi kararlaştırıldı.",
       "kategori": "Siyaset"
     },
     {
@@ -4555,15 +4554,15 @@
         "url": "https://www.cumhuriyet.com.tr/haber/sampiyon-olan-galatasarayin-kupasi-fenerbahceye-22811"
       },
       "konular": [
+        "Türkiye Yaz Yüzme Şampiyonası",
         "Galatasaray (yüzme takımı)",
-        "Fenerbahçe (yüzme takımı)",
-        "Doping"
+        "Fenerbahçe (yüzme takımı)"
       ],
       "yayin": "2013-12-26T13:04:00+03:00",
       "puan": 12,
       "durum": "elendi",
-      "baslik": "Yüzme şampiyonasında doping nedeniyle kupa el değiştirdi",
-      "ozet": "Türkiye Yaz Yüzme Şampiyonası'nı takım halinde birinci sırada tamamlayan Galatasaray'ın elde ettiği başarı, sporcularından birinde yasaklı madde tespit edilmesi sonucunda iptal edildi. Yapılan incelemelerin ardından şampiyonluk unvanı ve kupa, organizasyonu ikinci sırada bitiren Fenerbahçe'ye verildi.",
+      "baslik": "Yüzme şampiyonasında doping gerekçesiyle kupa devri yaşandı",
+      "ozet": "Türkiye Yaz Yüzme Şampiyonası kapsamında takım halinde birinciliği elde eden Galatasaray, sporcularından birinin doping testinin pozitif sonuçlanması üzerine yaptırımla karşılaştı. Bu gelişmenin ardından şampiyonluk kupası, organizasyonu ikinci sırada tamamlayan Fenerbahçe kulübüne verildi.",
       "kategori": "Spor"
     },
     {
@@ -4602,14 +4601,14 @@
       },
       "konular": [
         "Şinzo Abe",
-        "Japonya başbakanı",
+        "Japonya Başbakanı",
         "Japonya"
       ],
       "yayin": "2012-12-26T07:01:00+03:00",
       "puan": 7,
       "durum": "yazildi",
-      "baslik": "Japonya Parlamentosu Yeni Başbakanını Belirledi",
-      "ozet": "Japonya meclisinin alt kanadı tarafından gerçekleştirilen oylama neticesinde Şinzo Abe ülkenin yeni başbakanı olarak görevlendirildi. Muhafazakar siyasi görüşleriyle tanınan Abe, yapılan seçimle birlikte başbakanlık koltuğuna oturdu.",
+      "baslik": "Japonya Parlamentosu Şinzo Abe'yi Başbakan Olarak Belirledi",
+      "ozet": "Japonya parlamentosunun alt kanadında gerçekleştirilen oylama sonucunda muhafazakar siyasetçi Şinzo Abe ülkenin yeni başbakanı oldu. Yapılan seçimle birlikte hükümetin başına geçen Abe, görevine resmen başladı.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shinz%C5%8D_Abe_20200101.jpg/960px-Shinz%C5%8D_Abe_20200101.jpg",
