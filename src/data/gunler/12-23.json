@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/23_Aral%C4%B1k",
     "revid": 36578707
   },
-  "guncelleme": "2026-12-19T11:38:08.911Z",
+  "guncelleme": "2026-12-20T11:46:29.879Z",
   "haberler": [
     {
       "id": "2025-haber-2463854",
@@ -1341,15 +1341,15 @@
         "url": "https://www.cumhuriyet.com.tr/haber/oyuncular-mujdat-gezen-ve-metin-akpinarin-cumhurbaskanina-hakaret-davasi-basladi-1800808"
       },
       "konular": [
-        "Metin Akpınar",
         "Müjdat Gezen",
-        "Hukuk"
+        "Metin Akpınar",
+        "Türkiye'de yargı"
       ],
       "yayin": "2020-12-23T12:17:00+03:00",
       "puan": 13,
       "durum": "yazildi",
-      "baslik": "Müjdat Gezen ve Metin Akpınar Hakkındaki Dava Süreci Başladı",
-      "ozet": "Sanatçılar Müjdat Gezen ve Metin Akpınar, katıldıkları bir televizyon programındaki ifadeleri nedeniyle Cumhurbaşkanına hakaret suçlamasıyla hakim karşısına çıktı. Duruşmada savunma yapan Metin Akpınar, söz konusu açıklamaları kendi hür iradesiyle dile getirdiğini belirtti. Akpınar, konuşmasında demokrasiye ulaşma süreçlerine dair görüşlerini paylaştığını ifade etti.",
+      "baslik": "Müjdat Gezen ve Metin Akpınar Hakkında Açılan Dava Başladı",
+      "ozet": "Sanatçılar Müjdat Gezen ve Metin Akpınar, katıldıkları bir televizyon programında Cumhurbaşkanına hakaret ettikleri gerekçesiyle yargı önüne çıktı. Duruşma esnasında savunma yapan Metin Akpınar, programdaki ifadelerini kendi özgür iradesiyle kullandığını belirtti. Akpınar, konuşmasında esasen demokrasiye geçiş süreçleri ve demokratik değerler üzerine fikirlerini beyan ettiğini ifade etti.",
       "kategori": "Toplum",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Mujdat_gezen.jpg",
@@ -1483,27 +1483,14 @@
       "konular": [
         "Metin Akpınar",
         "Recep Tayyip Erdoğan",
-        "Türkiye"
+        "Siyaset"
       ],
       "yayin": "2018-12-23T13:22:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Cumhurbaşkanı Erdoğan'dan Sanatçı Metin Akpınar'a Yönelik Eleştiriler",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, katıldığı iki farklı programda tiyatro sanatçısı Metin Akpınar hakkında değerlendirmelerde bulundu. Erdoğan, Arnavutköy'deki toplu açılış töreni ile DEİK Mali Genel Kurulu'nda yaptığı konuşmalarda Akpınar'ın ifadelerine yönelik tepkisini dile getirdi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan'dan Metin Akpınar'a yönelik eleştiriler",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, katıldığı iki ayrı etkinlikte sanatçı Metin Akpınar'ın ifadelerini eleştirdi. Dış Ekonomik İlişkiler Kurulu Mali Genel Kurulu ile Arnavutköy'deki toplu açılış töreninde konuşan Erdoğan, sanatçının açıklamalarına tepki gösterdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2017-haber-891650",
@@ -1806,8 +1793,8 @@
       "yayin": "2013-12-23T15:29:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Gül Zambiya Büyükelçisini Kabul Etti",
-      "ozet": "Cumhurbaşkanı Abdullah Gül, Çankaya Köşkü'nde diplomatik temaslarda bulundu. Bu kapsamda Zambiya'nın Ankara Büyükelçisi Miriam Kaseba Mulenga'yı makamında ağırlayarak görüştü.",
+      "baslik": "Cumhurbaşkanı Gül Zambiya Büyükelçisi Mulenga ile görüştü",
+      "ozet": "Cumhurbaşkanı Abdullah Gül, Çankaya Köşkü'nde Zambiya'nın Ankara Büyükelçisi Miriam Kaseba Mulenga'yı kabul etti. Görüşme kapsamında ikili ilişkiler ve diplomatik temaslar ele alındı.",
       "kategori": "Siyaset"
     },
     {
@@ -1823,14 +1810,14 @@
       },
       "konular": [
         "Sezgin Tanrıkulu",
-        "Türkiye Büyük Millet Meclisi",
-        "Siyaset"
+        "Recep Tayyip Erdoğan",
+        "Türkiye Büyük Millet Meclisi"
       ],
       "yayin": "2012-12-23T08:59:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Mecliste kamu taşınmazlarının satışı hakkında soru önergesi",
-      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Sezgin Tanrıkulu, kamuya ait olan taşınmaz varlıkların devir ve satış süreçlerine ilişkin Başbakan Recep Tayyip Erdoğan tarafından yanıtlanması talebiyle bir soru önergesi sundu. Söz konusu taşınmazların durumuyla ilgili resmi makamlardan açıklama bekleyen Tanrıkulu, süreçteki uygulamalar hakkında detaylı bilgi istedi.",
+      "baslik": "Kamu taşınmazlarının devri Meclis gündemine taşındı",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Sezgin Tanrıkulu, kamuya ait gayrimenkullerin satış ve devir süreçleri hakkında bir soru önergesi hazırladı. Hazırlanan bu önerge ile Başbakan Recep Tayyip Erdoğan'dan konuyla ilgili detaylı bilgi talep edildi.",
       "kategori": "Siyaset"
     },
     {
