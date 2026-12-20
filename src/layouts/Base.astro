@@ -60,6 +60,28 @@ const ldListe = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
 
   {ldListe.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
 
+  <script is:inline>
+    // Çerezsiz, anonim ziyaret sayacı (ayrıntı: Gizlilik Politikası). Yönetici tarayıcısı ve "Do Not Track" sayılmaz.
+    (function () {
+      try {
+        if (localStorage.getItem('tk_yok') || navigator.doNotTrack === '1' || !navigator.sendBeacon) return;
+        var id = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+        var zaman = Date.now(), kay = 0, gonderildi = false;
+        var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+        navigator.sendBeacon('/_k.php', JSON.stringify({ i: id, p: location.pathname, r: document.referrer, w: screen.width, l: navigator.language || '', z: tz }));
+        addEventListener('scroll', function () {
+          var h = document.documentElement; var t = h.scrollHeight - innerHeight;
+          if (t > 0) kay = Math.max(kay, Math.min(100, Math.round((scrollY / t) * 100)));
+        }, { passive: true });
+        function bitir() {
+          if (gonderildi) return; gonderildi = true;
+          navigator.sendBeacon('/_k.php', JSON.stringify({ i: id, e: 1, s: Math.round((Date.now() - zaman) / 1000), k: kay }));
+        }
+        addEventListener('pagehide', bitir);
+        document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') { bitir(); gonderildi = false; zaman = Date.now(); } });
+      } catch (e) {}
+    })();
+  </script>
   <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsense}`} crossorigin="anonymous"></script>
 </head>
 <body>

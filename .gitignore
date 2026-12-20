@@ -3,3 +3,6 @@ dist/
 .astro/
 .env
 .claude/
+
+# Yönetim paneli parolası (yalnızca yerel)
+PANEL-SIFRE.txt

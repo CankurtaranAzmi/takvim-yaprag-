@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/panel-veri.mjs",
     "preview": "astro preview",
     "cek": "node scripts/wiki-cek.mjs",
     "haber": "node scripts/haber-cek.mjs",
