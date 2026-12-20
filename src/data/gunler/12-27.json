@@ -1256,7 +1256,7 @@
     "url": "https://tr.wikipedia.org/wiki/27_Aral%C4%B1k",
     "revid": 36255212
   },
-  "guncelleme": "2026-12-19T11:38:10.391Z",
+  "guncelleme": "2026-12-20T11:46:31.697Z",
   "haberler": [
     {
       "id": "2025-haber-2464908",
@@ -1277,9 +1277,9 @@
       "yayin": "2025-12-27T04:00:00+03:00",
       "puan": 11,
       "durum": "elendi",
-      "baslik": "Kocaeli Belediye Başkanının Afet Çalıştayındaki Açıklamaları Tepki Çekti",
-      "ozet": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, kentte düzenlenen afetlere dirençli toplum konulu bir çalıştayda değerlendirmelerde bulundu. Güvenli olmayan konutlarda ikamet eden vatandaşların durumu üzerine yaptığı konuşma, vergi ödemeleri ve deprem fonları bağlamında kamuoyunda tartışmalara yol açtı. Başkanın kullandığı ifadeler, deprem riski taşıyan binalarda yaşayan kişilerin sorumlulukları ve devletin bu konudaki rolü üzerine farklı görüşlerin ortaya çıkmasına neden oldu.",
-      "kategori": "Siyaset"
+      "baslik": "Kocaeli Afetlere Dirençli Toplum Şurası ve Çalıştayı düzenlendi",
+      "ozet": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, kentte gerçekleştirilen Afetlere Dirençli Toplum Şurası ve Çalıştayı kapsamında bir konuşma yaptı. Etkinlikte afetlere karşı hazırlık ve yapı güvenliği konuları ele alındı. Başkan Büyükakın, vatandaşlarla yapılan görüşmeler ve bina güvenliği üzerine değerlendirmelerde bulundu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2024-haber-2283262",
@@ -1569,7 +1569,7 @@
       "puan": 11,
       "durum": "yazildi",
       "baslik": "Liverpool İngiltere Premier Ligi'nde Puan Farkını Açtı",
-      "ozet": "İngiltere Premier Ligi'nde Noel döneminde oynanan maçların ardından Liverpool, rakipleriyle arasındaki puan farkını on üçe çıkardı. Uzun yıllardır şampiyonluk hasreti çeken İngiliz ekibi, elde ettiği bu avantajla kupaya oldukça yaklaştı. Spor otoriteleri, takımın sergilediği performansla şampiyonluk yolunda büyük bir adım attığını değerlendirdi.",
+      "ozet": "İngiltere Premier Ligi'nde Noel döneminde oynanan maçların ardından Liverpool, en yakın rakibiyle arasındaki puan farkını on üçe çıkardı. Uzun yıllardır şampiyonluk hasreti çeken İngiliz ekibi, elde ettiği bu avantajla kupaya oldukça yaklaştı. Spor otoriteleri, takımın sergilediği performansla şampiyonluk yolunda büyük bir adım attığını değerlendirdi.",
       "kategori": "Spor",
       "gorsel": null
     },
@@ -1610,13 +1610,13 @@
       "konular": [
         "Belediye başkanı",
         "Cumhurbaşkanı",
-        "Türkiye siyaseti"
+        "Türkiye'de siyaset"
       ],
       "yayin": "2018-12-27T11:27:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Belediye başkanlarının görevden alınmasıyla ilgili yeni düzenleme hazırlığı",
-      "ozet": "Belediye başkanlarının görevden uzaklaştırılmasına ilişkin yetki devrini içeren bir yasal düzenleme üzerinde çalışıldığı ifade edildi. Mevcut durumda İçişleri Bakanlığı bünyesinde bulunan bu yetkinin, yapılacak değişiklikle Cumhurbaşkanlığı makamına aktarılacağı belirtildi. Söz konusu tasarı ile yerel yönetimlerdeki görevden alma süreçlerinin yürütülme biçiminde değişikliğe gidilmesi planlandı.",
+      "baslik": "Belediye başkanlarının görevden alınması yetkisinde değişiklik planlanıyor",
+      "ozet": "Belediye başkanlarının görevden uzaklaştırılmasına ilişkin yetkilerin İçişleri Bakanlığı bünyesinden alınarak Cumhurbaşkanlığı makamına devredilmesini öngören bir yasal düzenleme hazırlandı. Söz konusu değişiklikle birlikte yerel yönetimlerdeki idari tasarruf yetkisinin doğrudan Cumhurbaşkanı tarafından kullanılması hedefleniyor. Bu yeni uygulama ile belediye başkanlarının görevlerine son verilmesi sürecinde yetki alanı yeniden belirlenmiş oldu.",
       "kategori": "Siyaset",
       "gorsel": null
     },
@@ -1632,29 +1632,16 @@
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskani-erdogandan-fazil-say-karari-1183542"
       },
       "konular": [
-        "Fazıl Say",
-        "Truva Sonatı",
-        "Recep Tayyip Erdoğan"
+        "Fazil Say",
+        "Recep Tayyip Erdogan",
+        "Truva Sonati"
       ],
       "yayin": "2018-12-27T16:35:00+03:00",
       "puan": 8,
-      "durum": "yazildi",
+      "durum": "elendi",
       "baslik": "Cumhurbaskani Erdogan Fazil Sayin Konserine Katilacak",
-      "ozet": "Piyanist Fazil Say, Truva Sonati isimli eserinin Ankara prömiyerine Cumhurbaskani Recep Tayyip Erdogani davet etti. Yapilan açiklamada ise Erdoganin bu davete olumlu yanit verdigi ve konsere katilma karari aldigi belirtildi.",
-      "kategori": "Sanat",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Faz%C4%B1l_Say_recording_at_Mozarteum_Salzburg_in_2019.jpg/960px-Faz%C4%B1l_Say_recording_at_Mozarteum_Salzburg_in_2019.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Faz%C4%B1l_Say_recording_at_Mozarteum_Salzburg_in_2019.jpg/500px-Faz%C4%B1l_Say_recording_at_Mozarteum_Salzburg_in_2019.jpg",
-        "genislik": 960,
-        "yukseklik": 1280,
-        "orijinalGenislik": 3024,
-        "yazar": "Eren Yagmuroglu",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Faz%C4%B1l_Say_recording_at_Mozarteum_Salzburg_in_2019.jpg",
-        "aciklama": "Fazıl Say recording at Mozarteum Salzburg in 2019",
-        "konu": "Fazıl Say"
-      }
+      "ozet": "Piyanist Fazil Say, Truva Sonati adli eserinin Ankara prömiyeri icin Cumhurbaskani Recep Tayyip Erdogani davet etti. Yapilan degerlendirmeler sonucunda Cumhurbaskani Erdogan, söz konusu daveti kabul ederek konsere katilma karari aldi.",
+      "kategori": "Sanat"
     },
     {
       "id": "2017-haber-893923",
@@ -1974,8 +1961,8 @@
       "yayin": "2011-12-27T21:59:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "Yunanistan erken genel seçim için tarih belirledi",
-      "ozet": "Yunanistan yönetimi tarafından yapılan duyuru ile erken genel seçimlerin nisan ayı sonunda gerçekleştirileceği bildirildi. Ülkedeki siyasi süreci etkileyecek olan seçim takvimi resmi makamlarca kamuoyuna açıklandı.",
+      "baslik": "Yunanistan erken genel seçim takvimini belirledi",
+      "ozet": "Yunanistan yönetimi tarafından yapılan duyuru ile erken genel seçimlerin nisan ayının son günlerinde gerçekleştirileceği bildirildi. Ülkedeki siyasi süreç kapsamında sandık başına gidilecek tarih netleşmiş oldu.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/960px-Election_MG_3455.JPG",

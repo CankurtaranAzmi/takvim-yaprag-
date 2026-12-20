@@ -1592,7 +1592,7 @@
     "url": "https://tr.wikipedia.org/wiki/17_Aral%C4%B1k",
     "revid": 38841973
   },
-  "guncelleme": "2026-12-19T11:38:06.718Z",
+  "guncelleme": "2026-12-20T11:46:27.106Z",
   "haberler": [
     {
       "id": "2025-haber-2462362",
@@ -1628,29 +1628,16 @@
         "url": "https://www.cumhuriyet.com.tr/siyaset/gulsah-durbay-hayatini-kaybetti-akp-den-sehzadeler-belediyesi-karari-2462294"
       },
       "konular": [
-        "Gülşah Durbay",
-        "Şehzadeler Belediyesi",
-        "Manisa"
+        "Şehzadeler",
+        "Manisa",
+        "Belediye başkanı"
       ],
       "yayin": "2025-12-17T18:52:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Şehzadeler Belediyesi yeni başkanını belirlemek için olağanüstü toplanıyor",
-      "ozet": "Manisa Şehzadeler Belediye Başkanı Gülşah Durbay'ın vefatı üzerine boşalan başkanlık makamı için seçim süreci başladı. Belediye meclisi, yeni başkanı seçmek amacıyla olağanüstü toplanma kararı aldı. Yapılacak oturumda belediyenin yeni yönetiminin belirlenmesi hedefleniyor.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg/960px-Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg/500px-Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
-        "genislik": 960,
-        "yukseklik": 638,
-        "orijinalGenislik": 4288,
-        "yazar": "Dosseman",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
-        "aciklama": "The mosque was built between 1583 and 1586 for the Ottoman sultan Murad III. Though designed by Mimar Sinan it was built by the architect Mahmud Halife until his death and then from January 1586 by th",
-        "konu": "Manisa"
-      }
+      "durum": "elendi",
+      "baslik": "Şehzadeler Belediyesi yeni başkanını seçmek için toplanıyor",
+      "ozet": "Manisa Şehzadeler Belediye Başkanı Gülşah Durbay'ın vefatı sonrasında boşalan başkanlık koltuğu için süreç başladı. Belediye meclisi, yeni başkanın belirlenmesi amacıyla olağanüstü bir oturum gerçekleştirme kararı aldı. Yapılacak olan bu özel toplantı ile belediyenin yeni yönetimi belirlenecek.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2280143",
@@ -1693,23 +1680,10 @@
       ],
       "yayin": "2024-12-17T15:50:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Küresel Tahvil Piyasalarında Rekor Sermaye Girişi Yaşandı",
-      "ozet": "Dünya genelindeki tahvil fonları, yatırımcıların yoğun ilgisiyle karşılaştı. Yıl içerisinde bu alana yönlendirilen sermaye miktarı 600 milyar dolar seviyesini geride bırakarak tarihi bir zirveye ulaştı. Söz konusu gelişme, finansal piyasalarda tahvil araçlarının tercih edildiği bir dönem olarak kayıtlara geçti.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/960px-Luchtfoto_van_Lower_Manhattan.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/500px-Luchtfoto_van_Lower_Manhattan.jpg",
-        "genislik": 960,
-        "yukseklik": 640,
-        "orijinalGenislik": 5616,
-        "yazar": "Daniele Pieroni",
-        "lisans": "CC BY-SA 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Luchtfoto_van_Lower_Manhattan.jpg",
-        "aciklama": "Lower Manhattan gezien vanuit het zuidwesten.",
-        "konu": "Ekonomi"
-      }
+      "durum": "elendi",
+      "baslik": "Küresel Tahvil Piyasasında Rekor Düzeyde Sermaye Artışı Gözlendi",
+      "ozet": "Finansal piyasalarda tahvil fonları dikkat çekici bir ilgiyle karşılaştı. Söz konusu varlık gruplarına aktarılan kaynak miktarı toplamda 600 milyar dolar seviyesini geride bıraktı. Bu gelişme, yıl boyunca yatırımcıların tahvil piyasasına yönelik yoğun bir yönelim sergilediğini ortaya koydu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2152656",
@@ -2007,8 +1981,8 @@
       "yayin": "2018-12-17T23:34:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Avusturya Anayasa Mahkemesi'nden Çifte Vatandaşlık Kararı",
-      "ozet": "Avusturya Anayasa Mahkemesi, çifte vatandaşlık iddiasıyla Avusturya vatandaşlığı elinden alınmak istenen Türkiye kökenli bir vatandaşın durumunu değerlendirdi. Mahkeme, ilgili kişinin sadece bir listede isminin yer almasını gerekçe göstererek vatandaşlıktan çıkarılmasını hukuka aykırı bularak bu kararı iptal etti.",
+      "baslik": "Avusturya Anayasa Mahkemesi'nden çifte vatandaşlık kararı",
+      "ozet": "Avusturya Anayasa Mahkemesi, Türkiye kökenli bir bireyin vatandaşlıktan çıkarılmasına yönelik alınan kararı iptal etti. Mahkeme, söz konusu kişinin çifte vatandaş olduğuna dair sunulan listenin tek başına yeterli bir kanıt oluşturmadığına hükmetti. Bu kararla birlikte ilgili kişinin Avusturya vatandaşlığı üzerindeki kısıtlama kaldırılmış oldu.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/UN-laissez-passer.jpg/960px-UN-laissez-passer.jpg",
@@ -2113,8 +2087,8 @@
       "yayin": "2016-12-17T22:38:00+03:00",
       "puan": 11,
       "durum": "elendi",
-      "baslik": "Kocaeli Darıca'da siyasi parti binasına silahlı saldırı düzenlendi",
-      "ozet": "Kocaeli ilinin Darıca ilçesinde bulunan Halkların Demokratik Partisi ilçe başkanlığı binasına yönelik silahlı bir saldırı gerçekleştirildi. Kimliği henüz tespit edilemeyen kişi veya kişiler tarafından binaya ateş açıldı. Olayın ardından bölgede incelemeler başlatıldı.",
+      "baslik": "Darıca ilçesindeki HDP binasına silahlı saldırı düzenlendi",
+      "ozet": "Kocaeli sınırları içerisinde bulunan Darıca ilçesindeki Halkların Demokratik Partisi binasına yönelik kimliği henüz tespit edilemeyen kişi veya kişilerce ateş açıldı. Olayın ardından çevrede güvenlik önlemleri alınarak saldırganların yakalanması için çalışma başlatıldı.",
       "kategori": "Siyaset"
     },
     {
@@ -2344,8 +2318,8 @@
       "yayin": "2012-12-17T21:48:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Brezilya genelinde boşanma oranlarında önemli yükseliş",
-      "ozet": "Brezilya sınırları içerisinde gerçekleşen boşanma işlemlerinin sayısında ciddi bir artış yaşandığı duyuruldu. Veriler ışığında ülke genelindeki bu yükselişin geçmiş yıllara oranla rekor seviyeye ulaştığı belirtildi. Söz konusu durum resmi makamlarca kayıtlara geçirildi.",
+      "baslik": "Brezilya genelinde boşanma oranlarında tarihi yükseliş",
+      "ozet": "Güney Amerika ülkesi Brezilya'da evliliklerin sona erme oranlarında ciddi bir artış yaşandı. Ülke genelindeki resmi veriler, boşanma sayılarının önceki dönemlere kıyasla rekor seviyeye ulaştığını ortaya koydu. Söz konusu artış eğilimi, toplumdaki aile yapısı ve evlilik kurumuna dair istatistiksel bir değişim olarak kayıtlara geçti.",
       "kategori": "Toplum"
     },
     {
