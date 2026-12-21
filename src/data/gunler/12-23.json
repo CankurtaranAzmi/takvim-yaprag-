@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/23_Aral%C4%B1k",
     "revid": 36578707
   },
-  "guncelleme": "2026-12-20T11:46:29.879Z",
+  "guncelleme": "2026-12-21T14:32:03.233Z",
   "haberler": [
     {
       "id": "2025-haber-2463854",
@@ -1083,16 +1083,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/tdk-duyurdu-yilin-kelimesi-onerileri-halk-oylamasina-acildi-2463854"
       },
-      "konular": [
-        "Türk Dil Kurumu",
-        "Dil"
-      ],
+      "konular": [],
       "yayin": "2025-12-23T11:50:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Türk Dil Kurumu yılın kelimesini belirlemek için oylama başlattı",
-      "ozet": "Türk Dil Kurumu, yılın en öne çıkan kavramını veya kelimesini seçmek amacıyla bir çalışma yürüttü. Kurum tarafından belirlenen beş farklı seçenek, halkın katılımına sunularak oylama süreci başlatıldı. Vatandaşların tercihleri doğrultusunda yılın kelimesi resmiyet kazanacak.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2463851",
@@ -1105,18 +1099,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/call-of-duty-nin-yaraticisi-vince-zampella-trafik-kazasinda-hayatini-kaybetti-2463851"
       },
-      "konular": [
-        "Vince Zampella",
-        "Call of Duty",
-        "Kaliforniya"
-      ],
+      "konular": [],
       "yayin": "2025-12-23T11:48:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Oyun dünyasının önemli ismi Vince Zampella trafik kazasında öldü",
-      "ozet": "Call of Duty serisinin geliştiricilerinden Vince Zampella, Kaliforniya sınırları içerisinde meydana gelen bir trafik kazası sonucunda yaşamını yitirdi. Söz konusu kazada araçta bulunan bir diğer yolcu da hayatını kaybetti. Oyun sektöründe büyük bir etki bırakan Zampella'nın vefatı, teknoloji ve oyun dünyasında üzüntüyle karşılandı.",
-      "kategori": "Teknoloji",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2282059",
@@ -1129,17 +1115,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/cumhurbaskanligi-kabinesi-toplandi-gundem-asgari-ucret-2282059"
       },
-      "konular": [
-        "Cumhurbaşkanlığı Kabinesi",
-        "Recep Tayyip Erdoğan",
-        "Asgari ücret"
-      ],
+      "konular": [],
       "yayin": "2024-12-23T16:18:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanlığı Kabinesi Beştepe'de Bir Araya Geldi",
-      "ozet": "Cumhurbaşkanlığı Kabinesi, Cumhurbaşkanı Recep Tayyip Erdoğan'ın başkanlığında toplandı. Gerçekleştirilen toplantıda asgari ücret düzenlemeleri ve Suriye'deki gelişmelerin ele alınması planlandı. Kabine üyeleri, ülkenin iç ve dış gündemindeki önemli başlıkları değerlendirmek üzere bir araya geldi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2281933",
@@ -1152,17 +1131,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/iyi-partili-comezden-helikopter-kazasi-sorulari-erdoganin-2281933"
       },
-      "konular": [
-        "Turhan Çömez",
-        "İYİ Parti",
-        "Muğla"
-      ],
+      "konular": [],
       "yayin": "2024-12-23T11:11:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Muğla'daki helikopter kazası hakkında soru önergesi verildi",
-      "ozet": "İYİ Parti milletvekili Turhan Çömez, Muğla sınırları içerisinde meydana gelen helikopter kazasıyla ilgili bazı soruları kamuoyuna sundu. Çömez, yaşanan kazanın Cumhurbaşkanı Recep Tayyip Erdoğan'ın o günkü çalışma programıyla bir bağlantısının bulunup bulunmadığını sorguladı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2154921",
@@ -1175,17 +1147,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/faiz-kararinin-ardindan-mevduat-faizi-yuzde-52yi-asti-bankalarin-2154921"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Mevduat faizi",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2023-12-23T17:17:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Merkez Bankası kararı sonrası mevduat faizlerinde yeni oranlar belirlendi",
-      "ozet": "Merkez Bankası tarafından gerçekleştirilen yılın son faiz artırımının ardından bankalar mevduat faiz oranlarını yukarı yönlü güncelledi. Yapılan düzenlemelerle birlikte mevduat faizleri yüzde 52,2 seviyesine ulaştı. Finans kuruluşları arasındaki rekabetin etkisiyle güncellenen bu oranlar, birikimlerini değerlendirmek isteyen tasarruf sahiplerinin elde edeceği getirileri doğrudan etkiledi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2154770",
@@ -1198,17 +1163,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/cumhurbaskani-yardimcisi-cevdet-yilmazdan-asgari-ucret-aciklamasi-2154770"
       },
-      "konular": [
-        "Cevdet Yılmaz",
-        "Asgari ücret",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2023-12-23T10:02:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Cevdet Yılmaz asgari ücret ve maaş artışları hakkında değerlendirme yaptı",
-      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, asgari ücretin belirlenmesi süreciyle ilgili açıklamalarda bulundu. Yılmaz, aynı zamanda memur ve emekli maaşlarına yapılacak zam oranlarına dair öngörülerini paylaştı. Yetkililer, ekonomik düzenlemeler kapsamında yürütülen çalışmaların detaylarını kamuoyuyla paylaştı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2014656",
@@ -1221,18 +1179,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/nbade-4-milyar-dolarlik-rekor-satis-2014656"
       },
-      "konular": [
-        "Phoenix Suns",
-        "Mat Ishbia",
-        "NBA"
-      ],
+      "konular": [],
       "yayin": "2022-12-23T11:45:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Phoenix Suns ve Mercury takımları rekor bedelle el değiştirdi",
-      "ozet": "Amerikan Basketbol Ligi bünyesinde faaliyet gösteren Phoenix Suns ve Phoenix Mercury takımlarının yeni sahibi Mat Ishbia oldu. İş insanı Ishbia, söz konusu kulüpleri satın almak için dört milyar dolar ödeyerek lig tarihindeki en yüksek satış bedeline ulaştı.",
-      "kategori": "Spor",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2014748",
@@ -1245,17 +1195,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/asgari-ucretin-aciklanmasinin-ardindan-diskten-bakanlik-onunde-protesto-2014748"
       },
-      "konular": [
-        "Devrimci İşçi Sendikaları Konfederasyonu",
-        "Arzu Çerkezoğlu",
-        "Asgari ücret"
-      ],
+      "konular": [],
       "yayin": "2022-12-23T15:47:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "DİSK yönetimi asgari ücret kararını bakanlık önünde protesto etti",
-      "ozet": "Asgari ücretin belirlenmesinin ardından DİSK temsilcileri Çalışma ve Sosyal Güvenlik Bakanlığı binası önünde bir araya geldi. Sendika başkanı Arzu Çerkezoğlu, açıklanan yeni ücret seviyesine yönelik tepkilerini dile getirdi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1894881",
@@ -1268,30 +1211,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/ft-erdoganin-faizi-indirerek-enflasyonu-dusurme-politikasi-neden-ise-yaramiyor-1894881"
       },
-      "konular": [
-        "Türkiye ekonomisi",
-        "Recep Tayyip Erdoğan",
-        "Financial Times"
-      ],
+      "konular": [],
       "yayin": "2021-12-23T10:45:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Financial Times Türkiye ekonomisindeki güncel gelişmeleri inceledi",
-      "ozet": "Financial Times gazetesi, Türkiye'de uygulanan ekonomi politikalarını ve bu adımların sonuçlarını detaylı bir şekilde ele alan bir analiz yayımladı. Söz konusu çalışmada, Cumhurbaşkanı Recep Tayyip Erdoğan tarafından yürütülen faiz indirimlerinin enflasyon üzerindeki etkileri ve bu stratejinin neden beklenen sonuçları vermediği tartışıldı.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/960px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/500px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 637,
-        "orijinalGenislik": 4437,
-        "yazar": "Acode37",
-        "lisans": "CC0",
-        "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:IFM_G%C3%B6rsel_(cropped).jpg",
-        "aciklama": "default",
-        "konu": "Türkiye ekonomisi"
-      }
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1894931",
@@ -1304,30 +1227,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/son-dakika--merkez-bankasindan-yeni-dolar-karari-1894931"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Türk lirası",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2021-12-23T13:36:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Merkez Bankası döviz dönüşümlü mevduat uygulamasının esaslarını belirledi",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası, Türk lirası mevduat ve katılım hesaplarına geçişi teşvik eden düzenlemeye dair uygulama esaslarını kamuoyuyla paylaştı. Söz konusu tebliğ kapsamında, döviz hesaplarının Türk lirasına dönüştürülmesine yönelik izlenecek yöntemler ve destek mekanizmalarının detayları açıklandı.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/500px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
-        "genislik": 960,
-        "yukseklik": 1280,
-        "orijinalGenislik": 2448,
-        "yazar": "Vikiçizer",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
-        "aciklama": "TC Merkez Bankası ön cephe",
-        "konu": "Türkiye Cumhuriyet Merkez Bankası"
-      }
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1800808",
@@ -1340,30 +1243,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/oyuncular-mujdat-gezen-ve-metin-akpinarin-cumhurbaskanina-hakaret-davasi-basladi-1800808"
       },
-      "konular": [
-        "Müjdat Gezen",
-        "Metin Akpınar",
-        "Türkiye'de yargı"
-      ],
+      "konular": [],
       "yayin": "2020-12-23T12:17:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Müjdat Gezen ve Metin Akpınar Hakkında Açılan Dava Başladı",
-      "ozet": "Sanatçılar Müjdat Gezen ve Metin Akpınar, katıldıkları bir televizyon programında Cumhurbaşkanına hakaret ettikleri gerekçesiyle yargı önüne çıktı. Duruşma esnasında savunma yapan Metin Akpınar, programdaki ifadelerini kendi özgür iradesiyle kullandığını belirtti. Akpınar, konuşmasında esasen demokrasiye geçiş süreçleri ve demokratik değerler üzerine fikirlerini beyan ettiğini ifade etti.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Mujdat_gezen.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Mujdat_gezen.jpg",
-        "genislik": 480,
-        "yukseklik": 582,
-        "orijinalGenislik": 480,
-        "yazar": "Descending",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Mujdat_gezen.jpg",
-        "aciklama": "Photo of Turkish artist Mujdat Gezen",
-        "konu": "Müjdat Gezen"
-      }
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1800942",
@@ -1376,30 +1259,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fahrettin-koca-son-koronavirus-tablosunu-paylasti-can-kaybinda-yeni-rekor-1800942"
       },
-      "konular": [
-        "COVID-19 pandemisi",
-        "Fahrettin Koca",
-        "Türkiye"
-      ],
+      "konular": [],
       "yayin": "2020-12-23T19:35:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Sağlık Bakanlığı günlük koronavirüs verilerini kamuoyuyla paylaştı",
-      "ozet": "Sağlık Bakanı Fahrettin Koca tarafından açıklanan güncel verilere göre ülkede 259 kişi koronavirüs nedeniyle hayatını kaybetti. Gün içerisinde 19 bin 650 kişiye vaka tanısı konulurken, 3 bin 192 kişi ise hasta olarak kayıtlara geçti. Bakanlık, salgına dair son istatistikleri resmi kanallar üzerinden duyurdu.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Fahrettin_Koca_20200311_2.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Fahrettin_Koca_20200311_2.jpg",
-        "genislik": 495,
-        "yukseklik": 660,
-        "orijinalGenislik": 495,
-        "yazar": "YIldız Yazıcıoğlu",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Fahrettin_Koca_20200311_2.jpg",
-        "aciklama": "Fahrettin Koca",
-        "konu": "Fahrettin Koca"
-      }
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1710475",
@@ -1412,17 +1275,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/esporda-freezone-sampiyonlari-belli-1710475"
       },
-      "konular": [
-        "Türkiye E-Spor Federasyonu",
-        "Espor",
-        "Vodafone Türkiye"
-      ],
+      "konular": [],
       "yayin": "2019-12-23T17:35:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "TESFED Vodafone FreeZone Türkiye Kupası şampiyonları belirlendi",
-      "ozet": "Türkiye E-Spor Federasyonu tarafından Vodafone FreeZone desteğiyle organize edilen ilk resmi espor turnuvası tamamlandı. Altı farklı oyun kategorisinde toplam 106 sporcunun katılımıyla gerçekleşen finaller sonucunda dereceye giren isimler belli oldu. Turnuva süresince katılımcılar Gamer Paketleri aracılığıyla internet erişimi sağladı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1710460",
@@ -1435,17 +1291,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/red-bull-son-sampiyonda-kazanan-team-closer-1710460"
       },
-      "konular": [
-        "Dota 2",
-        "Red Bull",
-        "E-spor"
-      ],
+      "konular": [],
       "yayin": "2019-12-23T16:23:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Red Bull Son Şampiyon Dota 2 Turnuvası'nda Birinci Belli Oldu",
-      "ozet": "Dördüncü kez organize edilen Red Bull Son Şampiyon Dota 2 Turnuvası final karşılaşmalarıyla tamamlandı. Türkiye'nin en başarılı Dota 2 ekibini belirlemek amacıyla düzenlenen rekabet dolu etkinlikte, Team Closer takımı şampiyonluğa ulaştı. Final mücadelesi izleyenler tarafından ilgiyle takip edildi.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1179441",
@@ -1458,16 +1307,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/trabzonsporda-onazi-depremi-1179441"
       },
-      "konular": [
-        "Ogenyi Onazi",
-        "Trabzonspor"
-      ],
+      "konular": [],
       "yayin": "2018-12-23T19:57:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Trabzonsporlu Ogenyi Onazi sezonu kapattı",
-      "ozet": "Trabzonspor forması giyen Nijeryalı orta saha oyuncusu Ogenyi Onazi, yaşadığı ciddi sakatlık nedeniyle yeşil sahalardan uzak kaldı. Futbolcunun aşil tendonunda meydana gelen hasar sebebiyle sezonun geri kalanında forma giyemeyeceği açıklandı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1179134",
@@ -1480,17 +1323,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-bu-sefer-de-metin-akpinari-hedef-gosterdi-1179134"
       },
-      "konular": [
-        "Metin Akpınar",
-        "Recep Tayyip Erdoğan",
-        "Siyaset"
-      ],
+      "konular": [],
       "yayin": "2018-12-23T13:22:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan'dan Metin Akpınar'a yönelik eleştiriler",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, katıldığı iki ayrı etkinlikte sanatçı Metin Akpınar'ın ifadelerini eleştirdi. Dış Ekonomik İlişkiler Kurulu Mali Genel Kurulu ile Arnavutköy'deki toplu açılış töreninde konuşan Erdoğan, sanatçının açıklamalarına tepki gösterdi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-891650",
@@ -1503,16 +1339,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/2018-butcesi-kabul-edildi-891650"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Bütçe"
-      ],
+      "konular": [],
       "yayin": "2017-12-23T00:12:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "2018 Merkezi Yönetim Bütçe Kanunu Tasarısı Meclis'te onaylandı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda yürütülen görüşmeler neticesinde, gelecek yılın bütçesini kapsayan kanun tasarısı oylamaya sunuldu. Yapılan değerlendirmelerin ardından tasarı kabul edilerek yasalaştı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-892029",
@@ -1525,30 +1355,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/applea-telefonlari-kasten-yavaslatma-davasi-acildi-892029"
       },
-      "konular": [
-        "Apple",
-        "Akıllı telefon",
-        "Dava"
-      ],
+      "konular": [],
       "yayin": "2017-12-23T17:03:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Apple firmasına eski telefonları yavaşlattığı gerekçesiyle dava açıldı",
-      "ozet": "Teknoloji şirketi Apple, eski model cihazlarının performansını bilerek düşürdüğünü kabul etmesinin ardından hukuki süreçle karşı karşıya kaldı. Şirketin müşterileri, bu uygulama nedeniyle maddi kayba uğradıklarını belirterek iki ayrı dava başlattı. Davacılar, cihazların yavaşlatılması sonucu ortaya çıkan yeni pil değişim masraflarının şirket tarafından karşılanmasını talep etti.",
-      "kategori": "Teknoloji",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/960px-Aerial_view_of_Apple_Park_dllu.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/500px-Aerial_view_of_Apple_Park_dllu.jpg",
-        "genislik": 960,
-        "yukseklik": 641,
-        "orijinalGenislik": 7729,
-        "yazar": "Daniel L. Lu (user:dllu)",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
-        "aciklama": "Aerial view of Apple Park, the corporate headquarters of Apple Inc., located in Cupertino, California. The roof is covered in solar panels with an output of 17 MWp, making it one of the biggest solar ",
-        "konu": "Apple"
-      }
+      "durum": "haber"
     },
     {
       "id": "2016-haber-649640",
@@ -1561,17 +1371,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/oscar-rekor-ucretle-resmen-cinde-649640"
       },
-      "konular": [
-        "Oscar dos Santos Emboaba Júnior",
-        "Shanghai Port FC",
-        "Chelsea FC"
-      ],
+      "konular": [],
       "yayin": "2016-12-23T11:16:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Brezilyalı futbolcu Oscar Çin kulübü Shanghai SIPG'e transfer oldu",
-      "ozet": "İngiltere Premier Lig takımlarından Chelsea, kadrosunda yer alan Brezilyalı futbolcu Oscar'ın Çin temsilcisi Shanghai SIPG'e transfer olduğunu açıkladı. Kulüp tarafından yapılan resmi duyuru ile oyuncunun yeni takımına katıldığı kesinleşti. Bu transfer işlemi, futbol dünyasında geniş yankı uyandıran bir gelişme olarak kayıtlara geçti.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-649964",
@@ -1584,30 +1387,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/putin-ve-erdogandan-karlov-suikastinin-sorusturmasiyla-ilgili-gorusme-649964"
       },
-      "konular": [
-        "Andrey Karlov suikastı",
-        "Recep Tayyip Erdoğan",
-        "Vladimir Putin"
-      ],
+      "konular": [],
       "yayin": "2016-12-23T22:40:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Cumhurbaşkanı Erdoğan ve Putin Karlov suikastını görüştü",
-      "ozet": "Rusya Büyükelçisi Andrey Karlov'a düzenlenen saldırının ardından iki ülke lideri bir telefon görüşmesi gerçekleştirdi. Cumhurbaşkanı Recep Tayyip Erdoğan ve Rusya Devlet Başkanı Vladimir Putin, yürütülen soruşturma süreci hakkında fikir alışverişinde bulundu. Görüşmede olayın aydınlatılmasına yönelik atılacak adımlar ele alındı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "haber"
     },
     {
       "id": "2015-haber-452942",
@@ -1620,29 +1403,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gurcistan-basbakani-istifa-etti-452942"
       },
-      "konular": [
-        "İrakli Garibaşvili",
-        "Gürcistan"
-      ],
+      "konular": [],
       "yayin": "2015-12-23T19:19:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Gürcistan Başbakanı İrakli Garibaşvili görevinden ayrıldı",
-      "ozet": "Gürcistan Başbakanı İrakli Garibaşvili, yürüttüğü başbakanlık görevini bıraktığını kamuoyuna duyurdu. İstifa kararıyla birlikte hükümet kanadında yeni bir süreç başlamış oldu.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/PM_Garibashvili%2C_Munich_Security_Conference%2C_Munich_-_Hotel_Bayerischer_Hof.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/PM_Garibashvili%2C_Munich_Security_Conference%2C_Munich_-_Hotel_Bayerischer_Hof.jpg",
-        "genislik": 881,
-        "yukseklik": 1252,
-        "orijinalGenislik": 881,
-        "yazar": "Günter Schiffmann / European Commission",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:PM_Garibashvili,_Munich_Security_Conference,_Munich_-_Hotel_Bayerischer_Hof.jpg",
-        "aciklama": "Irakli Garibashvili, Prime Minister of Georgia, during the Security Conference in Munich, Germany.",
-        "konu": "İrakli Garibaşvili"
-      }
+      "durum": "haber"
     },
     {
       "id": "2015-haber-453008",
@@ -1655,30 +1419,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/googlea-iftira-davasi-acan-kadin-100-bin-dolar-kazandi-453008"
       },
-      "konular": [
-        "Google",
-        "Unutulma hakkı",
-        "Avustralya"
-      ],
+      "konular": [],
       "yayin": "2015-12-23T22:46:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Google aleyhine açılan tazminat davası sonuçlandı",
-      "ozet": "Avustralya'da yaşayan bir kadın, kendisi hakkında yazılan bazı içeriklerin arama sonuçlarından silinmesi talebini geri çeviren Google şirketine karşı dava açtı. Mahkeme, arama motorunun bu tutumunu haksız bularak şirketin davacıya 100 bin dolar tazminat ödemesine hükmetti.",
-      "kategori": "Teknoloji",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/500px-Googleplex_HQ_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 702,
-        "orijinalGenislik": 3024,
-        "yazar": "Asoundd",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
-        "aciklama": "Googleplex Headquarters, Mountain View, US",
-        "konu": "Google"
-      }
+      "durum": "haber"
     },
     {
       "id": "2014-haber-170593",
@@ -1691,30 +1435,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/abd-buyumede-son-11-yilin-rekorunu-kirdi-170593"
       },
-      "konular": [
-        "Gayrisafi yurt içi hasıla",
-        "Amerika Birleşik Devletleri ekonomisi",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2014-12-23T17:16:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Amerika Birleşik Devletleri ekonomisinde on bir yılın en yüksek büyümesi",
-      "ozet": "Amerika Birleşik Devletleri ekonomisi üçüncü çeyrekte son on bir yılın en yüksek büyüme oranına ulaştı. Açıklanan bu verilerin ardından küresel piyasalarda dolar talebi yükseldi ve piyasalarda hareketlilik gözlendi.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Above_Gotham.jpg/960px-Above_Gotham.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Above_Gotham.jpg/500px-Above_Gotham.jpg",
-        "genislik": 960,
-        "yukseklik": 625,
-        "orijinalGenislik": 5364,
-        "yazar": "Anthony Quintano",
-        "lisans": "CC BY 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Above_Gotham.jpg",
-        "aciklama": "Manhattan",
-        "konu": "Amerika Birleşik Devletleri ekonomisi"
-      }
+      "durum": "haber"
     },
     {
       "id": "2014-haber-170391",
@@ -1727,16 +1451,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ankara-universitesinde-secim-istifasi-170391"
       },
-      "konular": [
-        "Ankara Üniversitesi Siyasal Bilgiler Fakültesi",
-        "Ankara Üniversitesi"
-      ],
+      "konular": [],
       "yayin": "2014-12-23T14:05:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Ankara Üniversitesi Siyasal Bilgiler Fakültesi Dekanı görevinden ayrıldı",
-      "ozet": "Ankara Üniversitesi bünyesinde bulunan Siyasal Bilgiler Fakültesi'nin dekanlık görevini yürüten isim istifa kararı aldı. Söz konusu ayrılık kararı üniversite yönetimi tarafından kamuoyuna duyuruldu.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-21609",
@@ -1749,30 +1467,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/savas-kabinesi-kurulacak-10-vali-gidici-21609"
       },
-      "konular": [
-        "17-25 Aralık yolsuzluk ve rüşvet soruşturması",
-        "Recep Tayyip Erdoğan",
-        "Adalet ve Kalkınma Partisi"
-      ],
+      "konular": [],
       "yayin": "2013-12-23T11:24:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Hükümette kabine değişikliği ve vali atamaları gündeme geldi",
-      "ozet": "Başbakan Recep Tayyip Erdoğan, yaşanan yolsuzluk ve rüşvet soruşturmaları sonrasında hükümet yapısında değişikliğe gitme kararı aldı. Bu süreçte kabine revizyonunun yanı sıra emniyet teşkilatındaki düzenlemelerin ardından on ilin valisinin de görevden alınması planlandı. Söz konusu adımların, yaklaşan seçimler öncesinde partide oluşabilecek zafiyetleri engellemek ve yeni operasyonlara karşı hazırlıklı olmak amacıyla atıldığı belirtildi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "durum": "haber"
     },
     {
       "id": "2013-haber-21759",
@@ -1785,17 +1483,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskani-gul-zambiya-buyukelcisi-mulengayi-kabul-etti-21759"
       },
-      "konular": [
-        "Abdullah Gül",
-        "Zambiya",
-        "Diplomasi"
-      ],
+      "konular": [],
       "yayin": "2013-12-23T15:29:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Gül Zambiya Büyükelçisi Mulenga ile görüştü",
-      "ozet": "Cumhurbaşkanı Abdullah Gül, Çankaya Köşkü'nde Zambiya'nın Ankara Büyükelçisi Miriam Kaseba Mulenga'yı kabul etti. Görüşme kapsamında ikili ilişkiler ve diplomatik temaslar ele alındı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-392586",
@@ -1808,17 +1499,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanin-genc-danismanlari-meclis-gundeminde-392586"
       },
-      "konular": [
-        "Sezgin Tanrıkulu",
-        "Recep Tayyip Erdoğan",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2012-12-23T08:59:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Kamu taşınmazlarının devri Meclis gündemine taşındı",
-      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Sezgin Tanrıkulu, kamuya ait gayrimenkullerin satış ve devir süreçleri hakkında bir soru önergesi hazırladı. Hazırlanan bu önerge ile Başbakan Recep Tayyip Erdoğan'dan konuyla ilgili detaylı bilgi talep edildi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2011-haber-307664",
@@ -1831,16 +1515,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-rekor-kirdi-307664"
       },
-      "konular": [
-        "Dolar",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2011-12-23T14:31:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Amerikan Doları Piyasada En Yüksek Seviyesine Ulaştı",
-      "ozet": "Bankalararası piyasada işlem gören Amerikan doları değer kazanarak 1,91 Türk lirası seviyesine yükseldi. Bu rakamla birlikte dolar, piyasalarda kaydedilen en yüksek değerine ulaştı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2011-haber-307694",
@@ -1853,18 +1531,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-47-vekil-dostluk-grubundan-istifa-etti-307694"
       },
-      "konular": [
-        "Cumhuriyet Halk Partisi",
-        "Türkiye Büyük Millet Meclisi",
-        "Fransa"
-      ],
+      "konular": [],
       "yayin": "2011-12-23T15:21:00+03:00",
       "puan": 6,
-      "durum": "yazildi",
-      "baslik": "CHP milletvekilleri Fransa dostluk grubundan ayrıldı",
-      "ozet": "Cumhuriyet Halk Partisi grup yönetimi tarafından yapılan duyuruda, Türkiye Büyük Millet Meclisi ile Fransa Parlamentosu arasında faaliyet gösteren dostluk grubunda yer alan 47 milletvekilinin görevlerinden ayrıldığı belirtildi. Söz konusu milletvekilleri, üyeliklerini sonlandırdıklarını resmi olarak bildirdi.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     }
   ],
   "haberYillari": [
