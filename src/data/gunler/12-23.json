@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/23_Aral%C4%B1k",
     "revid": 36578707
   },
-  "guncelleme": "2026-12-21T14:32:03.233Z",
+  "guncelleme": "2026-12-22T13:40:03.623Z",
   "haberler": [
     {
       "id": "2025-haber-2463854",
@@ -1083,10 +1083,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/tdk-duyurdu-yilin-kelimesi-onerileri-halk-oylamasina-acildi-2463854"
       },
-      "konular": [],
+      "konular": [
+        "Türk Dil Kurumu",
+        "Dil"
+      ],
       "yayin": "2025-12-23T11:50:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türk Dil Kurumu yılın kelimesini belirlemek için oylama başlattı",
+      "ozet": "Türk Dil Kurumu, yılın en öne çıkan kavramını veya kelimesini seçmek amacıyla bir çalışma yürüttü. Kurum tarafından belirlenen beş farklı seçenek, halkın katılımına sunularak oylama süreci başlatıldı. Vatandaşların tercihleri doğrultusunda yılın kelimesi resmiyet kazanacak.",
+      "kategori": "Toplum"
     },
     {
       "id": "2025-haber-2463851",
@@ -1099,10 +1105,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/call-of-duty-nin-yaraticisi-vince-zampella-trafik-kazasinda-hayatini-kaybetti-2463851"
       },
-      "konular": [],
+      "konular": [
+        "Vince Zampella",
+        "Call of Duty",
+        "Kaliforniya"
+      ],
       "yayin": "2025-12-23T11:48:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Oyun dünyasının önemli ismi Vince Zampella trafik kazasında öldü",
+      "ozet": "Call of Duty serisinin geliştiricilerinden Vince Zampella, Kaliforniya sınırları içerisinde meydana gelen bir trafik kazası sonucunda yaşamını yitirdi. Söz konusu kazada araçta bulunan bir diğer yolcu da hayatını kaybetti. Oyun sektöründe büyük bir etki bırakan Zampella'nın vefatı, teknoloji ve oyun dünyasında üzüntüyle karşılandı.",
+      "kategori": "Teknoloji",
+      "gorsel": null
     },
     {
       "id": "2024-haber-2282059",
@@ -1115,10 +1129,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/cumhurbaskanligi-kabinesi-toplandi-gundem-asgari-ucret-2282059"
       },
-      "konular": [],
+      "konular": [
+        "Cumhurbaşkanlığı Kabinesi",
+        "Recep Tayyip Erdoğan",
+        "Asgari ücret"
+      ],
       "yayin": "2024-12-23T16:18:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanlığı Kabinesi Beştepe'de Bir Araya Geldi",
+      "ozet": "Cumhurbaşkanlığı Kabinesi, Cumhurbaşkanı Recep Tayyip Erdoğan'ın başkanlığında toplandı. Gerçekleştirilen toplantıda asgari ücret düzenlemeleri ve Suriye'deki gelişmelerin ele alınması planlandı. Kabine üyeleri, ülkenin iç ve dış gündemindeki önemli başlıkları değerlendirmek üzere bir araya geldi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2281933",
@@ -1131,10 +1152,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/iyi-partili-comezden-helikopter-kazasi-sorulari-erdoganin-2281933"
       },
-      "konular": [],
+      "konular": [
+        "Turhan Çömez",
+        "İYİ Parti",
+        "Muğla"
+      ],
       "yayin": "2024-12-23T11:11:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Muğla'daki helikopter kazası hakkında soru önergesi verildi",
+      "ozet": "İYİ Parti milletvekili Turhan Çömez, Muğla sınırları içerisinde meydana gelen helikopter kazasıyla ilgili bazı soruları kamuoyuna sundu. Çömez, yaşanan kazanın Cumhurbaşkanı Recep Tayyip Erdoğan'ın o günkü çalışma programıyla bir bağlantısının bulunup bulunmadığını sorguladı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2023-haber-2154921",
@@ -1147,10 +1175,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/faiz-kararinin-ardindan-mevduat-faizi-yuzde-52yi-asti-bankalarin-2154921"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Mevduat faizi",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-23T17:17:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Merkez Bankası kararı sonrası mevduat faizlerinde yeni oranlar belirlendi",
+      "ozet": "Merkez Bankası tarafından gerçekleştirilen yılın son faiz artırımının ardından bankalar mevduat faiz oranlarını yukarı yönlü güncelledi. Yapılan düzenlemelerle birlikte mevduat faizleri yüzde 52,2 seviyesine ulaştı. Finans kuruluşları arasındaki rekabetin etkisiyle güncellenen bu oranlar, birikimlerini değerlendirmek isteyen tasarruf sahiplerinin elde edeceği getirileri doğrudan etkiledi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2154770",
