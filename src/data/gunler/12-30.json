@@ -1056,7 +1056,7 @@
     "url": "https://tr.wikipedia.org/wiki/30_Aral%C4%B1k",
     "revid": 36997913
   },
-  "guncelleme": "2026-12-22T13:40:06.939Z",
+  "guncelleme": "2026-12-23T13:17:28.599Z",
   "haberler": [
     {
       "id": "2024-haber-2284356",
@@ -1085,10 +1085,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/2024-mtv-ne-kadar-oldu-motorlu-tasitlar-vergisine-yuzde-kac-zam-geldi-2157612"
       },
-      "konular": [],
+      "konular": [
+        "Motorlu Taşıtlar Vergisi",
+        "Vergi",
+        "Türkiye"
+      ],
       "yayin": "2023-12-30T22:13:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "2024 Yılı Motorlu Taşıtlar Vergisi Oranları Belirlendi",
+      "ozet": "Araç sahiplerinin beklediği yeni dönem Motorlu Taşıtlar Vergisi tutarları netleşti. Yapılan resmi açıklama ile birlikte gelecek yıl uygulanacak vergi artış oranı kamuoyu ile paylaşıldı. Böylece taşıt sahiplerinin ödeyeceği güncel vergi miktarları kesinlik kazandı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2157563",
@@ -1101,10 +1108,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankalari-faizleri-2023te-zirveye-tasidi-2157563"
       },
-      "konular": [],
+      "konular": [
+        "Merkez bankası",
+        "Enflasyon",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-30T16:58:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Küresel ölçekte merkez bankaları faiz oranlarını en üst seviyeye çıkardı",
+      "ozet": "Dünya genelindeki pek çok önemli merkez bankası, yükselen enflasyon rakamlarını kontrol altına alabilmek amacıyla para politikalarında değişikliğe gitti. Bu doğrultuda kurumlar, yılın son döneminde faiz oranlarını son yılların en yüksek düzeyine ulaştırarak uygulamalarını sürdürdü.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/960px-Government-Vedder-Highsmith-detail-1.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/500px-Government-Vedder-Highsmith-detail-1.jpeg",
+        "genislik": 960,
+        "yukseklik": 609,
+        "orijinalGenislik": 3696,
+        "yazar": "Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol Highsmith (1946–), who explicitly placed the photograph in the public domain.",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg",
+        "aciklama": "Detail from Government. Mural by Elihu Vedder. Lobby to Main Reading Room, Library of Congress Thomas Jefferson Building, Washington, D.C. Main figure is seated atop a pedestal saying \"GOVERNMENT\" and",
+        "konu": "Merkez bankası"
+      }
     },
     {
       "id": "2022-haber-2016768",
@@ -1117,10 +1144,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-ve-euro-ne-kadar-oldu-30-aralik-2022-2016768"
       },
-      "konular": [],
+      "konular": [
+        "Türk lirası",
+        "Döviz kuru",
+        "Ekonomi"
+      ],
       "yayin": "2022-12-30T10:10:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türk Lirası yılın son işlem gününde döviz karşısındaki seyrini sürdürdü",
+      "ozet": "Türk Lirası, yıl genelinde dolar karşısında yaklaşık yüzde otuzluk bir değer kaybı yaşadı. Bu düşüşün önemli bir kısmı yılın ilk altı aylık döneminde meydana geldi. Yılın son gününde ise Euro piyasalarda sınırlı bir gerileme ile işlem görmeye başladı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2016723",
@@ -1133,10 +1167,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/kulisler-hareketli-erdogan-ve-bahceli-secim-tarihini-belirledi-2016723"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Devlet Bahçeli",
+        "Türkiye'de seçimler"
+      ],
       "yayin": "2022-12-30T07:53:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Erdoğan ve Bahçeli seçim takvimi üzerine görüşme gerçekleştirdi",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan ve Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli bir araya gelerek yaklaşan seçimlerin tarihini değerlendirdi. Yapılan görüşmeler neticesinde seçimlerin 9 Nisan 2023 tarihinde yapılması ihtimali gündeme geldi. Konuyla ilgili kulis bilgileri kamuoyuna yansıdı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2021-haber-1896634",
@@ -1149,10 +1203,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika--akaryakitta-rekor-zam-pompa-fiyatina-yansiyacak-1896634"
       },
-      "konular": [],
+      "konular": [
+        "Akaryakıt",
+        "Benzin",
+        "EPGİS"
+      ],
       "yayin": "2021-12-30T19:33:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Benzin fiyatlarında artış gerçekleşti",
+      "ozet": "Enerji Petrol Gaz İkmal İstasyonları İşveren Sendikası tarafından yapılan duyuruya göre benzin fiyatlarında güncellemeye gidildi. Gece yarısından itibaren geçerli olan düzenleme ile birlikte benzinin litre fiyatına 68 kuruşluk bir zam uygulandı. Söz konusu fiyat artışı akaryakıt istasyonlarındaki pompa satış fiyatlarına doğrudan yansıtıldı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1896487",
@@ -1165,10 +1226,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/cumhurbaskaninin-karari-bogazicinde-veri-bilimi-ve-yapay-zeka-enstitusu-kurulacak-1896487"
       },
-      "konular": [],
+      "konular": [
+        "Boğaziçi Üniversitesi",
+        "Yapay zeka",
+        "Veri bilimi"
+      ],
       "yayin": "2021-12-30T10:15:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Boğaziçi Üniversitesinde Yeni Bir Enstitü Kurulmasına Karar Verildi",
+      "ozet": "Resmi Gazete aracılığıyla duyurulan karara göre Boğaziçi Üniversitesi bünyesinde akademik faaliyet göstermek üzere Veri Bilimi ve Yapay Zeka Enstitüsü oluşturuldu. Söz konusu birim, üniversite rektörlüğüne bağlı olarak çalışmalarını yürütecek.",
+      "kategori": "Bilim",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bogazici_University.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bogazici_University.jpg",
+        "genislik": 960,
+        "yukseklik": 641,
+        "orijinalGenislik": 960,
+        "yazar": "Turkmessage",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Bogazici_University.jpg",
+        "aciklama": "Bogazici University",
+        "konu": "Boğaziçi Üniversitesi"
+      }
     },
     {
       "id": "2020-haber-1802452",
@@ -1181,10 +1262,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ingiltere-ve-ab-arasindaki-brexit-sonrasi-anlasma-imzalandi-1802452"
       },
-      "konular": [],
+      "konular": [
+        "Brexit",
+        "Avrupa Birliği",
+        "Birleşik Krallık"
+      ],
       "yayin": "2020-12-30T11:46:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Birleşik Krallık ve Avrupa Birliği Arasında Ticaret Anlaşması İmzalandı",
+      "ozet": "Avrupa Birliği temsilcileri, Birleşik Krallık ile yürütülen Brexit sonrası süreçte ticari ilişkilerin nasıl şekilleneceğini belirleyen metni resmen onayladı. İmzalanan bu kapsamlı mutabakat ile iki taraf arasındaki ekonomik iş birliğinin yeni dönemdeki kuralları belirlenmiş oldu.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2020-haber-1802492",
@@ -1197,10 +1286,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yemende-kabine-uyelerinin-indigi-havalimaninda-patlama-meydana-geldi-1802492"
       },
-      "konular": [],
+      "konular": [
+        "Aden Havalimanı saldırısı",
+        "Yemen İç Savaşı",
+        "Aden"
+      ],
       "yayin": "2020-12-30T13:51:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yemen Aden Havalimanı'nda Gerçekleşen Patlamada Can Kaybı Yaşandı",
+      "ozet": "Yemen'de yeni kurulan hükümet üyelerinin ülkeye ulaştığı sırada Aden Havalimanı'nda şiddetli bir patlama meydana geldi. Üç havan mermisinin isabet etmesiyle oluşan saldırı sonucunda ilk belirlemelere göre 13 kişi hayatını kaybetti. Olayda çok sayıda kişinin de yaralandığı bildirildi.",
+      "kategori": "Savaş",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Old_Town_Aden_Yemen.jpg/960px-Old_Town_Aden_Yemen.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Old_Town_Aden_Yemen.jpg/500px-Old_Town_Aden_Yemen.jpg",
+        "genislik": 960,
+        "yukseklik": 632,
+        "orijinalGenislik": 1258,
+        "yazar": "Jialiang Gao www.peace-on-earth.org",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Old_Town_Aden_Yemen.jpg",
+        "aciklama": "The old town of Aden, Yemen, situated in the crater of an extinct volcano",
+        "konu": "Aden"
+      }
     },
     {
       "id": "2019-haber-1711736",
@@ -1213,10 +1322,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/suriye-sinirindaki-48-bolge-ozel-guvenlik-bolgesi-ilan-edildi-1711736"
       },
-      "konular": [],
+      "konular": [
+        "Gaziantep",
+        "Suriye-Türkiye sınırı"
+      ],
       "yayin": "2019-12-30T21:20:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Gaziantep sınır hattında özel güvenlik bölgesi uygulaması başlatıldı",
+      "ozet": "Gaziantep Valiliği tarafından yapılan açıklamada, Suriye sınırında yer alan 48 farklı noktanın özel güvenlik bölgesi olarak belirlendiği duyuruldu. Söz konusu alanlarda uygulamanın 15 gün boyunca geçerli olacağı belirtildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1711645",
@@ -1229,10 +1344,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dunyada-ilk-kez-embriyolarin-genlerini-degistiren-cinli-bilim-insanina-3-yil-hapis-cezasi-1711645"
       },
-      "konular": [],
+      "konular": [
+        "He Jiankui",
+        "Genetik mühendisliği",
+        "Çin"
+      ],
       "yayin": "2019-12-30T12:00:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Genetik müdahalede bulunan bilim insanına hapis cezası verildi",
+      "ozet": "Çinli araştırmacı He Jiankui, anne karnındaki ikiz bebeklerin genetik yapısını değiştirdiği gerekçesiyle yargılandığı davada üç yıl hapis cezasına mahkum edildi. Mahkeme, bilimsel etik kurallarını ihlal eden bu girişimin ardından söz konusu kararı açıkladı. Dünyada ilk kez uygulanan bu tartışmalı genetik müdahale yöntemi, uluslararası kamuoyunda geniş yankı uyandırmıştı.",
+      "kategori": "Bilim",
+      "gorsel": null
     },
     {
       "id": "2018-haber-1186257",
@@ -1245,10 +1368,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/italyanin-tartismali-butcesi-mecliste-kabul-edildi-1186257"
       },
-      "konular": [],
+      "konular": [
+        "İtalya",
+        "Silvio Berlusconi",
+        "Avrupa Birliği"
+      ],
       "yayin": "2018-12-30T21:13:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İtalya'nın 2019 yılı devlet bütçesi mecliste onaylandı",
+      "ozet": "İtalya'da Avrupa Birliği Komisyonu ile uzun süredir görüş ayrılıklarına yol açan 2019 yılı bütçe tasarısı meclis oturumunda oylanarak kabul edildi. Tasarının yasalaşma sürecinin tamamlanmasının ardından eski Başbakan Silvio Berlusconi konuyla ilgili değerlendirmelerde bulundu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Silvio_Berlusconi_2018.jpg/960px-Silvio_Berlusconi_2018.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Silvio_Berlusconi_2018.jpg/500px-Silvio_Berlusconi_2018.jpg",
+        "genislik": 960,
+        "yukseklik": 1308,
+        "orijinalGenislik": 1538,
+        "yazar": "European People’s Party",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Silvio_Berlusconi_2018.jpg",
+        "aciklama": "Silvio Berlusconi in 2018",
+        "konu": "Silvio Berlusconi"
+      }
     },
     {
       "id": "2018-haber-1186201",
@@ -1261,10 +1404,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/pakistan-basbakani-han-turkiyeye-geliyor-1186201"
       },
-      "konular": [],
+      "konular": [
+        "İmran Han",
+        "Pakistan",
+        "Türkiye"
+      ],
       "yayin": "2018-12-30T19:18:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Pakistan Başbakanı İmran Han Türkiye'ye Resmi Ziyaret Gerçekleştirecek",
+      "ozet": "Pakistan Başbakanı İmran Han, ikili temaslarda bulunmak üzere Türkiye'ye bir ziyaret gerçekleştireceğini duyurdu. Ocak ayının ilk günlerinde yapılması planlanan bu resmi görüşmelerde iki ülke arasındaki ilişkilerin ele alınması bekleniyor.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2017-haber-895703",
@@ -1277,10 +1427,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ali-koc-secim-calismalarina-basliyor-895703"
       },
-      "konular": [],
+      "konular": [
+        "Ali Koç",
+        "Fenerbahçe (futbol takımı)"
+      ],
       "yayin": "2017-12-30T15:46:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Ali Koç Fenerbahçe başkanlık seçimleri için hazırlık sürecini başlattı",
+      "ozet": "Fenerbahçe Spor Kulübü başkanlığına aday olduğunu duyuran Ali Koç, seçim süreciyle ilgili faaliyetlerine start verdi. Koç, ocak ayının ortasından itibaren seçim çalışmalarını resmen yürütmeye başlayacağını ifade etti.",
+      "kategori": "Spor"
     },
     {
       "id": "2017-haber-895901",
@@ -1293,10 +1449,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpnin-izmir-il-kongresi-oncesinde-uzlasi-anlasmazligi-895901"
       },
-      "konular": [],
+      "konular": [
+        "Cumhuriyet Halk Partisi",
+        "İzmir",
+        "Siyaset"
+      ],
       "yayin": "2017-12-30T23:25:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "CHP İzmir İl Kongresi Hazırlıklarında Uzlaşı Arayışı Sürüyor",
+      "ozet": "Cumhuriyet Halk Partisi İzmir teşkilatında düzenlenecek olan il kongresi öncesinde belirlenen ortak aday ismi parti içinde fikir ayrılıklarına yol açtı. Ocak ayının başında yapılması planlanan seçim süreci için üzerinde mutabık kalınan adayın durumu, parti üyeleri arasında tartışmaları beraberinde getirdi. Söz konusu uzlaşı arayışı, kongre hazırlıklarının gündemini meşgul etmeye devam etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2016-haber-652989",
@@ -1309,10 +1472,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ankaraya-sessiz-sedasiz-ziyaret-suriyenin-eski-basbakaniydi-652989"
       },
-      "konular": [],
+      "konular": [
+        "Riyad Hicab",
+        "Suriye İç Savaşı",
+        "Türkiye-Suriye ilişkileri"
+      ],
       "yayin": "2016-12-30T13:01:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Suriye eski başbakanı Riyad Hicab Ankara'da temaslarda bulundu",
+      "ozet": "Türkiye, Rusya ve İran arasında Moskova'da varılan mutabakat neticesinde Suriye genelinde ateşkes süreci hayata geçirildi. Bu gelişmenin hemen öncesinde, Suriye'nin eski başbakanlarından Riyad Hicab'ın 28 Aralık tarihinde Ankara'ya gizli bir ziyaret gerçekleştirdiği bilgisi paylaşıldı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "genislik": 704,
+        "yukseklik": 499,
+        "orijinalGenislik": 704,
+        "yazar": "jan Sefti",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "aciklama": "The phrase \"Down with Bashar\" (yaskut Baššār), during the Syrian Uprising 2011.",
+        "konu": "Suriye İç Savaşı"
+      }
     },
     {
       "id": "2016-haber-652831",
@@ -1325,10 +1508,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-ve-avro-gune-boyle-basladi-652831"
       },
-      "konular": [],
+      "konular": [
+        "Dolar",
+        "Avro",
+        "Döviz"
+      ],
       "yayin": "2016-12-30T09:51:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz piyasasında günün açılış rakamları belli oldu",
+      "ozet": "Serbest piyasa verilerine göre dolar 3,5220 lira seviyesinden işlem görmeye başladı. Avro ise güne 3,7120 lira değerinden giriş yaptı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2015-haber-456259",
@@ -1341,10 +1531,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/haluk-koc-basbakan-gazetecilerin-tutuklu-yargilanmasinin-kabul-edilemeyecegini-soyledi-456259"
       },
-      "konular": [],
+      "konular": [
+        "Ahmet Davutoğlu",
+        "Kemal Kılıçdaroğlu",
+        "Türkiye'de anayasa değişikliği"
+      ],
       "yayin": "2015-12-30T13:01:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yeni Anayasa Görüşmesinde Basın Özgürlüğü Konusu Gündeme Geldi",
+      "ozet": "Başbakan Ahmet Davutoğlu ve Cumhuriyet Halk Partisi Genel Başkanı Kemal Kılıçdaroğlu, yeni Anayasa çalışmaları kapsamında bir araya geldi. Görüşmenin ardından açıklamalarda bulunan CHP Sözcüsü Haluk Koç, Başbakanın gazetecilerin tutuklu yargılanması konusundaki olumsuz görüşünü dile getirdiğini belirtti. İki liderin gerçekleştirdiği bu toplantıda basın mensuplarının durumu da değerlendirildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ahmet_Davuto%C4%9Flu_2022_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ahmet_Davuto%C4%9Flu_2022_%28cropped%29.jpg",
+        "genislik": 451,
+        "yukseklik": 613,
+        "orijinalGenislik": 451,
+        "yazar": "https://www.youtube.com/@voaturkce",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Ahmet_Davuto%C4%9Flu_2022_(cropped).jpg",
+        "aciklama": "Gelecek Partisi Genel Başkanı Ahmet Davutoğlu",
+        "konu": "Ahmet Davutoğlu"
+      }
     },
     {
       "id": "2015-haber-456500",
@@ -1357,10 +1567,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-mahkemesinden-mit-karari-456500"
       },
-      "konular": [],
+      "konular": [
+        "Milli İstihbarat Teşkilatı",
+        "Anayasa Mahkemesi"
+      ],
       "yayin": "2015-12-30T22:15:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa Mahkemesi MİT Kanunu Hakkında İptal Kararı Verdi",
+      "ozet": "Anayasa Mahkemesi, Milli İstihbarat Teşkilatı'nın görev ve yetkilerini düzenleyen kanunda bazı maddeleri hukuka aykırı bularak iptal etti. Söz konusu karar kapsamında, yabancı uyruklu tutuklu ve hükümlülerin takas veya iade süreçlerine ilişkin hükümler ile teşkilat çalışanlarının tanıklık yapmalarını düzenleyen kısımlar yürürlükten kaldırıldı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2014-haber-176035",
@@ -1373,10 +1590,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-liselilerin-davasina-mudahil-oldu-176035"
       },
-      "konular": [],
+      "konular": [
+        "Berkin Elvan",
+        "Recep Tayyip Erdoğan",
+        "İzmir"
+      ],
       "yayin": "2014-12-30T16:16:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanı Erdoğan liselilerin yargılandığı davaya müdahil oldu",
+      "ozet": "İzmir'de Berkin Elvan'ı anma etkinliğine katılan ve aralarında lise öğrencilerinin de bulunduğu on üç kişi hakkında dava açıldı. Söz konusu kişilerin dönemin başbakanına hakaret ettikleri iddiasıyla yargılandığı çocuk mahkemesindeki sürece Erdoğan müdahil olma kararı aldı. Sanıklar için bir ile üç yıl arasında hapis cezası talep ediliyor.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg/960px-Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg/500px-Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg",
+        "genislik": 960,
+        "yukseklik": 745,
+        "orijinalGenislik": 4456,
+        "yazar": "Omnipheasant",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Memorial_in_Exarchia_district,_Athens,_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg",
+        "aciklama": "OLYMPUS DIGITAL CAMERA",
+        "konu": "Berkin Elvan"
+      }
     },
     {
       "id": "2014-haber-175949",
@@ -1389,10 +1626,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-meclis-uyesine-erdogana-hakaratten-11-ay-hapis-175949"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Mersin",
+        "Cumhuriyet Halk Partisi"
+      ],
       "yayin": "2014-12-30T12:23:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Mersin'de eski meclis üyesine hakaret davasında karar verildi",
+      "ozet": "Mersin Büyükşehir Belediyesi'nin eski meclis üyesi Nuri Özdemir hakkında açılan dava sonuçlandı. Dönemin başbakanı Recep Tayyip Erdoğan'a hakaret ettiği gerekçesiyle yargılanan Özdemir, on bir ay yirmi gün hapis cezasına mahkum edildi. Mahkeme, hükmün açıklanmasını geri bırakarak sanık hakkında denetimli serbestlik uygulanmasına karar verdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2013-haber-24269",
@@ -1405,10 +1649,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/asgari-ucretler-belli-oldu-mu-24269"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Asgari Ücret Tespit Komisyonu",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2013-12-30T20:38:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Asgari ücret belirleme görüşmelerinde uzlaşma sağlanamadı",
+      "ozet": "Asgari Ücret Tespit Komisyonu tarafından gerçekleştirilen beşinci toplantı sonucunda taraflar arasında bir anlaşmaya varılamadı. Yeni dönemde uygulanacak ücret miktarına ilişkin karar süreci yılın son gününe ertelendi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2013-haber-24205",
@@ -1421,10 +1672,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/emeklinin-zam-tarihi-belli-oldu-24205"
       },
-      "konular": [],
+      "konular": [
+        "Emeklilik",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2013-12-30T16:42:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Emekli maaşlarına yapılacak zam dönemi netleşti",
+      "ozet": "Milyonlarca emekli vatandaşın beklediği maaş artış takvimi belirlendi. Yaklaşık on milyon kişiyi ilgilendiren düzenleme kapsamında yapılacak olan ücret iyileştirmesinin zamanlaması kamuoyu ile paylaşıldı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2012-haber-394298",
@@ -1437,10 +1694,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakan-yardimcisi-mutlaka-dava-istemi-394298"
       },
-      "konular": [],
+      "konular": [
+        "Salih el-Mutlak",
+        "El-Enbar",
+        "Irak"
+      ],
       "yayin": "2012-12-30T21:47:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Irak Başbakan Yardımcısı Hakkında Dava Hazırlığı",
+      "ozet": "Irak'ın batısında yer alan El-Enbar şehrindeki protestoları organize eden grup, Başbakan Yardımcısı Salih el-Mutlak ve korumaları hakkında yasal süreç başlatma kararı aldı. Göstericiler, söz konusu yetkili ve ekibini protestolar sırasında yaşanan yaralanma ve ölümlerden sorumlu tutarak mahkemeye başvurmaya hazırlandıklarını duyurdu.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2012-haber-394206",
@@ -1453,10 +1718,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bu-pencere-sizi-utandirmak-icin-acildi-394206"
       },
-      "konular": [],
+      "konular": [
+        "Çocuk istismarı",
+        "Tiyatro"
+      ],
       "yayin": "2012-12-30T11:04:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Pencere oyunu çocuk istismarı konusunu sahneye taşıdı",
+      "ozet": "Pencere isimli tiyatro oyunu, çocuklara yönelik cinsel istismar konusunu ele alıyor. Eser, izleyicileri çocukların bakış açısıyla yüzleştirerek toplumsal bir duyarlılık oluşturmayı hedefliyor. Oyun, çocukların göz hizasından bir anlatım tercih ederek izleyenleri bu hassas durum üzerinde düşünmeye davet ediyor.",
+      "kategori": "Sanat",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Maly_Theatre_foto_2.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Maly_Theatre_foto_2.jpg",
+        "genislik": 800,
+        "yukseklik": 533,
+        "orijinalGenislik": 800,
+        "yazar": "Зимин Василий Геннадиевич",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Maly_Theatre_foto_2.jpg",
+        "aciklama": "A scene from the play Maly Theatre «Weddings, a wedding!!»",
+        "konu": "Tiyatro"
+      }
     },
     {
       "id": "2011-haber-309260",
@@ -1469,10 +1753,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kasimpasali-erdogandan-mi-korkacagim-309260"
       },
-      "konular": [],
+      "konular": [
+        "Uludere saldırısı",
+        "Mehmet Baransu",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2011-12-30T12:38:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Mehmet Baransu hakkında Uludere olayı sonrası dava süreci başladı",
+      "ozet": "Şırnak Uludere'de yaşanan ve 35 kişinin hayatını kaybettiği olayların ardından gazeteci Mehmet Baransu, kaleme aldığı köşe yazısında dönemin başbakanına yönelik ifadeleri nedeniyle yargı önüne çıktı. Baransu, Taraf gazetesinde yayımlanan yazısında yer alan sözleri sebebiyle hakkında açılan davada savunma yaptı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2011-haber-309362",
@@ -1485,10 +1789,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yilin-son-derbisi-fenerbahcenin-309362"
       },
-      "konular": [],
+      "konular": [
+        "Fenerbahçe (basketbol takımı)",
+        "Galatasaray (basketbol takımı)",
+        "Basketbol Süper Ligi"
+      ],
       "yayin": "2011-12-30T22:00:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Fenerbahçe Ülker ile Galatasaray Medical Park Arasındaki Derbiyi Sarı Lacivertliler Kazandı",
+      "ozet": "Beko Basketbol Ligi kapsamında oynanan derbi mücadelesinde Fenerbahçe Ülker, rakibi Galatasaray Medical Park ile karşı karşıya geldi. Çekişmeli geçen karşılaşmayı Fenerbahçe Ülker, 80-79 skorla galip tamamladı.",
+      "kategori": "Spor"
     }
   ],
   "haberYillari": [

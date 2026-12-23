@@ -1034,7 +1034,7 @@
     "url": "https://tr.wikipedia.org/wiki/25_Aral%C4%B1k",
     "revid": 36578641
   },
-  "guncelleme": "2026-12-22T13:40:04.601Z",
+  "guncelleme": "2026-12-23T13:17:26.784Z",
   "haberler": [
     {
       "id": "2025-haber-2464606",
@@ -1047,10 +1047,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/ogrencileri-cuma-namazina-yonlendiren-il-milli-egitim-mudurune-savci-sorusturma-istedi-vali-vermemisti-valilik-kararina-dava-acildi-2464606"
       },
-      "konular": [],
+      "konular": [
+        "İstanbul İl Milli Eğitim Müdürlüğü",
+        "Laiklik",
+        "Eğitim politikası"
+      ],
       "yayin": "2025-12-25T23:00:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Lise öğrencilerinin cuma namazına yönlendirilmesi kararına yargı yolu",
+      "ozet": "İstanbul İl Milli Eğitim Müdürlüğü tarafından lise öğrencilerinin cuma namazına katılımı için kolaylık sağlanması amacıyla gönderilen talimat yazısı hukuki sürece taşındı. Laiklik Meclisi temsilcisi tarafından yapılan şikayet üzerine savcılık soruşturma talebinde bulunmuş ancak valilik makamı buna izin vermemişti. Valiliğin soruşturma izni vermeyen kararına karşı dava açıldı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2025-haber-2464461",
@@ -1063,10 +1071,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/cumhuriyet-gundeme-getirmisti-chp-li-murat-bakan-isid-in-teror-eylemi-hazirligini-meclis-gundemine-tasidi-2464461"
       },
-      "konular": [],
+      "konular": [
+        "Murat Bakan",
+        "IŞİD",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2025-12-25T13:24:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "IŞİD saldırı hazırlığı iddiaları Türkiye Büyük Millet Meclisi'ne taşındı",
+      "ozet": "Cumhuriyet gazetesinde yer alan haberlerin ardından CHP İzmir Milletvekili Murat Bakan, IŞİD'in Türkiye'ye karşı terör eylemi planladığına dair iddiaları meclis gündemine getirdi. Konuyla ilgili resmi makamlardan açıklama bekleyen Bakan, söz konusu güvenlik tehdidine ilişkin soru önergesi sundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2282853",
@@ -1095,10 +1110,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/son-dakika-merkez-bankasinin-2025-programi-belli-oldu-toplanti-2282899"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Para Politikası Kurulu"
+      ],
       "yayin": "2024-12-25T21:28:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Cumhuriyet Merkez Bankası 2025 Yılı Toplantı Takvimini Açıkladı",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası, gelecek yıl gerçekleştirilecek Para Politikası Kurulu toplantılarının sayısını güncelledi. Kurum tarafından yapılan açıklamada, 2025 yılı içerisinde toplam sekiz toplantı düzenleneceği bilgisi paylaşıldı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2155679",
@@ -1111,10 +1132,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/soma-maden-faciasinda-yeni-gelisme-28-kamu-gorevlisi-icin-dava-acildi-2155679"
       },
-      "konular": [],
+      "konular": [
+        "Soma maden faciası",
+        "Manisa",
+        "İş kazası"
+      ],
       "yayin": "2023-12-25T18:21:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Soma maden faciası davasında kamu görevlileri için yargılama süreci başladı",
+      "ozet": "Manisa'nın Soma ilçesinde meydana gelen ve çok sayıda işçinin yaşamını yitirdiği maden kazasıyla ilgili hukuki süreçte yeni bir aşamaya geçildi. Soma 2. Asliye Ceza Mahkemesi, olay tarihinde görevli olan 28 kamu çalışanı hakkında dava açılmasına karar verdi. Uzun süren soruşturma izinleri ve hukuki değerlendirmelerin ardından ilgili kişiler yargı önüne çıkarıldı.",
+      "kategori": "Toplum",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg/960px-Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg/500px-Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
+        "genislik": 960,
+        "yukseklik": 638,
+        "orijinalGenislik": 4288,
+        "yazar": "Dosseman",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
+        "aciklama": "The mosque was built between 1583 and 1586 for the Ottoman sultan Murad III. Though designed by Mimar Sinan it was built by the architect Mahmud Halife until his death and then from January 1586 by th",
+        "konu": "Manisa"
+      }
     },
     {
       "id": "2023-haber-2155582",
@@ -1127,10 +1168,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/asgari-ucreti-erdogan-mi-aciklayacak-o-tarihe-dikkat-cekildi-2155582"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Recep Tayyip Erdoğan",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2023-12-25T15:30:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "2024 yılı asgari ücret belirleme sürecinde gözler açıklama tarihine çevrildi",
+      "ozet": "Milyonlarca çalışanı yakından ilgilendiren yeni asgari ücretin belirlenmesi için kritik bir sürece girildi. Önümüzdeki yıl uygulanacak olan maaş miktarının ne zaman duyurulacağı merak konusu olurken, konuyla ilgili resmi açıklamanın Cumhurbaşkanı Recep Tayyip Erdoğan tarafından yapılması bekleniyor. Kamuoyu, ücretin netleşeceği tarihle ilgili gelişmeleri yakından takip ediyor.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2015181",
@@ -1143,10 +1191,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/hdpli-sezai-temelliden-olay-paris-paylasimi-sildi-istemeden-oldu-dedi-2015181"
       },
-      "konular": [],
+      "konular": [
+        "Sezai Temelli",
+        "Halkların Demokratik Partisi",
+        "Paris"
+      ],
       "yayin": "2022-12-25T10:55:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Sezai Temelli'nin Paris olaylarına dair paylaşımı tartışma yarattı",
+      "ozet": "Fransa'nın başkentinde meydana gelen silahlı saldırı sonrası gelişen olaylarla ilgili sosyal medya üzerinden bir paylaşım yapan Sezai Temelli, gelen eleştiriler üzerine gönderisini yayından kaldırdı. Temelli, söz konusu paylaşımın kendi isteği dışında gerçekleştiğini ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2021-haber-1895367",
@@ -1159,10 +1214,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/cumhurbaskani-recep-tayyip-erdogan-chp-genel-baskani-kemal-kilicdarogluna-actigi-tazminat-davalarindan-kacini-kazandi-1895367"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Kemal Kılıçdaroğlu",
+        "Cumhuriyet Halk Partisi"
+      ],
       "yayin": "2021-12-25T13:19:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan ve Kılıçdaroğlu Arasındaki Tazminat Davası Sonuçlandı",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan tarafından CHP Genel Başkanı Kemal Kılıçdaroğlu'na karşı açılan tazminat davası karara bağlandı. Mahkeme, Kılıçdaroğlu'nun yılın başında gerçekleştirdiği bir grup toplantısındaki ifadeleri gerekçe göstererek 80 bin lira manevi tazminat ödenmesine hükmetti. Söz konusu karar, taraflar arasında geçmiş dönemlerde görülen çok sayıda hukuki süreçten biri olarak kayıtlara geçti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2021-haber-1895410",
@@ -1175,10 +1237,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/eski-merkez-bankasi-baskani-durmus-yilmazdan-erdogana-rezerv-yaniti-1895410"
       },
-      "konular": [],
+      "konular": [
+        "Durmuş Yılmaz",
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Siyaset"
+      ],
       "yayin": "2021-12-25T17:11:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Durmuş Yılmaz'dan Merkez Bankası rezervleri hakkında açıklama",
+      "ozet": "Eski Merkez Bankası Başkanı Durmuş Yılmaz, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Merkez Bankası rezervlerine ilişkin ifadelerine yanıt verdi. Yılmaz, konuyla ilgili değerlendirmelerini kamuoyuyla paylaştı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2020-haber-1801279",
@@ -1191,10 +1260,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdoganin-danismani-once-merkez-bankasini-hedef-aldi-sonra-paylasimini-sildi-1801279"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Cemil Ertem",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2020-12-25T08:05:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanlığı Ekonomi Başdanışmanı'nın Merkez Bankası Paylaşımı",
+      "ozet": "Cumhurbaşkanı Ekonomi Başdanışmanı Cemil Ertem, Merkez Bankası tarafından açıklanacak faiz kararı öncesinde sosyal medya hesabı üzerinden bir değerlendirme paylaştı. Söz konusu paylaşım kamuoyunda dikkat çekerken, Ertem kısa bir süre sonra bu gönderiyi hesabından kaldırdı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2020-haber-1801478",
@@ -1207,10 +1283,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ermenistan-basbakani-pasinyan-gorevi-birakmaya-hazirim-1801478"
       },
-      "konular": [],
+      "konular": [
+        "Nikol Paşinyan",
+        "Ermenistan"
+      ],
       "yayin": "2020-12-25T20:58:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Nikol Paşinyan İstifa Etmeye Hazır Olduğunu Duyurdu",
+      "ozet": "Ermenistan Başbakanı Nikol Paşinyan, kamuoyundan gelen talepler doğrultusunda görevinden ayrılmaya hazır olduğunu ifade etti. Paşinyan, halkın iradesinin bir gereği olarak istifa etme kararı aldığını açıkladı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_%28552477480461%29.jpg/960px-K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_%28552477480461%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_%28552477480461%29.jpg/500px-K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_%28552477480461%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 1170,
+        "yazar": "Stenbocki maja",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_(552477480461).jpg",
+        "aciklama": "Armenian PM Nikol Pashinyan in a meeting with French President Emmanuel Macron, 2026",
+        "konu": "Nikol Paşinyan"
+      }
     },
     {
       "id": "2019-haber-1710725",
@@ -1223,10 +1318,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdoganin-imzasiyla-yeni-enstitu-ve-fakulteler-kuruldu-1710725"
       },
-      "konular": [],
+      "konular": [
+        "Yükseköğretim Kurulu",
+        "Resmi Gazete",
+        "Türkiye"
+      ],
       "yayin": "2019-12-25T08:44:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Yükseköğretim kurumlarında yeni akademik birimler oluşturuldu",
+      "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı kararı ile çeşitli üniversiteler bünyesinde yeni fakülte ve enstitülerin açılmasına karar verildi. Aynı düzenleme kapsamında bazı mevcut enstitü ve yüksekokulların ise kapatılması kararlaştırıldı. Söz konusu değişiklikler yükseköğretim kurumlarının idari yapısında düzenlemeye gidilmesini sağladı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2018-haber-1181424",
@@ -1239,10 +1341,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-istifasina-gerek-yok-demisti-anayasa-ne-diyor-1181424"
       },
-      "konular": [],
+      "konular": [
+        "Binali Yıldırım",
+        "Recep Tayyip Erdoğan",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2018-12-25T18:24:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM Başkanı Binali Yıldırım'ın adaylığı üzerine anayasal tartışma",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstanbul Büyükşehir Belediye Başkanlığına aday gösterilmesi beklenen TBMM Başkanı Binali Yıldırım'ın görevinden ayrılmasına gerek olmadığını ifade etti. Bu açıklamaya karşı çıkan Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Muharrem Erkek, anayasal düzenlemelerin meclis başkanlarının tarafsızlığını koruması gerektiğini belirterek konuya itiraz etti. İki taraf arasındaki bu görüş ayrılığı, meclis başkanlarının adaylık sürecindeki hukuki statüsü üzerine tartışmaları beraberinde getirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2018-haber-1181539",
@@ -1255,10 +1364,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/asgari-ucrette-secim-oyunlari-1181539"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2018-12-25T21:57:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Yeni asgari ücret tutarı belirlendi",
+      "ozet": "Gelecek yıl uygulanacak asgari ücret miktarı, asgari geçim indirimi dahil edilerek net 2 bin 20 lira olarak kararlaştırıldı. Söz konusu ücret artışına ilişkin karar, ilgili tarafların oybirliğiyle sağladığı mutabakat sonucunda alındı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2015-haber-453996",
@@ -1271,10 +1386,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/emekli-zammi-yasalasti-453996"
       },
-      "konular": [],
+      "konular": [
+        "Emekli maaşı",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2015-12-25T15:41:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "SSK ve BAĞKUR emeklilerine seyyanen zam düzenlemesi kabul edildi",
+      "ozet": "Meclis Genel Kurulu, SSK ve BAĞKUR emeklilerinin aylıklarına ocak ayından itibaren 100 lira seyyanen artış yapılmasını içeren yasal düzenlemeyi onayladı. Söz konusu değişikliğin de dahil olduğu dokuz maddelik hükümet tasarısının kalan kısımları üzerindeki görüşmeler ise devam etti.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2015-haber-453957",
@@ -1287,10 +1408,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/arama-sonuclarini-kaldirmayan-googlea-dava-acti-100-bin-dolar-kazandi-453957"
       },
-      "konular": [],
+      "konular": [
+        "Unutulma hakkı",
+        "Google",
+        "Kişisel verilerin korunması"
+      ],
       "yayin": "2015-12-25T14:32:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Google'a açılan unutulma hakkı davası sonuçlandı",
+      "ozet": "Kişisel verilerinin arama motoru sonuçlarından silinmesi talebi reddedilen bir kadın, teknoloji şirketine karşı hukuki süreç başlattı. Mahkeme, arama sonuçlarını kaldırmayan şirketi tazminat ödemeye mahkum etti. Davacı, bu süreç sonunda 100 bin dolar tutarında tazminat kazandı.",
+      "kategori": "Teknoloji",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/500px-Googleplex_HQ_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 702,
+        "orijinalGenislik": 3024,
+        "yazar": "Asoundd",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+        "aciklama": "Googleplex Headquarters, Mountain View, US",
+        "konu": "Google"
+      }
     },
     {
       "id": "2014-haber-172190",
@@ -1303,10 +1444,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/milyon-dolarlar-yola-sacildi-insanlar-birbiriyle-yaristi-172190"
       },
-      "konular": [],
+      "konular": [
+        "Hong Kong",
+        "Trafik kazası"
+      ],
       "yayin": "2014-12-25T10:06:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Hong Kong sokaklarinda yola sacilan milyonlar izdihama yol acti",
+      "ozet": "Hong Kong kentinde seyir halindeki bir aracın kaza yapması sonucu taşıdığı yüklü miktarda nakit para caddeye dağıldı. Yaklaşık iki milyon Amerikan doları değerindeki banknotların yola saçılmasının ardından çevredeki vatandaşlar paraları toplamak için birbirleriyle yarıştı. Olay yerinde kısa süreli bir kargaşa yaşanırken güvenlik güçleri bölgede önlem aldı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2014-haber-172739",
@@ -1319,10 +1466,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/makul-suphe-ve-passolig-icin-anayasa-mahkemesinden-onemli-karar-172739"
       },
-      "konular": [],
+      "konular": [
+        "Anayasa Mahkemesi",
+        "Passolig",
+        "Yargı paketi"
+      ],
       "yayin": "2014-12-25T17:28:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa Mahkemesi yargı paketi ve Passolig düzenlemesini incelemeye aldı",
+      "ozet": "Anayasa Mahkemesi, içerisinde makul şüphe kavramının da yer aldığı yargı paketinin bazı bölümlerinin iptali için yapılan başvuruyu değerlendirmeye başladı. Yüksek mahkeme aynı zamanda spor müsabakalarında uygulanan Passolig sisteminin iptaline yönelik talebi de esastan görüşme kararı aldı. Bu iki düzenleme hakkındaki hukuki inceleme süreci resmen başlatılmış oldu.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2013-haber-22427",
@@ -1335,10 +1490,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bomba-canli-yayinda-patladi-erdogan-istifa-etsin-22427"
       },
-      "konular": [],
+      "konular": [
+        "2013 Türkiye yolsuzluk ve rüşvet soruşturması",
+        "Erdoğan Bayraktar",
+        "Türkiye"
+      ],
       "yayin": "2013-12-25T13:13:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Kabinede istifa süreci ve bakanların görevden ayrılması",
+      "ozet": "Ekonomi Bakanı Zafer Çağlayan ile İçişleri Bakanı Muammer Güler sabah saatlerinde görevlerinden ayrıldıklarını duyurdu. Günün ilerleyen saatlerinde ise Çevre ve Şehircilik Bakanı Erdoğan Bayraktar, katıldığı bir televizyon programında istifa ettiğini açıkladı. Bu gelişmelerle birlikte hükümet kanadında önemli değişiklikler yaşandı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2013-haber-22529",
@@ -1351,10 +1514,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gerrard-sampiyonluk-icin-temkinli-22529"
       },
-      "konular": [],
+      "konular": [
+        "Steven Gerrard",
+        "Liverpool FC",
+        "Premier League"
+      ],
       "yayin": "2013-12-25T17:08:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Steven Gerrard Liverpool'un ligdeki durumu hakkında konuştu",
+      "ozet": "Liverpool takımının kaptanı Steven Gerrard, İngiltere Premier Ligi'ndeki şampiyonluk hedefleriyle ilgili değerlendirmelerde bulundu. Deneyimli futbolcu, sezonun geri kalanına dair temkinli bir yaklaşım sergileyerek takımının şampiyonluk ihtimali üzerine görüşlerini paylaştı.",
+      "kategori": "Spor"
     },
     {
       "id": "2012-haber-393090",
@@ -1367,10 +1537,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-yuzde-63le-kabul-edildi-393090"
       },
-      "konular": [],
+      "konular": [
+        "Anayasa referandumu",
+        "Anayasa"
+      ],
       "yayin": "2012-12-25T17:58:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yeni anayasa metni halk oylamasında onaylandı",
+      "ozet": "Gerçekleştirilen referandumun kesinleşen sonuçları kamuoyuyla paylaşıldı. Yapılan sayım işlemlerinin ardından anayasa değişikliği teklifi seçmenlerin yüzde altmış üçünün desteğini alarak kabul edildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/1950_Constitution_Eng.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/1950_Constitution_Eng.jpg",
+        "genislik": 530,
+        "yukseklik": 645,
+        "orijinalGenislik": 530,
+        "yazar": "Davidelit",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:1950_Constitution_Eng.jpg",
+        "aciklama": "An official translation of the Indonesian 1950 Constitution",
+        "konu": "Anayasa"
+      }
     },
     {
       "id": "2012-haber-393200",
@@ -1383,10 +1572,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/buyume-sampiyonu-cinin-bile-yavasladi-393200"
       },
-      "konular": [],
+      "konular": [
+        "TÜSİAD",
+        "Ümit Boyner",
+        "Çin ekonomisi"
+      ],
       "yayin": "2012-12-25T16:10:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "TÜSİAD Başkanı Boyner küresel ekonomideki yavaşlamaya dikkat çekti",
+      "ozet": "TÜSİAD Yönetim Kurulu Başkanı Ümit Boyner, gelişmiş ülkelerde gözlemlenen ekonomik durgunluğun gelişmekte olan piyasaları da olumsuz etkilediğini belirtti. Boyner, dünya ekonomisinin büyüme hızında öncü konumda bulunan Çin'in dahi bu yavaşlama sürecinden etkilendiğini ifade etti. Küresel ölçekteki bu ekonomik tablonun, gelişmekte olan ülkelerin büyüme performansları üzerinde baskı oluşturduğu vurgulandı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lujiazui_2016.jpg/960px-Lujiazui_2016.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lujiazui_2016.jpg/500px-Lujiazui_2016.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 1800,
+        "yazar": "Baycrest",
+        "lisans": "CC BY-SA 2.5",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Lujiazui_2016.jpg",
+        "aciklama": "Skyline of Lujiazui, Pudong New Area, Shanghai (2016)",
+        "konu": "Çin ekonomisi"
+      }
     },
     {
       "id": "2011-haber-308010",
@@ -1399,10 +1608,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yerel-basin-zirvesi-istanbulda-basladi-308010"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Gazeteciler Cemiyeti",
+        "Konrad Adenauer Vakfı",
+        "Yerel basın"
+      ],
       "yayin": "2011-12-25T10:20:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Yerel Basın Seminerlerinin Altmış Birincisi İstanbul'da Düzenlendi",
+      "ozet": "Türkiye Gazeteciler Cemiyeti ile Konrad Adenauer Stiftung iş birliğiyle gerçekleştirilen yerel basın seminerlerinin altmış birincisi İstanbul'da start aldı. Demokrasinin gelişimi ve kamuoyunun doğru bilgilendirilmesi amacıyla düzenlenen bu etkinlikte, yerel medyanın desteklenmesi hedeflendi. Farklı şehirlerden gelen katılımcıların yer aldığı seminer dizisi, basın mensuplarının mesleki gelişimine katkı sağlamayı amaçladı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2011-haber-308068",
@@ -1415,10 +1631,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/suveys-kanali-gelir-rekor-kirdi-308068"
       },
-      "konular": [],
+      "konular": [
+        "Süveyş Kanalı",
+        "Mısır ekonomisi"
+      ],
       "yayin": "2011-12-25T14:11:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Süveyş Kanalı tarihinde en yüksek geçiş gelirine ulaştı",
+      "ozet": "Süveyş Kanalı yönetimi, kuruluşundan bu yana elde edilen en yüksek günlük geçiş ücreti gelirine ulaşıldığını duyurdu. Kasım ayının ortasında gerçekleşen bu rekor seviyedeki kazanç, kanalın işletme tarihinde önemli bir dönüm noktası olarak kayıtlara geçti.",
+      "kategori": "Ekonomi"
     }
   ],
   "haberYillari": [

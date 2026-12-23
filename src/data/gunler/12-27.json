@@ -1256,7 +1256,7 @@
     "url": "https://tr.wikipedia.org/wiki/27_Aral%C4%B1k",
     "revid": 36255212
   },
-  "guncelleme": "2026-12-22T13:40:05.552Z",
+  "guncelleme": "2026-12-23T13:17:27.505Z",
   "haberler": [
     {
       "id": "2025-haber-2464908",
@@ -1269,10 +1269,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/akp-li-baskan-curuk-binada-oturanlarin-vergi-verdigini-unuttu-o-zaman-neden-deprem-vergisi-toplandi-2464908"
       },
-      "konular": [],
+      "konular": [
+        "Tahir Büyükakın",
+        "Kocaeli",
+        "Deprem"
+      ],
       "yayin": "2025-12-27T04:00:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kocaeli Afetlere Dirençli Toplum Şurası ve Çalıştayı düzenlendi",
+      "ozet": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, kentte gerçekleştirilen Afetlere Dirençli Toplum Şurası ve Çalıştayı kapsamında bir konuşma yaptı. Etkinlikte afetlere karşı hazırlık ve yapı güvenliği konuları ele alındı. Başkan Büyükakın, vatandaşlarla yapılan görüşmeler ve bina güvenliği üzerine değerlendirmelerde bulundu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2024-haber-2283262",
@@ -1285,10 +1292,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/asgari-ucret-zammi-sonrasi-direnis-karari-alan-chpde-ilk-hedef-2025i-2283262"
       },
-      "konular": [],
+      "konular": [
+        "Cumhuriyet Halk Partisi",
+        "Erken seçim",
+        "Türkiye siyaseti"
+      ],
       "yayin": "2024-12-27T04:00:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhuriyet Halk Partisi erken seçim talebini gündeme taşıdı",
+      "ozet": "Asgari ücret düzenlemesinin ardından muhalefet partisi yeni bir strateji belirledi. Parti temsilcileri, önümüzdeki dönemde düzenleyecekleri mitinglerle halkın seçim beklentisini organize etmeyi hedeflediklerini ifade etti. Seçim talebini toplumsal bir zemine oturtmayı amaçlayan parti yönetimi, sandığın halkın iradesiyle kurulması gerektiğini savundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2283432",
@@ -1301,10 +1315,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/deva-partisinde-deprem-partinin-kurucularindan-yeneroglu-istifa-etti-2283432"
       },
-      "konular": [],
+      "konular": [
+        "Mustafa Yeneroğlu",
+        "DEVA Partisi",
+        "Siyaset"
+      ],
       "yayin": "2024-12-27T12:36:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "DEVA Partisi kurucusu Mustafa Yeneroğlu görevinden ayrıldı",
+      "ozet": "DEVA Partisi kurucularından ve İstanbul milletvekili olan Mustafa Yeneroğlu, partisinden istifa ettiğini duyurdu. Siyasi partiler arasında yürütülen çatı oluşum görüşmelerinin devam ettiği bir dönemde gerçekleşen bu ayrılıkta Yeneroğlu, mevcut sorunların kronik bir hal aldığını ifade etti. Milletvekili, parti içindeki işleyişe yönelik eleştirileriyle dikkat çeken bir karara imza attı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2023-haber-2156183",
@@ -1317,10 +1338,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-rekor-kirdi-euro-zirveye-yakin-seyrediyor-dolar-ve-euro-ne-2156183"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Türk lirası",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-27T09:45:00+03:00",
       "puan": 15,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz piyasalarında dolar ve euro değer kazanmaya devam ediyor",
+      "ozet": "Küresel piyasalarda işlem hacminin düşük olduğu bir dönemde dolar ve euro Türk lirası karşısında yükseliş gösterdi. Dolar 29.36 seviyesine ulaşırken euro ise 32.46 civarında işlem gördü. Yatırımcılar ve piyasa takipçileri hafta sonuna kadar yayımlanması beklenen para ve kur politikası raporuna odaklandı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2156352",
@@ -1333,10 +1361,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/son-dakika-asgari-ucret-zirvesi-kritik-toplanti-basladi-2156352"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Recep Tayyip Erdoğan",
+        "Türkiye"
+      ],
       "yayin": "2023-12-27T17:35:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Asgari ücret belirleme süreci için taraflar bir araya geldi",
+      "ozet": "Yeni dönem asgari ücret tutarını belirlemek amacıyla yürütülen görüşmeler kapsamında önemli bir toplantı gerçekleştirildi. Cumhurbaşkanı Recep Tayyip Erdoğan, Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan ile işçi ve işveren sendikalarının temsilcilerini kabul etti. Taraflar, ücret artışına ilişkin değerlendirmelerde bulunmak üzere bir araya geldi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2015980",
@@ -1349,10 +1384,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/erdogan-giderlerse-gitsinler-demisti-istifa-eden-doktor-sayisi-aciklandi-2015980"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye'de sağlık sistemi",
+        "Doktor",
+        "İstifa"
+      ],
       "yayin": "2022-12-27T17:10:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Sağlık sektöründe istifa eden hekimlerin güncel sayısı paylaşıldı",
+      "ozet": "Sağlık çalışanlarının yoğun çalışma saatleri, karşılaştıkları şiddet vakaları ve ekonomik koşulların etkisiyle görevlerinden ayrılma süreçleri devam ediyor. Bu durumun bir yansıması olarak, istifa eden doktorların toplam sayısı kamuoyuyla paylaşıldı. Söz konusu ayrılıklar, sağlık sistemindeki personel hareketliliğini ve çalışma şartlarına yönelik tartışmaları yeniden gündeme taşıdı.",
+      "kategori": "Toplum",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg/960px-The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg/500px-The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg",
+        "genislik": 960,
+        "yukseklik": 652,
+        "orijinalGenislik": 6617,
+        "yazar": "Joseph Tomanek, reproduction of original by Luke Fildes",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:The_Doctor_-_Joseph_Tomanek,_after_Luke_Fildes.jpg",
+        "aciklama": "Reproduction of Luke Fildes' painting The Doctor, by Joseph Tomanek",
+        "konu": "Doktor"
+      }
     },
     {
       "id": "2022-haber-2015756",
@@ -1365,10 +1420,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-ve-euro-ne-kadar-oldu-27-aralik-2022-2015756"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Ekonomi"
+      ],
       "yayin": "2022-12-27T09:28:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz kurlarında yatay seyir devam ediyor",
+      "ozet": "Dolar ve Euro piyasalardaki hareketliliğini korudu. Dolar kuru kısa süreli değişimler dışında uzun süredir 18.7 seviyesinde dengelenirken, Euro ise 19.91 bandında sabit bir seyir izledi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1895861",
@@ -1381,10 +1442,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/cumhurbaskanligi-butcesi-aymye-tasiniyor-1895861"
       },
-      "konular": [],
+      "konular": [
+        "Anayasa Mahkemesi",
+        "Türkiye Büyük Millet Meclisi",
+        "Cumhurbaşkanlığı"
+      ],
       "yayin": "2021-12-27T19:13:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanlığı bütçe düzenlemesi Anayasa Mahkemesi gündeminde",
+      "ozet": "Gelir Vergisi Kanunu'nda yapılan değişiklikler kapsamında Cumhurbaşkanına ek bütçe gereksinimi duymadan bütçe tahminlerini aşan gelirleri ödenek olarak kullanma yetkisi tanındı. Söz konusu düzenlemenin bütçe kullanımında parlamentonun denetim yetkisini kısıtladığını savunan muhalefet partileri, konuyu Anayasa Mahkemesi'ne taşıma kararı aldı. Yasal düzenleme ile sağlanan bu yetki kullanımı siyasi alanda tartışmalara yol açtı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2021-haber-1895738",
@@ -1397,10 +1466,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/turk-is-verileri-acikladi-gidada-zam-rekoru-1895738"
       },
-      "konular": [],
+      "konular": [
+        "Türk-İş",
+        "Açlık sınırı",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2021-12-27T11:43:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türk-İş Aralık Ayı Açlık ve Yoksulluk Sınırı Verilerini Paylaştı",
+      "ozet": "Türkiye İşçi Sendikaları Konfederasyonu, yılın son ayına ilişkin yaşam maliyeti araştırmasının sonuçlarını kamuoyuyla paylaştı. Yapılan hesaplamalara göre dört kişilik bir ailenin temel gıda ihtiyaçlarını karşılaması için gereken açlık sınırı 4 bin 13 lira olarak belirlendi. Aynı ailenin yoksulluk sınırı ise 13 bin 72 lira seviyesine ulaştı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2020-haber-1801729",
@@ -1413,10 +1489,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kitle-imha-silahlari-ve-dernek-duzenlemelerine-iliskin-kanun-teklifi-tbmmde-kabul-edildi-1801729"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Kitle imha silahı",
+        "Dernek"
+      ],
       "yayin": "2020-12-27T02:16:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Kitle imha silahları ve dernek düzenlemeleri yasalaştı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, kitle imha silahlarının yayılmasını engellemeye yönelik tedbirleri ve derneklerin işleyişine dair yeni kuralları içeren kanun teklifini görüştü. Yapılan oylama sonucunda teklif, milletvekillerinin çoğunluğunun desteğiyle kabul edilerek yasalaştı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Weapons_of_Mass_Destruction_by_Country_as_of_2016.png/960px-Weapons_of_Mass_Destruction_by_Country_as_of_2016.png",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Weapons_of_Mass_Destruction_by_Country_as_of_2016.png/500px-Weapons_of_Mass_Destruction_by_Country_as_of_2016.png",
+        "genislik": 960,
+        "yukseklik": 513,
+        "orijinalGenislik": 6460,
+        "yazar": "RanilAbeyasinghe",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Weapons_of_Mass_Destruction_by_Country_as_of_2016.png",
+        "aciklama": "Denotes a map of countries showing the global prevalence of weapons of mass destruction (chemical, biological and nuclear weapons). Some data is gathered from the website www.procon.org while more rec",
+        "konu": "Kitle imha silahı"
+      }
     },
     {
       "id": "2020-haber-1801821",
@@ -1429,10 +1525,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bitcoin-28365-dolarlik-yeni-rekoru-gordu-1801821"
       },
-      "konular": [],
+      "konular": [
+        "Bitcoin",
+        "Kripto para",
+        "Ekonomi"
+      ],
       "yayin": "2020-12-27T15:47:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Bitcoin piyasasında yeni fiyat rekoru kaydedildi",
+      "ozet": "Kripto para piyasasının en yüksek işlem hacmine sahip birimi olan Bitcoin, değerini artırarak 28 bin dolar seviyesinin üzerine çıktı. Küresel salgının yarattığı belirsizlik ortamında yatırımcıların ilgisinin yoğunlaşması ve kurumsal alımların artması, bu yükselişte etkili oldu.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/960px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/500px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "genislik": 960,
+        "yukseklik": 960,
+        "orijinalGenislik": 2448,
+        "yazar": "Alexandr Gromov",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
+        "aciklama": "Подготовка к отправке заказа: mining kit на основе чипа Golden Nonce.",
+        "konu": "Kripto para"
+      }
     },
     {
       "id": "2019-haber-1711090",
@@ -1445,10 +1561,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tarihi-bir-fark-yakalayan-liverpool-29-yil-sonra-sampiyonluga-ulasabilecek-mi-1711090"
       },
-      "konular": [],
+      "konular": [
+        "Liverpool FC",
+        "Premier League"
+      ],
       "yayin": "2019-12-27T07:34:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Liverpool İngiltere Premier Ligi'nde Puan Farkını Açtı",
+      "ozet": "İngiltere Premier Ligi'nde Noel döneminde oynanan maçların ardından Liverpool, en yakın rakibiyle arasındaki puan farkını on üçe çıkardı. Uzun yıllardır şampiyonluk hasreti çeken İngiliz ekibi, elde ettiği bu avantajla kupaya oldukça yaklaştı. Spor otoriteleri, takımın sergilediği performansla şampiyonluk yolunda büyük bir adım attığını değerlendirdi.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2019-haber-1711191",
@@ -1461,10 +1584,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-asgari-ucreti-boyle-savundu-1711191"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Recep Tayyip Erdoğan",
+        "Türkiye'nin Otomobili Girişim Grubu"
+      ],
       "yayin": "2019-12-27T16:09:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan asgari ücret konusundaki görüşlerini paylaştı",
+      "ozet": "Türkiye'nin Otomobili tanıtım toplantısında konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, asgari ücretle ilgili değerlendirmelerde bulundu. Erdoğan, söz konusu ücretin belirlenmesi sürecine dair yaklaşımını ve düşüncelerini kamuoyuna açıkladı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2018-haber-1183123",
@@ -1477,10 +1607,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/hangi-belediye-baskaninin-gidecegine-de-erdogan-karar-verecek-1183123"
       },
-      "konular": [],
+      "konular": [
+        "Belediye başkanı",
+        "Cumhurbaşkanı",
+        "Türkiye siyaseti"
+      ],
       "yayin": "2018-12-27T11:27:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Belediye başkanlarının görevden alınmasıyla ilgili yeni düzenleme hazırlığı",
+      "ozet": "Belediye başkanlarının görevden uzaklaştırılmasına ilişkin yetki devrini içeren bir yasal düzenleme üzerinde çalışıldığı ifade edildi. Mevcut durumda İçişleri Bakanlığı bünyesinde bulunan bu yetkinin, yapılacak değişiklikle Cumhurbaşkanlığı makamına aktarılacağı belirtildi. Söz konusu tasarı ile yerel yönetimlerdeki görevden alma süreçlerinin yürütülme biçiminde değişikliğe gidilmesi planlandı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2018-haber-1183542",
@@ -1493,10 +1631,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskani-erdogandan-fazil-say-karari-1183542"
       },
-      "konular": [],
+      "konular": [
+        "Fazil Say",
+        "Recep Tayyip Erdogan",
+        "Truva Sonati"
+      ],
       "yayin": "2018-12-27T16:35:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaskani Erdogan Fazil Sayin Konserine Katilacak",
+      "ozet": "Piyanist Fazil Say, Truva Sonati adli eserinin Ankara prömiyeri icin Cumhurbaskani Recep Tayyip Erdogani davet etti. Yapilan degerlendirmeler sonucunda Cumhurbaskani Erdogan, söz konusu daveti kabul ederek konsere katilma karari aldi.",
+      "kategori": "Sanat"
     },
     {
       "id": "2017-haber-893923",
@@ -1509,10 +1654,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ilahiyat-fakultesi-mezunlari-icin-ogretmenlik-yolu-acildi-893923"
       },
-      "konular": [],
+      "konular": [
+        "Din Kültürü ve Ahlak Bilgisi",
+        "Milli Eğitim Bakanlığı",
+        "İlahiyat Fakültesi"
+      ],
       "yayin": "2017-12-27T09:43:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İlahiyat Fakültesi Mezunlarına Öğretmenlik Hakkı Tanındı",
+      "ozet": "Milli Eğitim Bakanlığı tarafından paylaşılan bilgilendirmeye göre İlahiyat Fakültesi mezunlarının Din Kültürü ve Ahlak Bilgisi öğretmeni olarak görev yapabilmelerinin önü açıldı. Yapılan düzenleme ile birlikte ilgili bölümden mezun olan adayların öğretmenlik kadrolarına atanabilmeleri için gerekli olan yasal kısıtlamalar kaldırıldı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2017-haber-893918",
@@ -1525,10 +1677,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/avusturya-basbakani-sebastian-kurz-ulkemde-siyasal-islama-yer-yok-893918"
       },
-      "konular": [],
+      "konular": [
+        "Sebastian Kurz",
+        "Avusturya",
+        "Siyasal İslam"
+      ],
       "yayin": "2017-12-27T09:23:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Avusturya Başbakanı Kurz'dan Siyasal İslam Açıklaması",
+      "ozet": "Avusturya Başbakanı Sebastian Kurz, bir Alman gazetesine verdiği demeçte ülkesindeki dini yapılanmalara dair değerlendirmelerde bulundu. İslam dininin Avusturya topraklarında uzun süredir varlık gösterdiğini belirten Kurz, buna karşın siyasal İslam anlayışının ülkede kabul görmeyeceğini ifade etti. Hükümetin bu konudaki kararlı tutumunu vurgulayan başbakan, siyasi amaçlı dini faaliyetlere müsaade edilmeyeceğini dile getirdi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sebastian_Kurz_%282018-02-28%29_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sebastian_Kurz_%282018-02-28%29_%28cropped%29.jpg",
+        "genislik": 869,
+        "yukseklik": 1160,
+        "orijinalGenislik": 869,
+        "yazar": "Пресс-служба Президента России",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Sebastian_Kurz_(2018-02-28)_(cropped).jpg",
+        "aciklama": "Austrian Chancellor Sebastian Kurz at a meeting with Russian President Vladimir Putin",
+        "konu": "Sebastian Kurz"
+      }
     },
     {
       "id": "2016-haber-651567",
@@ -1541,10 +1713,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-teklifinin-dorduncu-maddesi-kabul-edildi-yedek-vekillik-tekliften-cikarildi-651567"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyeti Anayasası değişiklikleri",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2016-12-27T17:10:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa değişiklik teklifinde dördüncü madde onaylandı",
+      "ozet": "Başkanlık sistemine geçişi öngören anayasa değişikliği teklifinin görüşmeleri devam etti. Seçimlerin beş yıllık periyotlarla düzenlenmesini içeren dördüncü madde mecliste kabul edildi. Ayrıca teklif metninde yer alan yedek milletvekilliği düzenlemesi ise tasarıdan çıkarıldı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2016-haber-651681",
@@ -1557,10 +1736,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-dogan-bu-anayasa-teklifi-yasalasirsa-ab-sureci-resmen-biter-651681"
       },
-      "konular": [],
+      "konular": [
+        "Selina Doğan",
+        "Türkiye-Avrupa Birliği ilişkileri",
+        "Anayasa değişikliği"
+      ],
       "yayin": "2016-12-27T22:02:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Anayasa Değişikliği Teklifinin Avrupa Birliği Sürecine Etkisi Tartışıldı",
+      "ozet": "Cumhuriyet Halk Partisi İstanbul Milletvekili Selina Doğan, Anayasa Komisyonu gündemindeki değişiklik teklifine dair değerlendirmelerde bulundu. Doğan, söz konusu düzenlemenin yasalaşması halinde Türkiye ile Avrupa Birliği arasındaki üyelik sürecinin fiilen son bulacağını ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2015-haber-454831",
@@ -1573,10 +1759,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/10-yasinda-ulusal-minecraft-sampiyonu-oldu-454831"
       },
-      "konular": [],
+      "konular": [
+        "Minecraft",
+        "Video oyunu"
+      ],
       "yayin": "2015-12-27T20:14:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "On Yaşındaki Çocuk Minecraft Şampiyonasını Kazandı",
+      "ozet": "Dünya genelinde geniş bir oyuncu kitlesine sahip olan Minecraft oyununda düzenlenen ulusal turnuva sonuçlandı. Yarışmayı henüz on yaşındaki bir çocuk birinci olarak tamamladı. Bu başarı, oyun dünyasında dikkat çeken bir gelişme olarak kayıtlara geçti.",
+      "kategori": "Teknoloji"
     },
     {
       "id": "2015-haber-454834",
@@ -1589,10 +1781,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/muharrem-ince-akp-erken-secime-gidecek-454834"
       },
-      "konular": [],
+      "konular": [
+        "Muharrem İnce",
+        "Cumhuriyet Halk Partisi",
+        "Siyaset"
+      ],
       "yayin": "2015-12-27T20:15:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Muharrem İnce erken seçim beklentisini dile getirdi",
+      "ozet": "Cumhuriyet Halk Partisi Yalova Milletvekili Muharrem İnce, partisinin düzenlediği il kongresinde bir konuşma yaptı. İnce, yaptığı değerlendirmelerde iktidar partisinin yakın zamanda erken seçim kararı alacağını ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2014-haber-174309",
@@ -1605,10 +1804,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-25-yillik-rekora-kosuyor-174309"
       },
-      "konular": [],
+      "konular": [
+        "ABD doları",
+        "Döviz kuru",
+        "Ekonomi"
+      ],
       "yayin": "2014-12-27T13:55:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Amerikan doları küresel piyasalarda uzun süreli yükselişini sürdürüyor",
+      "ozet": "ABD doları, yaklaşık çeyrek asırlık bir aranın ardından dünya genelindeki başlıca para birimleri karşısında ciddi bir değer artışı yaşadı. Finansal piyasalardaki bu hareketlilik, doların diğer döviz türlerine kıyasla gösterdiği güçlü performansla dikkat çekti.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg/960px-Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg/500px-Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
+        "genislik": 960,
+        "yukseklik": 404,
+        "orijinalGenislik": 1200,
+        "yazar": "Bureau of Engraving and Printing",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_$100_Federal_Reserve_Note.jpg",
+        "aciklama": "Obverse of the series 2009 $100 Federal Reserve Note. The star in the serial number of this example, LG04727792*, indicates the note is a replacement note.",
+        "konu": "ABD doları"
+      }
     },
     {
       "id": "2014-haber-173841",
@@ -1621,10 +1840,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basin-hur-ama-sadece-anayasada-173841"
       },
-      "konular": [],
+      "konular": [
+        "Basın özgürlüğü",
+        "Kemal Kılıçdaroğlu",
+        "Cumhuriyet Halk Partisi"
+      ],
       "yayin": "2014-12-27T05:00:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kemal Kılıçdaroğlu basın özgürlüğü üzerine değerlendirmelerde bulundu",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkanı Kemal Kılıçdaroğlu, mevcut darbe hukuku düzenlemeleri yürürlükte kaldığı sürece anayasa değişikliklerinin bir anlam ifade etmeyeceğini belirtti. Anayasa metninde basının hür olduğuna ve sansür edilemeyeceğine dair hükümler bulunmasına rağmen uygulamada farklı bir tabloyla karşılaşıldığını vurguladı. Kılıçdaroğlu, bu yasal güvencelere rağmen medyanın özgür olduğunu iddia etmenin gerçeklerle bağdaşmadığını ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2013-haber-23239",
@@ -1637,10 +1863,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/istifalarin-ardindan-akpnin-meclisteki-son-sandalye-dagilimi-23239"
       },
-      "konular": [],
+      "konular": [
+        "Adalet ve Kalkınma Partisi",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2013-12-27T17:06:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İktidar Partisinin Türkiye Büyük Millet Meclisindeki Sandalye Sayısı Değişti",
+      "ozet": "İktidar partisi bünyesinde son bir ay içerisinde yaşanan ayrılıklar neticesinde milletvekili sayısında düşüş meydana geldi. İstifaların ardından partinin meclis çatısı altındaki temsil gücü 321 sandalyeye geriledi.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2013-haber-23243",
@@ -1653,10 +1886,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cemaatten-basbakana-sasirtan-destek-23243"
       },
-      "konular": [],
+      "konular": [
+        "Hüseyin Gülerce",
+        "Siyaset"
+      ],
       "yayin": "2013-12-27T17:16:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Hüseyin Gülerce'den Başbakan'a yönelik dikkat çeken açıklama",
+      "ozet": "Cemaat sözcüsü Hüseyin Gülerce, sosyal medya hesabı üzerinden yaptığı paylaşımlarla gündeme geldi. Gülerce, Başbakan'a yönelik verdiği destek mesajlarıyla kamuoyunda şaşkınlık yarattı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-393634",
@@ -1669,10 +1908,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tekin-basbakanin-kimyasi-bozuldu-393634"
       },
-      "konular": [],
+      "konular": [
+        "Gürsel Tekin",
+        "Cumhuriyet Halk Partisi",
+        "Siyaset"
+      ],
       "yayin": "2012-12-27T15:02:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Gürsel Tekin'den Başbakan'ın açıklamalarına yönelik eleştiri",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Gürsel Tekin, Başbakan'ın son dönemdeki ifadelerini değerlendirdi. Tekin, Başbakan'ın yaşanan gelişmeler nedeniyle psikolojik durumunun etkilendiğini veya gündemi değiştirmek amacıyla bu tür bir söylem geliştirdiğini öne sürdü. Her iki durumda da yapılan açıklamaları kabul edilemez bulduğunu belirterek tepkisini dile getirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-393602",
@@ -1685,10 +1931,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-perincekten-tazminat-kazandi-393602"
       },
-      "konular": [],
+      "konular": [
+        "Doğu Perinçek",
+        "Recep Tayyip Erdoğan",
+        "Ergenekon davaları"
+      ],
       "yayin": "2012-12-27T12:43:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Doğu Perinçek aleyhine açılan tazminat davası sonuçlandı",
+      "ozet": "Dönemin Başbakanı Recep Tayyip Erdoğan tarafından açılan tazminat davası mahkeme tarafından karara bağlandı. Kişilik haklarına saldırıda bulunulduğu gerekçesiyle başlatılan hukuki süreç neticesinde, İşçi Partisi Genel Başkanı Doğu Perinçek beş bin lira tutarında tazminat ödemeye mahkum edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-308578",
@@ -1701,10 +1954,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/komsuda-erken-secim-tarihi-belli-oldu-308578"
       },
-      "konular": [],
+      "konular": [
+        "Yunanistan",
+        "Seçim"
+      ],
       "yayin": "2011-12-27T21:59:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yunanistan erken genel seçim takvimini belirledi",
+      "ozet": "Yunanistan yönetimi tarafından yapılan duyuru ile erken genel seçimlerin nisan ayının son günlerinde gerçekleştirileceği bildirildi. Ülkedeki siyasi süreç kapsamında sandık başına gidilecek tarih netleşmiş oldu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/960px-Election_MG_3455.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/500px-Election_MG_3455.JPG",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 4368,
+        "yazar": "Rama",
+        "lisans": "CC BY-SA 2.0 fr",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG",
+        "aciklama": "Second round of the French presidential election of 2007.",
+        "konu": "Seçim"
+      }
     },
     {
       "id": "2011-haber-308498",
@@ -1717,10 +1989,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpnin-erdogan-hakkinda-actigi-3-davaya-red-308498"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Cumhuriyet Halk Partisi",
+        "Türkiye'de siyaset"
+      ],
       "yayin": "2011-12-27T17:32:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "CHP tarafından açılan tazminat davaları mahkemece reddedildi",
+      "ozet": "Cumhuriyet Halk Partisi tarafından Recep Tayyip Erdoğan hakkında açılan üç ayrı tazminat davası sonuçlandı. Genel seçimler sürecindeki mitinglerde partinin tüzel kişiliğine yönelik hakaret edildiği gerekçesiyle başlatılan hukuki süreçte mahkeme, davaların reddine hükmetti. Böylece söz konusu tazminat talepleri yargı tarafından kabul görmedi.",
+      "kategori": "Siyaset"
     }
   ],
   "haberYillari": [
