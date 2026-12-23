@@ -749,10 +749,6 @@
       "metin": "David Pearson, Amerikalı eski otomobil yarışçısı (ö. 2018)"
     },
     {
-      "yil": 1936,
-      "metin": "James Burke, İngiliz yayıncı, bilim tarihçisi ve yazar"
-    },
-    {
       "yil": 1937,
       "metin": "Eduard Uspenski, Rus çocuk kitabı yazarı (ö. 2018)"
     },
@@ -1064,7 +1060,7 @@
     },
     {
       "yil": 2019,
-      "metin": "Thor Bjarne Bore, Norveçli gazeteci, editör, iş insanı ve siyasetçi (d. 1938)"
+      "metin": "Thor Bjarne Bore, Norveçli gazeteci, editör, iş adamı ve siyasetçi (d. 1938)"
     },
     {
       "yil": 2019,
@@ -1125,15 +1121,27 @@
     {
       "yil": 2025,
       "metin": "Chris Rea, İngiliz şarkıcı (d. 1951)"
+    },
+    {
+      "yil": 2026,
+      "metin": "Bernard Bosquier, Fransız futbolcu (d. 1942)"
+    },
+    {
+      "yil": 2026,
+      "metin": "Alvin Plantinga, Amerikalı Hristiyan felsefeci (d. 1932)"
+    },
+    {
+      "yil": 2026,
+      "metin": "Clint Eastwood, Amerikalı oyuncu ve film yönetmeni (d. 1930)"
     }
   ],
   "ozelGunler": [],
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/22_Aral%C4%B1k",
-    "revid": 36621082
+    "revid": 38867109
   },
-  "guncelleme": "2026-12-22T13:40:03.146Z",
+  "guncelleme": "2026-12-23T13:17:25.728Z",
   "haberler": [
     {
       "id": "2025-haber-2463710",
@@ -1223,8 +1231,8 @@
       "yayin": "2024-12-22T12:57:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan'dan Muğla'daki helikopter kazası için taziye",
-      "ozet": "Muğla'da meydana gelen helikopter kazasında yaşamını yitiren iki pilot, bir hekim ve bir sağlık personeli için Cumhurbaşkanı Recep Tayyip Erdoğan başsağlığı mesajı paylaştı. Erdoğan, kazada hayatını kaybedenlerin ailelerine sabır diledi.",
+      "baslik": "Muğla'daki helikopter kazasında yaşamını yitirenler için taziye mesajı",
+      "ozet": "Muğla bölgesinde meydana gelen helikopter kazası sonucunda iki pilot ile bir doktor ve bir sağlık personelinin hayatını kaybettiği bildirildi. Cumhurbaşkanı Recep Tayyip Erdoğan, yaşanan bu elim olay nedeniyle bir taziye mesajı yayımlayarak üzüntülerini ifade etti.",
       "kategori": "Toplum"
     },
     {
@@ -1331,14 +1339,14 @@
       },
       "konular": [
         "Asgari ücret",
-        "Gelir vergisi",
-        "Türkiye Büyük Millet Meclisi"
+        "Türkiye Büyük Millet Meclisi",
+        "Gelir vergisi"
       ],
       "yayin": "2021-12-22T23:36:00+03:00",
       "puan": 14,
       "durum": "yazildi",
-      "baslik": "Asgari ücret tutarı üzerinden vergi alınmaması yasalaştı",
-      "ozet": "Gelir Vergisi Kanunu ve bazı diğer yasalarda değişiklik öngören düzenleme, Türkiye Büyük Millet Meclisi Genel Kurulu tarafından onaylandı. Kabul edilen yeni kanun teklifi uyarınca, çalışanların maaşlarının asgari ücretle sınırlı olan kısmından gelir ve damga vergisi kesintisi yapılmayacak. Böylece asgari ücret seviyesindeki kazançlar üzerindeki vergi yükü kaldırılmış oldu.",
+      "baslik": "Asgari ücret tutarından vergi alınmamasını öngören düzenleme yasalaştı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, maaş ve ücretlerin asgari ücret seviyesine kadar olan kısmından gelir ile damga vergisi kesilmemesini kapsayan yasal değişikliği onayladı. Gelir Vergisi Kanunu ve ilgili diğer mevzuatlarda düzenlemeler yapan kanun teklifi, yapılan görüşmelerin ardından kabul edilerek yürürlüğe girdi.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/960px-Government-Vedder-Highsmith-detail-1.jpeg",
@@ -1373,8 +1381,8 @@
       "yayin": "2021-12-22T17:41:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan Memur-Sen Heyeti ile Ek Zam Görüşmesi Yaptı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Çalışma ve Sosyal Güvenlik Bakanı Vedat Bilgin ve Memur-Sen Genel Başkanı Ali Yalçın ile bir araya geldi. Görüşmede memurlara yönelik yapılması planlanan ek zam konusu ele alındı. Toplantı, ilgili heyetin kabul edilmesiyle sona erdi.",
+      "baslik": "Cumhurbaşkanı Erdoğan Memur-Sen Heyeti ile Ek Zam Konusunu Görüştü",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Çalışma ve Sosyal Güvenlik Bakanı Vedat Bilgin ve Memur-Sen Genel Başkanı Ali Yalçın ile bir araya geldi. Görüşmede sendika temsilcilerinden oluşan bir heyet de hazır bulundu. Toplantıda memurlar için gündeme gelen ek zam konusu ele alındı.",
       "kategori": "Siyaset"
     },
     {
@@ -1622,10 +1630,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogandan-rektor-ve-yok-uyeligi-atamasi-yapti-649488"
       },
-      "konular": [],
+      "konular": [
+        "Uluslararası Antalya Üniversitesi",
+        "İsmail Yüksek",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2016-12-22T22:26:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Uluslararası Antalya Üniversitesi Rektörlüğüne Yeni Atama Yapıldı",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Uluslararası Antalya Üniversitesi Rektörlüğü görevine Prof. Dr. İsmail Yüksek'i getirdi. Söz konusu atama işlemi, yükseköğretim kurumlarındaki idari yapılanma kapsamında gerçekleştirildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2015-haber-452131",
@@ -1759,8 +1774,8 @@
       "yayin": "2012-12-22T17:16:00+03:00",
       "puan": 9,
       "durum": "yazildi",
-      "baslik": "Mısır Cumhurbaşkanı Yardımcısı Mahmud Mekki görevinden ayrıldı",
-      "ozet": "Mısır Cumhurbaşkanı Muhammed Mursi'nin yardımcılığı görevini yürüten Mahmud Mekki istifa kararı aldı. Mekki'nin görevini bırakma kararı kamuoyuna duyuruldu. Söz konusu gelişme, ülkedeki siyasi süreçte yaşanan bir değişiklik olarak kayıtlara geçti.",
+      "baslik": "Mısır Cumhurbaşkanı Yardımcısı Mahmud Mekki Görevinden Ayrıldı",
+      "ozet": "Mısır Cumhurbaşkanı Muhammed Mursi'nin yardımcılığını yürüten Mahmud Mekki, görevini bıraktığını açıkladı. Söz konusu gelişme, ülkede yaşanan siyasi hareketliliğin ardından kamuoyuna duyuruldu. Mekki'nin istifa kararı, Mısır'daki idari süreçte değişikliğe yol açtı.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mohamed_Morsi-05-2013.jpg",
@@ -1789,13 +1804,13 @@
       },
       "konular": [
         "Akdeniz Üniversitesi",
-        "Hukuk fakültesi"
+        "Akademik özgürlük"
       ],
       "yayin": "2012-12-22T15:28:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Üniversitedeki bir sınav sorusu hakkında soruşturma başlatıldı",
-      "ozet": "Akdeniz Üniversitesi Hukuk Fakültesinde görevli bir öğretim üyesi hakkında idari inceleme başlatıldı. Söz konusu akademisyenin öğrencilere yönelttiği bir sınav sorusunda eşcinsel ilişki süreçlerini detaylı bir şekilde işlemesi tepkilere yol açtı. İlgili kurum, sınav içeriğindeki bu ifadeler nedeniyle konuyu incelemeye aldı.",
+      "baslik": "Akdeniz Üniversitesinde bir öğretim görevlisi hakkında soruşturma başlatıldı",
+      "ozet": "Akdeniz Üniversitesi Hukuk Fakültesinde görevli bir akademisyen, öğrencilere hazırladığı bir sınav sorusunda eşcinsel ilişkileri detaylı bir şekilde işlediği gerekçesiyle incelemeye alındı. Hazırlanan soru metni üzerine üniversite yönetimi tarafından öğretim görevlisi hakkında soruşturma süreci başlatıldı.",
       "kategori": "Toplum"
     },
     {
@@ -1810,13 +1825,14 @@
         "url": "https://www.cumhuriyet.com.tr/haber/new-york-borsasi-yukselisle-acildi-307368"
       },
       "konular": [
-        "New York Menkul Kıymetler Borsası"
+        "New York Borsası",
+        "Borsa"
       ],
       "yayin": "2011-12-22T15:21:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "New York Borsasında Günün İlk İşlemleri Artışla Başladı",
-      "ozet": "New York Borsası, güne değer kazanarak giriş yaptı. Yatırımcıların ilgisiyle piyasalarda yükseliş eğilimi gözlendi.",
+      "baslik": "New York Borsası güne değer kazanarak başladı",
+      "ozet": "New York Borsası işlem gününe yükseliş eğilimiyle giriş yaptı. Piyasaların açılışında hisse senetlerinde gözlenen artış dikkat çekti.",
       "kategori": "Ekonomi"
     },
     {
@@ -1837,10 +1853,11 @@
       ],
       "yayin": "2011-12-22T12:57:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Türkiye ve Çin Arasında Kültürel İş Birliği Yılı İlan Edildi",
-      "ozet": "Türkiye ve Çin hükümetleri, iki ülke arasındaki ilişkileri geliştirmek amacıyla ortak bir karar aldı. Bu kapsamda 2012 yılı, taraflar arasında kültürel iş birliği yılı olarak belirlendi. İki devlet, bu süreçte çeşitli etkinlikler düzenleyerek kültürel etkileşimi artırmayı hedefledi.",
-      "kategori": "Siyaset"
+      "durum": "yazildi",
+      "baslik": "Türkiye ve Çin Arasında Kültür Yılı İlan Edildi",
+      "ozet": "Türkiye ile Çin arasında gerçekleştirilen diplomatik görüşmeler neticesinde 2012 yılı iki ülke arasında kültür yılı olarak belirlendi. Bu kapsamda taraflar arasında çeşitli kültürel etkinliklerin düzenlenmesi ve iş birliğinin artırılması hedeflendi. İki ülke arasındaki ilişkilerin geliştirilmesi amacıyla alınan bu karar kamuoyuna duyuruldu.",
+      "kategori": "Siyaset",
+      "gorsel": null
     }
   ],
   "haberYillari": [

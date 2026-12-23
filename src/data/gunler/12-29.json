@@ -871,7 +871,7 @@
     "url": "https://tr.wikipedia.org/wiki/29_Aral%C4%B1k",
     "revid": 37136829
   },
-  "guncelleme": "2026-12-22T13:40:06.460Z",
+  "guncelleme": "2026-12-23T13:17:28.233Z",
   "haberler": [
     {
       "id": "2025-haber-2465536",
@@ -884,10 +884,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/altin-icin-geri-sayim-basladi-dev-yatirim-bankasindan-yeni-rekor-tahmini-2465536"
       },
-      "konular": [],
+      "konular": [
+        "Altın",
+        "UBS",
+        "Yatırım bankacılığı"
+      ],
       "yayin": "2025-12-29T15:46:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "UBS altın fiyatlarına yönelik yeni beklentilerini paylaştı",
+      "ozet": "Küresel yatırım bankası UBS, altın piyasasına dair öngörülerini revize etti. Banka yetkilileri, dünyadaki jeopolitik gerilimlerin artması ve yatırımcıların güvenli liman arayışına girmesi nedeniyle altın fiyatlarında yükseliş beklendiğini ifade etti.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2025-haber-2465478",
@@ -900,10 +907,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/yalova-da-isid-operasyonunda-3-polis-sehit-oldu-siyasilerden-ve-bakanlardan-bassagligi-mesajlari-2465478"
       },
-      "konular": [],
+      "konular": [
+        "IŞİD",
+        "Yalova",
+        "Terörle mücadele"
+      ],
       "yayin": "2025-12-29T13:03:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yalova'daki terör operasyonunda üç polis hayatını kaybetti",
+      "ozet": "Yalova ilinde sabah saatlerinde düzenlenen terör operasyonu sırasında güvenlik güçleri ile saldırganlar arasında silahlı çatışma yaşandı. Çatışma sonucunda üç polis memuru şehit düşerken, sekiz polis ve bir bekçi yaralandı. Olayın ardından devlet yetkilileri ve bakanlar taziye mesajları yayımlayarak üzüntülerini dile getirdi.",
+      "kategori": "Savaş",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Departing_Yalova.JPG/960px-Departing_Yalova.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Departing_Yalova.JPG/500px-Departing_Yalova.JPG",
+        "genislik": 960,
+        "yukseklik": 720,
+        "orijinalGenislik": 4000,
+        "yazar": "Annikat53",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Departing_Yalova.JPG",
+        "aciklama": "Departing from Yalova Tureky, toward Yenikapi, with IDO",
+        "konu": "Yalova"
+      }
     },
     {
       "id": "2023-haber-2157022",
@@ -916,10 +943,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-ve-euro-tum-zamanlarin-rekorunu-kirdi-dolar-ve-euro-ne-kadar-2157022"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-29T10:36:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz kurlarında yılın son gününde yeni zirveler görüldü",
+      "ozet": "Dolar ve Euro piyasalarda değer kazanmaya devam ederek tarihi seviyelerine ulaştı. Dolar kuru 29.53 seviyesine yükselirken Euro ise 33.07 değerinden işlem gördü. Yılın son gününde döviz kurları kendi rekorlarını tazeledi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2157037",
@@ -932,10 +965,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/bogaz-transit-gemi-gecislerine-acildi-2157037"
       },
-      "konular": [],
+      "konular": [
+        "Çanakkale Boğazı",
+        "Deniz ulaşımı"
+      ],
       "yayin": "2023-12-29T12:04:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Çanakkale Boğazı'nda gemi trafiği normale döndü",
+      "ozet": "Yoğun sisin görüş mesafesini düşürmesi nedeniyle bir süredir çift yönlü olarak durdurulan Çanakkale Boğazı'ndaki gemi geçişleri yeniden başladı. Olumsuz hava koşullarının etkisini yitirmesiyle birlikte transit geçişler tekrar güvenli bir şekilde sağlanmaya başlandı.",
+      "kategori": "Ulaşım"
     },
     {
       "id": "2022-haber-2016525",
@@ -948,10 +987,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/almanya-gecen-yil-ab-butcesine-rekor-duzeyde-katkida-bulundu-2016525"
       },
-      "konular": [],
+      "konular": [
+        "Avrupa Birliği bütçesi",
+        "Almanya",
+        "Avrupa Birliği"
+      ],
       "yayin": "2022-12-29T13:00:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Almanya Avrupa Birliği bütçesine en yüksek katkıyı sağladı",
+      "ozet": "Almanya'nın Avrupa Birliği bütçesine yaptığı net ödemelerin önceki dönemlere kıyasla en üst seviyeye ulaştığı açıklandı. Ülkenin birlik içerisindeki mali sorumluluğu kapsamında gerçekleştirdiği bu katkı miktarı, kayıtlara rekor düzeyde bir artış olarak geçti.",
+      "kategori": "Ekonomi",
+      "gorsel": null
     },
     {
       "id": "2022-haber-2016643",
@@ -964,10 +1011,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/new-york-borsasi-yukselisle-acildi-2016643"
       },
-      "konular": [],
+      "konular": [
+        "New York Menkul Kıymetler Borsası",
+        "Borsa"
+      ],
       "yayin": "2022-12-29T17:56:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "New York borsasında günün ilk işlemleri değer kazancıyla gerçekleşti",
+      "ozet": "New York borsası güne pozitif bir seyirle giriş yaptı. Endeksler açılış saatlerinde yukarı yönlü bir hareket sergiledi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1896234",
@@ -980,10 +1033,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/reuters-anketi-rekor-deger-kaybinin-ardindan-enflasyon-beklentisi-ne-1896234"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Enflasyon",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2021-12-29T09:22:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Ekonomide yeni dönem ve enflasyon beklentileri izleniyor",
+      "ozet": "Döviz kurlarında yaşanan hareketliliğin ardından uygulamaya konulan kur korumalı mevduat sistemi sonrası piyasalarda gözler Merkez Bankası politikalarına çevrildi. Kurdaki düşüş eğiliminin ardından ekonomi çevreleri, kurumun açıklayacağı para ve kur politikası metnini yakından takip etmeye başladı. Bu süreçte enflasyon oranlarına dair beklentiler de gündemdeki yerini korudu.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/500px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 2448,
+        "yazar": "Vikiçizer",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "aciklama": "TC Merkez Bankası ön cephe",
+        "konu": "Türkiye Cumhuriyet Merkez Bankası"
+      }
     },
     {
       "id": "2021-haber-1896334",
@@ -996,10 +1069,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/anayasa-mahkemesinden-trafik-kazasi-karari-1896334"
       },
-      "konular": [],
+      "konular": [
+        "Anayasa Mahkemesi",
+        "Trafik kazası",
+        "Belediye"
+      ],
       "yayin": "2021-12-29T14:56:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa Mahkemesinden Trafik Kazası Kararı",
+      "ozet": "Anayasa Mahkemesi, yoldaki çukur nedeniyle meydana gelen bir trafik kazasında belediyenin sorumluluğunun araştırılmadığına hükmetti. Yerel mahkemenin eksik inceleme ile verdiği kararı, kişinin maddi ve manevi varlığını koruma hakkının ihlali olarak değerlendirdi. Yüksek mahkeme, belediyelerin yol güvenliğini sağlama konusundaki yükümlülüklerinin göz ardı edilmemesi gerektiğine dikkat çekti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Japanese_car_accident.jpg/960px-Japanese_car_accident.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Japanese_car_accident.jpg/500px-Japanese_car_accident.jpg",
+        "genislik": 960,
+        "yukseklik": 540,
+        "orijinalGenislik": 4224,
+        "yazar": "Shuets Udono",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Japanese_car_accident.jpg",
+        "aciklama": "A car accident in Tokyo, Japan.",
+        "konu": "Trafik kazası"
+      }
     },
     {
       "id": "2020-haber-1802328",
@@ -1012,10 +1105,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ingilterede-gunluk-koronavirus-vakalarinda-rekor-1802328"
       },
-      "konular": [],
+      "konular": [
+        "COVID-19 pandemisi",
+        "Birleşik Krallık"
+      ],
       "yayin": "2020-12-29T21:23:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İngiltere'de Günlük Koronavirüs Vaka Sayısında En Yüksek Seviye",
+      "ozet": "İngiltere genelinde son bir gün içerisinde tespit edilen vaka sayısı 53 bin 135 olarak açıklandı. Bu rakam, ülkede salgının başlangıcından bu yana kaydedilen en yüksek günlük artış olarak kayıtlara geçti.",
+      "kategori": "Toplum",
+      "gorsel": null
     },
     {
       "id": "2020-haber-1802154",
@@ -1028,10 +1128,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/abd-temsilciler-meclisi-covid-yardim-ve-savunma-butcesi-tasarilarini-kabul-etti-1802154"
       },
-      "konular": [],
+      "konular": [
+        "ABD Temsilciler Meclisi",
+        "COVID-19 pandemisi",
+        "ABD savunma bütçesi"
+      ],
       "yayin": "2020-12-29T06:14:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD Temsilciler Meclisi yardım paketi ve savunma bütçesini onayladı",
+      "ozet": "ABD Temsilciler Meclisi, koronavirüs salgınına yönelik hazırlanan yardım paketinde yer alan bireysel ödeme miktarını 600 dolardan 2 bin dolara yükselten düzenlemeyi kabul etti. Aynı oturumda, Türkiye'ye yönelik yaptırımları da içeren 740 milyar dolarlık savunma bütçesi tasarısı üzerindeki başkanlık vetosu geçersiz kılındı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2019-haber-1711576",
@@ -1044,10 +1152,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/deniz-turuc-sampiyonluk-icin-1711576"
       },
-      "konular": [],
+      "konular": [
+        "Deniz Türüç",
+        "Fenerbahçe (futbol takımı)",
+        "Süper Lig"
+      ],
       "yayin": "2019-12-29T23:38:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Deniz Türüç Fenerbahçe'nin Şampiyonluk Hedefini Değerlendirdi",
+      "ozet": "Fenerbahçe forması giyen futbolcu Deniz Türüç, takımının sezon sonundaki şampiyonluk hedefine dair açıklamalarda bulundu. Oyuncu, ligin geri kalanında elde edilecek başarılar konusunda iddialı bir duruş sergiledi.",
+      "kategori": "Spor"
     },
     {
       "id": "2019-haber-1711481",
@@ -1060,10 +1175,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/galatasarayda-devre-arasi-tatili-basladi-1711481"
       },
-      "konular": [],
+      "konular": [
+        "Galatasaray (futbol takımı)",
+        "Süper Lig"
+      ],
       "yayin": "2019-12-29T11:24:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Galatasaray'da ligin ilk yarısı galibiyetle tamamlandı",
+      "ozet": "Süper Lig'in on yedinci haftasında Antalyaspor ile karşılaşan Galatasaray, rakibini beş golle mağlup etti. Bu müsabakanın ardından sarı kırmızılı ekipte devre arası tatili resmen başladı.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-1185586",
@@ -1076,10 +1197,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/iskocya-derbisinde-rangers-kazandi-yaris-kizisti-1185586"
       },
-      "konular": [],
+      "konular": [
+        "Rangers FC",
+        "Celtic FC",
+        "İskoçya Premiership"
+      ],
       "yayin": "2018-12-29T20:12:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İskoçya ligindeki Glasgow derbisinde kazanan taraf Rangers oldu",
+      "ozet": "İskoçya Premiership liginde mücadele eden iki Glasgow temsilcisi karşı karşıya geldi. Mücadeleyi galibiyetle tamamlayan Rangers, ligdeki şampiyonluk yarışını daha çekişmeli bir hale getirdi.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-1185237",
@@ -1092,10 +1220,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/atletizm-camiasindan-erdogan-duldaya-veda-1185237"
       },
-      "konular": [],
+      "konular": [
+        "Erdoğan Dulda",
+        "Büyük Atatürk Koşusu",
+        "Türkiye Atletizm Federasyonu"
+      ],
       "yayin": "2018-12-29T13:35:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Milli atlet Erdoğan Dulda için anma töreni düzenlendi",
+      "ozet": "Büyük Atatürk Koşusu esnasında fenalaşarak hayatını kaybeden eski master milli atlet Erdoğan Dulda adına Türkiye Atletizm Federasyonu merkezinde bir uğurlama töreni gerçekleştirildi. Doksan bir yaşında yaşamını yitiren sporcunun vefatı, atletizm camiasında üzüntüyle karşılandı.",
+      "kategori": "Spor"
     },
     {
       "id": "2017-haber-895027",
@@ -1108,10 +1243,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/s-400-anlasmasi-imzalandi-895027"
       },
-      "konular": [],
+      "konular": [
+        "S-400",
+        "Türkiye-Rusya ilişkileri",
+        "Savunma sanayii"
+      ],
       "yayin": "2017-12-29T13:02:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Türkiye ve Rusya Arasında S-400 Füze Sistemi Anlaşması İmzalandı",
+      "ozet": "Ankara'da bir araya gelen Türkiye ve Rusya yetkilileri, S-400 hava savunma sistemlerinin tedarikine yönelik resmi sözleşmeyi imzaladı. İki ülke arasında gerçekleştirilen bu mutabakat ile savunma sanayii alanındaki iş birliği süreci resmen başlamış oldu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/960px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/500px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 5184,
+        "yazar": "Соколрус",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+        "aciklama": "С-400 «Триумф»",
+        "konu": "S-400"
+      }
     },
     {
       "id": "2017-haber-895223",
@@ -1124,10 +1279,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/merkez-bankasindan-kredi-karti-karari-895223"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Kredi kartı",
+        "Faiz"
+      ],
       "yayin": "2017-12-29T17:14:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Merkez Bankası kredi kartı faiz oranlarını sabit tuttu",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası tarafından yapılan değerlendirmeler sonucunda kredi kartı işlemlerinde uygulanan faiz oranlarında herhangi bir değişikliğe gidilmedi. Banka yönetimi mevcut oranların korunmasına karar vererek uygulamayı sürdürdü.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2015-haber-455653",
@@ -1140,10 +1302,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/denizlinin-sampiyonluk-hesaplari-kritik-sureci-belirledi-455653"
       },
-      "konular": [],
+      "konular": [
+        "Galatasaray (futbol takımı)",
+        "Mustafa Denizli",
+        "Süper Lig"
+      ],
       "yayin": "2015-12-29T11:54:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Galatasaray Teknik Direktörü Mustafa Denizli'nin İkinci Yarı Planlaması",
+      "ozet": "Galatasaray teknik direktörü Mustafa Denizli, ligin ikinci yarısı için stratejik bir değerlendirme yaptı. Takımın şampiyonluk yolundaki avantajlarını analiz eden Denizli, özellikle derbi maçlarının ve üst sıralardaki rakiplerle yapılacak karşılaşmaların kendi sahalarında oynanacak olmasının önemine dikkat çekti. Bu fikstür avantajının sezonun geri kalanında belirleyici bir rol oynayacağı ifade edildi.",
+      "kategori": "Spor"
     },
     {
       "id": "2015-haber-456029",
@@ -1156,10 +1325,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/italya-basbakanindan-turkce-espri-456029"
       },
-      "konular": [],
+      "konular": [
+        "Matteo Renzi",
+        "İtalya"
+      ],
       "yayin": "2015-12-29T23:22:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Matteo Renzi İngilizce telaffuzu hakkındaki eleştirilere yanıt verdi",
+      "ozet": "İtalya Başbakanı Matteo Renzi, kamuoyunda İngilizce konuşma tarzı nedeniyle kendisine yöneltilen eleştirileri değerlendirdi. Renzi, yabancı dil kullanımıyla ilgili yapılan yorumlara esprili bir dille karşılık vererek konuya dair açıklamalarda bulundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2014-haber-175480",
@@ -1172,10 +1347,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/yilbasi-gayri-mesru-ilan-edildi-175480"
       },
-      "konular": [],
+      "konular": [
+        "Diyanet İşleri Başkanlığı",
+        "İstanbul Müftülüğü",
+        "Yılbaşı"
+      ],
       "yayin": "2014-12-29T05:00:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İstanbul Müftülüğünün Yılbaşı Hutbesi Hakkında Açıklama",
+      "ozet": "İstanbul Müftülüğünün internet sayfasında yayımlanan cuma hutbesinde yılbaşı kutlamaları uygunsuz davranışlar kapsamında değerlendirildi. Söz konusu metnin Din Hizmetleri Genel Müdürlüğü tarafından kaleme alındığı bilgisi paylaşıldı. Bu hutbenin ülke genelindeki yaklaşık 85 bin camide okunduğu aktarıldı.",
+      "kategori": "Din",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Mexico_City_New_Years_2013%21_%288333128248%29.jpg/960px-Mexico_City_New_Years_2013%21_%288333128248%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Mexico_City_New_Years_2013%21_%288333128248%29.jpg/500px-Mexico_City_New_Years_2013%21_%288333128248%29.jpg",
+        "genislik": 960,
+        "yukseklik": 669,
+        "orijinalGenislik": 3117,
+        "yazar": "Eneas De Troya from Mexico City, México",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Mexico_City_New_Years_2013!_(8333128248).jpg",
+        "aciklama": "La ciudad de México celebra la llegada del 2013 en el Ángel de la Independencia. Se estima que asistieron 42 mil personas. Lee la nota completa en Revolución 3.0 revoluciontrespuntocero.com/entre-musi",
+        "konu": "Yılbaşı"
+      }
     },
     {
       "id": "2014-haber-175841",
@@ -1188,10 +1383,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fair-playde-uzak-ara-sampiyon-175841"
       },
-      "konular": [],
+      "konular": [
+        "Beşiktaş (futbol takımı)",
+        "Fair play"
+      ],
       "yayin": "2014-12-29T23:37:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Beşiktaş Fair-Play Sıralamasında Zirvede Yer Aldı",
+      "ozet": "Beşiktaş kulübü, Fair-Play değerlendirmelerinde rakiplerine büyük fark atarak ilk sırada yer aldı. Kulübün sergilediği tutum, istatistiksel olarak diğer takımların oldukça önünde bulunmasını sağladı.",
+      "kategori": "Spor"
     },
     {
       "id": "2013-haber-23839",
@@ -1204,10 +1405,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ekonomideki-depremin-nedeni-operasyon-mu-erdogan-mi-23839"
       },
-      "konular": [],
+      "konular": [
+        "17-25 Aralık yolsuzluk ve rüşvet soruşturması",
+        "Recep Tayyip Erdoğan",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2013-12-29T20:54:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yolsuzluk Soruşturmaları Sonrası Ekonomik Gelişmeler Tartışılıyor",
+      "ozet": "Ülke gündemine oturan yolsuzluk operasyonlarının ardından ekonomi çevrelerinde farklı görüşler öne çıktı. İktidar kanadı yaşanan ekonomik hareketliliği operasyonların bir sonucu olarak değerlendirirken, muhalefet ve bazı uzmanlar hükümetin izlediği politikaların etkili olduğunu savundu. Konuyla ilgili tartışmalar kamuoyunda geniş yer buldu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2013-haber-23715",
@@ -1220,10 +1441,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakandan-kasimpasayi-4-2-yenen-akhisara-beraber-de-bitebilirdi-23715"
       },
-      "konular": [],
+      "konular": [
+        "Akhisarspor",
+        "Kasımpaşa SK",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2013-12-29T12:36:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Erdoğan Akhisar Belediyespor ve Kasımpaşa Maçını Değerlendirdi",
+      "ozet": "Manisa ziyareti sırasında Akhisar ilçesindeki toplu açılış törenine katılan Başbakan, Süper Lig mücadelesinde Akhisar Belediyespor'un Kasımpaşaspor'u dört iki mağlup ettiği karşılaşmaya değindi. Maçın sonucu üzerine esprili bir yaklaşım sergileyen Erdoğan, müsabakanın beraberlikle de sonuçlanabileceğini ifade etti.",
+      "kategori": "Spor"
     },
     {
       "id": "2012-haber-394108",
@@ -1236,10 +1464,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bm-helikopterlerine-ates-acildi-394108"
       },
-      "konular": [],
+      "konular": [
+        "M23 hareketi",
+        "Birleşmiş Milletler",
+        "Demokratik Kongo Cumhuriyeti"
+      ],
       "yayin": "2012-12-29T15:16:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Birleşmiş Milletler helikopterlerine yönelik saldırı gerçekleşti",
+      "ozet": "Demokratik Kongo Cumhuriyeti sınırları içerisinde görev yapan Birleşmiş Milletler barış gücü helikopterleri, M23 hareketi mensuplarının hedefi oldu. Yaşanan saldırı sonrasında Birleşmiş Milletler yetkilileri, eylemi gerçekleştiren kişilerin savaş suçu kapsamında yargılanacaklarını ifade etti.",
+      "kategori": "Savaş",
+      "gorsel": null
     },
     {
       "id": "2012-haber-394136",
@@ -1252,10 +1488,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kabine-degisikligi-en-kisa-zamanda-yapilacak-394136"
       },
-      "konular": [],
+      "konular": [
+        "Hişam Kandil",
+        "Mısır"
+      ],
       "yayin": "2012-12-29T21:19:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Mısır hükümetinde kabine değişikliği hazırlığı",
+      "ozet": "Mısır Başbakanı Hişam Kandil, mevcut kabinede bir değişikliğe gidileceğini duyurdu. Söz konusu düzenlemenin en kısa süre içerisinde gerçekleştirileceğini ifade etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-309006",
@@ -1268,10 +1510,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolardan-yeni-rekor-309006"
       },
-      "konular": [],
+      "konular": [
+        "Dolar",
+        "Döviz kuru",
+        "İstanbul"
+      ],
       "yayin": "2011-12-29T17:17:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İstanbul serbest piyasasında dolar kuru yükselişini sürdürdü",
+      "ozet": "İstanbul serbest piyasasında işlem gören Amerikan doları değer kazanarak 1,9230 lira seviyesine ulaştı. Döviz piyasasında yaşanan bu hareketlilik sonucunda dolar yeni bir zirve noktasına çıktı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2011-haber-309056",
@@ -1284,10 +1533,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/30-milyon-dolarlik-anlasma-tamam-309056"
       },
-      "konular": [],
+      "konular": [
+        "F-15 Eagle",
+        "Suudi Arabistan",
+        "ABD"
+      ],
       "yayin": "2011-12-29T17:32:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Suudi Arabistan ile ABD Arasında F-15 Uçak Satış Anlaşması İmzalandı",
+      "ozet": "Amerika Birleşik Devletleri, bölgedeki stratejik ortağı Suudi Arabistan ile kapsamlı bir savunma sanayii mutabakatına vardı. Yapılan resmi açıklamaya göre, Suudi Arabistan hava kuvvetlerinin envanterine katılacak olan F-15 savaş uçaklarının satışını içeren 30 milyar dolarlık dev anlaşma resmen tamamlandı.",
+      "kategori": "Savaş",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg/960px-F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg/500px-F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg",
+        "genislik": 960,
+        "yukseklik": 673,
+        "orijinalGenislik": 2321,
+        "yazar": "Airman 1st Class Matthew Seefeldt",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15,_2019.jpg",
+        "aciklama": "An F-15C Eagle from the 44th Fighter Squadron flies during a routine training exercise April 15, 2019, out of Kadena Air Base, Japan. The F-15 Eagle is an all-weather, maneuverable, tactical fighter d",
+        "konu": "F-15 Eagle"
+      }
     }
   ],
   "haberYillari": [
