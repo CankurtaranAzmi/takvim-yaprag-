@@ -959,7 +959,7 @@
     "url": "https://tr.wikipedia.org/wiki/28_Aral%C4%B1k",
     "revid": 36577531
   },
-  "guncelleme": "2026-12-23T13:17:27.857Z",
+  "guncelleme": "2026-12-24T13:27:12.209Z",
   "haberler": [
     {
       "id": "2025-haber-2465291",
@@ -979,8 +979,8 @@
       "yayin": "2025-12-28T18:04:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Merkez Bankası 2026 yılı para politikası toplantı takvimini duyurdu",
-      "ozet": "Merkez Bankası, gelecek yıl içerisinde düzenlenecek Para Politikası Kurulu toplantılarının tarihlerini ve raporların yayımlanacağı dönemleri kamuoyuyla paylaştı. Kurumun belirlediği takvime göre yılın ilk faiz kararı ocak ayının yirmi ikinci gününde alınacak. Bu duyuru ile birlikte yıl boyunca gerçekleştirilecek tüm toplantıların planlaması netleşmiş oldu.",
+      "baslik": "Merkez Bankası 2026 Para Politikası Kurulu Takvimini Duyurdu",
+      "ozet": "Merkez Bankası, gelecek yıl içerisinde gerçekleştirilecek Para Politikası Kurulu toplantılarının tarihlerini ve raporların yayımlanma planını kamuoyuyla paylaştı. Kurumun belirlediği takvime göre yılın ilk faiz kararı ise ocak ayının yirmi ikinci gününde alınacak.",
       "kategori": "Ekonomi"
     },
     {
@@ -1111,17 +1111,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolarda-yeni-zirve-30-tlye-yaklasti-dolar-ve-euro-ne-kadar-oldu-28-2156588"
       },
-      "konular": [
-        "Döviz kuru",
-        "Türk lirası",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2023-12-28T10:36:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Döviz kurlarında yükseliş eğilimi devam ediyor",
-      "ozet": "Türk lirası karşısında döviz birimleri değer kazanmaya devam etti. Dolar 29.43 seviyesine ulaşırken Euro ise 32.76 değerine yükselerek yeni bir zirve kaydetti. Günün başlangıcında piyasalarda gözlenen bu artış eğilimi dikkat çekti.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2016269",
@@ -1136,14 +1129,14 @@
       },
       "konular": [
         "Türkiye Büyük Millet Meclisi",
-        "Milletvekili dokunulmazlığı",
-        "Siyaset"
+        "Engin Özkoç",
+        "Mithat Sancar"
       ],
       "yayin": "2022-12-28T15:28:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "On beş milletvekilinin dokunulmazlık dosyaları meclise gönderildi",
-      "ozet": "Aralarında HDP Eş Genel Başkanı Mithat Sancar ve CHP Grup Başkanvekili Engin Özkoç'un da bulunduğu toplam on beş milletvekili hakkında hazırlanan dokunulmazlık dosyaları Türkiye Büyük Millet Meclisi Başkanlığına ulaştırıldı. Söz konusu dosyalar milletvekillerinin yasama dokunulmazlığının kaldırılması talebiyle resmi makamlara sunuldu.",
+      "baslik": "On beş milletvekilinin dokunulmazlık dosyası meclise gönderildi",
+      "ozet": "Aralarında Cumhuriyet Halk Partisi Grup Başkanvekili Engin Özkoç ve Halkların Demokratik Partisi Eş Genel Başkanı Mithat Sancar'ın da bulunduğu on beş milletvekili hakkında hazırlanan dokunulmazlık dosyaları Türkiye Büyük Millet Meclisi Başkanlığına iletildi. Söz konusu dosyalar, ilgili milletvekillerinin yasama dokunulmazlıklarının kaldırılması talebiyle resmi makamlara sunuldu.",
       "kategori": "Siyaset"
     },
     {
@@ -1294,9 +1287,9 @@
       "yayin": "2019-12-28T09:29:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "MasterChef Yarışmasında Elenen İsim Belirlendi",
-      "ozet": "Yarışmanın final aşamasına yaklaşılırken Güzide, Alican ve Ekin arasında eleme heyecanı yaşandı. Şeflerin değerlendirmesiyle üç farklı yemek hazırlayan yarışmacılar, puanlama sonucunda elenmemek için mücadele etti. Üç etaptan oluşan zorlu oyunun sonunda en düşük puanı toplayan yarışmacı programa veda etti. Büyük finalin kazananı ise pazar akşamı gerçekleştirilecek yayınla netlik kazanacak.",
-      "kategori": "Sanat"
+      "baslik": "MasterChef Türkiye Yarışmasında Eleme Heyecanı Yaşandı",
+      "ozet": "MasterChef programında Güzide, Alican ve Ekin isimli yarışmacılar elenmemek için mücadele etti. Şefler tarafından üç farklı aşamada değerlendirilen yarışmacılar arasından en düşük puanı alan kişi elendi. Büyük finalin pazar günü gerçekleşeceği yarışmada sona yaklaşılırken, elenen isim belli oldu.",
+      "kategori": "Toplum"
     },
     {
       "id": "2019-haber-1711402",
@@ -1597,10 +1590,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/universiteler-basbakanin-mali-degildir-393814"
       },
-      "konular": [],
+      "konular": [
+        "Emine Ülker Tarhan",
+        "Cumhuriyet Halk Partisi",
+        "Yükseköğretim"
+      ],
       "yayin": "2012-12-28T11:41:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Üniversitelerin Özerkliği Üzerine Siyasi Tartışma",
+      "ozet": "Cumhuriyet Halk Partisi Grup Başkanvekili Emine Ülker Tarhan, üniversite kurumlarının hükümetin tasarrufunda olmadığını ifade etti. Tarhan, gençlerin fikirlerini ifade etme ve düşünce özgürlüğü konularında siyasi otoritenin belirleyici bir rol üstlenemeyeceğini savundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-393796",

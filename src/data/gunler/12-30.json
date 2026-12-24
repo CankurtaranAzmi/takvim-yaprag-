@@ -1056,7 +1056,7 @@
     "url": "https://tr.wikipedia.org/wiki/30_Aral%C4%B1k",
     "revid": 36997913
   },
-  "guncelleme": "2026-12-23T13:17:28.599Z",
+  "guncelleme": "2026-12-24T13:27:12.949Z",
   "haberler": [
     {
       "id": "2024-haber-2284356",
@@ -1069,10 +1069,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/zamli-poset-fiyati-ne-kadar-oldu-plastik-market-posetleri-ne-kadar-2284356"
       },
-      "konular": [],
+      "konular": [
+        "Plastik poşet",
+        "Murat Kurum",
+        "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı"
+      ],
       "yayin": "2024-12-30T14:45:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Plastik market poşetlerinin yeni satış fiyatı belirlendi",
+      "ozet": "Plastik poşetlerin üretim maliyetlerinin yükselmesi ve kullanım oranlarındaki artış nedeniyle sektör temsilcileri bir araya geldi. Yapılan görüşmeler sonucunda belirlenen yeni fiyat teklifi, Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum tarafından onaylanarak yürürlüğe girdi. Böylece yeni yıl itibarıyla marketlerdeki plastik poşet ücretlerinde güncelleme yapılmış oldu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2157612",
@@ -1111,13 +1118,13 @@
       "konular": [
         "Merkez bankası",
         "Enflasyon",
-        "Ekonomi"
+        "Faiz"
       ],
       "yayin": "2023-12-30T16:58:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Küresel ölçekte merkez bankaları faiz oranlarını en üst seviyeye çıkardı",
-      "ozet": "Dünya genelindeki pek çok önemli merkez bankası, yükselen enflasyon rakamlarını kontrol altına alabilmek amacıyla para politikalarında değişikliğe gitti. Bu doğrultuda kurumlar, yılın son döneminde faiz oranlarını son yılların en yüksek düzeyine ulaştırarak uygulamalarını sürdürdü.",
+      "baslik": "Küresel merkez bankaları faiz oranlarını en üst seviyeye çıkardı",
+      "ozet": "Dünya genelindeki başlıca merkez bankaları, yükselen enflasyon karşısında uyguladıkları para politikalarını sıkılaştırdı. Bu kurumlar, fiyat artışlarını kontrol altına alabilmek amacıyla faiz oranlarını son yılların en yüksek noktasına ulaştırdı.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/960px-Government-Vedder-Highsmith-detail-1.jpeg",
@@ -1330,7 +1337,7 @@
       "puan": 7,
       "durum": "elendi",
       "baslik": "Gaziantep sınır hattında özel güvenlik bölgesi uygulaması başlatıldı",
-      "ozet": "Gaziantep Valiliği tarafından yapılan açıklamada, Suriye sınırında yer alan 48 farklı noktanın özel güvenlik bölgesi olarak belirlendiği duyuruldu. Söz konusu alanlarda uygulamanın 15 gün boyunca geçerli olacağı belirtildi.",
+      "ozet": "Gaziantep Valiliği tarafından yapılan duyuruya göre Suriye sınırında yer alan kırk sekiz farklı alanın on beş gün boyunca özel güvenlik bölgesi olarak belirlenmesine karar verildi. Söz konusu bölgelerde giriş ve çıkışların kısıtlandığı bu uygulama ile sınır hattındaki güvenlik önlemlerinin artırılması hedeflendi.",
       "kategori": "Siyaset"
     },
     {
@@ -1569,13 +1576,14 @@
       },
       "konular": [
         "Milli İstihbarat Teşkilatı",
-        "Anayasa Mahkemesi"
+        "Anayasa Mahkemesi",
+        "Türkiye"
       ],
       "yayin": "2015-12-30T22:15:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "Anayasa Mahkemesi MİT Kanunu Hakkında İptal Kararı Verdi",
-      "ozet": "Anayasa Mahkemesi, Milli İstihbarat Teşkilatı'nın görev ve yetkilerini düzenleyen kanunda bazı maddeleri hukuka aykırı bularak iptal etti. Söz konusu karar kapsamında, yabancı uyruklu tutuklu ve hükümlülerin takas veya iade süreçlerine ilişkin hükümler ile teşkilat çalışanlarının tanıklık yapmalarını düzenleyen kısımlar yürürlükten kaldırıldı.",
+      "baslik": "Anayasa Mahkemesi MİT Kanunu'ndaki Bazı Düzenlemeleri İptal Etti",
+      "ozet": "Anayasa Mahkemesi, Milli İstihbarat Teşkilatı'nın yetki alanını genişleten kanun maddeleri üzerinde inceleme yaptı. Mahkeme, yabancı uyruklu tutuklu ve hükümlülerin takas edilmesi ile teşkilat personelinin tanıklık yapmasına dair hükümleri hukuka aykırı bularak iptal kararı verdi. Bu düzenlemelerle ilgili yürütülen hukuki süreç neticesinde söz konusu maddelerin uygulanmasına son verildi.",
       "kategori": "Siyaset",
       "gorsel": null
     },
@@ -1591,28 +1599,28 @@
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-liselilerin-davasina-mudahil-oldu-176035"
       },
       "konular": [
-        "Berkin Elvan",
         "Recep Tayyip Erdoğan",
+        "Berkin Elvan",
         "İzmir"
       ],
       "yayin": "2014-12-30T16:16:00+03:00",
       "puan": 7,
       "durum": "yazildi",
-      "baslik": "Cumhurbaşkanı Erdoğan liselilerin yargılandığı davaya müdahil oldu",
-      "ozet": "İzmir'de Berkin Elvan'ı anma etkinliğine katılan ve aralarında lise öğrencilerinin de bulunduğu on üç kişi hakkında dava açıldı. Söz konusu kişilerin dönemin başbakanına hakaret ettikleri iddiasıyla yargılandığı çocuk mahkemesindeki sürece Erdoğan müdahil olma kararı aldı. Sanıklar için bir ile üç yıl arasında hapis cezası talep ediliyor.",
+      "baslik": "Cumhurbaşkanı Erdoğan Liselilerin Yargılandığı Davaya Müdahil Oldu",
+      "ozet": "İzmir'de geçmiş aylarda Berkin Elvan anmasına katılan ve haklarında yasal işlem başlatılan on üç kişi için açılan dava süreci devam etti. Söz konusu grupta yer alan on bir lise öğrencisinin çocuk mahkemesinde görülen duruşmasına, Cumhurbaşkanı Erdoğan avukatları aracılığıyla müdahil olma kararı aldı. Öğrenciler hakkında bir ile üç yıl arasında hapis cezası talep ediliyor.",
       "kategori": "Siyaset",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg/960px-Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg/500px-Memorial_in_Exarchia_district%2C_Athens%2C_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
         "genislik": 960,
-        "yukseklik": 745,
-        "orijinalGenislik": 4456,
-        "yazar": "Omnipheasant",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Memorial_in_Exarchia_district,_Athens,_to_Berkin_Elvan_who_died_from_tear_gas_canister_injuries_in_March_2014.jpg",
-        "aciklama": "OLYMPUS DIGITAL CAMERA",
-        "konu": "Berkin Elvan"
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
       }
     },
     {
@@ -1673,14 +1681,15 @@
         "url": "https://www.cumhuriyet.com.tr/haber/emeklinin-zam-tarihi-belli-oldu-24205"
       },
       "konular": [
-        "Emeklilik",
+        "Emekli",
+        "Emekli maaşı",
         "Türkiye ekonomisi"
       ],
       "yayin": "2013-12-30T16:42:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Emekli maaşlarına yapılacak zam dönemi netleşti",
-      "ozet": "Milyonlarca emekli vatandaşın beklediği maaş artış takvimi belirlendi. Yaklaşık on milyon kişiyi ilgilendiren düzenleme kapsamında yapılacak olan ücret iyileştirmesinin zamanlaması kamuoyu ile paylaşıldı.",
+      "baslik": "Emekli maaşlarına yapılacak zam takvimi açıklandı",
+      "ozet": "Yaklaşık on milyon emekli vatandaşın beklediği maaş artış süreciyle ilgili takvim netleşti. İlgili kurumlar tarafından yapılan açıklamada, ücretlerin yeniden düzenlenmesine ilişkin tarih belirlendi. Milyonlarca emekli, belirlenen bu takvim doğrultusunda maaşlarına yansıtılacak olan zam oranlarını öğrenmek için süreci takip etmeye başladı.",
       "kategori": "Ekonomi"
     },
     {
@@ -1756,27 +1765,15 @@
       "konular": [
         "Uludere saldırısı",
         "Mehmet Baransu",
-        "Recep Tayyip Erdoğan"
+        "Taraf (gazete)"
       ],
       "yayin": "2011-12-30T12:38:00+03:00",
       "puan": 7,
       "durum": "yazildi",
-      "baslik": "Mehmet Baransu hakkında Uludere olayı sonrası dava süreci başladı",
-      "ozet": "Şırnak Uludere'de yaşanan ve 35 kişinin hayatını kaybettiği olayların ardından gazeteci Mehmet Baransu, kaleme aldığı köşe yazısında dönemin başbakanına yönelik ifadeleri nedeniyle yargı önüne çıktı. Baransu, Taraf gazetesinde yayımlanan yazısında yer alan sözleri sebebiyle hakkında açılan davada savunma yaptı.",
+      "baslik": "Uludere olayına ilişkin basın açıklaması yapıldı",
+      "ozet": "Şırnak Uludere bölgesinde meydana gelen ve otuz beş kişinin hayatını kaybetmesiyle sonuçlanan olay üzerine Mehmet Baransu tarafından bir açıklama yapıldı. Taraf gazetesinde yayımlanan bu değerlendirmede, yaşanan gelişmelere dair kişisel görüşler ve tepkiler dile getirildi.",
       "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "gorsel": null
     },
     {
       "id": "2011-haber-309362",
