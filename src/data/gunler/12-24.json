@@ -638,7 +638,7 @@
     },
     {
       "yil": 1905,
-      "metin": "Howard Hughes, Amerikalı havacı ve iş insanı (ö. 1976)"
+      "metin": "Howard Hughes, Amerikalı havacı ve iş adamı (ö. 1976)"
     },
     {
       "yil": 1914,
@@ -790,7 +790,7 @@
     },
     {
       "yil": 1946,
-      "metin": "Uri Coronel, Hollandalı iş insanı ve spor yöneticisi (ö. 2016)"
+      "metin": "Uri Coronel, Hollandalı iş adamı ve spor yöneticisi (ö. 2016)"
     },
     {
       "yil": 1948,
@@ -874,7 +874,7 @@
     },
     {
       "yil": 1962,
-      "metin": "Kate Spade, Amerikalı moda tasarımcısı ve iş insanı (ö. 2018)"
+      "metin": "Kate Spade, Amerikalı moda tasarımcısı ve iş adamı (ö. 2018)"
     },
     {
       "yil": 1962,
@@ -906,7 +906,7 @@
     },
     {
       "yil": 1968,
-      "metin": "Nev, Türk şarkıcı"
+      "metin": "Nev, Türk şarkıcı (ö. 2026)"
     },
     {
       "yil": 1968,
@@ -1143,10 +1143,6 @@
     {
       "yil": 1986,
       "metin": "Lee Yong, Güney Koreli millî futbolcu"
-    },
-    {
-      "yil": 1986,
-      "metin": "Gavintra Photijak, Taylandlı manken ve oyuncu"
     },
     {
       "yil": 1986,
@@ -1528,7 +1524,7 @@
     },
     {
       "yil": 2018,
-      "metin": "Dionne Rose-Henley, Jamaikalı kadın Olimpiyat atleti (d. 1969)"
+      "metin": "Dionne Rose-Henley, Jamaikalı Olimpiyat atleti (d. 1969)"
     },
     {
       "yil": 2019,
@@ -1556,7 +1552,7 @@
     },
     {
       "yil": 2020,
-      "metin": "B. J. Marsh, Amerikalı siyasetçi ve iş insanı (d. 1940)"
+      "metin": "B. J. Marsh, Amerikalı siyasetçi ve iş adamı (d. 1940)"
     },
     {
       "yil": 2020,
@@ -1577,9 +1573,9 @@
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/24_Aral%C4%B1k",
-    "revid": 37747442
+    "revid": 38872346
   },
-  "guncelleme": "2026-12-23T13:17:26.418Z",
+  "guncelleme": "2026-12-24T13:27:10.749Z",
   "haberler": [
     {
       "id": "2025-haber-2464104",
@@ -1664,16 +1660,17 @@
         "url": "https://www.cumhuriyet.com.tr/siyaset/kulis-akp-koridorlarinda-konusulan-erken-secim-tarihi-sizdi-2282260"
       },
       "konular": [
-        "Erken seçim",
         "Adalet ve Kalkınma Partisi",
-        "Özgür Özel"
+        "Erken seçim",
+        "Türkiye siyaseti"
       ],
       "yayin": "2024-12-24T10:31:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Siyasi kulislerde erken seçim tartışmaları ve olası tarihler gündeme geldi",
-      "ozet": "Cumhuriyet Halk Partisi Genel Başkanı Özgür Özel erken seçim çağrılarını sürdürürken, iktidar kanadında da seçim takvimine dair iddialar ortaya atıldı. Gazeteci Nuray Babacan tarafından paylaşılan bilgilere göre, Adalet ve Kalkınma Partisi içerisinde seçimlerin 2027 yılının sonbahar döneminde yapılmasına yönelik bir hazırlık konuşulmaya başlandı.",
-      "kategori": "Siyaset"
+      "durum": "yazildi",
+      "baslik": "İktidar Partisinin Olası Erken Seçim Takvimi Üzerine İddialar Ortaya Çıktı",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkanı Özgür Özel farklı platformlarda erken seçim çağrılarını sürdürürken, iktidar kanadında da seçim takvimine dair tartışmalar yaşandığı ifade edildi. Gazeteci Nuray Babacan tarafından aktarılan bilgilere göre, Adalet ve Kalkınma Partisi kulislerinde seçim için 2027 yılının sonbahar dönemi gündeme getirildi. Söz konusu değerlendirmeler siyasi çevrelerde dikkat çeken bir gelişme olarak yer aldı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2023-haber-2155152",
@@ -1717,7 +1714,7 @@
       "puan": 11,
       "durum": "elendi",
       "baslik": "Asgari ücret belirleme sürecinde son aşamaya gelindi",
-      "ozet": "Yeni yılda geçerli olacak asgari ücreti belirlemek amacıyla yürütülen görüşmelerde sona yaklaşıldı. Taraflar arasında yapılan değerlendirmelerde artış oranının yüzde 45 ile 50 seviyelerinde gerçekleşeceği öngörüldü. İşçi temsilcileri, belirlenecek rakamın beklentileri karşılamaması veya tek seferlik bir düzenleme olması durumunda yıl içerisinde yeniden zam talebinde bulunacaklarını ifade etti.",
+      "ozet": "Yeni yılda geçerli olacak asgari ücreti belirlemek amacıyla yürütülen görüşmelerde sona yaklaşıldı. Taraflar arasında yapılan değerlendirmelerde artış oranının yüzde 45 ile 50 seviyelerinde gerçekleşmesi bekleniyor. İşçi temsilcileri, belirlenecek rakamın beklentileri karşılamaması veya tek seferlik bir düzenleme olması durumunda yıl içerisinde yeniden zam talebinde bulunacaklarını ifade etti.",
       "kategori": "Ekonomi"
     },
     {
@@ -1738,8 +1735,8 @@
       "yayin": "2022-12-24T08:58:00+03:00",
       "puan": 11,
       "durum": "elendi",
-      "baslik": "Yüzme Milli Takım Seçmelerinde Yeni Türkiye Rekorları Kaydedildi",
-      "ozet": "İstanbul ev sahipliğinde gerçekleştirilen Uzun Kulvar Milli Takım Seçmeleri kapsamında sporcular üstün performans sergiledi. Organizasyonda Sanberk Yiğit Oktar, Emir Batur Albayrak ve Baturalp Ünlü kendi kategorilerinde Türkiye rekorlarına imza attı. Yıldız, genç ve açık yaş gruplarını kapsayan müsabakalar sonucunda üç yeni rekor daha tescillenmiş oldu.",
+      "baslik": "Milli Yüzme Seçmelerinde Yeni Türkiye Rekorları Kaydedildi",
+      "ozet": "İstanbul ev sahipliğinde gerçekleşen Uzun Kulvar Milli Takım Seçmeleri kapsamında sporcular üstün başarı gösterdi. Organizasyon sürecinde Sanberk Yiğit Oktar, Emir Batur Albayrak ve Baturalp Ünlü kendi kategorilerinde Türkiye rekorlarını geliştirdi. Yıldız, genç ve açık yaş gruplarını kapsayan yarışlarda yüzücüler önemli derecelere imza attı.",
       "kategori": "Spor"
     },
     {
@@ -1775,10 +1772,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/japonyadan-rekor-destek-butcesi-1895128"
       },
-      "konular": [],
+      "konular": [
+        "Japonya ekonomisi",
+        "Japonya"
+      ],
       "yayin": "2021-12-24T10:47:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Japonya ekonomiyi canlandırmak için rekor düzeyde bütçe ayırdı",
+      "ozet": "Japonya yönetimi, mali reform çalışmaları sürerken ekonomik iyileşme sürecini hızlandırmak amacıyla büyük bir adım attı. Ülke ekonomisini desteklemek için yaklaşık 940 milyar dolarlık rekor bir bütçe tahsis edildi. Bu kaynakla piyasalardaki hareketliliğin artırılması ve ekonomik toparlanmanın güçlendirilmesi hedeflendi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/960px-Skyscrapers_of_Shinjuku_2009_January.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/500px-Skyscrapers_of_Shinjuku_2009_January.jpg",
+        "genislik": 960,
+        "yukseklik": 512,
+        "orijinalGenislik": 2560,
+        "yazar": "Morio",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+        "aciklama": "View of Shinjuku skyscrapers and Mount Fuji as seen from the Bunkyo Civic Center in Tokyo",
+        "konu": "Japonya ekonomisi"
+      }
     },
     {
       "id": "2021-haber-1895099",
@@ -1944,15 +1960,15 @@
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-komisyonuna-akp-darbesi-650224"
       },
       "konular": [
-        "Türkiye Büyük Millet Meclisi Anayasa Komisyonu",
-        "Adalet ve Kalkınma Partisi",
-        "Türkiye siyaseti"
+        "TBMM Anayasa Komisyonu",
+        "Anayasa değişikliği",
+        "Türkiye Büyük Millet Meclisi"
       ],
       "yayin": "2016-12-24T19:02:00+03:00",
       "puan": 7,
       "durum": "yazildi",
       "baslik": "TBMM Anayasa Komisyonu toplantısında gergin anlar yaşandı",
-      "ozet": "Türkiye Büyük Millet Meclisi Anayasa Komisyonu görüşmeleri sırasında iktidar ve muhalefet milletvekilleri arasında tartışma çıktı. Çok sayıda milletvekilinin söz talebi bulunmasına rağmen iktidar kanadının sunduğu müzakerede yeterlilik önergesi kabul edildi ve maddelerin görüşülmesine geçildi. Bu gelişmenin ardından taraflar arasında arbede yaşandı ve milletvekilleri birbirlerine su fırlattı.",
+      "ozet": "Türkiye Büyük Millet Meclisi Anayasa Komisyonu görüşmeleri sırasında iktidar ve muhalefet milletvekilleri arasında sert tartışmalar meydana geldi. Çok sayıda milletvekilinin söz hakkı talep etmesine rağmen iktidar kanadı müzakereyi sonlandırma önergesi sunarak maddelerin görüşülmesine başlanmasını sağladı. Yaşanan bu süreçte taraflar arasında arbede çıktı ve birbirlerine su fırlatıldı.",
       "kategori": "Siyaset",
       "gorsel": null
     },
@@ -2051,14 +2067,14 @@
       },
       "konular": [
         "Cumhuriyet Halk Partisi",
-        "Gümüşhane",
-        "17-25 Aralık yolsuzluk ve rüşvet soruşturması"
+        "Haluk Koç",
+        "Gümüşhane"
       ],
       "yayin": "2014-12-24T21:46:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "CHP Gümüşhane il binası için arama kararı alındı",
-      "ozet": "CHP Genel Başkan Yardımcısı Haluk Koç, 17-25 Aralık sürecinin yıl dönümü sebebiyle parti binasına asılan afişlerin suç teşkil ettiği gerekçesiyle Gümüşhane il binasına yönelik arama kararı çıkarıldığını duyurdu. Söz konusu afişlerin emniyet birimleri tarafından yasalara aykırı bulunduğu belirtildi.",
+      "baslik": "CHP Gümüşhane İl Binasına Yönelik Arama Kararı Çıkarıldı",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Haluk Koç, partinin Gümüşhane il binası için bir arama kararı alındığını duyurdu. Söz konusu kararın, 17-25 Aralık sürecinin yıl dönümünde bina cephesine asılan ve emniyet güçleri tarafından suç unsuru olarak değerlendirilen afişler nedeniyle verildiği belirtildi.",
       "kategori": "Siyaset"
     },
     {
@@ -2131,17 +2147,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chp-siledeki-kaza-icin-meclis-arastirmasi-istedi-392818"
       },
-      "konular": [
-        "Şile",
-        "Cumhuriyet Halk Partisi",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2012-12-24T13:00:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "CHP Şile açıklarındaki deniz kazası için araştırma önergesi verdi",
-      "ozet": "Cumhuriyet Halk Partisi, Şile kıyılarının açıklarında yaşanan deniz kazasının tüm yönleriyle incelenmesi amacıyla Türkiye Büyük Millet Meclisi'ne araştırma önergesi sundu. Söz konusu girişim, benzer kazaların önlenmesi ve gelecekte yaşanabilecek olası afet durumlarında kurumlar arası koordinasyonun daha verimli hale getirilerek müdahale kapasitesinin artırılmasını hedefledi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-392902",
@@ -2154,30 +2163,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/itfaiyecilere-ates-acildi-2-olu-392902"
       },
-      "konular": [
-        "İtfaiye",
-        "Silahlı saldırı",
-        "ABD"
-      ],
+      "konular": [],
       "yayin": "2012-12-24T15:52:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "ABD'de yangın söndürme ekiplerine silahlı saldırı düzenlendi",
-      "ozet": "Amerika Birleşik Devletleri'nde bir yangını kontrol altına almak amacıyla olay yerine giden itfaiye görevlileri saldırıya uğradı. Açılan ateş sonucunda iki itfaiyeci hayatını kaybederken, iki personel de yaralandı. Olayla ilgili incelemeler başlatıldı.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Itfaiye_yang%C4%B1n.jpg/960px-Itfaiye_yang%C4%B1n.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Itfaiye_yang%C4%B1n.jpg/500px-Itfaiye_yang%C4%B1n.jpg",
-        "genislik": 960,
-        "yukseklik": 1280,
-        "orijinalGenislik": 2736,
-        "yazar": "Gncfb41",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Itfaiye_yang%C4%B1n.jpg",
-        "aciklama": "Kocaeli itfaiyesi Fabrika Yangını",
-        "konu": "İtfaiye"
-      }
+      "durum": "haber"
     },
     {
       "id": "2011-haber-307810",

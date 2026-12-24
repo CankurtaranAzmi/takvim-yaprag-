@@ -1034,7 +1034,7 @@
     "url": "https://tr.wikipedia.org/wiki/25_Aral%C4%B1k",
     "revid": 36578641
   },
-  "guncelleme": "2026-12-23T13:17:26.784Z",
+  "guncelleme": "2026-12-24T13:27:11.115Z",
   "haberler": [
     {
       "id": "2025-haber-2464606",
@@ -1094,10 +1094,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/akpli-cumhurbaskani-erdogan-asgari-ucret-sorusunu-duymazdan-geldi-2282853"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Asgari ücret",
+        "Türkiye"
+      ],
       "yayin": "2024-12-25T17:38:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanı Erdoğan asgari ücret zammı hakkındaki soruları yanıtsız bıraktı",
+      "ozet": "Partisinin grup toplantısında konuşma yapan Cumhurbaşkanı Recep Tayyip Erdoğan, toplantı çıkışında basın mensuplarının asgari ücret zammına ilişkin sorularıyla karşılaştı. Kamuoyunda tartışmalara yol açan yeni asgari ücret düzenlemesi ve ek zam beklentileri hakkında kendisine yöneltilen sorulara herhangi bir yanıt vermedi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2282899",
@@ -1110,16 +1117,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/son-dakika-merkez-bankasinin-2025-programi-belli-oldu-toplanti-2282899"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Para Politikası Kurulu"
-      ],
+      "konular": [],
       "yayin": "2024-12-25T21:28:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Türkiye Cumhuriyet Merkez Bankası 2025 Yılı Toplantı Takvimini Açıkladı",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası, gelecek yıl gerçekleştirilecek Para Politikası Kurulu toplantılarının sayısını güncelledi. Kurum tarafından yapılan açıklamada, 2025 yılı içerisinde toplam sekiz toplantı düzenleneceği bilgisi paylaşıldı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2155679",
@@ -1394,7 +1395,7 @@
       "puan": 8,
       "durum": "elendi",
       "baslik": "SSK ve BAĞKUR emeklilerine seyyanen zam düzenlemesi kabul edildi",
-      "ozet": "Meclis Genel Kurulu, SSK ve BAĞKUR emeklilerinin aylıklarına ocak ayından itibaren 100 lira seyyanen artış yapılmasını içeren yasal düzenlemeyi onayladı. Söz konusu değişikliğin de dahil olduğu dokuz maddelik hükümet tasarısının kalan kısımları üzerindeki görüşmeler ise devam etti.",
+      "ozet": "Meclis Genel Kurulu, SSK ve BAĞKUR emeklilerinin aylıklarına ocak ayından itibaren 100 lira seyyanen artış yapılmasını içeren yasa teklifini onayladı. Söz konusu düzenlemenin de dahil olduğu dokuz maddelik hükümet tasarısının kalan kısımları üzerindeki görüşmeler ise devam etti.",
       "kategori": "Ekonomi"
     },
     {
