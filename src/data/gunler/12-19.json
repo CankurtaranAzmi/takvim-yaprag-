@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/19_Aral%C4%B1k",
     "revid": 38850833
   },
-  "guncelleme": "2026-12-24T13:27:08.956Z",
+  "guncelleme": "2026-12-25T13:16:02.672Z",
   "haberler": [
     {
       "id": "2025-haber-2462605",
@@ -1083,10 +1083,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/cumhurbaskani-erdogan-kendi-ailesi-tarafindan-kurulan-ve-kendi-adini-tasiyan-vakfi-vergiden-muaf-tuttu-muslugu-yine-kendilerine-actilar-2462605"
       },
-      "konular": [],
+      "konular": [
+        "Recep Tayyip Erdoğan Vakfı",
+        "Recep Tayyip Erdoğan",
+        "Vergi muafiyeti"
+      ],
       "yayin": "2025-12-19T04:00:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Recep Tayyip Erdoğan Vakfı için vergi muafiyeti kararı alındı",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan adına kurulan ve kişisel eşyalarının sergileneceği bir müze oluşturmayı hedefleyen vakfa vergi muafiyeti tanındı. Söz konusu vakıf, devletin kamu hizmeti sunan kuruluşlara sağladığı vergi ayrıcalığından yararlanacak kurumlar arasına dahil edildi. Bu gelişme, vakfın yasal statüsü ve kamu yararı kriterleri çerçevesinde değerlendirildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2025-haber-2462889",
@@ -1099,10 +1119,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/chatgpt-nin-mobil-uygulamasinda-kullanici-harcamalari-rekor-kirdi-2462889"
       },
-      "konular": [],
+      "konular": [
+        "ChatGPT",
+        "OpenAI",
+        "Mobil uygulama"
+      ],
       "yayin": "2025-12-19T19:55:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ChatGPT mobil uygulamasında kullanıcı harcamaları zirveye ulaştı",
+      "ozet": "Yapay zeka tabanlı ChatGPT uygulamasının mobil platformlardaki kullanımı dünya genelinde geniş kitlelere ulaştı. Kullanıcıların uygulama içerisindeki harcamaları toplamda 3 milyar dolar seviyesine yaklaştı. Bu veri, dijital asistanın mobil cihazlardaki ticari başarısını ve yaygınlığını gözler önüne serdi.",
+      "kategori": "Teknoloji",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Samsung_Galaxy_Note_10_%28Wiki%29.jpg/960px-Samsung_Galaxy_Note_10_%28Wiki%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Samsung_Galaxy_Note_10_%28Wiki%29.jpg/500px-Samsung_Galaxy_Note_10_%28Wiki%29.jpg",
+        "genislik": 960,
+        "yukseklik": 720,
+        "orijinalGenislik": 4032,
+        "yazar": "嘉傑",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Note_10_(Wiki).jpg",
+        "aciklama": "Wikimedia screenshots on Samsung Galaxy Note 10 smartphones",
+        "konu": "Mobil uygulama"
+      }
     },
     {
       "id": "2024-haber-2280843",
@@ -1115,10 +1155,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/ingiltere-merkez-bankasi-faiz-kararini-acikladi-2280843"
       },
-      "konular": [],
+      "konular": [
+        "İngiltere Merkez Bankası",
+        "Faiz oranı",
+        "Ekonomi"
+      ],
       "yayin": "2024-12-19T15:57:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İngiltere Merkez Bankası Faiz Oranlarında Değişikliğe Gitmedi",
+      "ozet": "İngiltere Merkez Bankası gerçekleştirdiği toplantı sonucunda politika faizini yüzde 4,75 seviyesinde koruma kararı aldı. Banka yönetimi tarafından yapılan açıklamada, mevcut faiz oranının beklentilerle uyumlu olduğu belirtildi. Böylece İngiltere'de uygulanan faiz politikasında herhangi bir değişikliğe gidilmedi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2024-haber-2280677",
@@ -1131,10 +1178,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/arda-guler-6-kupasini-kazandi-fifa-kitalararasi-kupasinda-sampiyon-2280677"
       },
-      "konular": [],
+      "konular": [
+        "FIFA Kıtalararası Kupa",
+        "Real Madrid",
+        "Arda Güler"
+      ],
       "yayin": "2024-12-19T09:23:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Real Madrid FIFA Kıtalararası Kupa şampiyonu oldu",
+      "ozet": "Katar'da gerçekleştirilen FIFA Kıtalararası Kupa final mücadelesinde Real Madrid, Meksika ekibi Pachuca ile karşı karşıya geldi. Rakibini üç golle mağlup etmeyi başaran İspanyol temsilcisi, turnuvayı şampiyonlukla tamamladı. Bu sonuçla birlikte Arda Güler kariyerindeki altıncı kupasını kazanmış oldu.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/FIFA_Intercontinental_Cup_2024_Badge.png",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/FIFA_Intercontinental_Cup_2024_Badge.png",
+        "genislik": 600,
+        "yukseklik": 575,
+        "orijinalGenislik": 600,
+        "yazar": "FIFA Recreada con Adobe Illustrator por Sendtel +",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:FIFA_Intercontinental_Cup_2024_Badge.png",
+        "aciklama": "Recreación texturizada del parche de la Copa Intercontinental de la FIFA",
+        "konu": "FIFA Kıtalararası Kupa"
+      }
     },
     {
       "id": "2023-haber-2153381",
@@ -1147,10 +1214,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/bankacilar-acikladi-merkez-bankasinin-rezervlerinde-yeni-rekor-2153381"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Döviz rezervi",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2023-12-19T15:23:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Merkez Bankası rezervlerinde tarihi seviyeye ulaşıldı",
+      "ozet": "Finans sektörü temsilcileri, Türkiye Cumhuriyet Merkez Bankası toplam rezervlerinin geçtiğimiz hafta itibarıyla 142.5 milyar dolara yükselerek en yüksek seviyesine çıktığını ifade etti. Seçim sürecinden bu yana kaydedilen toplam artış miktarının ise 44 milyar dolar seviyesine ulaştığı belirtildi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/500px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 2448,
+        "yazar": "Vikiçizer",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "aciklama": "TC Merkez Bankası ön cephe",
+        "konu": "Türkiye Cumhuriyet Merkez Bankası"
+      }
     },
     {
       "id": "2023-haber-2153319",
@@ -1163,10 +1250,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/chpnin-asgari-ucret-talebi-belli-oldu-en-az-net-2153319"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Cumhuriyet Halk Partisi",
+        "Veli Ağbaba"
+      ],
       "yayin": "2023-12-19T13:04:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhuriyet Halk Partisi asgari ücret beklentisini açıkladı",
+      "ozet": "Cumhuriyet Halk Partisi temsilcileri, yeni dönem asgari ücretin belirlenmesi sürecinde dikkate alınması gereken kriterleri paylaştı. Yapılan açıklamada, enflasyon verileri, ekonomik büyüme oranları ve Merkez Bankası'nın gelecek yıl için öngördüğü enflasyon tahminlerinin temel alınması gerektiği vurgulandı. Bu veriler ışığında emekçilerin hak ettiği payın verilmesi talep edildi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2013315",
@@ -1179,10 +1273,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/galeri-arjantinliler-2022-fifa-dunya-kupasi-sampiyonlugunu-doyasiya-kutladi-2013315"
       },
-      "konular": [],
+      "konular": [
+        "2022 FIFA Dünya Kupası",
+        "Arjantin millî futbol takımı",
+        "Arjantin"
+      ],
       "yayin": "2022-12-19T10:12:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Arjantin Dünya Kupası zaferini ülke genelinde kutladı",
+      "ozet": "Katar'da düzenlenen turnuvada şampiyonluğa ulaşan Arjantin milli takımı, ülkesinde büyük bir sevinçle karşılandı. Başkent başta olmak üzere pek çok noktada bir araya gelen vatandaşlar, elde edilen futbol başarısını sokaklarda coşkuyla kutladı.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Argentina_team_in_St._Petersburg.jpg/960px-Argentina_team_in_St._Petersburg.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Argentina_team_in_St._Petersburg.jpg/500px-Argentina_team_in_St._Petersburg.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 1500,
+        "yazar": "Кирилл Венедиктов",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Argentina_team_in_St._Petersburg.jpg",
+        "aciklama": "Argentina vs Nigeria match",
+        "konu": "Arjantin millî futbol takımı"
+      }
     },
     {
       "id": "2022-haber-2013201",
@@ -1195,10 +1309,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/arjantin-2022-fifa-dunya-kupasinda-sampiyon-oldu-2013201"
       },
-      "konular": [],
+      "konular": [
+        "2022 FIFA Dünya Kupası finali",
+        "Arjantin millî futbol takımı",
+        "Lionel Messi"
+      ],
       "yayin": "2022-12-19T08:30:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Arjantin 2022 FIFA Dünya Kupası şampiyonluğuna ulaştı",
+      "ozet": "Katar'da düzenlenen turnuvanın final karşılaşmasında Arjantin ile Fransa karşı karşıya geldi. Normal süresi ve uzatma devreleri beraberlikle sonuçlanan müsabakada, penaltı atışları sonucunda rakibine üstünlük sağlayan Arjantin kupanın sahibi oldu. Bu sonuçla Arjantin turnuvayı şampiyon olarak tamamladı.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/ARG_Line-up_-_ARG_vs_MEX_for_2022_FIFA_WC.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/ARG_Line-up_-_ARG_vs_MEX_for_2022_FIFA_WC.jpg",
+        "genislik": 800,
+        "yukseklik": 532,
+        "orijinalGenislik": 800,
+        "yazar": "Hossein Zohrevand",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:ARG_Line-up_-_ARG_vs_MEX_for_2022_FIFA_WC.jpg",
+        "aciklama": "Starting line-up for Argentina in 2022 FIFA World Cup match vs Mexico; التشكيلة الأساسية للأرجنتين في مباراة كأس العالم 2022 ضد المكسيك؛ Players are, fltr (above): 25-Lisandro Martínez, 23-Emiliano Ma",
+        "konu": "2022 FIFA Dünya Kupası finali"
+      }
     },
     {
       "id": "2020-haber-1799804",
@@ -1211,10 +1345,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/2021-yili-butcesi-kabul-edildi-1799804"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2020-12-19T00:07:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "2021 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi Meclis'te Onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirilen görüşmeler neticesinde, 2021 yılına ait bütçe kanunu teklifi oylamaya sunuldu. Yapılan oylama sonucunda teklif kabul edilerek yasalaştı. Böylece gelecek yılın kamu harcamaları ve gelirlerine ilişkin mali planlama resmiyet kazandı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2020-haber-1799784",
@@ -1227,10 +1367,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmm-genel-kurulundaki-11-gunluk-butce-maratonu-dun-sona-erdi-bu-duzeni-degistirecegiz-1799784"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Türkiye'de bütçe"
+      ],
       "yayin": "2020-12-19T02:00:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Büyük Millet Meclisinde bütçe görüşmeleri tamamlandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulunda on bir gün süren bütçe müzakereleri nihayete erdi. Görüşmelerin son oturumunda iktidar ve ana muhalefet partisi temsilcileri arasında diktatörlük tartışması yaşandı. Bütçe sürecinin kapanışında siyasi gruplar arasında sert ifadelerin kullanıldığı bir gerginlik meydana geldi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2019-haber-1709643",
@@ -1243,10 +1389,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/trumpin-azli-abd-temsilciler-meclisinde-kabul-edildi-1709643"
       },
-      "konular": [],
+      "konular": [
+        "Donald Trump'ın azli",
+        "Donald Trump",
+        "ABD Temsilciler Meclisi"
+      ],
       "yayin": "2019-12-19T05:58:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD Temsilciler Meclisi Donald Trump hakkındaki azil kararını onayladı",
+      "ozet": "Amerika Birleşik Devletleri Temsilciler Meclisi, Başkan Donald Trump'a yönelik başlatılan azil soruşturması kapsamında yapılan oylamayı tamamladı. Gerçekleştirilen oturum sonucunda, sürecin Senato aşamasına taşınması yönünde karar alındı. Böylece başkanın görevden alınması talebiyle yürütülen yasal prosedürde yeni bir aşamaya geçilmiş oldu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 1638,
+        "yazar": "Daniel Torok",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "konu": "Donald Trump"
+      }
     },
     {
       "id": "2019-haber-1709724",
@@ -1259,10 +1425,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fenerbahce-derbi-hazirliklarina-basladi-1709724"
       },
-      "konular": [],
+      "konular": [
+        "Fenerbahçe (futbol takımı)",
+        "Beşiktaş (futbol takımı)",
+        "Süper Lig"
+      ],
       "yayin": "2019-12-19T12:58:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Fenerbahçe Beşiktaş derbisi için antrenmanlara start verdi",
+      "ozet": "Süper Lig'in on altıncı haftasında oynanacak olan Beşiktaş karşılaşması öncesinde Fenerbahçe hazırlık sürecini başlattı. Sarı lacivertli ekip, pazar günü gerçekleşecek derbi mücadelesi için çalışmalarını sürdürüyor.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-1175500",
@@ -1275,10 +1448,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dunya-kupasi-elemelerinde-seyirci-rekoru-1175500"
       },
-      "konular": [],
+      "konular": [
+        "FIBA Basketbol Dünya Kupası",
+        "Basketbol"
+      ],
       "yayin": "2018-12-19T17:11:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "FIBA Dünya Kupası Elemeleri'nde izleyici sayısı zirveye ulaştı",
+      "ozet": "Basketbol FIBA Dünya Kupası Elemeleri'nin beşinci haftasında hem spor salonlarında hem de dijital platformlarda yoğun bir ilgi yaşandı. Müsabakaları takip eden seyirci sayısında önemli bir artış kaydedilerek yeni bir rekora imza atıldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-1175072",
@@ -1291,10 +1470,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bakan-pekcan-abdnin-ek-vergisine-karsi-ilk-davayi-kazandik-1175072"
       },
-      "konular": [],
+      "konular": [
+        "Ruhsar Pekcan",
+        "Türkiye-Amerika Birleşik Devletleri ilişkileri",
+        "Ticaret Bakanlığı"
+      ],
       "yayin": "2018-12-19T12:30:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD'nin uyguladığı ek vergilere karşı açılan davada karar çıktı",
+      "ozet": "Ticaret Bakanı Ruhsar Pekcan, Amerika Birleşik Devletleri tarafından yürürlüğe konulan ek vergilere yönelik başlatılan hukuki süreçte ilk aşamanın başarıyla sonuçlandığını duyurdu. Bakan Pekcan, söz konusu vergi uygulamalarına karşı açılan davanın Türkiye lehine neticelendiğini kamuoyuyla paylaştı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Handshake_between_Ruhsar_Pekcan_and_Phil_Hogan_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Handshake_between_Ruhsar_Pekcan_and_Phil_Hogan_%28cropped%29.jpg",
+        "genislik": 856,
+        "yukseklik": 1136,
+        "orijinalGenislik": 856,
+        "yazar": "Lukasz Kobus, European Commission",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Handshake_between_Ruhsar_Pekcan_and_Phil_Hogan_(cropped).jpg",
+        "aciklama": "Ruhsar Pekcan",
+        "konu": "Ruhsar Pekcan"
+      }
     },
     {
       "id": "2017-haber-889101",
@@ -1307,10 +1506,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/trumptan-700-milyar-dolarlik-rekor-silahlanma-emri-889101"
       },
-      "konular": [],
+      "konular": [
+        "Donald Trump",
+        "ABD Savunma Bakanlığı",
+        "Amerika Birleşik Devletleri"
+      ],
       "yayin": "2017-12-19T12:39:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD savunma bütçesinde büyük artış kararı alındı",
+      "ozet": "Amerika Birleşik Devletleri Başkanı Donald Trump, ülkesinin savunma harcamaları için yeni bir düzenlemeye gitti. Bu kapsamda 2018 yılına ait askeri bütçenin 700 milyar dolara yükseltilmesine yönelik talimat verildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 1638,
+        "yazar": "Daniel Torok",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "konu": "Donald Trump"
+      }
     },
     {
       "id": "2017-haber-889404",
@@ -1323,10 +1542,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskani-erdogan-kudus-tasarisini-bm-genel-kuruluna-tasiyacagiz-889404"
       },
-      "konular": [],
+      "konular": [
+        "Kudüs",
+        "Recep Tayyip Erdoğan",
+        "Birleşmiş Milletler Genel Kurulu"
+      ],
       "yayin": "2017-12-19T18:09:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Kudüs statüsüyle ilgili tasarı Birleşmiş Milletler gündemine taşınacak",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cibuti Cumhurbaşkanı İsmail Ömer Guelleh ile bir araya geldiği ortak basın toplantısında önemli açıklamalarda bulundu. Erdoğan, Kudüs ile ilgili hazırlanan tasarının Birleşmiş Milletler Genel Kurulu'na sunulacağını duyurdu. İki lider, görüşme sonrasında düzenlenen toplantıda konuyla ilgili izlenecek diplomatik sürece dair bilgi verdi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg/960px-Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg/500px-Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 486,
+        "orijinalGenislik": 3412,
+        "yazar": "askii",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg",
+        "aciklama": "Dome of the Rock seen from the Mount of Olives in Jerusalem Jerusalem",
+        "konu": "Kudüs"
+      }
     },
     {
       "id": "2016-haber-647868",
@@ -1339,10 +1578,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakan-yildirim-buyukelciyi-kaybetmenin-uzuntusu-icindeyiz-647868"
       },
-      "konular": [],
+      "konular": [
+        "Andrey Karlov suikastı",
+        "Andrey Karlov",
+        "Rusya"
+      ],
       "yayin": "2016-12-19T22:19:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Rusya'nın Ankara Büyükelçisi Andrey Karlov suikast sonucu hayatını kaybetti",
+      "ozet": "Rusya'nın Ankara Büyükelçisi Andrey Karlov, düzenlenen silahlı saldırı neticesinde yaşamını yitirdi. Olayın ardından Başbakan Binali Yıldırım ve Milli Savunma Bakanı Fikri Işık, yaşanan elim hadiseye dair kamuoyuna açıklamalarda bulundu. Yetkililer, büyükelçinin kaybından duyulan derin üzüntüyü ifade etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Andrey_Karlov_2016.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Andrey_Karlov_2016.jpg",
+        "genislik": 904,
+        "yukseklik": 1424,
+        "orijinalGenislik": 904,
+        "yazar": "Пресс-служба Президента России",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Andrey_Karlov_2016.jpg",
+        "aciklama": "Andrey Karlov, Russian Ambassador to Turkey (2013-2016) and North Korea (2001-2006)",
+        "konu": "Andrey Karlov"
+      }
     },
     {
       "id": "2015-haber-450589",
@@ -1355,10 +1614,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dugun-dernek-rekora-kosuyor-450589"
       },
-      "konular": [],
+      "konular": [
+        "Düğün Dernek 2: Sünnet",
+        "Sinema"
+      ],
       "yayin": "2015-12-19T12:17:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Düğün Dernek Sünnet filmi izlenme rekoru kırdı",
+      "ozet": "Vizyona girmesinin ardından iki hafta geçen Düğün Dernek Sünnet adlı yapım, dört milyona yakın seyirci tarafından izlendi. Bu yüksek izlenme oranıyla film, yılın en çok tercih edilen sinema eseri olma başarısını gösterdi.",
+      "kategori": "Sanat"
     },
     {
       "id": "2015-haber-450517",
@@ -1371,10 +1636,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/suriye-tasarisi-bmgkde-kabul-edildi-450517"
       },
-      "konular": [],
+      "konular": [
+        "Suriye İç Savaşı",
+        "Birleşmiş Milletler Güvenlik Konseyi"
+      ],
       "yayin": "2015-12-19T09:55:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Birleşmiş Milletler Güvenlik Konseyi Suriye İçin Uzlaştı",
+      "ozet": "Birleşmiş Milletler Güvenlik Konseyi bünyesinde yer alan beş daimi üye ülke, Suriye topraklarında barışın yeniden tesis edilmesi amacıyla hazırlanan çözüm planı üzerinde mutabakata vardı. Söz konusu tasarı, ülkede devam eden çatışmaların sonlandırılması ve siyasi geçiş sürecinin başlatılması için bir yol haritası niteliği taşıyor.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "genislik": 704,
+        "yukseklik": 499,
+        "orijinalGenislik": 704,
+        "yazar": "jan Sefti",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
+        "aciklama": "The phrase \"Down with Bashar\" (yaskut Baššār), during the Syrian Uprising 2011.",
+        "konu": "Suriye İç Savaşı"
+      }
     },
     {
       "id": "2014-haber-167011",
@@ -1387,10 +1671,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmmde-carsi-atkisi-acildi-167011"
       },
-      "konular": [],
+      "konular": [
+        "Çarşı (taraftar grubu)",
+        "Erdoğan Toprak",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2014-12-19T16:00:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Meclis Genel Kurulu'nda Çarşı grubu için atkı açıldı",
+      "ozet": "İstanbul milletvekili Erdoğan Toprak, Türkiye Büyük Millet Meclisi'ndeki oturum sırasında Beşiktaş taraftar grubu Çarşı'ya desteklerini göstermek amacıyla bir atkı açtı. Söz konusu eylem, genel kurul salonunda gerçekleşti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2014-haber-167295",
@@ -1403,10 +1694,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/koydugu-yasak-ilk-basbakana-uygulandi-167295"
       },
-      "konular": [],
+      "konular": [
+        "Kordsa",
+        "Sabancı Üniversitesi",
+        "Pendik"
+      ],
       "yayin": "2014-12-19T20:49:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kompozit Teknolojileri Mükemmeliyet Merkezi'nin temeli atıldı",
+      "ozet": "Pendik bölgesinde kurulması planlanan Kompozit Teknolojileri Mükemmeliyet Merkezi için temel atma töreni düzenlendi. KordSa Global ve Sabancı Üniversitesi ortaklığıyla hayata geçirilen projenin başlangıç etkinliğinde, daha önce getirilen bir kuralın uygulanması dikkat çekti. Söz konusu merkez, ileri malzeme teknolojileri alanında çalışmalar yürütmek amacıyla inşa edilmeye başlandı.",
+      "kategori": "Teknoloji"
     },
     {
       "id": "2013-haber-20575",
@@ -1419,10 +1717,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-rekora-kosuyor-20575"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Borsa İstanbul",
+        "Ekonomi"
+      ],
       "yayin": "2013-12-19T15:50:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz kurlarında yükseliş ve borsada değer kaybı yaşandı",
+      "ozet": "Amerikan Merkez Bankası tarafından tahvil alımlarının azaltılacağı duyurulduktan sonra döviz piyasalarında hareketlilik gözlendi. İç siyasetteki gelişmelerin de etkisiyle dolar 2.07 seviyesini aşarken, euro 2.8350 ile rekor tazeledi. Aynı süreçte borsa endeksinde de günlük bazda yüzde 3'e yakın bir gerileme kaydedildi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2013-haber-20547",
@@ -1435,10 +1740,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/is-bankasina-agir-vergi-cezasi-20547"
       },
-      "konular": [],
+      "konular": [
+        "İş Bankası",
+        "Vergi Denetim Kurulu",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2013-12-19T14:43:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İş Bankası'na yönelik vergi incelemesi sonuçlandı",
+      "ozet": "Vergi Denetim Kurulu müfettişleri tarafından gerçekleştirilen denetimler neticesinde bankanın geçmiş dönemlerine ait vergi yükümlülükleri incelendi. Yapılan incelemeler sonucunda 2009, 2010 ve 2011 yıllarını kapsayan gelir ve damga vergisi kalemlerinde eksiklikler tespit edildi. Bankaya toplamda 54,6 milyon lira tutarında vergi ve ceza ödemesi tebliğ edildi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2012-haber-391700",
@@ -1451,10 +1763,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/galatasarayin-sampiyonlar-ligi-yolculugu-uefacomda-391700"
       },
-      "konular": [],
+      "konular": [
+        "Galatasaray (futbol takımı)",
+        "UEFA Şampiyonlar Ligi"
+      ],
       "yayin": "2012-12-19T12:11:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Galatasarayın Avrupa Şampiyonlar Ligi Serüveni UEFA Tarafından Kaleme Alındı",
+      "ozet": "Avrupa Futbol Federasyonları Birliği, resmi internet sayfası üzerinden Galatasarayın güncel Şampiyonlar Ligi performansına dair bir değerlendirme yazısı paylaştı. Söz konusu metin, temsilcimizin turnuva boyunca sergilediği mücadeleyi ve kaydettiği gelişmeleri futbol kamuoyuna aktardı.",
+      "kategori": "Spor"
     },
     {
       "id": "2012-haber-391714",
@@ -1467,10 +1785,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/vanda-olimpik-yuzme-havuzu-acildi-391714"
       },
-      "konular": [],
+      "konular": [
+        "Van",
+        "Yüzme havuzu"
+      ],
       "yayin": "2012-12-19T14:07:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Van ilinde olimpik standartlarda yüzme havuzu hizmete girdi",
+      "ozet": "Gençlik ve Spor Bakanlığı tarafından Van şehrine kazandırılan olimpik yüzme havuzu tamamlanarak vatandaşların kullanımına sunuldu. Bölgedeki spor altyapısını güçlendirmeyi hedefleyen tesis, profesyonel yüzme faaliyetlerine uygun olarak tasarlandı ve kapılarını ziyaretçilerine açtı.",
+      "kategori": "Spor"
     },
     {
       "id": "2011-haber-306480",
@@ -1483,10 +1807,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskaninin-gorev-suresi-5-yil-306480"
       },
-      "konular": [],
+      "konular": [
+        "Cumhurbaşkanı (Türkiye)",
+        "Devlet Bahçeli",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2011-12-19T12:19:00+03:00",
       "puan": 5,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanlığı Makamı İçin Beş Yıllık Görev Süresi Belirlendi",
+      "ozet": "Cumhurbaşkanının görev süresinin beş yıl olarak uygulanması kararlaştırıldı. Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli konuyla ilgili açıklamalarda bulundu. Bu düzenleme ile devletin en üst makamındaki çalışma dönemi yeniden yapılandırıldı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg",
+        "genislik": 953,
+        "yukseklik": 1271,
+        "orijinalGenislik": 953,
+        "yazar": "Yıldız Yazıcıoğlu",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
+        "aciklama": "This image has been extracted from another file",
+        "konu": "Devlet Bahçeli"
+      }
     }
   ],
   "haberYillari": [

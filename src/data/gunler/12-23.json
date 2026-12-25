@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/23_Aral%C4%B1k",
     "revid": 38869082
   },
-  "guncelleme": "2026-12-24T13:27:10.401Z",
+  "guncelleme": "2026-12-25T13:16:04.495Z",
   "haberler": [
     {
       "id": "2025-haber-2463854",
@@ -1105,18 +1105,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/call-of-duty-nin-yaraticisi-vince-zampella-trafik-kazasinda-hayatini-kaybetti-2463851"
       },
-      "konular": [
-        "Vince Zampella",
-        "Call of Duty",
-        "Video oyunu endüstrisi"
-      ],
+      "konular": [],
       "yayin": "2025-12-23T11:48:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Oyun dünyasının öncü isimlerinden Vince Zampella kazada yaşamını yitirdi",
-      "ozet": "Call of Duty oyun serisinin geliştiricilerinden olan Vince Zampella, Amerika Birleşik Devletleri sınırları içerisinde yer alan Kaliforniya eyaletinde meydana gelen bir trafik kazasında hayatını kaybetti. Yaşanan elim kazada araç içerisinde bulunan bir diğer yolcu da yaşamını yitirdi. Oyun sektöründe önemli bir yere sahip olan Zampella'nın vefatı sektörde üzüntüyle karşılandı.",
-      "kategori": "Teknoloji",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2282059",
@@ -1306,14 +1298,14 @@
       },
       "konular": [
         "Türkiye Cumhuriyet Merkez Bankası",
-        "Türk lirası",
+        "Kur Korumalı Mevduat",
         "Ekonomi"
       ],
       "yayin": "2021-12-23T13:36:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Merkez Bankası döviz dönüşümlü mevduat uygulamasının esaslarını belirledi",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası, Türk lirası mevduat ve katılım hesaplarına geçişi teşvik eden düzenlemeye dair uygulama esaslarını kamuoyuyla paylaştı. Söz konusu tebliğ kapsamında, döviz hesaplarının Türk lirasına dönüştürülmesine yönelik izlenecek yöntemler ve destek mekanizmalarının detayları açıklandı.",
+      "baslik": "Merkez Bankası döviz dönüşümlü mevduat uygulamasının detaylarını açıkladı",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası, Türk lirası mevduat ve katılım hesaplarına geçişin teşvik edilmesine yönelik hazırlanan tebliğin uygulama esaslarını duyurdu. Söz konusu düzenleme kapsamında, döviz hesaplarının Türk lirasına dönüştürülmesini destekleyen yeni talimatlar yürürlüğe girdi. Banka, bu süreçte izlenecek yöntemleri ve hesap sahiplerini ilgilendiren teknik detayları kamuoyuyla paylaştı.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
@@ -1561,10 +1553,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/oscar-rekor-ucretle-resmen-cinde-649640"
       },
-      "konular": [],
+      "konular": [
+        "Oscar dos Santos Emboaba Júnior",
+        "Shanghai Port FC",
+        "Chelsea FC"
+      ],
       "yayin": "2016-12-23T11:16:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Brezilyalı futbolcu Oscar Çin kulübü Shanghai SIPG'e transfer oldu",
+      "ozet": "İngiltere Premier Lig takımlarından Chelsea, kadrosunda yer alan Brezilyalı futbolcu Oscar'ın Çin temsilcisi Shanghai SIPG'e transfer olduğunu açıkladı. Kulüp tarafından yapılan resmi duyuru ile oyuncunun yeni takımına katıldığı kesinleşti. Bu transfer işlemi, futbol dünyasında geniş yankı uyandıran bir gelişme olarak kayıtlara geçti.",
+      "kategori": "Spor"
     },
     {
       "id": "2016-haber-649964",
@@ -1621,7 +1620,7 @@
       "puan": 11,
       "durum": "yazildi",
       "baslik": "Gürcistan Başbakanı İrakli Garibaşvili görevinden ayrıldı",
-      "ozet": "Gürcistan Başbakanı İrakli Garibaşvili, yürüttüğü başbakanlık görevini bıraktığını kamuoyuna duyurdu. Söz konusu istifa kararı, ülkedeki siyasi gündemin önemli bir gelişmesi olarak kayıtlara geçti.",
+      "ozet": "Gürcistan Başbakanı İrakli Garibaşvili, yürüttüğü başbakanlık görevini bıraktığını kamuoyuna duyurdu. İstifa kararıyla birlikte hükümet kanadında yeni bir süreç başlamış oldu.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/PM_Garibashvili%2C_Munich_Security_Conference%2C_Munich_-_Hotel_Bayerischer_Hof.jpg",
@@ -1648,10 +1647,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/googlea-iftira-davasi-acan-kadin-100-bin-dolar-kazandi-453008"
       },
-      "konular": [],
+      "konular": [
+        "Google",
+        "Unutulma hakkı",
+        "Avustralya"
+      ],
       "yayin": "2015-12-23T22:46:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Google aleyhine açılan tazminat davası sonuçlandı",
+      "ozet": "Avustralya'da yaşayan bir kadın, kendisi hakkında yazılan bazı içeriklerin arama sonuçlarından silinmesi talebini geri çeviren Google şirketine karşı dava açtı. Mahkeme, arama motorunun bu tutumunu haksız bularak şirketin davacıya 100 bin dolar tazminat ödemesine hükmetti.",
+      "kategori": "Teknoloji",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/500px-Googleplex_HQ_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 702,
+        "orijinalGenislik": 3024,
+        "yazar": "Asoundd",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+        "aciklama": "Googleplex Headquarters, Mountain View, US",
+        "konu": "Google"
+      }
     },
     {
       "id": "2014-haber-170593",
@@ -1708,7 +1727,7 @@
       "puan": 11,
       "durum": "elendi",
       "baslik": "Ankara Üniversitesi Siyasal Bilgiler Fakültesi Dekanı görevinden ayrıldı",
-      "ozet": "Ankara Üniversitesi bünyesinde bulunan Siyasal Bilgiler Fakültesi'nin dekanlık görevini yürüten isim istifa kararı aldı. Söz konusu ayrılık kararı üniversite yönetimi tarafından kamuoyuna duyuruldu.",
+      "ozet": "Ankara Üniversitesi bünyesindeki Siyasal Bilgiler Fakültesi'nde görevli dekan istifa kararı aldı. Akademik kurumdaki bu gelişme, fakülte yönetimi tarafından kamuoyuna duyuruldu.",
       "kategori": "Toplum"
     },
     {
@@ -1781,17 +1800,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanin-genc-danismanlari-meclis-gundeminde-392586"
       },
-      "konular": [
-        "Sezgin Tanrıkulu",
-        "Recep Tayyip Erdoğan",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2012-12-23T08:59:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Kamu taşınmazlarının devri Meclis gündemine taşındı",
-      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Sezgin Tanrıkulu, kamuya ait gayrimenkullerin satış ve devir süreçleri hakkında bir soru önergesi hazırladı. Hazırlanan bu önerge ile Başbakan Recep Tayyip Erdoğan'dan konuyla ilgili detaylı bilgi talep edildi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2011-haber-307664",

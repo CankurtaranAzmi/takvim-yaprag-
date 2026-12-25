@@ -1058,7 +1058,7 @@
     "url": "https://tr.wikipedia.org/wiki/20_Aral%C4%B1k",
     "revid": 38856108
   },
-  "guncelleme": "2026-12-24T13:27:09.332Z",
+  "guncelleme": "2026-12-25T13:16:03.190Z",
   "haberler": [
     {
       "id": "2025-haber-2462939",
@@ -1071,10 +1071,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/2026-butcesi-tbmm-genel-kurulu-nda-2026-butce-teklifinin-15-maddesi-kabul-edildi-2462939"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Mehmet Fatih Kacır",
+        "Türkiye"
+      ],
       "yayin": "2025-12-20T00:06:00+03:00",
       "puan": 17,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "2026 Merkezi Yönetim Bütçe Kanunu Teklifi Görüşmeleri Sürüyor",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu çatısı altında yürütülen 2026 yılı bütçe görüşmelerinde önemli bir aşama kaydedildi. Tasarı kapsamında yer alan on beş madde milletvekillerinin oylarıyla kabul edildi. Oturum sırasında Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, meclis üyelerinden gelen soruları yanıtlayarak bütçe planlamasına dair açıklamalarda bulundu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2025-haber-2463121",
@@ -1087,10 +1094,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/depremde-yakinlarini-kaybedenler-meclis-te-biz-deprem-suclularina-af-istemiyoruz-2463121"
       },
-      "konular": [],
+      "konular": [
+        "2023 Kahramanmaraş depremleri",
+        "Türkiye Büyük Millet Meclisi",
+        "Cüneyt Yüksel"
+      ],
       "yayin": "2025-12-20T22:06:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Depremzede ailelerden TBMM'de yargılama süreci için talep",
+      "ozet": "Şubat ayındaki depremlerde yakınlarını yitiren vatandaşlar, Türkiye Büyük Millet Meclisi Adalet Komisyonu Başkanı Cüneyt Yüksel ile bir araya geldi. Söz konusu yasal düzenlemede yer alan bir maddenin deprem davalarındaki sanıkları kapsamaması gerektiğini belirten aileler, sorumluların cezasız kalmaması için çağrıda bulundu. Deprem felaketinde hayatını kaybedenlerin yakınları, yargı sürecinin titizlikle yürütülmesini ve sorumluların affedilmemesini talep etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/960px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/500px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
+        "genislik": 960,
+        "yukseklik": 960,
+        "orijinalGenislik": 1400,
+        "yazar": "Adem",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
+        "aciklama": "2023 Turkey–Syria earthquake",
+        "konu": "2023 Kahramanmaraş depremleri"
+      }
     },
     {
       "id": "2024-haber-2281240",
@@ -1103,10 +1130,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/rusyada-beklentilerin-aksine-faiz-karari-alindi-moskova-borsasi-sert-2281240"
       },
-      "konular": [],
+      "konular": [
+        "Moskova Borsası",
+        "Rusya Merkez Bankası",
+        "Rusya"
+      ],
       "yayin": "2024-12-20T17:05:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Rusya Merkez Bankası faiz kararı sonrası borsa değer kazandı",
+      "ozet": "Rusya Merkez Bankası tarafından açıklanan faiz kararı piyasalarda beklenmedik bir etki yarattı. Alınan kararın ardından Moskova Borsası hızlı bir yükseliş eğilimine girerek yüzde altının üzerinde değer artışı kaydetti. Yatırımcıların beklentilerinden farklı bir yönde gerçekleşen bu gelişme, borsa endeksinde belirgin bir hareketliliğe yol açtı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2024-haber-2281176",
@@ -1119,10 +1153,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/denizlide-4-kent-lokantasi-acildi-2281176"
       },
-      "konular": [],
+      "konular": [
+        "Denizli",
+        "Denizli Büyükşehir Belediyesi",
+        "Kent Lokantası"
+      ],
       "yayin": "2024-12-20T14:47:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Denizli Büyükşehir Belediyesi dördüncü kent lokantasını hizmete açtı",
+      "ozet": "Denizli Büyükşehir Belediyesi, vatandaşların uygun fiyatlı yemek ihtiyacını karşılamak amacıyla yürüttüğü çalışmalar kapsamında dördüncü kent lokantasını faaliyete geçirdi. Üç aylık süreçte tamamlanan bu yeni şubenin ardından, belediye yönetimi Bayramyeri bölgesinde beşinci lokantanın hazırlıklarına başladığını duyurdu. Belediye başkanı, bu hizmetlerin özellikle emeklilerin ihtiyaçları gözetilerek planlandığını ifade etti.",
+      "kategori": "Toplum"
     },
     {
       "id": "2023-haber-2153627",
@@ -1135,10 +1176,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-gune-zirveden-basladi-dolar-ve-avro-ne-kadar-oldu-20-aralik-2153627"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-20T10:13:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz piyasalarında güncel fiyatlar ve beklentiler",
+      "ozet": "Dolar kuru uzun süredir devam eden kademeli artış eğilimiyle 29,1 seviyesine ulaşarak güne başladı. Avro ise piyasalarda 31,91 değerinden işlem gördü. Yatırımcılar, Merkez Bankası tarafından açıklanacak olan faiz kararı öncesinde piyasadaki ekonomik verileri yakından izledi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2153640",
@@ -1151,10 +1199,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/chpli-karakoz-bireysel-silahlanmayi-meclis-gundemine-tasidi-2153640"
       },
-      "konular": [],
+      "konular": [
+        "Bireysel silahlanma",
+        "Evrim Karakoz",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2023-12-20T10:29:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Bireysel silahlanma verileri Türkiye Büyük Millet Meclisi gündemine taşındı",
+      "ozet": "Cumhuriyet Halk Partisi Aydın Milletvekili Evrim Karakoz, ülkemizdeki bireysel silahlanma oranlarına ilişkin İçişleri Bakanlığına bir soru önergesi sundu. Bakan Ali Yerlikaya tarafından yanıtlanması beklenen önergede, resmi görevliler haricinde kaç vatandaşın silah ruhsatı bulunduğu ve bu ruhsatlara bağlı toplam silah sayısı hakkında bilgi talep edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2022-haber-2013736",
@@ -1167,10 +1222,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/lionel-messinin-dunya-kupasi-zaferi-fotografi-yumurta-rekorunu-kirdi-2013736"
       },
-      "konular": [],
+      "konular": [
+        "Lionel Messi",
+        "2022 FIFA Dünya Kupası",
+        "Instagram"
+      ],
       "yayin": "2022-12-20T13:10:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Lionel Messi'nin Dünya Kupası paylaşımı Instagram rekorunu yeniledi",
+      "ozet": "Arjantinli futbolcu Lionel Messi, 2022 FIFA Dünya Kupası'nı kazandıktan sonra sosyal medya hesabından bir fotoğraf paylaştı. Söz konusu gönderi, platform üzerinde bugüne kadar en fazla beğeni toplayan içerik unvanını elde etti. Bu başarıyla birlikte daha önce bir yumurta fotoğrafına ait olan rekor el değiştirmiş oldu.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/500px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "genislik": 960,
+        "yukseklik": 1440,
+        "orijinalGenislik": 3333,
+        "yazar": "Bryan Berlin",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "aciklama": "Lionel Messi during Argentina v Egypt at the 2026 FIFA World Cup",
+        "konu": "Lionel Messi"
+      }
     },
     {
       "id": "2022-haber-2013791",
@@ -1199,10 +1274,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/reuters-erdogan-politikasini-savundu-turk-lirasi-rekor-dusus-yasadi-1894060"
       },
-      "konular": [],
+      "konular": [
+        "Türk lirası",
+        "Recep Tayyip Erdoğan",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2021-12-20T09:27:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Döviz kurlarındaki hareketlilik ve ekonomi politikaları",
+      "ozet": "Haftanın ilk iş gününde döviz piyasalarında yaşanan dalgalanma sonucunda dolar kuru 17,50 seviyesinin üzerine çıktı. Cumhurbaşkanı Recep Tayyip Erdoğan, uygulanan ekonomi politikalarının arkasında durduğunu ve bu yaklaşımı savunduğunu ifade etti. Yaşanan bu ekonomik gelişmeler piyasalarda geniş yankı uyandırdı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/9._Emisyon_T%C3%BCrk_banknotlar%C4%B1.gif",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/9._Emisyon_T%C3%BCrk_banknotlar%C4%B1.gif",
+        "genislik": 728,
+        "yukseklik": 356,
+        "orijinalGenislik": 728,
+        "yazar": "Türkiye Cumhuriyet Merkez Bankası",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:9._Emisyon_T%C3%BCrk_banknotlar%C4%B1.gif",
+        "aciklama": "9. Series of Turkish Lira banknotes",
+        "konu": "Türk lirası"
+      }
     },
     {
       "id": "2021-haber-1894165",
@@ -1215,10 +1310,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/asgari-ucretten-gelir-ve-damga-vergisi-alinmamasini-da-iceren-kanun-teklifi-mecliste-1894165"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Türkiye Büyük Millet Meclisi",
+        "Gelir Vergisi Kanunu"
+      ],
       "yayin": "2021-12-20T14:12:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Asgari ücrette vergi muafiyeti öngören kanun teklifi Meclis'e sunuldu",
+      "ozet": "Asgari ücretli çalışanlardan gelir ve damga vergisi alınmamasını hedefleyen yasal düzenleme teklifi Türkiye Büyük Millet Meclisi'ne getirildi. İlgili milletvekili, hazırlanan teklifin bütçe dengesini koruyarak gelir fazlasının ödemelere aktarılmasını amaçladığını ifade etti. Ayrıca yapılan açıklamada, söz konusu düzenlemenin anayasal hükümlerle uyumlu olduğu vurgulandı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2020-haber-1800081",
@@ -1231,10 +1333,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/avrupa-kadinlar-artistik-jimnastik-sampiyonasinda-bronz-kazandik-1800081"
       },
-      "konular": [],
+      "konular": [
+        "Avrupa Kadınlar Artistik Jimnastik Şampiyonası",
+        "Derin Tanrıyaşükür",
+        "Artistik jimnastik"
+      ],
       "yayin": "2020-12-20T11:40:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Avrupa Artistik Jimnastik Şampiyonası'nda Gençlerden Bronz Madalya",
+      "ozet": "Avrupa Kadınlar Artistik Jimnastik Şampiyonası kapsamında düzenlenen müsabakalarda milli sporcu Derin Tanrıyaşükür önemli bir başarıya imza attı. Gençler kategorisinde yarışan sporcu, asimetrik paralel aletindeki performansıyla üçüncülük elde ederek bronz madalyanın sahibi oldu.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gymnastics_brokenchopstick.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gymnastics_brokenchopstick.jpg",
+        "genislik": 741,
+        "yukseklik": 493,
+        "orijinalGenislik": 741,
+        "yazar": "brokenchopstick",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Gymnastics_brokenchopstick.jpg",
+        "aciklama": "pacificcoastclassicSKY",
+        "konu": "Artistik jimnastik"
+      }
     },
     {
       "id": "2020-haber-1800022",
@@ -1247,10 +1369,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmmde-abd-yaptirimlarinin-kinanmasindan-saatler-once-akp-washingtonda-lobicilik-faaliyetlerindeydi-1800022"
       },
-      "konular": [],
+      "konular": [
+        "TUSAŞ",
+        "ATAK",
+        "Türkiye-Amerika Birleşik Devletleri ilişkileri"
+      ],
       "yayin": "2020-12-20T02:00:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "TUSAŞ'ın ABD'deki Lobicilik Faaliyetleri ve Helikopter Satışı Girişimi",
+      "ozet": "Türkiye Büyük Millet Meclisi'nde Amerika Birleşik Devletleri'ne yönelik yaptırım kararlarının kınanması gündemdeyken, Türk Havacılık ve Uzay Sanayii'nin Washington'da lobi çalışmaları yürüttüğü ortaya çıktı. Şirketin Capitol Counsel ile yaptığı anlaşmanın temel hedefi, Pakistan'a gerçekleştirilmesi planlanan ATAK helikopteri satışının önündeki Amerikan engellerini kaldırmaktı. Yaklaşık bir buçuk milyar dolarlık bu savunma sanayii projesinin hayata geçirilmesi için yürütülen diplomatik ve ticari girişimler, meclisteki siyasi gelişmelerle eş zamanlı olarak devam etti.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2019-haber-1710027",
@@ -1263,10 +1393,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/turkiye-serbest-gures-sampiyonasinda-ibb-farki-1710027"
       },
-      "konular": [],
+      "konular": [
+        "Güreş",
+        "İstanbul Büyükşehir Belediyespor"
+      ],
       "yayin": "2019-12-20T23:58:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İstanbul Büyükşehir Belediyesi Güreşçileri Şampiyonada Başarı Gösterdi",
+      "ozet": "Türkiye Serbest Güreş Şampiyonası müsabakaları tamamlandı. İstanbul Büyükşehir Belediyesi Spor Kulübü bünyesinde yer alan sporcular, organizasyon boyunca sergiledikleri performansla çok sayıda madalya kazanarak önemli bir başarıya imza attı.",
+      "kategori": "Spor"
     },
     {
       "id": "2019-haber-1709921",
@@ -1279,10 +1415,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/60yil-atletizm-sampiyonasinda-miniklerden-kiyasiya-mucadele-1709921"
       },
-      "konular": [],
+      "konular": [
+        "Atletizm",
+        "İstanbul"
+      ],
       "yayin": "2019-12-20T13:35:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Öğrenciler 60. Yıl Atletizm Şampiyonası'nda bir araya geldi",
+      "ozet": "Kültür Koleji ve Kültür2000 Koleji, kuruluşlarının altmışıncı yılına özel olarak ülke genelindeki öğrencilerin katılımıyla bir atletizm turnuvası organize etti. İstanbul İl Milli Eğitim Müdürlüğü ile İstanbul Atletizm İl Temsilciliği tarafından desteklenen etkinlikte, genç sporcular dereceye girebilmek için mücadele etti.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-1175930",
@@ -1295,10 +1437,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fedin-kararinin-ardindan-dolar-sabaha-boyle-basladi-1175930"
       },
-      "konular": [],
+      "konular": [
+        "Dolar",
+        "Euro",
+        "İstanbul"
+      ],
       "yayin": "2018-12-20T09:10:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz piyasalarında günün açılış rakamları belli oldu",
+      "ozet": "Amerika Birleşik Devletleri Merkez Bankasının aldığı kararların ardından döviz kurlarında hareketlilik yaşandı. İstanbul serbest piyasasında dolar 5,3120 lira seviyesinden işlem görmeye başlarken, euro ise güne 6,0600 lira değerinden giriş yaptı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2018-haber-1176925",
@@ -1311,10 +1460,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cev-sampiyonlar-ligi-m-plovdiv-0-vakifbank-3-1176925"
       },
-      "konular": [],
+      "konular": [
+        "VakıfBank (kadın voleybol takımı)",
+        "CEV Kadınlar Şampiyonlar Ligi",
+        "Voleybol"
+      ],
       "yayin": "2018-12-20T23:00:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "VakıfBank Avrupa Arenasında Deplasmanda Galip Geldi",
+      "ozet": "VakıfBank Kadın Voleybol Takımı, CEV Şampiyonlar Ligi A Grubu kapsamındaki ikinci karşılaşmasında Maritza Plovdiv ile karşı karşıya geldi. Rakibini üç set sonunda mağlup etmeyi başaran temsilcimiz, deplasmandan net bir skorla galibiyetle ayrıldı. Karşılaşmanın setleri 16-25, 16-25 ve 21-25 şeklinde sonuçlandı.",
+      "kategori": "Spor"
     },
     {
       "id": "2017-haber-890228",
@@ -1327,10 +1483,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tmmob-ve-mmo-yoneticilerine-erdogana-hakaret-davasinda-beraat-890228"
       },
-      "konular": [],
+      "konular": [
+        "TMMOB",
+        "Makina Mühendisleri Odası",
+        "İzmir"
+      ],
       "yayin": "2017-12-20T22:00:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TMMOB ve MMO yöneticileri hakkındaki hakaret davası sonuçlandı",
+      "ozet": "İzmir ilinde gerçekleştirilen bir protesto gösterisi sırasında Cumhurbaşkanı Recep Tayyip Erdoğan hakkında hakaret içerikli slogan attıkları gerekçesiyle yargılanan Türk Mühendis ve Mimar Odaları Birliği ile Makina Mühendisleri Odası yöneticileri hakim karşısına çıktı. Mahkeme heyeti, söz konusu iddialarla yargılanan oda yöneticilerinin beraatine karar verdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2017-haber-890007",
@@ -1343,10 +1506,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/akpyi-isgal-davasinda-karar-cikti-890007"
       },
-      "konular": [],
+      "konular": [
+        "2016 Türkiye askerî darbe girişimi",
+        "Adalet ve Kalkınma Partisi"
+      ],
       "yayin": "2017-12-20T16:32:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "15 Temmuz gecesi AKP genel merkezini işgal girişimi davası sonuçlandı",
+      "ozet": "On beş Temmuz darbe girişimi sırasında Adalet ve Kalkınma Partisi genel merkezini ele geçirmeye çalışanlara yönelik açılan dava karara bağlandı. Mahkeme heyeti, aralarında iki binbaşının da bulunduğu dört sanık hakkında ağırlaştırılmış müebbet hapis cezasına hükmetti. Davada yargılanan diğer on bir sanık ise müebbet hapis cezası aldı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2016-haber-648272",
@@ -1359,10 +1529,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-komisyonunun-baskanlik-gorusmeleri-basladi-648272"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyeti Anayasası'nda değişiklik yapılmasına dair kanun teklifi",
+        "Türkiye Büyük Millet Meclisi Anayasa Komisyonu",
+        "Başkanlık sistemi"
+      ],
       "yayin": "2016-12-20T16:41:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa Komisyonunda Başkanlık Sistemi Görüşmeleri Başladı",
+      "ozet": "Türkiye Büyük Millet Meclisi Anayasa Komisyonu, başkanlık sistemine geçişi öngören ve Cumhurbaşkanına kapsamlı yetkiler tanıyan anayasa değişikliği teklifini gündemine aldı. Komisyon üyeleri, kanun teklifinin maddeleri üzerindeki değerlendirme sürecini resmen başlattı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2016-haber-648172",
@@ -1375,10 +1553,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/merkez-bankasi-faiz-kararini-acikladi-dolar-yukseldi-648172"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Para Politikası Kurulu",
+        "Döviz kuru"
+      ],
       "yayin": "2016-12-20T14:00:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Merkez Bankası faiz oranlarını sabit tutma kararı aldı",
+      "ozet": "Merkez Bankası yılın son Para Politikası Kurulu toplantısında faiz oranlarında değişikliğe gitmeme kararı verdi. Kurul tarafından yapılan açıklamada gelecek dönemdeki para politikası adımlarının enflasyon verileri doğrultusunda şekilleneceği belirtildi. Kararın kamuoyuna duyurulmasının ardından döviz piyasasında hareketlilik yaşandı ve dolar kuru yükseliş gösterdi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2015-haber-451162",
@@ -1391,10 +1576,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/materazzi-zicoyu-alt-etti-sampiyon-oldu-451162"
       },
-      "konular": [],
+      "konular": [
+        "Hindistan Süper Ligi",
+        "Marco Materazzi",
+        "Zico"
+      ],
       "yayin": "2015-12-20T18:42:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Hindistan Süper Lig şampiyonu Chennaiyin takımı oldu",
+      "ozet": "Üç ay süren Hindistan Süper Lig mücadelesi final karşılaşmasıyla sona erdi. Goa ekibiyle karşı karşıya gelen Chennaiyin, rakibini 3-2 mağlup ederek şampiyonluk kupasını kazandı.",
+      "kategori": "Spor"
     },
     {
       "id": "2015-haber-451024",
@@ -1407,10 +1599,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/eski-yunanistan-basbakani-papandreudan-cumhuriyete-destek-ziyareti-451024"
       },
-      "konular": [],
+      "konular": [
+        "Yorgo Papandreu",
+        "Cumhuriyet (gazete)",
+        "Can Dündar"
+      ],
       "yayin": "2015-12-20T14:10:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yorgo Papandreu'dan Cumhuriyet Gazetesi'ne dayanışma ziyareti",
+      "ozet": "Sosyalist Enternasyonal Başkanı ve Yunanistan eski Başbakanı Yorgo Papandreu, Cumhuriyet Gazetesi'ni ziyaret etti. Papandreu, MİT tırları ile ilgili haberleri nedeniyle tutuklanan gazetenin genel yayın yönetmeni Can Dündar ve Ankara temsilcisi Erdem Gül'e desteklerini iletti. Söz konusu isimlerin yirmi beş gündür cezaevinde bulunması üzerine gerçekleşen bu ziyaret, dayanışma mesajı taşıdı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Papandreou_handover_cropped.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Papandreou_handover_cropped.jpg",
+        "genislik": 404,
+        "yukseklik": 523,
+        "orijinalGenislik": 404,
+        "yazar": "Papandreou_Papademos_-_Ceremony_for_the_official_handover_-_11_November_2011_(2).jpg: Λουκάς Παπαδήμος Πρωθυπουργός της Ελλάδας derivative w",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Papandreou_handover_cropped.jpg",
+        "aciklama": "Τελετή παράδοσης-παραλαβής στο Μέγαρο Μαξίμου Μέγαρο Μαξίμου 11 Νοεμβρίου, 2011",
+        "konu": "Yorgo Papandreu"
+      }
     },
     {
       "id": "2014-haber-167887",
@@ -1423,10 +1635,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ecclestone-hakkinda-tazminat-davasi-acildi-167887"
       },
-      "konular": [],
+      "konular": [
+        "Bernie Ecclestone",
+        "BayernLB",
+        "Formula 1"
+      ],
       "yayin": "2014-12-20T15:27:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Bernie Ecclestone Hakkında Tazminat Davası Süreci Başladı",
+      "ozet": "Alman Bayern LB Bankası, Formula 1'in eski yöneticisi Bernie Ecclestone'a karşı hukuki bir adım attı. Banka yönetimi, söz konusu isim hakkında tazminat talebiyle dava açtığını duyurdu. Bu gelişme, taraflar arasındaki mali anlaşmazlıkların yargıya taşınmasıyla sonuçlandı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bernie_Ecclestone_2012_Bahrain_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bernie_Ecclestone_2012_Bahrain_%28cropped%29.jpg",
+        "genislik": 489,
+        "yukseklik": 589,
+        "orijinalGenislik": 489,
+        "yazar": "Ryan Bayona",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Bernie_Ecclestone_2012_Bahrain_(cropped).jpg",
+        "aciklama": "Bernie Ecclestone at the 2012 Bahrain Grand Prix.",
+        "konu": "Bernie Ecclestone"
+      }
     },
     {
       "id": "2014-haber-167655",
@@ -1439,10 +1671,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-danistaya-atadi-federasyondan-istifa-etti-167655"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Tenis Federasyonu",
+        "Osman Tural"
+      ],
       "yayin": "2014-12-20T10:30:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Tenis Federasyonu Başkanı Osman Tural görevinden ayrıldı",
+      "ozet": "Türkiye Tenis Federasyonu bünyesinde başkanlık görevini yürüten Osman Tural, görevini bıraktığını duyurdu. Danıştay üyeliğine atanmasının ardından federasyondaki görevinden istifa etme kararı aldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2013-haber-20735",
@@ -1455,10 +1693,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-ve-avrodan-tarihi-rekor-20735"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Döviz kuru",
+        "Ekonomi"
+      ],
       "yayin": "2013-12-20T10:05:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Döviz kurlarında yeni zirve seviyeleri görüldü",
+      "ozet": "Dolar kurundaki yukarı yönlü hareketlilik devam ederek 2,0870 Türk lirası seviyesine ulaştı ve yeni bir rekor kaydetti. Yaşanan bu yükselişin ardından Merkez Bankası, döviz satım ihalelerindeki en düşük tutarı artırma kararı aldı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/500px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 2448,
+        "yazar": "Vikiçizer",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "aciklama": "TC Merkez Bankası ön cephe",
+        "konu": "Türkiye Cumhuriyet Merkez Bankası"
+      }
     },
     {
       "id": "2013-haber-20771",
@@ -1471,10 +1729,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/zamana-protestoya-gelen-akplilere-ayakkabi-kutusu-20771"
       },
-      "konular": [],
+      "konular": [
+        "Zaman (gazete)",
+        "Adalet ve Kalkınma Partisi",
+        "Türkiye'de siyaset"
+      ],
       "yayin": "2013-12-20T10:31:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Zaman Gazetesi önündeki protestoda ayakkabı kutusu tepkisi",
+      "ozet": "Zaman gazetesi ve Gülen cemaatini protesto etmek amacıyla kurumun binası önüne gelen Adalet ve Kalkınma Partisi destekçilerine ayakkabı kutuları gösterildi. Söz konusu eylem sırasında yaşanan bu gelişme, protesto gösterisinin dikkat çeken detaylarından biri oldu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-391996",
@@ -1487,10 +1752,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/butce-mecliste-kabul-edildi-391996"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Devlet bütçesi",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2012-12-20T13:22:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "2013 Yılı Merkezi Yönetim Bütçe Kanunu Tasarısı Meclis'te Onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, 2013 yılına ait merkezi yönetim bütçe kanun tasarısını görüşerek kabul etti. Hazırlanan bütçe planlamasında giderlerin 404 milyar lira, gelirlerin ise 370,1 milyar lira seviyesinde gerçekleşmesi hedeflendi. Bu hesaplamalar doğrultusunda bütçe açığının 34 milyar lira olması öngörüldü.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2012-haber-391968",
@@ -1503,10 +1775,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chp-il-baskani-istifa-etti-391968"
       },
-      "konular": [],
+      "konular": [
+        "Cumhuriyet Halk Partisi",
+        "Diyarbakır",
+        "Siyaset"
+      ],
       "yayin": "2012-12-20T11:54:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhuriyet Halk Partisi Diyarbakır İl Başkanı görevinden ayrıldı",
+      "ozet": "Cumhuriyet Halk Partisi Diyarbakır İl Başkanı Haşim Özkoyuncu, yürüttüğü il başkanlığı görevini bıraktığını duyurdu. Özkoyuncu, parti içerisindeki mevcut görevinden istifa etme kararı aldı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-306702",
@@ -1519,10 +1798,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-rekora-kosuyor-306702"
       },
-      "konular": [],
+      "konular": [
+        "Dolar",
+        "Döviz kuru",
+        "İstanbul"
+      ],
       "yayin": "2011-12-20T08:06:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Dolar kurunda yükseliş eğilimi devam ediyor",
+      "ozet": "İstanbul serbest piyasasında güne hareketli başlayan dolar, 1,9020 lira seviyesine kadar yükseldi. Bu değer artışıyla birlikte döviz kuru, ekim ayının başında kaydedilen 1,9050 liralık zirve noktasına oldukça yaklaştı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2011-haber-306816",
@@ -1535,10 +1821,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanla-ilgili-40-turlu-dedikodu-var-306816"
       },
-      "konular": [],
+      "konular": [
+        "Abdüllatif Şener",
+        "Recep Tayyip Erdoğan",
+        "Siyaset"
+      ],
       "yayin": "2011-12-20T12:41:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Abdüllatif Şener'den Başbakan'ın Sağlık Durumuna İlişkin Açıklama",
+      "ozet": "Abdüllatif Şener, kamuoyunda Başbakan Recep Tayyip Erdoğan'ın sağlık durumu hakkında çok sayıda farklı söylentinin yayıldığını ifade etti. Şener, halk arasında fısıltı yoluyla dolaşan bu iddiaların çeşitliliğine dikkat çekerek konuya dair değerlendirmelerde bulundu.",
+      "kategori": "Siyaset"
     }
   ],
   "haberYillari": [
