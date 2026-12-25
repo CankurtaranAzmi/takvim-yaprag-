@@ -959,7 +959,7 @@
     "url": "https://tr.wikipedia.org/wiki/28_Aral%C4%B1k",
     "revid": 36577531
   },
-  "guncelleme": "2026-12-24T13:27:12.209Z",
+  "guncelleme": "2026-12-25T13:16:06.874Z",
   "haberler": [
     {
       "id": "2025-haber-2465291",
@@ -979,8 +979,8 @@
       "yayin": "2025-12-28T18:04:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Merkez Bankası 2026 Para Politikası Kurulu Takvimini Duyurdu",
-      "ozet": "Merkez Bankası, gelecek yıl içerisinde gerçekleştirilecek Para Politikası Kurulu toplantılarının tarihlerini ve raporların yayımlanma planını kamuoyuyla paylaştı. Kurumun belirlediği takvime göre yılın ilk faiz kararı ise ocak ayının yirmi ikinci gününde alınacak.",
+      "baslik": "Merkez Bankası 2026 yılı para politikası toplantı takvimini duyurdu",
+      "ozet": "Merkez Bankası, gelecek yıl içerisinde düzenlenecek Para Politikası Kurulu toplantılarının tarihlerini ve raporların yayımlanacağı dönemleri kamuoyuyla paylaştı. Kurumun belirlediği takvime göre yılın ilk faiz kararı ocak ayının yirmi ikinci gününde alınacak. Bu duyuru ile birlikte yıl boyunca gerçekleştirilecek tüm toplantıların planlaması netleşmiş oldu.",
       "kategori": "Ekonomi"
     },
     {
@@ -1088,17 +1088,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/yeni-asgari-ucret-sonrasi-fatih-portakal-erdogani-isaret-etti-yeni-2156688"
       },
-      "konular": [
-        "Asgari ücret",
-        "Recep Tayyip Erdoğan",
-        "Fatih Portakal"
-      ],
+      "konular": [],
       "yayin": "2023-12-28T13:15:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Asgari ücretin belirlenmesinin ardından siyasi değerlendirmeler yapıldı",
-      "ozet": "Yeni asgari ücret tutarının 17 bin 2 lira olarak duyurulmasının ardından gazeteci Fatih Portakal konuyla ilgili görüşlerini paylaştı. Portakal, Cumhurbaşkanı Recep Tayyip Erdoğan'ın süreçteki rolüne dikkat çekerek yeni adımlar atılabileceğine dair yorumlarda bulundu. Açıklanan rakam kamuoyunda geniş yer bulurken, bu gelişme üzerine farklı değerlendirmeler gündeme geldi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2156588",
@@ -1111,10 +1104,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dolarda-yeni-zirve-30-tlye-yaklasti-dolar-ve-euro-ne-kadar-oldu-28-2156588"
       },
-      "konular": [],
+      "konular": [
+        "Döviz kuru",
+        "Türk lirası",
+        "Ekonomi"
+      ],
       "yayin": "2023-12-28T10:36:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz kurlarında yükseliş eğilimi devam ediyor",
+      "ozet": "Türk lirası karşısında döviz birimleri değer kazanmaya devam etti. Dolar 29.43 seviyesine ulaşırken Euro ise 32.76 değerine yükselerek yeni bir zirve kaydetti. Günün başlangıcında piyasalarda gözlenen bu artış eğilimi dikkat çekti.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-2016269",
@@ -1281,15 +1281,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/masterchefte-elenen-belli-oldu-final-yaklasiyor-1711298"
       },
-      "konular": [
-        "MasterChef Türkiye"
-      ],
+      "konular": [],
       "yayin": "2019-12-28T09:29:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "MasterChef Türkiye Yarışmasında Eleme Heyecanı Yaşandı",
-      "ozet": "MasterChef programında Güzide, Alican ve Ekin isimli yarışmacılar elenmemek için mücadele etti. Şefler tarafından üç farklı aşamada değerlendirilen yarışmacılar arasından en düşük puanı alan kişi elendi. Büyük finalin pazar günü gerçekleşeceği yarışmada sona yaklaşılırken, elenen isim belli oldu.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1711402",
@@ -1613,17 +1608,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/odtulu-ogretim-uyelerine-sorusturma-acildi-mi-393796"
       },
-      "konular": [
-        "Orta Doğu Teknik Üniversitesi",
-        "Sezgin Tanrıkulu",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2012-12-28T10:46:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "ODTU ogretim uyeleri hakkindaki sorusturma iddialari meclise tasindi",
-      "ozet": "Cumhuriyet Halk Partisi İstanbul Milletvekili Sezgin Tanrıkulu, Orta Doğu Teknik Üniversitesi bünyesinde görev yapan öğretim üyeleri hakkında bir soruşturma başlatılıp başlatılmadığını öğrenmek amacıyla Başbakan Recep Tayyip Erdoğan'ın yanıtlaması istemiyle bir soru önergesi sundu. Söz konusu girişimiyle üniversite personelinin durumu hakkında resmi makamlardan bilgi talep etti.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2011-haber-308660",

@@ -1177,7 +1177,7 @@
     "url": "https://tr.wikipedia.org/wiki/31_Aral%C4%B1k",
     "revid": 36790725
   },
-  "guncelleme": "2026-12-24T13:27:13.306Z",
+  "guncelleme": "2026-12-25T13:16:08.221Z",
   "haberler": [
     {
       "id": "2025-haber-2466124",
@@ -1243,8 +1243,8 @@
       "yayin": "2024-12-31T10:26:00+03:00",
       "puan": 14,
       "durum": "elendi",
-      "baslik": "Kasım ayı dış ticaret açığında yüksek artış gerçekleşti",
-      "ozet": "Dış ticarette kasım ayı verileri açıklandı. İhracat ve ithalat dengesindeki makasın açılmasıyla birlikte ticaret açığı 7,5 milyar doların üzerine çıktı. Enerji ve altın kalemleri dışarıda bırakıldığında da dış ticaret dengesinde önemli değişimler gözlemlendi.",
+      "baslik": "Kasım ayında dış ticaret açığı beklentilerin üzerinde gerçekleşti",
+      "ozet": "Kasım ayı verilerine göre dış ticaret açığı 7,5 milyar dolar seviyesini geride bıraktı. İhracat ve ithalat rakamları arasındaki makasın açıldığı bu süreçte, enerji ve altın kalemleri dışındaki ticari faaliyetlerde de kayda değer değişimler gözlemlendi.",
       "kategori": "Ekonomi"
     },
     {
@@ -1339,10 +1339,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/trabzonspor-2022de-sampiyonluk-hasretini-sonlandirdi-2017175"
       },
-      "konular": [],
+      "konular": [
+        "Trabzonspor",
+        "Süper Lig"
+      ],
       "yayin": "2022-12-31T11:23:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Trabzonspor uzun süren şampiyonluk bekleyişini noktaladı",
+      "ozet": "Trabzonspor futbol takımı, otuz yedi sezonluk aranın ardından lig şampiyonluğuna ulaşarak taraftarlarının bekleyişini sona erdirdi. Bordo mavili ekip, başarılı geçen yılı Süper Kupa zaferiyle taçlandırarak müzesine bir kupa daha ekledi.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2022-haber-2017176",
@@ -1363,7 +1370,7 @@
       "yayin": "2022-12-31T11:24:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Yatırım araçlarında haftalık kazanç tablosu belli oldu",
+      "baslik": "Yatırım araçlarında haftalık kazanç oranları belli oldu",
       "ozet": "Haftalık piyasa verilerine göre borsa, altın ve dolar yatırımcısına getiri sağladı. Borsa İstanbul bünyesindeki BIST 100 endeksi ise haftalık işlemleri yüzde 1 oranında artışla kapattı.",
       "kategori": "Ekonomi"
     },
@@ -1432,8 +1439,8 @@
       "yayin": "2020-12-31T09:19:00+03:00",
       "puan": 11,
       "durum": "yazildi",
-      "baslik": "Bitcoin yılın son gününde yeni bir fiyat rekoruna ulaştı",
-      "ozet": "Yıl boyu değer kazanan Bitcoin, 29 bin dolar sınırını geride bırakarak rekor seviyeye ulaştı. Yılın son ayında yüzde 50 oranında artış gösteren kripto para birimi, genel toplamda yıllık bazda yüzde 300 oranında değer kazandı.",
+      "baslik": "Bitcoin yılın son gününde değerini artırarak yeni bir zirveye ulaştı",
+      "ozet": "Kripto para piyasasının önde gelen birimi Bitcoin, yılın son gününde yükseliş eğilimini koruyarak 29 bin dolar sınırını geçti. Söz konusu varlık, Aralık ayı içerisinde yüzde 50 oranında değer kazanırken, yıl genelindeki toplam artış oranı yüzde 300 seviyesine ulaştı.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/960px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
@@ -1586,8 +1593,8 @@
       "yayin": "2018-12-31T23:18:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Türk Basketbolu Uluslararası Arenada İki Kupa Kazandı",
-      "ozet": "Basketbol branşında Türkiye adına mücadele eden takımlar, geride bırakılan yıl içerisinde katıldıkları uluslararası turnuvalarda başarılı sonuçlar aldı. Türk basketbolu, yıl boyunca düzenlenen organizasyonlarda iki ayrı şampiyonluk başarısına ulaştı.",
+      "baslik": "Türk basketbolu 2018 yılında iki uluslararası kupa kazandı",
+      "ozet": "Türkiye basketbol camiası, geride kalan yıl içerisinde katıldığı uluslararası turnuvalarda önemli bir başarıya imza attı. Milli takımlar ve kulüpler düzeyinde sergilenen performanslar sonucunda toplam iki şampiyonluk elde edildi. Bu sonuçlar, Türk basketbolunun küresel arenadaki rekabet gücünü bir kez daha ortaya koydu.",
       "kategori": "Spor"
     },
     {
@@ -1733,15 +1740,28 @@
       },
       "konular": [
         "Recep Tayyip Erdoğan",
-        "Suudi Arabistan",
-        "Kabe"
+        "Kabe",
+        "Suudi Arabistan"
       ],
       "yayin": "2015-12-31T13:13:00+03:00",
       "puan": 12,
-      "durum": "elendi",
+      "durum": "yazildi",
       "baslik": "Cumhurbaşkanı Erdoğan Suudi Arabistan ziyaretinde umre yaptı",
-      "ozet": "Resmi temaslarda bulunmak amacıyla Suudi Arabistan'a giden Cumhurbaşkanı Recep Tayyip Erdoğan, ziyaret programı kapsamında umre ibadetini gerçekleştirdi. Suudi Arabistan Kralı'nın özel izniyle Kabe'nin kapısı Erdoğan için açıldı ve Cumhurbaşkanı burada ibadet etme imkanı buldu.",
-      "kategori": "Siyaset"
+      "ozet": "Resmi temaslarda bulunmak amacıyla Suudi Arabistan'a giden Cumhurbaşkanı Recep Tayyip Erdoğan, burada umre ibadetini gerçekleştirdi. Ziyaret kapsamında kendisine özel bir ayrıcalık tanınarak Kabe'nin kapısı açıldı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2015-haber-456569",
@@ -1895,14 +1915,14 @@
         "url": "https://www.cumhuriyet.com.tr/haber/rekor-ikramiye-bugun-sahibini-buluyor-394438"
       },
       "konular": [
-        "Milli Piyango",
+        "Milli Piyango İdaresi",
         "Piyango"
       ],
       "yayin": "2012-12-31T12:33:00+03:00",
       "puan": 7,
       "durum": "elendi",
       "baslik": "Milli Piyango yılbaşı çekilişinde büyük ikramiye heyecanı",
-      "ozet": "Milli Piyango idaresi tarafından gerçekleştirilen yılbaşı özel çekilişi için hazırlıklar tamamlandı. Toplam kırk beş milyon liralık büyük ödülün kime çıkacağı merakla beklenirken vatandaşlar sonuçlara odaklandı. Çekiliş süreci ile birlikte kazanan numaraların belirlenmesi için geri sayım başladı.",
+      "ozet": "Milli Piyango yılbaşı özel çekilişi kapsamında belirlenen 45 milyon liralık büyük ödülün kime çıkacağı merakla bekleniyordu. Vatandaşların yoğun ilgi gösterdiği çekiliş süreciyle birlikte büyük ikramiyenin talihlisini bulması için geri sayım tamamlandı.",
       "kategori": "Toplum"
     },
     {
@@ -1941,14 +1961,13 @@
       },
       "konular": [
         "Demokratik Sol Parti",
-        "Seyit Tosun",
-        "Siyaset"
+        "Gençlik kolları"
       ],
       "yayin": "2011-12-31T12:06:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Demokratik Sol Parti Gençlik Kollarında Toplu İstifa Kararı",
-      "ozet": "Demokratik Sol Parti Gençlik Kolları Genel Başkanı Seyit Tosun ve Merkez Yürütme Kurulu üyeleri görevlerinden ayrıldıklarını duyurdu. Bu istifa kararına çeşitli illerdeki gençlik kolları başkanları ile yönetim kurulu üyeleri de katıldı. Parti bünyesinde yaşanan bu ayrılıklar geniş bir katılımla gerçekleşti.",
+      "baslik": "Demokratik Sol Parti Gençlik Kollarında Toplu İstifa",
+      "ozet": "Demokratik Sol Parti bünyesinde görev yapan Gençlik Kolları Genel Başkanı Seyit Tosun ve Merkez Yürütme Kurulu üyeleri görevlerinden ayrıldıklarını duyurdu. Söz konusu istifa kararına çeşitli illerdeki gençlik kolları başkanları ile yönetim kurulu üyeleri de katıldı. Parti teşkilatının gençlik kanadında yaşanan bu ayrılıklar geniş çaplı bir hareketlilik oluşturdu.",
       "kategori": "Siyaset"
     },
     {

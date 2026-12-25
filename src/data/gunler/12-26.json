@@ -3924,7 +3924,7 @@
     "url": "https://tr.wikipedia.org/wiki/26_Aral%C4%B1k",
     "revid": 38772900
   },
-  "guncelleme": "2026-12-24T13:27:11.489Z",
+  "guncelleme": "2026-12-25T13:16:05.950Z",
   "haberler": [
     {
       "id": "2025-haber-2464646",
@@ -4104,7 +4104,7 @@
       "puan": 9,
       "durum": "yazildi",
       "baslik": "FIFA Kadınlar Dünya Kupası'nda Filistinli Hakem Görev Alacak",
-      "ozet": "Avustralya ve Yeni Zelanda'nın ev sahipliğinde gerçekleştirilecek olan FIFA Kadınlar Dünya Kupası'nda önemli bir gelişme yaşandı. Turnuvada düdük çalacak isimler arasında yer alan Filistinli hakem Heba Saadia, bu organizasyonda görev yapan ilk Filistinli hakem olarak tarihe geçti. Söz konusu atama, turnuva tarihinde bir ilk olma özelliği taşıyor.",
+      "ozet": "Avustralya ve Yeni Zelanda'nın ev sahipliğinde gerçekleştirilecek olan FIFA Kadınlar Dünya Kupası'nda önemli bir gelişme yaşandı. Turnuvada düdük çalacak isimler arasında yer alan Filistinli hakem Heba Saadia, bu organizasyonda görev yapan ilk Filistinli hakem olma unvanını kazandı. Söz konusu atama, turnuva tarihinde bir ilk olarak kayıtlara geçti.",
       "kategori": "Spor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Malang_Diedhiou.jpg",
@@ -4131,17 +4131,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/chpli-tekinden-erdogana-tebrik-samimiyse-derhal-doviz-garantili-projeleri-cevirmeli-1895509"
       },
-      "konular": [
-        "Gürsel Tekin",
-        "Recep Tayyip Erdoğan",
-        "Cumhuriyet Halk Partisi"
-      ],
+      "konular": [],
       "yayin": "2021-12-26T11:16:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Gürsel Tekin'den döviz garantili projeler için çağrı",
-      "ozet": "Cumhuriyet Halk Partisi İstanbul Milletvekili Gürsel Tekin, Cumhurbaşkanı Recep Tayyip Erdoğan'a yönelik açıklamalarda bulundu. Tekin, döviz garantisi verilen projelerin Türk lirasına çevrilmesi gerektiğini ifade etti. Bu adımın atılması durumunda atılan adımların samimi bulunacağını belirtti.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1801527",
@@ -4154,30 +4147,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/prof-dr-ovgun-ahmet-ercan-istanbul-depreminin-buyuklugu-64-olacak-1801527"
       },
-      "konular": [
-        "Marmara Depremi",
-        "Övgün Ahmet Ercan",
-        "Sismoloji"
-      ],
+      "konular": [],
       "yayin": "2020-12-26T08:49:00+03:00",
       "puan": 8,
-      "durum": "yazildi",
-      "baslik": "Prof. Dr. Ahmet Ercan Marmara Depremi İçin Tahminini Açıkladı",
-      "ozet": "Jeofizik Yüksek Mühendisi Prof. Dr. Övgün Ahmet Ercan, Marmara bölgesindeki sismik hareketliliğe dair değerlendirmelerde bulundu. Bölgede yaklaşık otuz yıllık periyotlarla 6.2 büyüklüğünde sarsıntılar meydana geldiğini ifade eden Ercan, beklenen İstanbul depreminin şiddetinin 6.4 seviyesinde olacağını öngördüğünü belirtti.",
-      "kategori": "Bilim",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Izmit_eart3.jpg",
-        "genislik": 640,
-        "yukseklik": 480,
-        "orijinalGenislik": 640,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Izmit_eart3.jpg",
-        "aciklama": null,
-        "konu": "Marmara Depremi"
-      }
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1801673",
@@ -4353,17 +4326,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/akpli-baskandan-skandal-paylasim-hilafetin-geldigini-ilan-etti-893669"
       },
-      "konular": [
-        "Teşvikiye",
-        "Bülent Gültekin",
-        "Hilafet"
-      ],
+      "konular": [],
       "yayin": "2017-12-26T15:22:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Teşvikiye Belde Başkanı'nın hilafet konulu sosyal medya paylaşımı",
-      "ozet": "Teşvikiye Belde Başkanı Bülent Gültekin, sosyal medya hesabı üzerinden yaptığı bir paylaşımda hilafetin geri geldiğini ifade etti. Cumhurbaşkanı Recep Tayyip Erdoğan'ın Sudan ziyaretiyle ilgili bir afişi kullanan Gültekin, bu paylaşımıyla kamuoyunda tartışmalara yol açtı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-650938",
@@ -4471,10 +4437,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/depreme-dayaniksiz-denilen-bina-dinamitle-yikilmayinca-bakan-alandan-ayrildi-454304"
       },
-      "konular": [],
+      "konular": [
+        "Kentsel dönüşüm",
+        "Maltepe",
+        "İstanbul"
+      ],
       "yayin": "2015-12-26T13:20:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Maltepe'deki kentsel dönüşüm yıkımında teknik aksaklık yaşandı",
+      "ozet": "Maltepe'de depreme karşı güvenli olmadığı gerekçesiyle yıkılması planlanan bir sitedeki blok, gerçekleştirilen dinamitli patlatma işlemine rağmen ayakta kaldı. Yıkım alanına gelen yetkili bakan, işlemin başarısız olması üzerine bölgeden ayrıldı. Bölge sakinleri ise binaların sağlam olduğunu savunarak yıkım kararına tepki gösterdi.",
+      "kategori": "Toplum"
     },
     {
       "id": "2014-haber-173873",
@@ -4496,7 +4469,7 @@
       "puan": 7,
       "durum": "yazildi",
       "baslik": "Malezya'daki sel felaketi sırasında başbakanın golf oynaması tepki çekti",
-      "ozet": "Malezya son otuz yılın en şiddetli sel felaketiyle mücadele ederken yüz binden fazla vatandaş yaşadıkları yerleri terk etmek durumunda kaldı. Bu zorlu süreçte Başbakan Najib Razak'ın Amerika Birleşik Devletleri Başkanı Barack Obama ile golf oynadığı anlara ait fotoğrafların basına yansıması kamuoyunda tartışmalara yol açtı. Ülke genelinde büyük bir afet yaşanırken yöneticilerin bu tutumu eleştirilerin odağı haline geldi.",
+      "ozet": "Malezya son otuz yılın en şiddetli sel felaketiyle mücadele ederken yüz binden fazla vatandaş yaşadıkları yerleri terk etmek durumunda kaldı. Bu zorlu süreçte Başbakan Najib Razak'ın Amerika Birleşik Devletleri Başkanı Barack Obama ile golf oynadığı anlara ait fotoğraflar kamuoyunda geniş yankı uyandırdı. Ülke genelinde yaşanan büyük çaplı tahliye çalışmaları sürerken ortaya çıkan bu görüntüler eleştirilere neden oldu.",
       "kategori": "Afet",
       "gorsel": null
     },
@@ -4519,8 +4492,8 @@
       "yayin": "2014-12-26T16:53:00+03:00",
       "puan": 7,
       "durum": "yazildi",
-      "baslik": "Lionel Messi Avrupa liglerinin en golcü ismi olmayı hedefliyor",
-      "ozet": "Barcelona forması giyen Arjantinli futbolcu Lionel Messi, kariyerindeki yeni hedeflerini açıkladı. Başarılı oyuncu, Avrupa'nın önde gelen futbol liglerinde en çok gol atan isim olmayı amaçladığını belirtti.",
+      "baslik": "Lionel Messi Avrupa liglerinde gol rekorunu hedefliyor",
+      "ozet": "Barcelona forması giyen Arjantinli futbolcu Lionel Messi, kariyerine yeni başarılar eklemek için çalışmalarını sürdürüyor. Başarılı oyuncu, Avrupa liglerinde mücadele eden futbolcular arasında en fazla gol atan isim olmayı amaçladığını belirtti.",
       "kategori": "Spor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
@@ -4570,17 +4543,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolardan-tarihi-rekor-22761"
       },
-      "konular": [
-        "Dolar",
-        "Türk lirası",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2013-12-26T11:47:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Dolar kurunda yeni zirve seviyesi kaydedildi",
-      "ozet": "Döviz piyasalarında hareketli saatler yaşandı. Amerikan doları değer kazanarak 2,10 Türk lirası sınırını geçti ve o güne kadarki en yüksek seviyesine ulaştı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-393268",
@@ -4668,10 +4634,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskanligi-kultur-sanat-buyuk-odulleri-sahiplerini-buldu-308246"
       },
-      "konular": [],
+      "konular": [
+        "Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri",
+        "Sezai Karakoç",
+        "Çankaya Köşkü"
+      ],
       "yayin": "2011-12-26T12:53:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri Sahiplerine Teslim Edildi",
+      "ozet": "Çankaya Köşkünde gerçekleştirilen törenle Kültür ve Sanat Büyük Ödülleri sahiplerini buldu. Edebiyat alanında ödüle layık görülen şair Sezai Karakoç törene katılım sağlamazken, ödülünü ilk kez kabul eden sanatçılar arasında duygusal anlar yaşandı. Etkinlikte ödül alan isimlerin heyecanı dikkat çekti.",
+      "kategori": "Sanat",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Turkey._Ankara._Palace_of_Attaturk_%28i.e.%2C_Ataturk%29_LOC_matpc.16728_%28Colourised%29.jpg/960px-Turkey._Ankara._Palace_of_Attaturk_%28i.e.%2C_Ataturk%29_LOC_matpc.16728_%28Colourised%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Turkey._Ankara._Palace_of_Attaturk_%28i.e.%2C_Ataturk%29_LOC_matpc.16728_%28Colourised%29.jpg/500px-Turkey._Ankara._Palace_of_Attaturk_%28i.e.%2C_Ataturk%29_LOC_matpc.16728_%28Colourised%29.jpg",
+        "genislik": 960,
+        "yukseklik": 725,
+        "orijinalGenislik": 3932,
+        "yazar": "Gargarapalvin",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Turkey._Ankara._Palace_of_Attaturk_(i.e.,_Ataturk)_LOC_matpc.16728_(Colourised).jpg",
+        "aciklama": "This photograph is a colourised version of another file uploaded to Commons. Because the process was completed by using artificial intelligence technology, the colours may not reflect the real.",
+        "konu": "Çankaya Köşkü"
+      }
     }
   ],
   "haberYillari": [

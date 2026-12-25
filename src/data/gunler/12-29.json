@@ -871,7 +871,7 @@
     "url": "https://tr.wikipedia.org/wiki/29_Aral%C4%B1k",
     "revid": 37136829
   },
-  "guncelleme": "2026-12-24T13:27:12.577Z",
+  "guncelleme": "2026-12-25T13:16:07.299Z",
   "haberler": [
     {
       "id": "2025-haber-2465536",
@@ -892,8 +892,8 @@
       "yayin": "2025-12-29T15:46:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Uluslararası bankadan altın piyasasına yönelik yeni fiyat tahmini",
-      "ozet": "UBS, altın piyasasına dair öngörülerini yeniden değerlendirdi. Kurum tarafından yapılan açıklamada, dünyadaki siyasi gerilimlerin ve yatırımcıların güvenli liman arayışlarının altın fiyatları üzerinde yükseliş yönlü bir etki oluşturabileceği belirtildi.",
+      "baslik": "UBS altın fiyatlarına yönelik yeni beklentilerini paylaştı",
+      "ozet": "Küresel yatırım bankası UBS, altın piyasasına dair öngörülerini revize etti. Banka yetkilileri, dünyadaki jeopolitik gerilimlerin artması ve yatırımcıların güvenli liman arayışına girmesi nedeniyle altın fiyatlarında yükseliş beklendiğini ifade etti.",
       "kategori": "Ekonomi"
     },
     {
@@ -1182,7 +1182,7 @@
       "yayin": "2019-12-29T11:24:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Galatasaray'da ligin ilk yarısının ardından ara verildi",
+      "baslik": "Galatasaray'da ligin ilk yarısı galibiyetle tamamlandı",
       "ozet": "Süper Lig'in on yedinci haftasında Antalyaspor ile karşılaşan Galatasaray, rakibini beş golle mağlup etti. Bu müsabakanın ardından sarı kırmızılı ekipte devre arası tatili resmen başladı.",
       "kategori": "Spor"
     },
@@ -1228,8 +1228,8 @@
       "yayin": "2018-12-29T13:35:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Milli Atlet Erdoğan Dulda İçin Veda Töreni Düzenlendi",
-      "ozet": "Katıldığı 83. Büyük Atatürk Koşusu esnasında aniden fenalaşarak hayatını kaybeden eski master milli sporcu Erdoğan Dulda için anma programı gerçekleştirildi. Türkiye Atletizm Federasyonu merkezinde düzenlenen törenle, 91 yaşında vefat eden sporcu son yolculuğuna uğurlandı. Camianın önemli isimlerinden biri olan Dulda'nın kaybı, spor dünyasında üzüntüyle karşılandı.",
+      "baslik": "Milli atlet Erdoğan Dulda için anma töreni düzenlendi",
+      "ozet": "Büyük Atatürk Koşusu esnasında fenalaşarak hayatını kaybeden eski master milli atlet Erdoğan Dulda adına Türkiye Atletizm Federasyonu merkezinde bir uğurlama töreni gerçekleştirildi. Doksan bir yaşında yaşamını yitiren sporcunun vefatı, atletizm camiasında üzüntüyle karşılandı.",
       "kategori": "Spor"
     },
     {
@@ -1510,10 +1510,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolardan-yeni-rekor-309006"
       },
-      "konular": [],
+      "konular": [
+        "Dolar",
+        "Döviz kuru",
+        "İstanbul"
+      ],
       "yayin": "2011-12-29T17:17:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İstanbul serbest piyasasında dolar kuru yükselişini sürdürdü",
+      "ozet": "İstanbul serbest piyasasında işlem gören Amerikan doları değer kazanarak 1,9230 lira seviyesine ulaştı. Döviz piyasasında yaşanan bu hareketlilik sonucunda dolar yeni bir zirve noktasına çıktı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2011-haber-309056",

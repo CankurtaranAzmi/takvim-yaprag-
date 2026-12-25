@@ -1034,7 +1034,7 @@
     "url": "https://tr.wikipedia.org/wiki/25_Aral%C4%B1k",
     "revid": 36578641
   },
-  "guncelleme": "2026-12-24T13:27:11.115Z",
+  "guncelleme": "2026-12-25T13:16:05.481Z",
   "haberler": [
     {
       "id": "2025-haber-2464606",
@@ -1050,13 +1050,13 @@
       "konular": [
         "İstanbul İl Milli Eğitim Müdürlüğü",
         "Laiklik",
-        "Eğitim politikası"
+        "Türkiye'de eğitim"
       ],
       "yayin": "2025-12-25T23:00:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Lise öğrencilerinin cuma namazına yönlendirilmesi kararına yargı yolu",
-      "ozet": "İstanbul İl Milli Eğitim Müdürlüğü tarafından lise öğrencilerinin cuma namazına katılımı için kolaylık sağlanması amacıyla gönderilen talimat yazısı hukuki sürece taşındı. Laiklik Meclisi temsilcisi tarafından yapılan şikayet üzerine savcılık soruşturma talebinde bulunmuş ancak valilik makamı buna izin vermemişti. Valiliğin soruşturma izni vermeyen kararına karşı dava açıldı.",
+      "baslik": "Okullarda cuma namazı düzenlemesiyle ilgili valilik kararına yargı yolu",
+      "ozet": "İstanbul İl Milli Eğitim Müdürlüğü tarafından lise öğrencilerinin cuma namazına katılımını kolaylaştırmak amacıyla ilçe müdürlüklerine gönderilen talimat yazısı hukuki sürece taşındı. Söz konusu uygulama hakkında Laiklik Meclisi temsilcisi tarafından yapılan şikayet üzerine savcılık soruşturma talebinde bulundu. Valilik makamının soruşturma izni vermemesi üzerine, bu kararın iptali için dava açıldı.",
       "kategori": "Siyaset",
       "gorsel": null
     },
@@ -1117,10 +1117,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/son-dakika-merkez-bankasinin-2025-programi-belli-oldu-toplanti-2282899"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Para Politikası Kurulu"
+      ],
       "yayin": "2024-12-25T21:28:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Cumhuriyet Merkez Bankası 2025 Yılı Toplantı Takvimini Açıkladı",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası, gelecek yıl gerçekleştirilecek Para Politikası Kurulu toplantılarının sayısını güncelledi. Kurum tarafından yapılan açıklamada, 2025 yılı içerisinde toplam sekiz toplantı düzenleneceği bilgisi paylaşıldı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2155679",
@@ -1169,17 +1175,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/asgari-ucreti-erdogan-mi-aciklayacak-o-tarihe-dikkat-cekildi-2155582"
       },
-      "konular": [
-        "Asgari ücret",
-        "Recep Tayyip Erdoğan",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2023-12-25T15:30:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "2024 yılı asgari ücret belirleme sürecinde gözler açıklama tarihine çevrildi",
-      "ozet": "Milyonlarca çalışanı yakından ilgilendiren yeni asgari ücretin belirlenmesi için kritik bir sürece girildi. Önümüzdeki yıl uygulanacak olan maaş miktarının ne zaman duyurulacağı merak konusu olurken, konuyla ilgili resmi açıklamanın Cumhurbaşkanı Recep Tayyip Erdoğan tarafından yapılması bekleniyor. Kamuoyu, ücretin netleşeceği tarihle ilgili gelişmeleri yakından takip ediyor.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2015181",
@@ -1395,7 +1394,7 @@
       "puan": 8,
       "durum": "elendi",
       "baslik": "SSK ve BAĞKUR emeklilerine seyyanen zam düzenlemesi kabul edildi",
-      "ozet": "Meclis Genel Kurulu, SSK ve BAĞKUR emeklilerinin aylıklarına ocak ayından itibaren 100 lira seyyanen artış yapılmasını içeren yasa teklifini onayladı. Söz konusu düzenlemenin de dahil olduğu dokuz maddelik hükümet tasarısının kalan kısımları üzerindeki görüşmeler ise devam etti.",
+      "ozet": "Meclis Genel Kurulu, SSK ve BAĞKUR emeklilerinin aylıklarına ocak ayından itibaren 100 lira seyyanen artış yapılmasını içeren yasal düzenlemeyi onayladı. Söz konusu değişikliğin de dahil olduğu dokuz maddelik hükümet tasarısının kalan kısımları üzerindeki görüşmeler ise devam etti.",
       "kategori": "Ekonomi"
     },
     {
