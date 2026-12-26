@@ -959,7 +959,7 @@
     "url": "https://tr.wikipedia.org/wiki/28_Aral%C4%B1k",
     "revid": 36577531
   },
-  "guncelleme": "2026-12-25T13:16:06.874Z",
+  "guncelleme": "2026-12-26T12:36:49.849Z",
   "haberler": [
     {
       "id": "2025-haber-2465291",
@@ -1088,10 +1088,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/yeni-asgari-ucret-sonrasi-fatih-portakal-erdogani-isaret-etti-yeni-2156688"
       },
-      "konular": [],
+      "konular": [
+        "Asgari ücret",
+        "Recep Tayyip Erdoğan",
+        "Fatih Portakal"
+      ],
       "yayin": "2023-12-28T13:15:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Asgari ücretin belirlenmesinin ardından siyasi değerlendirmeler yapıldı",
+      "ozet": "Yeni asgari ücret tutarının 17 bin 2 lira olarak duyurulmasının ardından gazeteci Fatih Portakal konuyla ilgili görüşlerini paylaştı. Portakal, Cumhurbaşkanı Recep Tayyip Erdoğan'ın süreçteki rolüne dikkat çekerek yeni adımlar atılabileceğine dair yorumlarda bulundu. Açıklanan rakam kamuoyunda geniş yer bulurken, bu gelişme üzerine farklı değerlendirmeler gündeme geldi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2156588",
@@ -1113,7 +1120,7 @@
       "puan": 12,
       "durum": "elendi",
       "baslik": "Döviz kurlarında yükseliş eğilimi devam ediyor",
-      "ozet": "Türk lirası karşısında döviz birimleri değer kazanmaya devam etti. Dolar 29.43 seviyesine ulaşırken Euro ise 32.76 değerine yükselerek yeni bir zirve kaydetti. Günün başlangıcında piyasalarda gözlenen bu artış eğilimi dikkat çekti.",
+      "ozet": "Türk lirası karşısında döviz birimleri değer kazanmaya devam etti. Dolar 29.43 seviyesine ulaşırken Euro ise 32.76 değerine yükselerek yeni bir zirve kaydetti. Piyasalardaki bu hareketlilik günün erken saatlerinde gözlemlendi.",
       "kategori": "Ekonomi"
     },
     {
@@ -1281,10 +1288,15 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/masterchefte-elenen-belli-oldu-final-yaklasiyor-1711298"
       },
-      "konular": [],
+      "konular": [
+        "MasterChef Türkiye"
+      ],
       "yayin": "2019-12-28T09:29:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "MasterChef Türkiye Yarışmasında Bir İsim Daha Elendi",
+      "ozet": "Yarışmanın finaline kısa bir süre kala düzenlenen eleme gecesinde Güzide, Alican ve Ekin karşı karşıya geldi. Şefler tarafından belirlenen üç farklı yemeği hazırlayan yarışmacılar, jüriden aldıkları puanlara göre değerlendirildi. Üç aşamalı oyunun sonunda en düşük puanı toplayan yarışmacı programa veda etti. Büyük finalin galibi ise pazar günü gerçekleştirilecek yayınla belli olacak.",
+      "kategori": "Sanat"
     },
     {
       "id": "2019-haber-1711402",
@@ -1593,8 +1605,8 @@
       "yayin": "2012-12-28T11:41:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "Üniversitelerin Özerkliği Üzerine Siyasi Tartışma",
-      "ozet": "Cumhuriyet Halk Partisi Grup Başkanvekili Emine Ülker Tarhan, üniversite kurumlarının hükümetin tasarrufunda olmadığını ifade etti. Tarhan, gençlerin fikirlerini ifade etme ve düşünce özgürlüğü konularında siyasi otoritenin belirleyici bir rol üstlenemeyeceğini savundu.",
+      "baslik": "Emine Ülker Tarhan'dan üniversite yönetimi üzerine açıklama",
+      "ozet": "Cumhuriyet Halk Partisi Grup Başkanvekili Emine Ülker Tarhan, üniversitelerin herhangi bir siyasi liderin mülkiyetinde olmadığını ifade etti. Tarhan, gençlerin fikirlerini ifade etme ve düşünce özgürlüğü konularında Başbakan'ın bir belirleyici olamayacağını vurguladı. Üniversitelerin özerk yapısına dikkat çeken Tarhan, bu kurumların yönetim anlayışına yönelik eleştirilerini dile getirdi.",
       "kategori": "Siyaset"
     },
     {
@@ -1608,10 +1620,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/odtulu-ogretim-uyelerine-sorusturma-acildi-mi-393796"
       },
-      "konular": [],
+      "konular": [
+        "Orta Doğu Teknik Üniversitesi",
+        "Sezgin Tanrıkulu",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2012-12-28T10:46:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "ODTÜ öğretim üyeleri hakkında soruşturma iddiaları meclise taşındı",
+      "ozet": "Cumhuriyet Halk Partisi İstanbul Milletvekili Sezgin Tanrıkulu, Orta Doğu Teknik Üniversitesi bünyesinde görev yapan öğretim üyelerine yönelik bir soruşturma başlatılıp başlatılmadığını öğrenmek amacıyla Başbakan Recep Tayyip Erdoğan'ın yanıtlaması istemiyle bir soru önergesi sundu. Söz konusu girişimin detayları ve gerekçeleri hakkında resmi makamlardan açıklama talep edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-308660",

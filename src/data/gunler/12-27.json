@@ -1256,7 +1256,7 @@
     "url": "https://tr.wikipedia.org/wiki/27_Aral%C4%B1k",
     "revid": 36255212
   },
-  "guncelleme": "2026-12-25T13:16:06.409Z",
+  "guncelleme": "2026-12-26T12:36:49.482Z",
   "haberler": [
     {
       "id": "2025-haber-2464908",
@@ -1315,10 +1315,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/deva-partisinde-deprem-partinin-kurucularindan-yeneroglu-istifa-etti-2283432"
       },
-      "konular": [],
+      "konular": [
+        "Mustafa Yeneroğlu",
+        "DEVA Partisi",
+        "Siyaset"
+      ],
       "yayin": "2024-12-27T12:36:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "DEVA Partisi kurucusu Mustafa Yeneroğlu görevinden ayrıldı",
+      "ozet": "DEVA Partisi kurucularından ve İstanbul milletvekili olan Mustafa Yeneroğlu, partisinden istifa ettiğini duyurdu. Siyasi partiler arasında yürütülen çatı oluşum görüşmelerinin devam ettiği bir dönemde gerçekleşen bu ayrılıkta Yeneroğlu, mevcut sorunların kronik bir hal aldığını ifade etti. Milletvekili, parti içindeki işleyişe yönelik eleştirileriyle dikkat çeken bir karara imza attı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2023-haber-2156183",
@@ -1333,14 +1340,14 @@
       },
       "konular": [
         "Döviz kuru",
-        "Türk lirası",
+        "Türkiye Cumhuriyet Merkez Bankası",
         "Ekonomi"
       ],
       "yayin": "2023-12-27T09:45:00+03:00",
       "puan": 15,
       "durum": "elendi",
-      "baslik": "Döviz piyasalarında dolar ve euro değer kazanmaya devam ediyor",
-      "ozet": "Küresel piyasalarda işlem hacminin düşük olduğu bir dönemde dolar ve euro Türk lirası karşısında yükseliş gösterdi. Dolar 29.36 seviyesine ulaşırken euro ise 32.46 civarında işlem gördü. Yatırımcılar ve piyasa takipçileri hafta sonuna kadar yayımlanması beklenen para ve kur politikası raporuna odaklandı.",
+      "baslik": "Döviz piyasasında Dolar ve Euro fiyatlarında hareketlilik gözlendi",
+      "ozet": "Küresel piyasalarda işlem hacimlerinin düşük olduğu bir dönemde döviz kurlarında artış yaşandı. Dolar Türk Lirası karşısında değer kazanarak 29.36 seviyesine ulaşırken Euro ise 32.46 düzeyinde işlem gördü. Yatırımcılar ve piyasa takipçileri hafta sonuna kadar yayımlanması öngörülen para ve kur politikası raporunu beklemeye başladı.",
       "kategori": "Ekonomi"
     },
     {
@@ -1482,30 +1489,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kitle-imha-silahlari-ve-dernek-duzenlemelerine-iliskin-kanun-teklifi-tbmmde-kabul-edildi-1801729"
       },
-      "konular": [
-        "Türkiye Büyük Millet Meclisi",
-        "Kitle imha silahı",
-        "Dernek"
-      ],
+      "konular": [],
       "yayin": "2020-12-27T02:16:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Kitle imha silahları ve dernek düzenlemeleri yasalaştı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, kitle imha silahlarının yayılmasını engellemeye yönelik tedbirleri ve derneklerin işleyişine dair yeni kuralları içeren kanun teklifini görüştü. Yapılan oylama sonucunda teklif, milletvekillerinin çoğunluğunun desteğiyle kabul edilerek yasalaştı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Weapons_of_Mass_Destruction_by_Country_as_of_2016.png/960px-Weapons_of_Mass_Destruction_by_Country_as_of_2016.png",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Weapons_of_Mass_Destruction_by_Country_as_of_2016.png/500px-Weapons_of_Mass_Destruction_by_Country_as_of_2016.png",
-        "genislik": 960,
-        "yukseklik": 513,
-        "orijinalGenislik": 6460,
-        "yazar": "RanilAbeyasinghe",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Weapons_of_Mass_Destruction_by_Country_as_of_2016.png",
-        "aciklama": "Denotes a map of countries showing the global prevalence of weapons of mass destruction (chemical, biological and nuclear weapons). Some data is gathered from the website www.procon.org while more rec",
-        "konu": "Kitle imha silahı"
-      }
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1801821",
@@ -1901,10 +1888,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tekin-basbakanin-kimyasi-bozuldu-393634"
       },
-      "konular": [],
+      "konular": [
+        "Gürsel Tekin",
+        "Cumhuriyet Halk Partisi",
+        "Siyaset"
+      ],
       "yayin": "2012-12-27T15:02:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Gürsel Tekin'den Başbakan'ın açıklamalarına yönelik eleştiri",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Gürsel Tekin, Başbakan'ın son dönemdeki ifadelerini değerlendirdi. Tekin, Başbakan'ın yaşanan gelişmeler nedeniyle psikolojik durumunun etkilendiğini veya gündemi değiştirmek amacıyla bu tür bir söylem geliştirdiğini öne sürdü. Her iki durumda da yapılan açıklamaları kabul edilemez bulduğunu belirterek tepkisini dile getirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-393602",
@@ -1948,7 +1942,7 @@
       "puan": 8,
       "durum": "yazildi",
       "baslik": "Yunanistan erken genel seçim takvimini belirledi",
-      "ozet": "Yunanistan yönetimi tarafından yapılan duyuruyla erken genel seçimlerin nisan ayının son günlerinde gerçekleştirileceği bildirildi. Ülkedeki siyasi süreç kapsamında sandık başına gidilecek tarih netleşmiş oldu.",
+      "ozet": "Yunanistan yönetimi tarafından yapılan duyuru ile erken genel seçimlerin nisan ayının son günlerinde gerçekleştirileceği bildirildi. Ülkedeki siyasi süreç kapsamında sandık başına gidilecek tarih netleşmiş oldu.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/960px-Election_MG_3455.JPG",

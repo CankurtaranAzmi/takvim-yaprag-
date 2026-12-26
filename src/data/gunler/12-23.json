@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/23_Aral%C4%B1k",
     "revid": 38869082
   },
-  "guncelleme": "2026-12-25T13:16:04.495Z",
+  "guncelleme": "2026-12-26T12:36:48.031Z",
   "haberler": [
     {
       "id": "2025-haber-2463854",
@@ -1105,10 +1105,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/call-of-duty-nin-yaraticisi-vince-zampella-trafik-kazasinda-hayatini-kaybetti-2463851"
       },
-      "konular": [],
+      "konular": [
+        "Vince Zampella",
+        "Call of Duty",
+        "Kaliforniya"
+      ],
       "yayin": "2025-12-23T11:48:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Oyun dünyasının önemli ismi Vince Zampella trafik kazasında öldü",
+      "ozet": "Call of Duty serisinin geliştiricilerinden Vince Zampella, Kaliforniya sınırları içerisinde meydana gelen bir trafik kazası sonucunda yaşamını yitirdi. Söz konusu kazada araçta bulunan bir diğer yolcu da hayatını kaybetti. Oyun sektöründe büyük bir etki bırakan Zampella'nın vefatı, teknoloji ve oyun dünyasında üzüntüyle karşılandı.",
+      "kategori": "Teknoloji",
+      "gorsel": null
     },
     {
       "id": "2024-haber-2282059",
@@ -1298,14 +1306,14 @@
       },
       "konular": [
         "Türkiye Cumhuriyet Merkez Bankası",
-        "Kur Korumalı Mevduat",
+        "Türk lirası",
         "Ekonomi"
       ],
       "yayin": "2021-12-23T13:36:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Merkez Bankası döviz dönüşümlü mevduat uygulamasının detaylarını açıkladı",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası, Türk lirası mevduat ve katılım hesaplarına geçişin teşvik edilmesine yönelik hazırlanan tebliğin uygulama esaslarını duyurdu. Söz konusu düzenleme kapsamında, döviz hesaplarının Türk lirasına dönüştürülmesini destekleyen yeni talimatlar yürürlüğe girdi. Banka, bu süreçte izlenecek yöntemleri ve hesap sahiplerini ilgilendiren teknik detayları kamuoyuyla paylaştı.",
+      "baslik": "Merkez Bankası döviz dönüşümlü mevduat uygulamasının esaslarını belirledi",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası, Türk lirası mevduat ve katılım hesaplarına geçişi teşvik eden düzenlemeye dair uygulama esaslarını kamuoyuyla paylaştı. Söz konusu tebliğ kapsamında, döviz hesaplarının Türk lirasına dönüştürülmesine yönelik izlenecek yöntemler ve destek mekanizmalarının detayları açıklandı.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
@@ -1376,8 +1384,8 @@
       "yayin": "2020-12-23T19:35:00+03:00",
       "puan": 9,
       "durum": "yazildi",
-      "baslik": "Sağlık Bakanlığı günlük koronavirüs verilerini kamuoyuyla paylaştı",
-      "ozet": "Sağlık Bakanı Fahrettin Koca tarafından açıklanan güncel verilere göre ülkede 259 kişi koronavirüs nedeniyle hayatını kaybetti. Gün içerisinde 19 bin 650 kişiye vaka tanısı konulurken, 3 bin 192 kişi ise hasta olarak kayıtlara geçti. Bakanlık, salgına dair son istatistikleri resmi kanallar üzerinden duyurdu.",
+      "baslik": "Sağlık Bakanlığı Güncel Koronavirüs Verilerini Açıkladı",
+      "ozet": "Sağlık Bakanı Fahrettin Koca, güncel koronavirüs verilerini kamuoyuyla paylaştı. Açıklanan verilere göre gün içerisinde 19 bin 650 kişiye vaka, 3 bin 192 kişiye ise hasta tanısı konuldu. Salgın nedeniyle hayatını kaybedenlerin sayısı ise 259 kişi artarak yeni bir seviyeye ulaştı.",
       "kategori": "Toplum",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Fahrettin_Koca_20200311_2.jpg",
@@ -1727,7 +1735,7 @@
       "puan": 11,
       "durum": "elendi",
       "baslik": "Ankara Üniversitesi Siyasal Bilgiler Fakültesi Dekanı görevinden ayrıldı",
-      "ozet": "Ankara Üniversitesi bünyesindeki Siyasal Bilgiler Fakültesi'nde görevli dekan istifa kararı aldı. Akademik kurumdaki bu gelişme, fakülte yönetimi tarafından kamuoyuna duyuruldu.",
+      "ozet": "Ankara Üniversitesi bünyesinde bulunan Siyasal Bilgiler Fakültesi'nin dekanlık görevini yürüten isim istifa kararı aldı. Söz konusu ayrılık kararı üniversite yönetimi tarafından kamuoyuna duyuruldu.",
       "kategori": "Toplum"
     },
     {
@@ -1800,10 +1808,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanin-genc-danismanlari-meclis-gundeminde-392586"
       },
-      "konular": [],
+      "konular": [
+        "Sezgin Tanrıkulu",
+        "Recep Tayyip Erdoğan",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2012-12-23T08:59:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kamu taşınmazlarının devri Meclis gündemine taşındı",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Sezgin Tanrıkulu, kamuya ait gayrimenkullerin satış ve devir süreçleri hakkında bir soru önergesi hazırladı. Hazırlanan bu önerge ile Başbakan Recep Tayyip Erdoğan'dan konuyla ilgili detaylı bilgi talep edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-307664",
