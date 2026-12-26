@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/19_Aral%C4%B1k",
     "revid": 38850833
   },
-  "guncelleme": "2026-12-25T13:16:02.672Z",
+  "guncelleme": "2026-12-26T12:36:46.538Z",
   "haberler": [
     {
       "id": "2025-haber-2462605",
@@ -1389,30 +1389,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/trumpin-azli-abd-temsilciler-meclisinde-kabul-edildi-1709643"
       },
-      "konular": [
-        "Donald Trump'ın azli",
-        "Donald Trump",
-        "ABD Temsilciler Meclisi"
-      ],
+      "konular": [],
       "yayin": "2019-12-19T05:58:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "ABD Temsilciler Meclisi Donald Trump hakkındaki azil kararını onayladı",
-      "ozet": "Amerika Birleşik Devletleri Temsilciler Meclisi, Başkan Donald Trump'a yönelik başlatılan azil soruşturması kapsamında yapılan oylamayı tamamladı. Gerçekleştirilen oturum sonucunda, sürecin Senato aşamasına taşınması yönünde karar alındı. Böylece başkanın görevden alınması talebiyle yürütülen yasal prosedürde yeni bir aşamaya geçilmiş oldu.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1200,
-        "orijinalGenislik": 1638,
-        "yazar": "Daniel Torok",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
-        "konu": "Donald Trump"
-      }
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1709724",
@@ -1765,13 +1745,14 @@
       },
       "konular": [
         "Galatasaray (futbol takımı)",
-        "UEFA Şampiyonlar Ligi"
+        "UEFA Şampiyonlar Ligi",
+        "UEFA"
       ],
       "yayin": "2012-12-19T12:11:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Galatasarayın Avrupa Şampiyonlar Ligi Serüveni UEFA Tarafından Kaleme Alındı",
-      "ozet": "Avrupa Futbol Federasyonları Birliği, resmi internet sayfası üzerinden Galatasarayın güncel Şampiyonlar Ligi performansına dair bir değerlendirme yazısı paylaştı. Söz konusu metin, temsilcimizin turnuva boyunca sergilediği mücadeleyi ve kaydettiği gelişmeleri futbol kamuoyuna aktardı.",
+      "baslik": "Galatasaray'ın Şampiyonlar Ligi performansı UEFA'nın gündeminde",
+      "ozet": "Avrupa Futbol Federasyonları Birliği, resmi internet sayfası üzerinden Galatasaray'ın mevcut sezonda Şampiyonlar Ligi'nde sergilediği performansı ve turnuva sürecini değerlendiren bir yazı paylaştı. Söz konusu içerikte sarı kırmızılı ekibin Avrupa kupalarındaki mücadelesi ve turnuva boyunca kaydettiği aşamalar detaylı bir şekilde ele alındı.",
       "kategori": "Spor"
     },
     {
@@ -1807,30 +1788,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskaninin-gorev-suresi-5-yil-306480"
       },
-      "konular": [
-        "Cumhurbaşkanı (Türkiye)",
-        "Devlet Bahçeli",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2011-12-19T12:19:00+03:00",
       "puan": 5,
-      "durum": "yazildi",
-      "baslik": "Cumhurbaşkanlığı Makamı İçin Beş Yıllık Görev Süresi Belirlendi",
-      "ozet": "Cumhurbaşkanının görev süresinin beş yıl olarak uygulanması kararlaştırıldı. Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli konuyla ilgili açıklamalarda bulundu. Bu düzenleme ile devletin en üst makamındaki çalışma dönemi yeniden yapılandırıldı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg",
-        "genislik": 953,
-        "yukseklik": 1271,
-        "orijinalGenislik": 953,
-        "yazar": "Yıldız Yazıcıoğlu",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
-        "aciklama": "This image has been extracted from another file",
-        "konu": "Devlet Bahçeli"
-      }
+      "durum": "haber"
     }
   ],
   "haberYillari": [

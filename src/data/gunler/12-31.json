@@ -1177,7 +1177,7 @@
     "url": "https://tr.wikipedia.org/wiki/31_Aral%C4%B1k",
     "revid": 36790725
   },
-  "guncelleme": "2026-12-25T13:16:08.221Z",
+  "guncelleme": "2026-12-26T12:36:50.965Z",
   "haberler": [
     {
       "id": "2025-haber-2466124",
@@ -1475,8 +1475,8 @@
       "yayin": "2020-12-31T01:46:00+03:00",
       "puan": 11,
       "durum": "yazildi",
-      "baslik": "Birleşik Arap Emirlikleri'ne Yapılacak Silah Satışına Yargı Engeli",
-      "ozet": "Amerika Birleşik Devletleri yönetimi tarafından Birleşik Arap Emirlikleri'ne gerçekleştirilmesi planlanan 23 milyar dolar değerindeki silah satışının durdurulması amacıyla hukuki süreç başlatıldı. Dışişleri Bakanı Mike Pompeo'nun hedef alındığı bu davada, söz konusu askeri sevkiyatın engellenmesi talep edildi.",
+      "baslik": "Birleşik Arap Emirlikleri'ne Yapılacak Silah Satışına Yasal Engel Girişimi",
+      "ozet": "Amerika Birleşik Devletleri yönetimi tarafından Birleşik Arap Emirlikleri'ne planlanan yüksek tutarlı silah satışının durdurulması amacıyla hukuki bir süreç başlatıldı. Söz konusu satış işleminin engellenmesi talebiyle Dışişleri Bakanı Mike Pompeo hedef alınarak bir dava dosyası hazırlandı. Bu girişimle, milyarlarca dolarlık askeri sevkiyatın önüne geçilmesi hedeflendi.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mike_Pompeo_official_photo.jpg/960px-Mike_Pompeo_official_photo.jpg",
@@ -1535,7 +1535,7 @@
       "puan": 7,
       "durum": "yazildi",
       "baslik": "Emine Erdoğan HDP binası önünde bekleyen aileleri ziyaret etti",
-      "ozet": "Emine Erdoğan, çocuklarına kavuşmak amacıyla HDP il binası önünde eylem yapan annelerle bir araya geldi. Gerçekleştirilen ziyarette ailelerin taleplerini dinleyen Erdoğan, nöbet tutan annelere desteklerini iletti.",
+      "ozet": "Emine Erdoğan, çocuklarının dağa götürüldüğü iddiasıyla HDP il binası önünde eylem yapan ailelerle bir araya geldi. Annelerin taleplerini dinleyen Erdoğan, ailelere desteklerini ileterek bölgedeki durumu yerinde gözlemledi.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sit-in_of_mothers_from_Diyarbakir_against_PKK_2.jpg",
@@ -1740,28 +1740,15 @@
       },
       "konular": [
         "Recep Tayyip Erdoğan",
-        "Kabe",
-        "Suudi Arabistan"
+        "Suudi Arabistan",
+        "Kabe"
       ],
       "yayin": "2015-12-31T13:13:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
+      "durum": "elendi",
       "baslik": "Cumhurbaşkanı Erdoğan Suudi Arabistan ziyaretinde umre yaptı",
-      "ozet": "Resmi temaslarda bulunmak amacıyla Suudi Arabistan'a giden Cumhurbaşkanı Recep Tayyip Erdoğan, burada umre ibadetini gerçekleştirdi. Ziyaret kapsamında kendisine özel bir ayrıcalık tanınarak Kabe'nin kapısı açıldı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1318,
-        "orijinalGenislik": 1144,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
-        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
-        "konu": "Recep Tayyip Erdoğan"
-      }
+      "ozet": "Resmi temaslarda bulunmak amacıyla Suudi Arabistan'a giden Cumhurbaşkanı Recep Tayyip Erdoğan, ziyaret programı kapsamında umre ibadetini gerçekleştirdi. Suudi Arabistan Kralı'nın özel izniyle Kabe'nin kapısı Erdoğan için açıldı ve Cumhurbaşkanı burada ibadet etme imkanı buldu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2015-haber-456569",
@@ -1961,13 +1948,14 @@
       },
       "konular": [
         "Demokratik Sol Parti",
-        "Gençlik kolları"
+        "Seyit Tosun",
+        "Türkiye'de siyaset"
       ],
       "yayin": "2011-12-31T12:06:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Demokratik Sol Parti Gençlik Kollarında Toplu İstifa",
-      "ozet": "Demokratik Sol Parti bünyesinde görev yapan Gençlik Kolları Genel Başkanı Seyit Tosun ve Merkez Yürütme Kurulu üyeleri görevlerinden ayrıldıklarını duyurdu. Söz konusu istifa kararına çeşitli illerdeki gençlik kolları başkanları ile yönetim kurulu üyeleri de katıldı. Parti teşkilatının gençlik kanadında yaşanan bu ayrılıklar geniş çaplı bir hareketlilik oluşturdu.",
+      "baslik": "Demokratik Sol Parti Gençlik Kollarında İstifa Süreci",
+      "ozet": "Demokratik Sol Parti Gençlik Kolları Genel Başkanı Seyit Tosun ile birlikte merkez yürütme kurulu üyeleri görevlerinden ayrıldıklarını duyurdu. Söz konusu istifa kararı, çeşitli illerdeki gençlik kolu başkanlarını ve yönetim kurulu üyelerini de kapsadı. Parti bünyesinde yaşanan bu toplu ayrılıklar, gençlik teşkilatındaki kadroların değişmesine yol açtı.",
       "kategori": "Siyaset"
     },
     {

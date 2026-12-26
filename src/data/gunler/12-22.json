@@ -1141,7 +1141,7 @@
     "url": "https://tr.wikipedia.org/wiki/22_Aral%C4%B1k",
     "revid": 38867109
   },
-  "guncelleme": "2026-12-25T13:16:04.042Z",
+  "guncelleme": "2026-12-26T12:36:47.655Z",
   "haberler": [
     {
       "id": "2025-haber-2463710",
@@ -1269,17 +1269,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/faiz-ertesi-avro-ve-dolarda-yeni-zirve-dolar-ve-avro-ne-kadar-oldu-22-2154424"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Döviz kuru",
-        "Türk lirası"
-      ],
+      "konular": [],
       "yayin": "2023-12-22T09:46:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Döviz kurlarında yeni rekor seviyeler görüldü",
-      "ozet": "Merkez Bankasının faiz oranlarını 250 baz puan artırmasının ardından döviz piyasalarında hareketlilik yaşandı. Dolar ve avro, güne kendi rekor seviyeleri olan sırasıyla 29.43 ve 32.38 Türk lirası değerlerinden giriş yaptı. Söz konusu artışlar, piyasalardaki beklentilerle uyumlu bir seyir izledi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2014467",
@@ -1434,30 +1427,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-80-binin-uzerinde-suriyeli-turkiyeye-dogru-goce-basladi-1710315"
       },
-      "konular": [
-        "İdlib",
-        "Suriye İç Savaşı",
-        "Recep Tayyip Erdoğan"
-      ],
+      "konular": [],
       "yayin": "2019-12-22T21:36:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "İdlib bölgesinden Türkiye sınırına doğru yoğun göç hareketi başladı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İdlib'de yaşanan gelişmeler neticesinde 80 binden fazla kişinin Türkiye sınırına yöneldiğini ifade etti. Bölgedeki hareketliliğin artmasıyla birlikte sınır hattına doğru başlayan göç dalgası hakkında kamuoyuna bilgilendirme yapıldı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Idlib2.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Idlib2.jpg",
-        "genislik": 692,
-        "yukseklik": 519,
-        "orijinalGenislik": 692,
-        "yazar": "Jamen Schahoud at English Wikipedia ([1]).",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Idlib2.jpg",
-        "aciklama": "Typical view of a field in the valleys surrounding Idlib.",
-        "konu": "İdlib"
-      }
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1178047",
@@ -1529,16 +1502,29 @@
         "url": "https://www.cumhuriyet.com.tr/haber/isidli-babasi-kacirdi-basbakan-talimat-verdi-mit-kurtardi-891286"
       },
       "konular": [
+        "IŞİD",
         "Milli İstihbarat Teşkilatı",
-        "Binali Yıldırım",
-        "Düzce"
+        "Binali Yıldırım"
       ],
       "yayin": "2017-12-22T14:03:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Düzce'den kaçırılan çocuk MİT operasyonuyla Bağdat'ta bulundu",
-      "ozet": "Düzce'de yaşayan yedi yaşındaki Alparslan, IŞİD mensubu olan babası tarafından Bağdat'a götürülmüştü. Başbakan Binali Yıldırım'ın konuya müdahil olması ve verdiği talimatlar neticesinde Milli İstihbarat Teşkilatı devreye girdi. Yapılan başarılı çalışmalar sonucunda çocuk bulunduğu yerden alınarak Türkiye'ye getirildi.",
-      "kategori": "Toplum"
+      "durum": "yazildi",
+      "baslik": "IŞİD mensubu tarafından kaçırılan çocuk kurtarıldı",
+      "ozet": "Düzce şehrinden babası tarafından Bağdat bölgesine götürülen yedi yaşındaki Alparslan isimli çocuk, gerçekleştirilen operasyon sonucunda kurtarıldı. Başbakanlık seviyesinde yürütülen diplomatik girişimler ve Milli İstihbarat Teşkilatı tarafından yürütülen çalışmalar neticesinde çocuk güvenli bir şekilde Türkiye'ye getirildi.",
+      "kategori": "Toplum",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Binali_Y%C4%B1ld%C4%B1r%C4%B1m_%282018-08-18%29_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Binali_Y%C4%B1ld%C4%B1r%C4%B1m_%282018-08-18%29_%28cropped%29.jpg",
+        "genislik": 794,
+        "yukseklik": 1104,
+        "orijinalGenislik": 794,
+        "yazar": "duma.gov.ru",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Binali_Y%C4%B1ld%C4%B1r%C4%B1m_(2018-08-18)_(cropped).jpg",
+        "aciklama": "Председатель Великого национального собрания Турции Бинали Йылдырым",
+        "konu": "Binali Yıldırım"
+      }
     },
     {
       "id": "2017-haber-891345",
@@ -1632,7 +1618,7 @@
       "puan": 7,
       "durum": "elendi",
       "baslik": "Uluslararası Antalya Üniversitesi Rektörlüğüne Yeni Atama Yapıldı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Uluslararası Antalya Üniversitesi Rektörlüğü görevine Prof. Dr. İsmail Yüksek'i getirdi. Söz konusu atama kararı, yükseköğretim kurumlarındaki idari yapılanma kapsamında gerçekleştirildi.",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Uluslararası Antalya Üniversitesi Rektörlüğü görevine Prof. Dr. İsmail Yüksek'i getirdi. Söz konusu atama işlemi, yükseköğretim kurumlarındaki idari yapılanma kapsamında gerçekleştirildi.",
       "kategori": "Siyaset"
     },
     {
@@ -1655,7 +1641,7 @@
       "puan": 9,
       "durum": "elendi",
       "baslik": "Merkez Bankası faiz oranlarını sabit tutma kararı aldı",
-      "ozet": "Merkez Bankası tarafından gerçekleştirilen toplantıda faiz oranlarında herhangi bir değişikliğe gidilmedi. Bu kararın kamuoyuna duyurulmasının hemen ardından döviz piyasalarında hareketlilik yaşandı. Dolar ve euro kurlarında kısa sürede belirgin bir artış gözlemlendi.",
+      "ozet": "Merkez Bankası tarafından yapılan açıklamada faiz oranlarında herhangi bir değişikliğe gidilmeyeceği duyuruldu. Bu kararın kamuoyuna duyurulmasının hemen ardından döviz piyasalarında hareketlilik yaşandı. Dolar ve euro kurlarında hızlı bir yükseliş gözlemlendi.",
       "kategori": "Ekonomi"
     },
     {

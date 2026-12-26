@@ -1134,7 +1134,7 @@
     "url": "https://tr.wikipedia.org/wiki/21_Aral%C4%B1k",
     "revid": 38860861
   },
-  "guncelleme": "2026-12-25T13:16:03.600Z",
+  "guncelleme": "2026-12-26T12:36:47.281Z",
   "haberler": [
     {
       "id": "2025-haber-2463402",
@@ -1178,7 +1178,7 @@
       "puan": 14,
       "durum": "elendi",
       "baslik": "TBMM Genel Kurulu bütçe görüşmelerinin son oturumu başladı",
-      "ozet": "Türkiye Büyük Millet Meclisi bünyesinde yürütülen bütçe görüşmeleri sürecinde son aşamaya gelindi. Genel Kurul salonunda bir araya gelen siyasi parti liderleri ve milletvekilleri, bütçe tasarısı üzerine değerlendirmelerini paylaştı. Oturumun başlangıcında farklı siyasi partilerin temsilcileri arasında dikkat çeken bir selamlaşma yaşandı.",
+      "ozet": "Türkiye Büyük Millet Meclisi çatısı altında yürütülen bütçe görüşmeleri sürecinde son aşamaya gelindi. Genel Kurul salonunda siyasi parti liderleri ve milletvekillerinin katılımıyla gerçekleşen oturumda, bütçe tasarısı üzerine son değerlendirmeler yapılıyor. Görüşmelerin başlangıcında siyasi parti temsilcileri arasında dikkat çeken bir selamlaşma yaşandı.",
       "kategori": "Siyaset"
     },
     {
@@ -1610,7 +1610,7 @@
       "puan": 9,
       "durum": "elendi",
       "baslik": "HDP Anadolu Ajansı haberini Türkiye Büyük Millet Meclisi'ne taşıdı",
-      "ozet": "Halkların Demokratik Partisi Grup Başkanvekili Ahmet Yıldırım, Anadolu Ajansı tarafından servis edilen bir haberi parlamentonun gündemine getirdi. Söz konusu haberde, bir parti binasının önünde havaya ateş açan şahsın yakalandığı bilgisi yer alıyordu. Yıldırım, bu gelişme üzerine konuyu meclis çatısı altında değerlendirmeye açtı.",
+      "ozet": "Halkların Demokratik Partisi Grup Başkanvekili Ahmet Yıldırım, Anadolu Ajansı tarafından servis edilen bir haberi meclis gündemine getirdi. Söz konusu haberde, bir parti binasının önünde havaya ateş açan şahsın gözaltına alındığı bilgisi yer alıyordu. Yıldırım, bu gelişme üzerine konuyu meclis çatısı altında değerlendirmeye açtı.",
       "kategori": "Siyaset"
     },
     {
@@ -1625,14 +1625,14 @@
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-maratonu-gergin-basladi-648462"
       },
       "konular": [
-        "Türkiye Cumhuriyeti Anayasası değişiklikleri",
-        "TBMM Anayasa Komisyonu"
+        "Türkiye Büyük Millet Meclisi Anayasa Komisyonu",
+        "Türkiye Büyük Millet Meclisi"
       ],
       "yayin": "2016-12-21T06:19:00+03:00",
       "puan": 9,
       "durum": "yazildi",
-      "baslik": "Türkiye Büyük Millet Meclisinde Anayasa Görüşmeleri Başladı",
-      "ozet": "Türkiye Büyük Millet Meclisi Anayasa Komisyonu bünyesinde, Adalet ve Kalkınma Partisi ile Milliyetçi Hareket Partisi mutabakatıyla hazırlanan anayasa değişiklik teklifi üzerindeki müzakereler başlatıldı. Oturumun açılışı sırasında toplantı salonunun fiziki şartları ve basın mensuplarının katılımı konularında çeşitli fikir ayrılıkları yaşandı. Komisyon üyeleri arasında yaşanan tartışmalar nedeniyle görüşmeler gergin bir atmosferde yürütüldü.",
+      "baslik": "Türkiye Büyük Millet Meclisinde anayasa değişikliği görüşmeleri başladı",
+      "ozet": "Meclis Anayasa Komisyonu bünyesinde, iktidar ve muhalefet partilerinin iş birliğiyle hazırlanan anayasa değişikliği teklifinin müzakerelerine geçildi. Toplantının ilk oturumunda salonun fiziksel kapasitesi ve basın mensuplarının katılımına yönelik yaşanan anlaşmazlıklar nedeniyle gergin anlar yaşandı.",
       "kategori": "Siyaset",
       "gorsel": null
     },
@@ -1674,14 +1674,27 @@
       "konular": [
         "Donald Trump",
         "Yalçın Akdoğan",
-        "Amerika Birleşik Devletleri"
+        "Siyaset"
       ],
       "yayin": "2015-12-21T23:48:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Yalçın Akdoğan'dan Donald Trump'ın Söylemlerine Sert Tepki",
-      "ozet": "Başbakan Yardımcısı Yalçın Akdoğan, Amerika Birleşik Devletleri başkanlık seçimleri için aday olan Donald Trump'ı hedef aldı. Akdoğan, İslam karşıtlığı üzerinden yürüttüğü seçim çalışmaları nedeniyle Trump'a yönelik sert eleştirilerde bulundu.",
-      "kategori": "Siyaset"
+      "durum": "yazildi",
+      "baslik": "Yalçın Akdoğan'dan Donald Trump'ın İslam Karşıtı Söylemlerine Tepki",
+      "ozet": "Başbakan Yardımcısı Yalçın Akdoğan, Amerika Birleşik Devletleri başkan adaylarından Donald Trump'ın seçim kampanyası sürecinde kullandığı İslam karşıtı ifadeleri sert bir dille eleştirdi. Akdoğan, söz konusu siyasetçinin yürüttüğü propaganda dilinin kabul edilemez olduğunu belirterek tepkisini dile getirdi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 1638,
+        "yazar": "Daniel Torok",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "konu": "Donald Trump"
+      }
     },
     {
       "id": "2014-haber-168703",

@@ -1596,7 +1596,7 @@
     "url": "https://tr.wikipedia.org/wiki/17_Aral%C4%B1k",
     "revid": 38860182
   },
-  "guncelleme": "2026-12-25T13:16:01.792Z",
+  "guncelleme": "2026-12-26T12:36:45.776Z",
   "haberler": [
     {
       "id": "2025-haber-2462362",
@@ -1656,14 +1656,13 @@
       },
       "konular": [
         "Avrupa Birliği",
-        "Dış ticaret",
-        "Euro Bölgesi"
+        "Dış ticaret"
       ],
       "yayin": "2024-12-17T14:47:00+03:00",
       "puan": 17,
       "durum": "elendi",
       "baslik": "Avrupa Birliği dış ticaret verilerinde artış yaşandı",
-      "ozet": "Avrupa Birliği ekim ayında dış ticaret dengesinde 3,9 milyar Euro tutarında fazla verdi. Bu dönemde ihracat rakamları yüzde 0,9 oranında yükselirken ithalat tarafında yüzde 3 seviyesinde bir artış gözlemlendi. Aynı süreçte Euro Bölgesi de 6,8 milyar Euro değerinde ticaret fazlası elde ederek ekonomik verilerini açıkladı.",
+      "ozet": "Avrupa Birliği ekim ayında dış ticaret dengesinde fazla verdi. İhracat rakamlarında yüzde 0,9 oranında bir yükseliş kaydedilirken, ithalat tarafında yüzde 3 seviyesinde bir artış gözlemlendi. Euro Bölgesi de aynı dönem içerisinde ticaret fazlası elde ederek ekonomik verilerini açıkladı.",
       "kategori": "Ekonomi"
     },
     {
@@ -1992,14 +1991,14 @@
       },
       "konular": [
         "Avusturya Anayasa Mahkemesi",
-        "Çifte vatandaşlık",
+        "Vatandaşlık",
         "Avusturya"
       ],
       "yayin": "2018-12-17T23:34:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Avusturya Anayasa Mahkemesi'nden çifte vatandaşlık kararı",
-      "ozet": "Avusturya Anayasa Mahkemesi, Türkiye kökenli bir bireyin vatandaşlıktan çıkarılmasına yönelik alınan kararı iptal etti. Mahkeme, söz konusu kişinin çifte vatandaş olduğuna dair sunulan listenin tek başına yeterli bir kanıt oluşturmadığına hükmetti. Bu kararla birlikte ilgili kişinin Avusturya vatandaşlığı üzerindeki kısıtlama kaldırılmış oldu.",
+      "baslik": "Avusturya Anayasa Mahkemesi çifte vatandaşlık konusunda kararını verdi",
+      "ozet": "Avusturya Anayasa Mahkemesi, Türkiye kökenli bir vatandaşın çifte vatandaşlık sahibi olduğu gerekçesiyle vatandaşlıktan çıkarılmasını hukuka aykırı buldu. Mahkeme, ilgili kişinin yayımlanan bir listede yer alması nedeniyle vatandaşlığının iptal edilmesi yönündeki kararı bozarak iptal etti.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/UN-laissez-passer.jpg/960px-UN-laissez-passer.jpg",
@@ -2012,7 +2011,7 @@
         "lisansUrl": null,
         "kaynak": "https://commons.wikimedia.org/wiki/File:UN-laissez-passer.jpg",
         "aciklama": "Scan of Laissez-passer issued by the United Nations.",
-        "konu": "Çifte vatandaşlık"
+        "konu": "Vatandaşlık"
       }
     },
     {
@@ -2104,8 +2103,8 @@
       "yayin": "2016-12-17T22:38:00+03:00",
       "puan": 11,
       "durum": "elendi",
-      "baslik": "Kocaeli Darıca'da siyasi parti binasına silahlı saldırı düzenlendi",
-      "ozet": "Kocaeli ilinin Darıca ilçesinde bulunan Halkların Demokratik Partisi ilçe başkanlığı binasına yönelik silahlı bir saldırı gerçekleştirildi. Kimliği henüz tespit edilemeyen kişi veya kişiler tarafından binaya ateş açıldı. Olayın ardından bölgede incelemeler başlatıldı.",
+      "baslik": "Kocaeli Darıca'daki HDP ilçe binasına silahlı saldırı düzenlendi",
+      "ozet": "Kocaeli ilinin Darıca ilçesinde bulunan Halkların Demokratik Partisi ilçe başkanlığı binasına kimliği henüz tespit edilemeyen kişi veya kişiler tarafından ateş açıldı. Olayın ardından bölgede inceleme başlatıldı.",
       "kategori": "Siyaset"
     },
     {
@@ -2155,10 +2154,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/messi-depremi-yari-finalde-yok-449594"
       },
-      "konular": [],
+      "konular": [
+        "Lionel Messi",
+        "FC Barcelona",
+        "FIFA Dünya Kulüpler Kupası"
+      ],
       "yayin": "2015-12-17T11:34:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Barcelona takımında Lionel Messi kadro dışı kaldı",
+      "ozet": "FIFA Dünya Kulüpler Kupası yarı final mücadelesinde Guangzhou ile karşılaşacak olan Barcelona ekibinde Lionel Messi yer almadı. Yıldız futbolcu, Çin temsilcisiyle oynanacak olan kritik karşılaşmanın kadrosundan çıkarıldı.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/500px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "genislik": 960,
+        "yukseklik": 1440,
+        "orijinalGenislik": 3333,
+        "yazar": "Bryan Berlin",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "aciklama": "Lionel Messi during Argentina v Egypt at the 2026 FIFA World Cup",
+        "konu": "Lionel Messi"
+      }
     },
     {
       "id": "2015-haber-449867",
@@ -2271,8 +2290,8 @@
       "yayin": "2013-12-17T13:42:00+03:00",
       "puan": 7,
       "durum": "elendi",
-      "baslik": "İDO Genel Müdürü Ahmet Paksoy görevinden ayrıldı",
-      "ozet": "İstanbul Deniz Otobüsleri Genel Müdürü Ahmet Paksoy, yürüttüğü görevinden istifa etme kararı aldı. Paksoy, kurumdaki yöneticilik görevini bırakacağını açıkladı.",
+      "baslik": "İDO Genel Müdürü görevinden ayrıldı",
+      "ozet": "İstanbul Deniz Otobüsleri Genel Müdürü Ahmet Paksoy, yürüttüğü görevinden istifa etme kararı aldı. Kurumdaki yöneticilik görevini bırakacağını açıklayan Paksoy, ayrılık kararını kamuoyuyla paylaştı.",
       "kategori": "Ekonomi"
     },
     {
@@ -2352,17 +2371,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/derbide-gulen-taraf-besiktas-306190"
       },
-      "konular": [
-        "Beşiktaş (basketbol takımı)",
-        "Galatasaray (basketbol takımı)",
-        "Basketbol Süper Ligi"
-      ],
+      "konular": [],
       "yayin": "2011-12-17T20:08:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "Beşiktaş ve Galatasaray basketbol derbisinde kazanan taraf belli oldu",
-      "ozet": "Beko Basketbol Ligi kapsamında oynanan karşılaşmada Beşiktaş Milangaz ile Galatasaray Medical Park takımları tarihlerindeki yüzüncü randevularına çıktı. Çekişmeli geçen müsabakanın sonunda sahadan galibiyetle ayrılan taraf siyah-beyazlı ekip oldu.",
-      "kategori": "Spor"
+      "durum": "haber"
     }
   ],
   "haberYillari": [

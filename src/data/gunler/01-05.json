@@ -13,7 +13,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/960px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/500px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
@@ -54,7 +53,8 @@
           "aciklama": null,
           "konu": "Martha Washington"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1781-amerikan-ic-savasi-richmond-benedict-arnold-komutasindaki",
@@ -69,7 +69,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/960px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/500px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png",
@@ -123,7 +122,8 @@
           "aciklama": "This is a color mezzotint of American Revolutionary War General Benedict Arnold, captioned as follows: Colonel Arnold who commanded the Provincial Troops sent against Quebec, through the wilderness of",
           "konu": "Benedict Arnold"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1809-1807-1809-osmanli-ingiliz-savasini-sona-erdiren-kale-i-sultaniye",
@@ -136,8 +136,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1854-san-francisco-adli-buharli-gemi-batti-300",
@@ -147,8 +147,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1889-alman-fizikci-martin-brendel-ilk-kez-auroralari",
@@ -161,7 +161,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg/960px-Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg/500px-Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
@@ -174,7 +173,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
         "aciklama": "Eielson Air Force Base, Alaska — The Aurora Borealis, or Northern Lights, shines above Bear Lake",
         "konu": "Kutup ışıkları"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1895-dreyfus-davasi-casusluk-suclamasiyla-fransada-yargilandigi-davada",
@@ -188,7 +188,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/J%E2%80%99accuse.jpg/960px-J%E2%80%99accuse.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/J%E2%80%99accuse.jpg/500px-J%E2%80%99accuse.jpg",
@@ -229,7 +228,8 @@
           "aciklama": "Alfred Dreyfus (1859-1935)",
           "konu": "Alfred Dreyfus"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1919-weimar-cumhuriyetinde-alman-isci-partisi-kuruldu-bu",
@@ -243,8 +243,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1921-cerkez-ethem-ve-kardesleri-yunan-isgal-kuvvetlerine",
@@ -256,8 +256,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1922-adananin-dusman-isgalinden-kurtulusu",
@@ -269,7 +269,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Varda_Demiryolu_Koprusu.jpg/960px-Varda_Demiryolu_Koprusu.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Varda_Demiryolu_Koprusu.jpg/500px-Varda_Demiryolu_Koprusu.jpg",
@@ -282,7 +281,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Varda_Demiryolu_Koprusu.jpg",
         "aciklama": "Varda Demiryolu Köprüsü; railway viaduct on Baghdad Railway in Taurus Mountains, Adana Province, Turkey",
         "konu": "Adana"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1929-anadolu-bagdat-ve-mersin-tarsus-demiryollari-ile-haydarpasa-gari",
@@ -296,7 +296,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/BagdadRailwayMapEn.png/960px-BagdadRailwayMapEn.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/BagdadRailwayMapEn.png/500px-BagdadRailwayMapEn.png",
@@ -337,7 +336,8 @@
           "aciklama": "Haydarpaşa Terminus as of 2024",
           "konu": "Haydarpaşa Garı"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1930-sovyetler-birliginde-tarimin-kolektivizasyonu-basladi",
@@ -350,7 +350,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%E2%80%9CStrengthen_working_discipline_in_collective_farms%E2%80%9D_%E2%80%93_Uzbek%2C_Tashkent%2C_1933_%28Mardjani%29.jpg/960px-%E2%80%9CStrengthen_working_discipline_in_collective_farms%E2%80%9D_%E2%80%93_Uzbek%2C_Tashkent%2C_1933_%28Mardjani%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%E2%80%9CStrengthen_working_discipline_in_collective_farms%E2%80%9D_%E2%80%93_Uzbek%2C_Tashkent%2C_1933_%28Mardjani%29.jpg/500px-%E2%80%9CStrengthen_working_discipline_in_collective_farms%E2%80%9D_%E2%80%93_Uzbek%2C_Tashkent%2C_1933_%28Mardjani%29.jpg",
@@ -363,7 +362,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:%E2%80%9CStrengthen_working_discipline_in_collective_farms%E2%80%9D_%E2%80%93_Uzbek,_Tashkent,_1933_(Mardjani).jpg",
         "aciklama": "“Strengthen working discipline in collective farms” – Uzbek, Tashkent, 1933 (Mardjani Foundation)",
         "konu": "kolektivizasyon"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1933-san-franciscodaki-golden-gate-bridge-insa-edilmeye",
@@ -376,7 +376,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/San_Francisco_skyline_from_Marin_Headlands.jpg/960px-San_Francisco_skyline_from_Marin_Headlands.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/San_Francisco_skyline_from_Marin_Headlands.jpg/500px-San_Francisco_skyline_from_Marin_Headlands.jpg",
@@ -417,7 +416,8 @@
           "aciklama": "The Golden Gate Bridge in San Francisco, California, as seen from Battery East",
           "konu": "Golden Gate Bridge"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1961-yassiada-durusmalari-devam-ediyor-6-7-eylul-olaylari",
@@ -433,7 +433,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Adnan_Menderes_VI._Yasama_D%C3%B6nemi_%28cropped%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Adnan_Menderes_VI._Yasama_D%C3%B6nemi_%28cropped%29.jpg",
@@ -487,7 +486,8 @@
           "aciklama": "İzmir Clock Tower in Turkey.",
           "konu": "İzmir"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1968-cekoslovakyada-iktidara-prag-baharini-baslatacak-olan-alexander",
@@ -501,7 +501,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg/960px-10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg/500px-10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
@@ -542,7 +541,8 @@
           "aciklama": "Rudolf Chmel Csehszlovákia budapesti nagykövete és Alexander Dubček a szövetségi nemzetgyűlés elnöke. A felvétel Göncz Árpád ideiglenes magyar köztársasági elnök látogatása alkalmával készült.",
           "konu": "Alexander Dubček"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1974-perunun-baskenti-limada-olusan-depremde-6-kisi",
@@ -556,7 +556,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/960px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/500px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg",
@@ -597,7 +596,8 @@
           "aciklama": "Quake epicenters: Preliminary Determination of Epicenters, 358,214 Events, 1963 - 1998",
           "konu": "deprem"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1979-diskin-cagrisiyla-turkiye-capinda-5-dakika-is",
@@ -609,8 +609,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1981-turkiyede-ataturk-yili-devlet-baskani-orgeneral-kenan",
@@ -624,7 +624,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%D8%B1%D8%B6%D8%A7%D8%B4%D8%A7%D9%87_%D9%88_%D9%85%D8%B5%D8%B7%D9%81%DB%8C_%DA%A9%D9%85%D8%A7%D9%84_%D8%A2%D8%AA%D8%A7%D8%AA%D8%B1%DA%A9_Reza_Shah_and_Mustafa_Kemal_Atat%C3%BCrk.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/%D8%B1%D8%B6%D8%A7%D8%B4%D8%A7%D9%87_%D9%88_%D9%85%D8%B5%D8%B7%D9%81%DB%8C_%DA%A9%D9%85%D8%A7%D9%84_%D8%A2%D8%AA%D8%A7%D8%AA%D8%B1%DA%A9_Reza_Shah_and_Mustafa_Kemal_Atat%C3%BCrk.jpg",
@@ -637,7 +636,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:%D8%B1%D8%B6%D8%A7%D8%B4%D8%A7%D9%87_%D9%88_%D9%85%D8%B5%D8%B7%D9%81%DB%8C_%DA%A9%D9%85%D8%A7%D9%84_%D8%A2%D8%AA%D8%A7%D8%AA%D8%B1%DA%A9_Reza_Shah_and_Mustafa_Kemal_Atat%C3%BCrk.jpg",
         "aciklama": "Shah Reza Pahlavi of Iran and President Mustafa Kemal Atatürk of Turkey",
         "konu": "Atatürk Yılı"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1989-abd-jetleri-libyaya-ait-iki-mig-23-ucagini",
@@ -651,7 +651,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mig-23-DNST8908431_JPG.jpg/960px-Mig-23-DNST8908431_JPG.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mig-23-DNST8908431_JPG.jpg/500px-Mig-23-DNST8908431_JPG.jpg",
@@ -664,7 +663,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Mig-23-DNST8908431_JPG.jpg",
         "aciklama": "An air-to-air right side view of a Soviet MiG-23 Flogger aircraft. Exact Date Shot Unknown (Released to Public). You can see a loadout of 2x R-24R Semi-Active Radar Homing (SARH) missiles under the wi",
         "konu": "MiG-23"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1993-abdde-1965ten-sonra-ilk-kez-asilarak-idam",
@@ -679,7 +679,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/JacktheRipperPuck.jpg/960px-JacktheRipperPuck.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/JacktheRipperPuck.jpg/500px-JacktheRipperPuck.jpg",
@@ -692,7 +691,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:JacktheRipperPuck.jpg",
         "aciklama": "The cover of the September 21, 1889, issue of Puck magazine, featuring cartoonist Tom Merry's depiction of the unidentified Whitechapel murderer Jack the Ripper.",
         "konu": "Seri katil"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1993-kabardey-balkarya-cumhuriyetinin-ilan-edilisi",
@@ -704,8 +704,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1997-rus-gucleri-cecenistandan-cekildi",
@@ -718,8 +718,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2005-bilinen-en-buyuk-cuce-gezegen-eris-kesfedildi",
@@ -732,7 +732,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29.jpg",
@@ -745,7 +744,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691).jpg",
         "aciklama": "Approximate true-color image of Ceres, using the F7 ('red'), F2 ('green') and F8 ('blue') filters, projected onto a clear filter image. Images were acquired by Dawn at 04:13 UT May 4, 2015, at a dista",
         "konu": "cüce gezegen"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "2014-hindistan-diger-motorlara-gore-daha-fazla-yuk",
@@ -758,8 +758,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2017-izmir-saldirisi-izmir-adliyesine-bomba-yuklu-arac",
@@ -771,7 +771,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2017_Bayrakli-Izmir_PKK_attack.png/960px-2017_Bayrakli-Izmir_PKK_attack.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2017_Bayrakli-Izmir_PKK_attack.png/500px-2017_Bayrakli-Izmir_PKK_attack.png",
@@ -784,7 +783,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:2017_Bayrakli-Izmir_PKK_attack.png",
         "aciklama": "2017 İzmir courthouse attack (Izmir Court of Justice)",
         "konu": "2017 İzmir saldırısı"
-      }
+      },
+      "durum": "bekliyor"
     }
   ],
   "dogumlar": [
@@ -1599,5 +1599,424 @@
     "url": "https://tr.wikipedia.org/wiki/5_Ocak",
     "revid": 38216985
   },
-  "guncelleme": "2026-10-25T10:56:40.709Z"
+  "guncelleme": "2026-12-26T12:36:53.607Z",
+  "haberler": [
+    {
+      "id": "2025-haber-2286089",
+      "yil": 2025,
+      "bolge": "dunya",
+      "tur": "haber",
+      "metin": "Avusturya’da siyasi çatlak: Başbakan istifa edecek",
+      "aciklama": "Avusturya’da Başbakan ve merkez sağ Halk Partisi (ÖVP) Genel Başkanı Karl Nehammer, Sosyal Demokrat Parti (SPÖ) ile yürüttükleri koalisyon görüşmelerinin başarısızlıkla sona erdiğini belirterek ilerleyen günlerde hem başbakanlık hem de parti başkanlığından istifa edeceğini duyurd",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/avusturyada-siyasi-catlak-basbakan-istifa-edecek-2286089"
+      },
+      "konular": [],
+      "yayin": "2025-01-05T08:59:00+03:00",
+      "puan": 13,
+      "durum": "haber"
+    },
+    {
+      "id": "2025-haber-2286158",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'li Özgür Karabat'tan Bakan Bolat'ta 'ihracat' eleştirisi: “Türkiye üretimden uzaklaşıyor, AKP ‘rekor’ diye halkı kandırıyor”",
+      "aciklama": "CHP Genel Başkan Yardımcısı Özgür Karabat, Ticaret Bakanı Ömer Bolat'ın",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/ozgur-karabat-turkiye-uretimden-uzaklasiyor-akp-rekor-diye-halki-2286158"
+      },
+      "konular": [],
+      "yayin": "2025-01-05T11:53:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2024-haber-2159581",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Yatırımcılar dikkat! Enflasyon, faiz, seçim... Borsa bu yıl 2023’ü aratır mı ?",
+      "aciklama": "2022 yılında yükseliş rekorları kıran Borsa İstanbul'da geçen yıl artış enflasyonun altında kaldı. Reel kâr oranı, yani toplam getirinin enflasyondan arındırılmasıyla bulunan kazanç oranı ise yüzde 82 civarındaydı. Borsa için bu yıl gözler önemli tarihlere çevrildi. Peki borsa bu",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/yatirimcilar-dikkat-enflasyon-faiz-secim-borsa-bu-yil-2023u-2159581"
+      },
+      "konular": [],
+      "yayin": "2024-01-05T10:59:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2024-haber-2159515",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Basketbol Türkiye Kupası'nda Dörtlü Final'in tarihi açıklandı!",
+      "aciklama": "Basketbol Türkiye Kupası'nda Dörtlü Final'in, 16-18 Şubat'ta Konya'da yapılacağı açıklandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/spor/basketbol-turkiye-kupasinda-dortlu-finalin-tarihi-aciklandi-2159515"
+      },
+      "konular": [],
+      "yayin": "2024-01-05T08:25:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2018668",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Dolar yeni rekoru gördü!",
+      "aciklama": "Dolar/TL 18,78 seviyesinin üzerini test ederek yeni rekor seviyeyi gördü. Yıla rekorlarla giren borsada da satış dalgası dikkat çekti. BIST 100 endeksinde günlük kayıp yüzde 4'e ulaşırken, seansın devam eden bölümlerinde kayıpların geri alındığı görüldü.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-yeni-rekoru-gordu-2018668"
+      },
+      "konular": [],
+      "yayin": "2023-01-05T12:15:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2018615",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Pasaporta rekor zam! 2023 pasaport harç ücreti ne kadar?",
+      "aciklama": "Pasaport ücretleri 1 Ocak 2023 tarihi ile gündeme gelen konulardan oldu. 2023 Pasaport ücretleri açıklandı. Buna göre yeni yılın gelmesiyle birlikte pasaport ücretleri yüzde 123 zamlandı. Yeniden değerleme oranı bu yıl yüzde 122.93 olarak belirlendi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/pasaporta-rekor-zam-2023-pasaport-harc-ucreti-ne-kadar-2018615"
+      },
+      "konular": [],
+      "yayin": "2023-01-05T10:13:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-1897843",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Cumhurbaşkanı Erdoğan'ın maaşı yüzde 14.4 zamlandı (Cumhurbaşkanı maaşı ne kadar?)",
+      "aciklama": "Yeni yılda asgari ücretli, memur ve işçinin yanında Cumhurbaşkanı Erdoğan'ın da maaşı zamlandı. AKP'li Cumhurbaşkanı Erdoğan'ın maaşı yüzde 14.4 zamlandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/cumhurbaskani-erdoganin-maasi-yuzde-144-zamlandi-cumhurbaskani-maasi-ne-kadar-1897843"
+      },
+      "konular": [],
+      "yayin": "2022-01-05T07:44:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-1897862",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan imzasıyla: IŞİD ve El-Kaide bağlantılı 5 ismin malvarlığının dondurulması kararı kaldırıldı",
+      "aciklama": "IŞİD ve El Kaide bağlantılı 5 kişinin malvarlıklarının dondurulmasına ilişkin kararda AKP'li Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla değişikliğe gidildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-imzasiyla-isid-ve-el-kaide-baglantili-5-ismin-malvarliginin-dondurulmasi-karari-kaldirildi-1897862"
+      },
+      "konular": [],
+      "yayin": "2022-01-05T09:12:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1803798",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "2020 ihracat rakamı belli oldu: Bakan Pekcan'dan ihracat mesajı",
+      "aciklama": "Ticaret Bakanı Pekcan, Aralıkta ihracatın 2019'un aynı ayına göre yüzde 16 artışla 17 milyar 844 milyon dolar olduğunu ve bunun tüm zamanların en yüksek aylık ihracat rakamı olduğunu belirtti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/2020-ihracat-rakami-belli-oldu-bakan-pekcandan-ihracat-mesaji-1803798"
+      },
+      "konular": [],
+      "yayin": "2021-01-05T11:59:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1803907",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İngiltere'de günlük koronavirüs vaka sayında rekor",
+      "aciklama": "Yeni tip koronavirüsün (Covid-19) yüzde 70 daha hızlı yayılan bir mutasyonunun etkisi altındaki İngiltere'de günlük vaka sayısı ilk kez 60 bini geçti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/ingilterede-gunluk-koronavirus-vaka-sayinda-rekor-1803907"
+      },
+      "konular": [],
+      "yayin": "2021-01-05T20:15:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2019-haber-1192359",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Katar Açık'ta şampiyon Djokovic'i eleyen Agut",
+      "aciklama": "Katar Açık Tenis Turnuvası finalinde Tomas Berdych'i 2-1 yenen Roberto Bautista Agut, şampiyon oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/katar-acikta-sampiyon-djokovici-eleyen-agut-1192359"
+      },
+      "konular": [],
+      "yayin": "2019-01-05T21:40:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2019-haber-1192233",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan: Yoksa ben bakan olurdum",
+      "aciklama": "Erdoğan Manisa'da fabrika açılışında konuştu. Erdoğan,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/erdogan-yoksa-ben-bakan-olurdum-1192233"
+      },
+      "konular": [],
+      "yayin": "2019-01-05T18:11:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-899044",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP, asgari ücret için Meclis Araştırması istedi",
+      "aciklama": "",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chp-asgari-ucret-icin-meclis-arastirmasi-istedi-899044"
+      },
+      "konular": [],
+      "yayin": "2018-01-05T11:37:00+03:00",
+      "puan": 13,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-899255",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Şampiyonlar Ligi tarihinde bir ilk",
+      "aciklama": "Almanya Birinci Ligi'nde karşılaşma yöneten ilk kadın hakem olan Bibiana Steinhaus, UEFA Şampiyonlar Ligi'nde düdük çalacak.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/sampiyonlar-ligi-tarihinde-bir-ilk-899255"
+      },
+      "konular": [],
+      "yayin": "2018-01-05T14:51:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-655642",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Dolar ve avroda tarihi zirve",
+      "aciklama": "Başkanlık sistemini öngören yeni anayasa tartışmaları ve OHAL'in uzatılmasıyla birlikte piyasalarda kesintisiz tırmanışla 14 yılın zirvesine tırmanan dolar 3.6401'e yükseldi. Avro ise 3.8107 ile zirveye tırmandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/dolar-ve-avroda-tarihi-zirve-655642"
+      },
+      "konular": [],
+      "yayin": "2017-01-05T10:05:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-655766",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan'ın bulunduğu otele saldıran darbeci askerlerle, Yunanistan'a kaçanlar arasında telefon detayı",
+      "aciklama": "15 Temmuz'da Cumhurbaşkanı Recep Tayyip Erdoğan'ın bulunduğu otele saldıran şüphelilerin, Yunanistan'a kaçan askerler ile telefon görüşmesi gerçekleştirdikleri belirlendi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/erdoganin-bulundugu-otele-saldiran-darbeci-askerlerle-yunanistana-kacanlar-arasinda-telefon-detayi-655766"
+      },
+      "konular": [],
+      "yayin": "2017-01-05T12:26:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-459105",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'li belediye meclis üyesi inşaatında ölü bulundu",
+      "aciklama": "Manisa Büyükşehir Belediyesi CHP'li meclis üyesi inşaatta ölü bulundu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chpli-belediye-meclis-uyesi-insaatinda-olu-bulundu-459105"
+      },
+      "konular": [],
+      "yayin": "2016-01-05T23:24:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-458796",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "4 aylık Hıdır Ali donarak öldü, mezar taşı tuğla oldu",
+      "aciklama": "Ülkelerindeki savaştan kaçarak Batman’a gelen, burada bir çadırda barınmaya çalışan Suriyeli ailenin 4 aylık bebekleri, soğuktan donarak öldü.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/4-aylik-hidir-ali-donarak-oldu-mezar-tasi-tugla-oldu-458796"
+      },
+      "konular": [],
+      "yayin": "2016-01-05T13:51:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-178189",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Aralıkta zam şampiyonu salatalık",
+      "aciklama": "Tüketici fiyatları bazında aralık ayında en yüksek fiyat artışı yüzde 20,16 ile salatalıkta gerçekleşti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/aralikta-zam-sampiyonu-salatalik-178189"
+      },
+      "konular": [],
+      "yayin": "2015-01-05T10:41:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-178149",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Dolar haftaya hızlı başladı",
+      "aciklama": "Merkez Bankası'nın dövizde zorunlu karşılık oranlarını artırmasına karşılık, dolar haftaya 2.35 liranın üzerinde başladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/dolar-haftaya-hizli-basladi-178149"
+      },
+      "konular": [],
+      "yayin": "2015-01-05T09:53:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-395590",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Irak'ta Başbakan Maliki karşıtı protestolar",
+      "aciklama": "Irak'ın çeşitli kentlerinde dün yüz binlerce Iraklının katıldığı Başbakan Nuri el-Maliki karşıtı gösterilerin ardından, Ramadi'de binlerce kişinin toplandığı bildirildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/irakta-basbakan-maliki-karsiti-protestolar-395590"
+      },
+      "konular": [],
+      "yayin": "2013-01-05T14:19:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-395554",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Ton balığına rekor fiyat",
+      "aciklama": "Japonya'da 222 kilogram gelen ton balığı 1,38 milyon avroya satıldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/ton-baligina-rekor-fiyat-395554"
+      },
+      "konular": [],
+      "yayin": "2013-01-05T11:57:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-310708",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Yargıdan, Başbakan'a 'geçmiş olsun' ziyareti",
+      "aciklama": "Başbakan Recep Tayyip Erdoğan'a, Yargıtay, Danıştay ve Sayıştay başkanları geçmiş olsun ziyaretinde bulundu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/yargidan-basbakana-gecmis-olsun-ziyareti-310708"
+      },
+      "konular": [],
+      "yayin": "2012-01-05T16:46:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-310656",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "'Başbakan angut ördekleri gibi'",
+      "aciklama": "Demokrat Parti Genel Başkanı Namık Kemal Zeybek,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/basbakan-angut-ordekleri-gibi-310656"
+      },
+      "konular": [],
+      "yayin": "2012-01-05T13:22:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2011-haber-210590",
+      "yil": 2011,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İrlanda'da ihracat rekor düzeye ulaştı",
+      "aciklama": "İrlanda İhracatçılar Birliği'nin (IEA) yıl sonu değerlendirmesine göre, toplam mal ve hizmet ihracatı 2010'da yüzde 6,7 oranında büyüme kaydetti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/irlandada-ihracat-rekor-duzeye-ulasti-210590"
+      },
+      "konular": [],
+      "yayin": "2011-01-05T10:21:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    }
+  ],
+  "haberYillari": [
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012,
+    2011
+  ]
 }

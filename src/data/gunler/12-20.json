@@ -1058,7 +1058,7 @@
     "url": "https://tr.wikipedia.org/wiki/20_Aral%C4%B1k",
     "revid": 38856108
   },
-  "guncelleme": "2026-12-25T13:16:03.190Z",
+  "guncelleme": "2026-12-26T12:36:46.921Z",
   "haberler": [
     {
       "id": "2025-haber-2462939",
@@ -1201,14 +1201,14 @@
       },
       "konular": [
         "Bireysel silahlanma",
-        "Evrim Karakoz",
-        "Türkiye Büyük Millet Meclisi"
+        "Türkiye Büyük Millet Meclisi",
+        "Evrim Karakoz"
       ],
       "yayin": "2023-12-20T10:29:00+03:00",
       "puan": 10,
       "durum": "elendi",
-      "baslik": "Bireysel silahlanma verileri Türkiye Büyük Millet Meclisi gündemine taşındı",
-      "ozet": "Cumhuriyet Halk Partisi Aydın Milletvekili Evrim Karakoz, ülkemizdeki bireysel silahlanma oranlarına ilişkin İçişleri Bakanlığına bir soru önergesi sundu. Bakan Ali Yerlikaya tarafından yanıtlanması beklenen önergede, resmi görevliler haricinde kaç vatandaşın silah ruhsatı bulunduğu ve bu ruhsatlara bağlı toplam silah sayısı hakkında bilgi talep edildi.",
+      "baslik": "Bireysel silahlanma verileri Türkiye Büyük Millet Meclisi'ne taşındı",
+      "ozet": "Cumhuriyet Halk Partisi Aydın Milletvekili Evrim Karakoz, ülkedeki bireysel silahlanma durumuna ilişkin İçişleri Bakanlığına soru önergesi sundu. Karakoz, resmi görevliler haricinde ruhsatlı silah sahibi olan kişi sayısını ve kayıtlı silahların toplam miktarını öğrenmek istediğini belirtti. İlgili bakanlığın yanıtlaması talebiyle hazırlanan bu önerge, Türkiye Büyük Millet Meclisi Başkanlığına iletildi.",
       "kategori": "Siyaset"
     },
     {
@@ -1258,10 +1258,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/vergi-uzmani-ozan-bingol-o-tarihe-isaret-etti-sigaraya-ve-alkollu-ickilere-rekor-zam-yolda-2013791"
       },
-      "konular": [],
+      "konular": [
+        "Özel Tüketim Vergisi",
+        "Ozan Bingöl",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2022-12-20T15:21:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Tütün ve alkollü içeceklerde ÖTV artışı beklentisi",
+      "ozet": "Vergi uzmanı Ozan Bingöl, yasal düzenlemeler gereği tütün ürünleri ve alkollü içeceklerde otomatik olarak uygulanan Özel Tüketim Vergisi artışının gerçekleşeceğini ifade etti. Cumhurbaşkanı tarafından aksi yönde bir karar alınmadığı sürece bu vergi düzenlemesinin yürürlüğe gireceği belirtildi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1894060",
@@ -1415,16 +1422,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/60yil-atletizm-sampiyonasinda-miniklerden-kiyasiya-mucadele-1709921"
       },
-      "konular": [
-        "Atletizm",
-        "İstanbul"
-      ],
+      "konular": [],
       "yayin": "2019-12-20T13:35:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Öğrenciler 60. Yıl Atletizm Şampiyonası'nda bir araya geldi",
-      "ozet": "Kültür Koleji ve Kültür2000 Koleji, kuruluşlarının altmışıncı yılına özel olarak ülke genelindeki öğrencilerin katılımıyla bir atletizm turnuvası organize etti. İstanbul İl Milli Eğitim Müdürlüğü ile İstanbul Atletizm İl Temsilciliği tarafından desteklenen etkinlikte, genç sporcular dereceye girebilmek için mücadele etti.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1175930",
@@ -1608,7 +1609,7 @@
       "puan": 7,
       "durum": "yazildi",
       "baslik": "Yorgo Papandreu'dan Cumhuriyet Gazetesi'ne dayanışma ziyareti",
-      "ozet": "Sosyalist Enternasyonal Başkanı ve Yunanistan eski Başbakanı Yorgo Papandreu, Cumhuriyet Gazetesi'ni ziyaret etti. Papandreu, MİT tırları ile ilgili haberleri nedeniyle tutuklanan gazetenin genel yayın yönetmeni Can Dündar ve Ankara temsilcisi Erdem Gül'e desteklerini iletti. Söz konusu isimlerin yirmi beş gündür cezaevinde bulunması üzerine gerçekleşen bu ziyaret, dayanışma mesajı taşıdı.",
+      "ozet": "Sosyalist Enternasyonal Başkanı ve eski Yunanistan Başbakanı Yorgo Papandreu, Cumhuriyet Gazetesi'ni ziyaret etti. Papandreu, MİT tırları ile ilgili haberleri nedeniyle tutuklanan gazetenin genel yayın yönetmeni Can Dündar ve Ankara temsilcisi Erdem Gül'e desteklerini iletti. Söz konusu gazetecilerin yirmi beş gündür cezaevinde bulunması üzerine gerçekleşen bu ziyaret, dayanışma amacı taşıdı.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Papandreou_handover_cropped.jpg",
@@ -1738,7 +1739,7 @@
       "puan": 6,
       "durum": "elendi",
       "baslik": "Zaman Gazetesi önündeki protestoda ayakkabı kutusu tepkisi",
-      "ozet": "Zaman gazetesi ve Gülen cemaatini protesto etmek amacıyla kurumun binası önüne gelen Adalet ve Kalkınma Partisi destekçilerine ayakkabı kutuları gösterildi. Söz konusu eylem sırasında yaşanan bu gelişme, protesto gösterisinin dikkat çeken detaylarından biri oldu.",
+      "ozet": "Zaman gazetesi ve Gülen cemaatini protesto etmek amacıyla kurumun binası önünde toplanan Adalet ve Kalkınma Partisi destekçilerine yönelik bir eylem gerçekleştirildi. Protesto sırasında gruptakilere ayakkabı kutusu gösterilerek tepki ortaya konuldu. Yaşanan bu olay bölgedeki gerginliğin bir yansıması olarak kayıtlara geçti.",
       "kategori": "Siyaset"
     },
     {
