@@ -1575,7 +1575,7 @@
     "url": "https://tr.wikipedia.org/wiki/24_Aral%C4%B1k",
     "revid": 38872346
   },
-  "guncelleme": "2026-12-26T12:36:48.386Z",
+  "guncelleme": "2026-12-27T12:49:10.343Z",
   "haberler": [
     {
       "id": "2025-haber-2464104",
@@ -1734,8 +1734,8 @@
       "yayin": "2022-12-24T08:58:00+03:00",
       "puan": 11,
       "durum": "elendi",
-      "baslik": "Milli Takım Yüzme Seçmelerinde Üç Yeni Türkiye Rekoru Kaydedildi",
-      "ozet": "İstanbul ev sahipliğinde gerçekleştirilen Türkiye Yıldız, Genç ve Açık Yaş Uzun Kulvar Milli Takım Seçmeleri müsabakalarında başarılı performanslar sergilendi. Organizasyonda Sanberk Yiğit Oktar, Emir Batur Albayrak ve Baturalp Ünlü kendi branşlarında Türkiye rekorlarının yeni sahipleri oldu. Sporcuların gösterdiği bu üstün başarı, milli takım kadrosunun belirlenmesi sürecinde dikkat çekti.",
+      "baslik": "Yüzme Milli Takım Seçmelerinde Yeni Türkiye Rekorları Kaydedildi",
+      "ozet": "İstanbul ev sahipliğinde gerçekleştirilen Uzun Kulvar Milli Takım Seçmeleri kapsamında sporcular üstün performans sergiledi. Organizasyonda Sanberk Yiğit Oktar, Emir Batur Albayrak ve Baturalp Ünlü kendi kategorilerinde Türkiye rekorlarına imza attı. Yıldız, genç ve açık yaş gruplarını kapsayan müsabakalar sonucunda üç yeni rekor daha tescillenmiş oldu.",
       "kategori": "Spor"
     },
     {
@@ -2087,17 +2087,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/zaman-yazarindan-erdogana-kaybettigin-savasi-surduruyorsun-22011"
       },
-      "konular": [
-        "Mümtazer Türköne",
-        "Recep Tayyip Erdoğan",
-        "Siyaset"
-      ],
+      "konular": [],
       "yayin": "2013-12-24T12:19:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Mümtazer Türköne'den Erdoğan'a yönelik sert eleştiriler",
-      "ozet": "Mümtazer Türköne, dönemin başbakanı Recep Tayyip Erdoğan'ın açıklamalarını değerlendirdi. Türköne, yapılan konuşmanın hem bir itiraf niteliği taşıdığını hem de şantaj unsurları barındırdığını öne sürdü. Yazar, bu ifadelerin hukuki ve siyasi açıdan sorunlu olduğunu savundu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-22093",
@@ -2205,10 +2198,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-dibekten-basbakana-gizli-anlasma-sorusu-307810"
       },
-      "konular": [],
+      "konular": [
+        "Turgut Dibek",
+        "Recep Tayyip Erdoğan",
+        "Abdullah Gül"
+      ],
       "yayin": "2011-12-24T10:11:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Milletvekilinden Cumhurbaşkanı ve Başbakan Arasında Anlaşma Sorusu",
+      "ozet": "Cumhuriyet Halk Partisi Kırklareli Milletvekili Turgut Dibek, Başbakan Recep Tayyip Erdoğan'ın yanıtlaması istemiyle Türkiye Büyük Millet Meclisi'ne bir soru önergesi sundu. Dibek, Cumhurbaşkanı Abdullah Gül ile Başbakan arasında herhangi bir yazılı mutabakatın bulunup bulunmadığına dair açıklama talep etti.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-307872",

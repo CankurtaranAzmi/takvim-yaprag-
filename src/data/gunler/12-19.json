@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/19_Aral%C4%B1k",
     "revid": 38850833
   },
-  "guncelleme": "2026-12-26T12:36:46.538Z",
+  "guncelleme": "2026-12-27T12:49:08.479Z",
   "haberler": [
     {
       "id": "2025-haber-2462605",
@@ -1389,10 +1389,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/trumpin-azli-abd-temsilciler-meclisinde-kabul-edildi-1709643"
       },
-      "konular": [],
+      "konular": [
+        "Donald Trump'ın azli",
+        "Donald Trump",
+        "ABD Temsilciler Meclisi"
+      ],
       "yayin": "2019-12-19T05:58:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "ABD Temsilciler Meclisi Donald Trump hakkındaki azil kararını onayladı",
+      "ozet": "Amerika Birleşik Devletleri Temsilciler Meclisi, Başkan Donald Trump'a yönelik başlatılan azil soruşturması kapsamında yapılan oylamayı tamamladı. Gerçekleştirilen oturum sonucunda, sürecin Senato aşamasına taşınması yönünde karar alındı. Böylece başkanın görevden alınması talebiyle yürütülen yasal prosedürde yeni bir aşamaya geçilmiş oldu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 1638,
+        "yazar": "Daniel Torok",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "konu": "Donald Trump"
+      }
     },
     {
       "id": "2019-haber-1709724",
@@ -1458,8 +1478,8 @@
       "yayin": "2018-12-19T12:30:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "ABD'nin uyguladığı ek vergilere karşı açılan davada karar çıktı",
-      "ozet": "Ticaret Bakanı Ruhsar Pekcan, Amerika Birleşik Devletleri tarafından yürürlüğe konulan ek vergilere yönelik başlatılan hukuki süreçte ilk aşamanın başarıyla sonuçlandığını duyurdu. Bakan Pekcan, söz konusu vergi uygulamalarına karşı açılan davanın Türkiye lehine neticelendiğini kamuoyuyla paylaştı.",
+      "baslik": "Ticaret Bakanlığı ABD'nin Ek Vergi Kararına Karşı Hukuki Süreci Kazandı",
+      "ozet": "Ticaret Bakanı Ruhsar Pekcan, Amerika Birleşik Devletleri tarafından uygulanan ek vergilere yönelik başlatılan hukuki mücadelenin olumlu sonuçlandığını belirtti. Bakan, açılan davanın Türkiye lehine neticelendiğini ifade ederek konuyla ilgili kamuoyunu bilgilendirdi.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Handshake_between_Ruhsar_Pekcan_and_Phil_Hogan_%28cropped%29.jpg",
