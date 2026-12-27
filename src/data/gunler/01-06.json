@@ -13,7 +13,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/960px-Samuel_Morse.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/500px-Samuel_Morse.jpg",
@@ -54,7 +53,8 @@
           "aciklama": null,
           "konu": "telgraf"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1907-maria-montessori-tarafindan-kurulan-ilk-cocuk-okulu",
@@ -66,7 +66,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Maria_Montessori_%28portrait%29.jpg/960px-Maria_Montessori_%28portrait%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Maria_Montessori_%28portrait%29.jpg/500px-Maria_Montessori_%28portrait%29.jpg",
@@ -79,7 +78,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Maria_Montessori_(portrait).jpg",
         "aciklama": "Doctor Maria Montessori (1870-1952) Italiaans pedagoog en arts",
         "konu": "Maria Montessori"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1912-new-mexico-47-eyalet-olarak-amerika-birlesik",
@@ -92,8 +92,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1921-yunan-birliklerinin-eskisehir-ve-afyon-dogrultusundaki-taarruzuyla",
@@ -107,7 +107,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sazova_Park_2.jpg/960px-Sazova_Park_2.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sazova_Park_2.jpg/500px-Sazova_Park_2.jpg",
@@ -161,7 +160,8 @@
           "aciklama": "Mustafa Kemal à la fin de la Bataille d'Inonu.",
           "konu": "Birinci İnönü Muharebesi"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1926-turkiyenin-ilk-ic-ve-dis-istihbarat-orgutu",
@@ -177,8 +177,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1929-yugoslavya-krali-i-aleksandar-parlamentoyu-feshetti-ve",
@@ -191,7 +191,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kralj_aleksandar1.jpg/960px-Kralj_aleksandar1.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kralj_aleksandar1.jpg/500px-Kralj_aleksandar1.jpg",
@@ -204,7 +203,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Kralj_aleksandar1.jpg",
         "aciklama": "Alexander I, King of Yugoslavia",
         "konu": "I. Aleksandar"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1930-ilk-dizel-motorlu-otomobil-indianapolisten-new-yorka",
@@ -218,7 +218,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bequer-B100-SOJA-SOYBEAM.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bequer-B100-SOJA-SOYBEAM.jpg",
@@ -272,7 +271,8 @@
           "aciklama": "View of the Empire State Building in New York City from the Top of the Rock at 30 Rockefeller Plaza during sunset. The tower was illuminated in green in honor of Climate Week NYC.[1]",
           "konu": "New York"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1931-thomas-edison-son-patent-basvurusunu-yapti",
@@ -284,7 +284,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/960px-Thomas_Edison2.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/500px-Thomas_Edison2.jpg",
@@ -297,7 +296,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
         "aciklama": "\"Thomas Alva Edison, three-quarter length portrait, seated, facing front\". Photographic print.",
         "konu": "Thomas Edison"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1938-nazi-baskisindan-kacan-sigmund-freud-londraya-gitti",
@@ -311,7 +311,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/960px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/500px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg",
@@ -352,7 +351,8 @@
           "aciklama": "500px provided description: London Skyline [#sunset ,#architecture ,#cityscape ,#london ,#uk ,#skyline ,#financial district ,#thames ,#london bridge ,#london shard]",
           "konu": "Londra"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1944-ii-dunya-savasi-kizil-ordu-birlikleri-polonyaya",
@@ -366,7 +366,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
@@ -379,7 +378,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Changde_battle.jpg",
         "aciklama": "Pitched battle at Changde.",
         "konu": "II. Dünya Savaşı"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1945-gelecegin-amerika-birlesik-devletleri-baskani-george-h",
@@ -394,7 +394,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg/960px-George_H._W._Bush_presidential_portrait_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg/500px-George_H._W._Bush_presidential_portrait_%28cropped%29.jpg",
@@ -448,7 +447,8 @@
           "aciklama": "View of the Empire State Building in New York City from the Top of the Rock at 30 Rockefeller Plaza during sunset. The tower was illuminated in green in honor of Climate Week NYC.[1]",
           "konu": "New York"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1950-birlesik-krallik-cinin-komunist-hukumetini-tanidi",
@@ -462,8 +462,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1954-ismail-el-ezheri-sudanin-ilk-basbakani-oldu",
@@ -476,7 +476,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ismail_al-Azhari.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ismail_al-Azhari.png",
@@ -489,7 +488,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Ismail_al-Azhari.png",
         "aciklama": "A photograph image of Ismail al-Azhari",
         "konu": "İsmâil el-Ezherî"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1955-on-iki-ada-karasulari-sinirinin-saptanmasi-icin",
@@ -503,7 +503,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nomos_Dodekanisou.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nomos_Dodekanisou.png",
@@ -516,7 +515,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Nomos_Dodekanisou.png",
         "aciklama": "Locator map of Dodecanese prefecture (Νομός Δωδεκανήσου) in Greece",
         "konu": "On İki Ada"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1956-kanadada-14-ulkenin-katildigi-hava-gosterisi-yarismalarinda",
@@ -529,8 +529,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1969-orta-dogu-teknik-universitesini-odtu-ziyaret-eden",
@@ -543,7 +543,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lyndon_Johnson_and_Robert_Komer.jpg/960px-Lyndon_Johnson_and_Robert_Komer.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lyndon_Johnson_and_Robert_Komer.jpg/500px-Lyndon_Johnson_and_Robert_Komer.jpg",
@@ -556,7 +555,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_and_Robert_Komer.jpg",
         "aciklama": "Robert Komer meeting with Lyndon B. Johnson",
         "konu": "Robert Komer"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1977-dev-genc-istanbul-baskani-pasa-guven-yakalandi-istanbul",
@@ -570,8 +570,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1981-devrimci-isci-sendikalari-konfederasyonu-disk-davasinda-gozaltinda",
@@ -584,8 +584,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1983-yilmaz-guney-ve-cem-karaca-bakanlar-kurulu",
@@ -599,7 +599,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2021_09_15_Moda_Cem_Karaca_Heykeli.jpg/960px-2021_09_15_Moda_Cem_Karaca_Heykeli.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2021_09_15_Moda_Cem_Karaca_Heykeli.jpg/500px-2021_09_15_Moda_Cem_Karaca_Heykeli.jpg",
@@ -640,7 +639,8 @@
           "aciklama": "New Presidential Compound in Ankara, AOÇ (Beştepe)",
           "konu": "Cumhurbaşkanlığı Kabinesi#Türkiye'de Bakanlar Kurulu (1920–2018)"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1984-tunusta-ekmek-fiyatlarinin-1-5-oraninda-artmasi",
@@ -654,7 +654,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/960px-Korb_mit_Br%C3%B6tchen.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/500px-Korb_mit_Br%C3%B6tchen.JPG",
@@ -695,7 +694,8 @@
           "aciklama": "T-55A on the streets of Zbąszyń during Martial law in Poland.",
           "konu": "sıkıyönetim"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "2015-istanbul-sultanahmette-bomba-patladi-canli-bomba-ile",
@@ -708,7 +708,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
@@ -749,7 +748,8 @@
           "aciklama": "Hippodrome of Constantinople, built in th 3rd century. Obelisk of Theodosius, from Luxor.",
           "konu": "Sultanahmet Meydanı"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "2019-malezya-krali-sultan-v-muhammed-tahtini-birakti",
@@ -762,8 +762,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2021-amerika-birlesik-devletlerinde-46-baskan-joe-bidenin",
@@ -776,7 +776,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/960px-Joe_Biden_presidential_portrait.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/500px-Joe_Biden_presidential_portrait.jpg",
@@ -789,7 +788,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
         "aciklama": "U.S. President Joe Biden's official portrait, 2021",
         "konu": "Joe Biden"
-      }
+      },
+      "durum": "bekliyor"
     }
   ],
   "dogumlar": [
@@ -1497,5 +1497,440 @@
     "url": "https://tr.wikipedia.org/wiki/6_Ocak",
     "revid": 36613417
   },
-  "guncelleme": "2026-10-25T10:56:41.770Z"
+  "guncelleme": "2026-12-27T12:49:15.014Z",
+  "haberler": [
+    {
+      "id": "2025-haber-2286359",
+      "yil": 2025,
+      "bolge": "dunya",
+      "tur": "haber",
+      "metin": "Eski Başbakan öldü: Ulusal yas ilan edildi",
+      "aciklama": "Yunanistan'da eski başbakanlardan Kostas Simitis'in hayatını kaybetmesi dolayısıyla 4 günlük ulusal yas ilan edildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/eski-basbakan-oldu-ulusal-yas-ilan-edildi-2286359"
+      },
+      "konular": [],
+      "yayin": "2025-01-06T07:42:00+03:00",
+      "puan": 14,
+      "durum": "haber"
+    },
+    {
+      "id": "2025-haber-2286654",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "MHP'li meclis üyesi partisinden istifa etti: 'Susturamayacaklar'",
+      "aciklama": "Milliyetçi Hareket Partisi (MHP) Bilecik Belediye Meclis Üyesi Buket Köse, partisinin kendisine sahip çıkmadığı gerekçesiyle partisinden istifa etti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/mhpli-meclis-uyesi-partisinden-istifa-etti-susturamayacaklar-2286654"
+      },
+      "konular": [],
+      "yayin": "2025-01-06T18:25:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2024-haber-2159919",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Yatırımcılar dikkat! Bu hafta altın, borsa ve dolar kazandırdı... En çok prim yapan hisse belli oldu",
+      "aciklama": "Bu hafta yatırım araçlarından altın, borsa ve dolar kazandırdı. Borsa İstanbul'da BIST 100 endeksi, haftayı ortalama yüzde 2,12 kazançla tamamladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/yatirimcilar-dikkat-bu-hafta-altin-borsa-ve-dolar-kazandirdi-en-2159919"
+      },
+      "konular": [],
+      "yayin": "2024-01-06T11:06:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2018933",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP MYK toplantısında 'zam' konuşması: Vermezsek bu seçimi alamayız",
+      "aciklama": "AKP MYK toplantısında bir parti yöneticisinin memur ve emekli zamlarıyla ilgili",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/akp-myk-toplantisinda-zam-konusmasi-vermezsek-bu-secimi-alamayiz-2018933"
+      },
+      "konular": [],
+      "yayin": "2023-01-06T09:56:00+03:00",
+      "puan": 14,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2019098",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Castrol'ün büyüme rekoru Türkiye'den geldi",
+      "aciklama": "Dünyanın önde gelen motor yağı üreticilerinden Castrol, Türkiye’deki büyümesiyle küresel pazarda dikkat çekti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/castrolun-buyume-rekoru-turkiyeden-geldi-2019098"
+      },
+      "konular": [],
+      "yayin": "2023-01-06T15:47:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-1898081",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "TBMM'de yasalaştı: Limanlar 49 yıllığına devredilecek",
+      "aciklama": "Muhalefetin 'kamunun zararına yol açacağı' gerekçesiyle tepki gösterdiği, bazı limanların işletme hakkı verilmesi/devri yöntemiyle özelleştirilmesi neticesinde imzalanan 49 yıldan az süreyle sözleşme süreleri, hakkın başlamasından itibaren 49 yıla kadar uzatacak teklif, Meclis Ge",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/tbmmde-yasalasti-limanlar-49-yilligina-devredilecek-1898081"
+      },
+      "konular": [],
+      "yayin": "2022-01-06T08:37:00+03:00",
+      "puan": 13,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-1898137",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'li Bakan Meclis'e taşıdı: Narlıdere Huzurevi’nde neler oluyor?",
+      "aciklama": "CHP İzmir Milletvekili Murat Bakan, Narlıdere Huzurevi sakinlerinin, merkezde koronavirüse yakalanan personelin çalıştırıldığına, temizlik ve dezenfeksiyonun yetersiz olduğuna, 4’üncü doz aşılarını olamadıklarına dair iddialarını Meclis gündemine taşıdı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/chpli-bakan-meclise-tasidi-narlidere-huzurevinde-neler-oluyor-1898137"
+      },
+      "konular": [],
+      "yayin": "2022-01-06T11:34:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1804037",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Gıda ürünlerindeki artış yüzde 20'yi aştı: 2020 yılın zam şampiyonu belli oldu",
+      "aciklama": "TÜİK'in verilerine yıllık enflasyon yüzde 14,6 oldu. Gıda ürünlerindeki artış yüzde 20'yi aştı. En fazla artış ise yüzde 674 ile hazır sütlü tatlılarda oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/gida-urunlerindeki-artis-yuzde-20yi-asti-2020-yilin-zam-sampiyonu-belli-oldu-1804037"
+      },
+      "konular": [],
+      "yayin": "2021-01-06T11:39:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1804003",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Prof. Sözbilir: İzmir depremi, 6.8'lik deprem üretebilen fayları tetikledi",
+      "aciklama": "İzmir Dokuz Eylül Üniversitesi (DEÜ) Deprem Araştırma ve Uygulama Merkezi (DAUM) Müdürü Prof. Dr. Hasan Sözbilir, İzmir açıklarında meydana gelen ve 117 kişinin ölümüne neden olan 6.6 büyüklüğündeki depremin bölgedeki diğer fayları tetiklediğini söyledi. Samos'un batısında buluna",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/prof-sozbilir-izmir-depremi-68lik-deprem-uretebilen-faylari-tetikledi-1804003"
+      },
+      "konular": [],
+      "yayin": "2021-01-06T10:11:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2020-haber-1712824",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Kasım Süleymani - İngiltere Başbakanı Johnson: İran Devrim Muhafızları Kudüs Gücü Komutanı'nın arkasından ağlamayacağız",
+      "aciklama": "İngiltere Başbakanı Boris Johnson, Irak'ta Cuma günü ABD'nin tarafından öldürülen İran Devrim Muhafızları Kudüs Gücü Komutanı Kasım Süleymani'nin binlerce masum insanın ölmesine neden olduğunu söyledi. Boris Johnson, Süleymani için,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/kasim-suleymani-ingiltere-basbakani-johnson-iran-devrim-muhafizlari-kudus-gucu-komutaninin-arkasindan-aglamayacagiz-1712824"
+      },
+      "konular": [],
+      "yayin": "2020-01-06T15:36:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2020-haber-1712800",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Finlandiyalı Genç Başbakandan İlk İcraat: Sanna Marin, haftada 4 gün çalışma sistemini önerdi",
+      "aciklama": "Finlandiya’nın çiçeği burnunda Başbakanı Sanna Marin, haftada dört gün altı saatlik mesailerden oluşan bir çalışma sistemine geçmek istediklerini duyurdu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/finlandiyali-genc-basbakandan-ilk-icraat-sanna-marin-haftada-4-gun-calisma-sistemini-onerdi-1712800"
+      },
+      "konular": [],
+      "yayin": "2020-01-06T13:55:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2019-haber-1192663",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "3 sayı rekoru kırılan maçta Warriors, Kings'i devirdi",
+      "aciklama": "Golden State Warriors, tam 41 üç sayılık isabet bulunan ve NBA rekoru kırılan maçta Sacramento Kings‘i 123-127’lik skorla mağlup etmeyi başardı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/3-sayi-rekoru-kirilan-macta-warriors-kingsi-devirdi-1192663"
+      },
+      "konular": [],
+      "yayin": "2019-01-06T12:12:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-899887",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Mete Gazoz, Türkiye şampiyonu oldu",
+      "aciklama": "Milli okçu Mete Gazoz Samsun’da düzenlenen 2018 Salon Türkiye Şampiyonası’nda Klasik Yay Genç Erkekler’de Türkiye şampiyonu oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/mete-gazoz-turkiye-sampiyonu-oldu-899887"
+      },
+      "konular": [],
+      "yayin": "2018-01-06T14:42:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-899727",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "IŞİD, Hamas'a infaz videosuyla savaş ilan etti",
+      "aciklama": "Mısır'daki IŞİD terör örgütü Amerika’nın Kudüs’ü başkent olarak kabul ettiğini açıklamasından sonra Kudüs'ü savunmadaki başarısızlığından ötürü Hamas'a karşı savaş ilan etti ve bunu bir Hamas üyesini idamını görüntüledikleri videoyla dünyaya duyurdu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/isid-hamasa-infaz-videosuyla-savas-ilan-etti-899727"
+      },
+      "konular": [],
+      "yayin": "2018-01-06T11:25:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-656594",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP'liler sahte pusula verdi... Meclis pazartesi gününe kadar kapandı",
+      "aciklama": "TBMM Genel Kurulu'nda Emekli Sandığı Kanun görüşmeleri sırasında AKP'li vekillerin sahte pusula kullandığı ortaya çıktı. TBMM Pazartesi gününe kadar kapandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/akpliler-sahte-pusula-verdi-meclis-pazartesi-gunune-kadar-kapandi-656594"
+      },
+      "konular": [],
+      "yayin": "2017-01-06T21:48:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-656582",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Atatürk Havalimanı'nda pistler açıldı",
+      "aciklama": "İstanbul'daki yoğun kar yağışı nedeniyle kapatılan Atatürk Havalimanı'nda uçuşlar yeniden başladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/ataturk-havalimaninda-pistler-acildi-656582"
+      },
+      "konular": [],
+      "yayin": "2017-01-06T21:03:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-459359",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Antalyaspor yeni hocasını buldu... Resmi sözleşme imzalandı",
+      "aciklama": "Antalyaspor, Portekizli teknik direktör Jose Morais ile 1,5 yıllık resmi sözleşmeyi şu sıralarda imzaladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/antalyaspor-yeni-hocasini-buldu-resmi-sozlesme-imzalandi-459359"
+      },
+      "konular": [],
+      "yayin": "2016-01-06T12:42:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-459546",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Robin Van Persie depremi",
+      "aciklama": "Fenerbahçe ikinci yarıya Robin Van Persie şoku ile giriyor. Hollandalı yıldızın ilk idmanda eski sakatlığı nüksetti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/robin-van-persie-depremi-459546"
+      },
+      "konular": [],
+      "yayin": "2016-01-06T16:50:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-178630",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan'dan '4 Bakan' için TBMM'ye talimat (06.01.2015)",
+      "aciklama": "Cumhurbaşkanı Recep Tayyip Erdoğan TBMM Yolsuzlukları Araştırma Komisyonunun 4 Bakan ile ilgili Yüce Divan Kararını değerlendirdi. Erdoğan TBMM'ye de talimat gibi bir gönderme yaptı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/erdogandan-4-bakan-icin-tbmmye-talimat-178630"
+      },
+      "konular": [],
+      "yayin": "2015-01-06T13:40:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-178779",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Cizre'de çıkan olaylarda 14 yaşındaki çocuk hayatını kaybetti",
+      "aciklama": "Şırnak'ın Cizre İlçesi'nde güvenlik güçleri ile PKK'nın gençlik yapılanması üyeleri arasında çıkan olaylarda 14 yaşındaki Ümit Kurt, kalbine isabet eden tek kurşunla hayatını kaybetti. Olaylarda bir kişi de yaralandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/cizrede-cikan-olaylarda-14-yasindaki-cocuk-hayatini-kaybetti-178779"
+      },
+      "konular": [],
+      "yayin": "2015-01-06T22:51:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-395772",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Polis aracının geçişi sırasında patlama (06.01.2013)",
+      "aciklama": "Şırnak'ta, polis aracının geçişi sırasında patlama meydana geldi. Patlamada ölen veya yaralanan olmadı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/polis-aracinin-gecisi-sirasinda-patlama-395772"
+      },
+      "konular": [],
+      "yayin": "2013-01-06T19:52:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-395698",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Benzin zammının faturası ağır oldu",
+      "aciklama": "Bangladeş'te benzine yapılan zammı protesto eden eylemcilerle güvenlik güçleri arasında çıkan çatışmada 25 kişinin yaralandığı bildirildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/benzin-zamminin-faturasi-agir-oldu-395698"
+      },
+      "konular": [],
+      "yayin": "2013-01-06T09:51:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-310820",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Başbakan'ın kırmızı hattı deşifre oldu",
+      "aciklama": "Ergenekon soruşturması kapsamında Başbakan Recep Tayyip Erdoğan'ın 'kırmızı hat' dahil kullandığı telefonlar İstanbul Adliyesi'nde deşifre oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/basbakanin-kirmizi-hatti-desifre-oldu-310820"
+      },
+      "konular": [],
+      "yayin": "2012-01-06T08:32:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-309796",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Marmaris Limanı yolcu rekoru kırdı",
+      "aciklama": "Marmaris Liman İşletmeciliği Genel Müdür Yardımcısı ve Pazarlama Direktörü İpek Tugay, geçen yıl Marmaris'e 87 kruvaziyerle toplam 175 bin 415 yolcunun geldiğini, bunun bir rekor olduğunu söyledi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/marmaris-limani-yolcu-rekoru-kirdi-309796"
+      },
+      "konular": [],
+      "yayin": "2012-01-06T06:59:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2011-haber-211056",
+      "yil": 2011,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Beşiktaş'a Dünya Kupası piyangosu",
+      "aciklama": "Beşiktaş'ın geçen sezon kadrosunda bulunan ve Güney Afrika'da organize edilen Dünya Kupası'nda ülkelerinin ulusal takımında yer alan Holosko ve Tello, kulüplerine yaklaşık 105 bin avro para kazandırdı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/besiktasa-dunya-kupasi-piyangosu-211056"
+      },
+      "konular": [],
+      "yayin": "2011-01-06T15:39:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2011-haber-211004",
+      "yil": 2011,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Anayasa Mahkemesi TFF kararlarını açıkladı",
+      "aciklama": "Anayasa Mahkemesi, 5894 sayılı Türkiye Futbol Federasyonu Kuruluş ve Görevleri Hakkında Kanunun bazı hükümlerini iptal etti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/anayasa-mahkemesi-tff-kararlarini-acikladi-211004"
+      },
+      "konular": [],
+      "yayin": "2011-01-06T14:14:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    }
+  ],
+  "haberYillari": [
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012,
+    2011
+  ]
 }
