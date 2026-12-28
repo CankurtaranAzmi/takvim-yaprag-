@@ -1177,7 +1177,7 @@
     "url": "https://tr.wikipedia.org/wiki/31_Aral%C4%B1k",
     "revid": 36790725
   },
-  "guncelleme": "2026-12-27T12:49:12.855Z",
+  "guncelleme": "2026-12-28T15:49:46.398Z",
   "haberler": [
     {
       "id": "2025-haber-2466124",
@@ -1303,30 +1303,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/bafta-odullu-gazeteci-john-pilger-84-yasinda-hayatini-kaybetti-2157849"
       },
-      "konular": [
-        "John Pilger",
-        "Gazetecilik",
-        "Belgesel"
-      ],
+      "konular": [],
       "yayin": "2023-12-31T17:51:00+03:00",
       "puan": 8,
-      "durum": "yazildi",
-      "baslik": "Ödüllü gazeteci ve belgesel yapımcısı John Pilger yaşamını yitirdi",
-      "ozet": "Emmy ve BAFTA gibi prestijli ödüllerin sahibi olan tanınmış gazeteci ve belgeselci John Pilger, seksen dört yaşında hayata gözlerini yumdu. Kariyeri boyunca hazırladığı etkileyici belgesel çalışmalarıyla uluslararası alanda büyük takdir toplayan Pilger, meslek hayatı boyunca pek çok önemli ödüle layık görülmüştü.",
-      "kategori": "Sanat",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/John_Pilger_in_August_2011.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/John_Pilger_in_August_2011.jpg",
-        "genislik": 866,
-        "yukseklik": 983,
-        "orijinalGenislik": 866,
-        "yazar": "SCU Media Students",
-        "lisans": "CC BY 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:John_Pilger_in_August_2011.jpg",
-        "aciklama": "John Pilger",
-        "konu": "John Pilger"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2017175",
@@ -1370,8 +1350,8 @@
       "yayin": "2022-12-31T11:24:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Finansal piyasalarda haftalık değerleme sonuçları açıklandı",
-      "ozet": "Yatırım araçlarının hafta içindeki performans verileri paylaşıldı. Borsa İstanbul bünyesindeki BIST 100 endeksi haftalık bazda yüzde 1 oranında artış gösterdi. Altın ve doların da yatırımcısına kazanç sağladığı bir hafta geride kaldı.",
+      "baslik": "Yatırım araçlarında haftalık kazanç oranları belli oldu",
+      "ozet": "Haftalık piyasa verilerine göre borsa, altın ve dolar yatırımcısına getiri sağladı. Borsa İstanbul bünyesindeki BIST 100 endeksi ise haftalık işlemleri yüzde 1 oranında artışla kapattı.",
       "kategori": "Ekonomi"
     },
     {

@@ -871,7 +871,7 @@
     "url": "https://tr.wikipedia.org/wiki/29_Aral%C4%B1k",
     "revid": 37136829
   },
-  "guncelleme": "2026-12-27T12:49:12.127Z",
+  "guncelleme": "2026-12-28T15:49:45.680Z",
   "haberler": [
     {
       "id": "2025-haber-2465536",
@@ -907,30 +907,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/yalova-da-isid-operasyonunda-3-polis-sehit-oldu-siyasilerden-ve-bakanlardan-bassagligi-mesajlari-2465478"
       },
-      "konular": [
-        "IŞİD",
-        "Yalova",
-        "Terörle mücadele"
-      ],
+      "konular": [],
       "yayin": "2025-12-29T13:03:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Yalova'daki terör operasyonunda üç polis hayatını kaybetti",
-      "ozet": "Yalova ilinde sabah saatlerinde düzenlenen terör operasyonu sırasında güvenlik güçleri ile saldırganlar arasında silahlı çatışma yaşandı. Çatışma sonucunda üç polis memuru şehit düşerken, sekiz polis ve bir bekçi yaralandı. Olayın ardından devlet yetkilileri ve bakanlar taziye mesajları yayımlayarak üzüntülerini dile getirdi.",
-      "kategori": "Savaş",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Departing_Yalova.JPG/960px-Departing_Yalova.JPG",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Departing_Yalova.JPG/500px-Departing_Yalova.JPG",
-        "genislik": 960,
-        "yukseklik": 720,
-        "orijinalGenislik": 4000,
-        "yazar": "Annikat53",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Departing_Yalova.JPG",
-        "aciklama": "Departing from Yalova Tureky, toward Yenikapi, with IDO",
-        "konu": "Yalova"
-      }
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2157022",
@@ -995,8 +975,8 @@
       "yayin": "2022-12-29T13:00:00+03:00",
       "puan": 12,
       "durum": "yazildi",
-      "baslik": "Almanya Avrupa Birliği bütçesine en yüksek katkıyı sağladı",
-      "ozet": "Almanya'nın Avrupa Birliği bütçesine yaptığı net ödemelerin önceki dönemlere kıyasla en üst seviyeye ulaştığı açıklandı. Ülkenin birlik içerisindeki mali sorumluluğu kapsamında gerçekleştirdiği bu katkı miktarı, kayıtlara rekor düzeyde bir artış olarak geçti.",
+      "baslik": "Almanya Avrupa Birliği bütçesine en yüksek mali desteği sağladı",
+      "ozet": "Almanya, Avrupa Birliği bütçesine yaptığı yıllık net ödemelerle tarihsel bir zirveye ulaştı. Söz konusu mali katkının ulaştığı seviye, ülke ekonomisinin birlik içerisindeki finansal rolünü bir kez daha gözler önüne serdi. Avrupa Birliği kurumlarının verilerine göre, Almanya'nın sağladığı bu yüksek düzeydeki bütçe desteği kayıtlara en üst seviyede bir ödeme olarak geçti.",
       "kategori": "Ekonomi",
       "gorsel": null
     },
@@ -1107,13 +1087,13 @@
       },
       "konular": [
         "COVID-19 pandemisi",
-        "İngiltere"
+        "Birleşik Krallık"
       ],
       "yayin": "2020-12-29T21:23:00+03:00",
       "puan": 9,
       "durum": "yazildi",
-      "baslik": "İngiltere genelinde günlük vaka sayısında en yüksek seviyeye ulaşıldı",
-      "ozet": "İngiltere sınırları içerisinde bir gün içerisinde tespit edilen yeni tip koronavirüs vaka sayısı 53 bin 135 olarak açıklandı. Bu rakam, salgının başlangıcından bu yana ülke genelinde kaydedilen en yüksek günlük artış olarak kayıtlara geçti.",
+      "baslik": "İngiltere'de Günlük Koronavirüs Vaka Sayısında En Yüksek Seviye",
+      "ozet": "İngiltere genelinde son bir gün içerisinde tespit edilen vaka sayısı 53 bin 135 olarak açıklandı. Bu rakam, ülkede salgının başlangıcından bu yana kaydedilen en yüksek günlük artış olarak kayıtlara geçti.",
       "kategori": "Toplum",
       "gorsel": null
     },
@@ -1128,18 +1108,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/abd-temsilciler-meclisi-covid-yardim-ve-savunma-butcesi-tasarilarini-kabul-etti-1802154"
       },
-      "konular": [
-        "ABD Temsilciler Meclisi",
-        "COVID-19 pandemisi",
-        "ABD savunma bütçesi"
-      ],
+      "konular": [],
       "yayin": "2020-12-29T06:14:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "ABD Temsilciler Meclisi yardım paketi ve savunma bütçesini onayladı",
-      "ozet": "ABD Temsilciler Meclisi, koronavirüs salgınına yönelik hazırlanan yardım paketinde yer alan bireysel ödeme miktarını 600 dolardan 2 bin dolara yükselten düzenlemeyi kabul etti. Aynı oturumda, Türkiye'ye yönelik yaptırımları da içeren 740 milyar dolarlık savunma bütçesi tasarısı üzerindeki başkanlık vetosu geçersiz kılındı.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1711576",
@@ -1279,17 +1251,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/merkez-bankasindan-kredi-karti-karari-895223"
       },
-      "konular": [
-        "Türkiye Cumhuriyet Merkez Bankası",
-        "Kredi kartı",
-        "Faiz"
-      ],
+      "konular": [],
       "yayin": "2017-12-29T17:14:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Merkez Bankası kredi kartı faiz oranlarını sabit tuttu",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası tarafından yapılan değerlendirmeler sonucunda kredi kartı işlemlerinde uygulanan faiz oranlarında herhangi bir değişikliğe gidilmedi. Banka yönetimi mevcut oranların korunmasına karar vererek uygulamayı sürdürdü.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2015-haber-455653",

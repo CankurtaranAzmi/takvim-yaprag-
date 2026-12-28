@@ -1056,7 +1056,7 @@
     "url": "https://tr.wikipedia.org/wiki/30_Aral%C4%B1k",
     "revid": 36997913
   },
-  "guncelleme": "2026-12-27T12:49:12.476Z",
+  "guncelleme": "2026-12-28T15:49:46.022Z",
   "haberler": [
     {
       "id": "2024-haber-2284356",
@@ -1069,17 +1069,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/zamli-poset-fiyati-ne-kadar-oldu-plastik-market-posetleri-ne-kadar-2284356"
       },
-      "konular": [
-        "Plastik poşet",
-        "Murat Kurum",
-        "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı"
-      ],
+      "konular": [],
       "yayin": "2024-12-30T14:45:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Plastik market poşetlerinin yeni satış fiyatı belirlendi",
-      "ozet": "Plastik poşetlerin üretim maliyetlerinin yükselmesi ve kullanım oranlarındaki artış nedeniyle sektör temsilcileri bir araya geldi. Yapılan görüşmeler sonucunda belirlenen yeni fiyat teklifi, Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum tarafından onaylanarak yürürlüğe girdi. Böylece yeni yıl itibarıyla marketlerdeki plastik poşet ücretlerinde güncelleme yapılmış oldu.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2157612",
@@ -1115,10 +1108,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankalari-faizleri-2023te-zirveye-tasidi-2157563"
       },
-      "konular": [],
+      "konular": [
+        "Merkez bankası",
+        "Enflasyon",
+        "Faiz"
+      ],
       "yayin": "2023-12-30T16:58:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Küresel merkez bankaları faiz oranlarını en üst seviyeye çıkardı",
+      "ozet": "Dünya genelindeki başlıca merkez bankaları, yükselen enflasyon karşısında uyguladıkları para politikalarını sıkılaştırdı. Bu kurumlar, fiyat artışlarını kontrol altına alabilmek amacıyla faiz oranlarını son yılların en yüksek noktasına ulaştırdı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/960px-Government-Vedder-Highsmith-detail-1.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/500px-Government-Vedder-Highsmith-detail-1.jpeg",
+        "genislik": 960,
+        "yukseklik": 609,
+        "orijinalGenislik": 3696,
+        "yazar": "Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol Highsmith (1946–), who explicitly placed the photograph in the public domain.",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg",
+        "aciklama": "Detail from Government. Mural by Elihu Vedder. Lobby to Main Reading Room, Library of Congress Thomas Jefferson Building, Washington, D.C. Main figure is seated atop a pedestal saying \"GOVERNMENT\" and",
+        "konu": "Merkez bankası"
+      }
     },
     {
       "id": "2022-haber-2016768",
@@ -1190,10 +1203,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika--akaryakitta-rekor-zam-pompa-fiyatina-yansiyacak-1896634"
       },
-      "konular": [],
+      "konular": [
+        "Akaryakıt",
+        "Benzin",
+        "EPGİS"
+      ],
       "yayin": "2021-12-30T19:33:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Benzin fiyatlarında artış gerçekleşti",
+      "ozet": "Enerji Petrol Gaz İkmal İstasyonları İşveren Sendikası tarafından yapılan duyuruya göre benzin fiyatlarında güncellemeye gidildi. Gece yarısından itibaren geçerli olan düzenleme ile birlikte benzinin litre fiyatına 68 kuruşluk bir zam uygulandı. Söz konusu fiyat artışı akaryakıt istasyonlarındaki pompa satış fiyatlarına doğrudan yansıtıldı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1896487",
@@ -1488,10 +1508,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-ve-avro-gune-boyle-basladi-652831"
       },
-      "konular": [],
+      "konular": [
+        "Dolar",
+        "Avro",
+        "Döviz"
+      ],
       "yayin": "2016-12-30T09:51:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Döviz piyasasında günün açılış rakamları belli oldu",
+      "ozet": "Serbest piyasa verilerine göre dolar 3,5220 lira seviyesinden işlem görmeye başladı. Avro ise güne 3,7120 lira değerinden giriş yaptı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2015-haber-456259",
@@ -1549,7 +1576,7 @@
       "puan": 8,
       "durum": "yazildi",
       "baslik": "Anayasa Mahkemesi MİT Kanunu'ndaki Bazı Düzenlemeleri İptal Etti",
-      "ozet": "Anayasa Mahkemesi, Milli İstihbarat Teşkilatı'nın yetki alanını genişleten kanun maddeleri üzerinde inceleme yaptı. Mahkeme, yabancı uyruklu tutuklu ve hükümlülerin takas edilmesi ile teşkilat personelinin tanıklık yapmasına ilişkin hükümleri hukuka aykırı bularak iptal kararı verdi.",
+      "ozet": "Anayasa Mahkemesi, Milli İstihbarat Teşkilatı'nın yetki alanını genişleten kanun maddeleri üzerinde inceleme yaptı. Mahkeme, yabancı uyruklu tutuklu ve hükümlülerin takas edilmesi ile teşkilat personelinin tanıklık yapmasına dair hükümleri hukuka aykırı bularak iptal kararı verdi. Bu düzenlemelerle ilgili yürütülen hukuki süreç neticesinde söz konusu maddelerin uygulanmasına son verildi.",
       "kategori": "Siyaset",
       "gorsel": null
     },

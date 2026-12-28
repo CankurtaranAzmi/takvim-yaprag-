@@ -1058,7 +1058,7 @@
     "url": "https://tr.wikipedia.org/wiki/20_Aral%C4%B1k",
     "revid": 38856108
   },
-  "guncelleme": "2026-12-27T12:49:08.877Z",
+  "guncelleme": "2026-12-28T15:49:42.006Z",
   "haberler": [
     {
       "id": "2025-haber-2462939",
@@ -1074,13 +1074,13 @@
       "konular": [
         "Türkiye Büyük Millet Meclisi",
         "Mehmet Fatih Kacır",
-        "Türkiye Cumhuriyeti bütçesi"
+        "Türkiye"
       ],
       "yayin": "2025-12-20T00:06:00+03:00",
       "puan": 17,
       "durum": "elendi",
-      "baslik": "Merkezi Yönetim Bütçe Kanunu Teklifi'nde görüşmeler ilerliyor",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirilen oturumda, 2026 yılına ait bütçe kanun teklifinin on beş maddesi onaylandı. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, bütçe müzakereleri kapsamında mecliste yer alarak milletvekillerinden gelen soruları cevapladı.",
+      "baslik": "2026 Merkezi Yönetim Bütçe Kanunu Teklifi Görüşmeleri Sürüyor",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu çatısı altında yürütülen 2026 yılı bütçe görüşmelerinde önemli bir aşama kaydedildi. Tasarı kapsamında yer alan on beş madde milletvekillerinin oylarıyla kabul edildi. Oturum sırasında Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, meclis üyelerinden gelen soruları yanıtlayarak bütçe planlamasına dair açıklamalarda bulundu.",
       "kategori": "Siyaset"
     },
     {
@@ -1199,10 +1199,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/chpli-karakoz-bireysel-silahlanmayi-meclis-gundemine-tasidi-2153640"
       },
-      "konular": [],
+      "konular": [
+        "Bireysel silahlanma",
+        "Evrim Karakoz",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2023-12-20T10:29:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Bireysel silahlanma verileri Türkiye Büyük Millet Meclisi gündemine taşındı",
+      "ozet": "Cumhuriyet Halk Partisi Aydın Milletvekili Evrim Karakoz, ülkemizdeki bireysel silahlanma oranlarına ilişkin İçişleri Bakanlığına bir soru önergesi sundu. Bakan Ali Yerlikaya tarafından yanıtlanması beklenen önergede, resmi görevliler haricinde kaç vatandaşın silah ruhsatı bulunduğu ve bu ruhsatlara bağlı toplam silah sayısı hakkında bilgi talep edildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2022-haber-2013736",
@@ -1223,8 +1230,8 @@
       "yayin": "2022-12-20T13:10:00+03:00",
       "puan": 13,
       "durum": "yazildi",
-      "baslik": "Lionel Messi'nin Dünya Kupası paylaşımı Instagram rekorunu yeniledi",
-      "ozet": "Arjantinli futbolcu Lionel Messi, 2022 FIFA Dünya Kupası'nı kazandıktan sonra sosyal medya hesabından bir fotoğraf paylaştı. Söz konusu gönderi, platform üzerinde bugüne kadar en fazla beğeni toplayan içerik unvanını elde etti. Bu başarıyla birlikte daha önce bir yumurta fotoğrafına ait olan rekor el değiştirmiş oldu.",
+      "baslik": "Lionel Messi'nin Dünya Kupası paylaşımı Instagram rekorunu geliştirdi",
+      "ozet": "Katar'da düzenlenen 2022 FIFA Dünya Kupası'nı kazanan Lionel Messi, şampiyonluk sevincini paylaştığı gönderisiyle sosyal medya platformu Instagram'da yeni bir beğeni rekoruna imza attı. Başarılı futbolcunun kupayla birlikte yer aldığı fotoğraf, daha önce platformda en çok etkileşim alan yumurta görselini geride bırakarak zirveye yerleşti.",
       "kategori": "Spor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
@@ -1483,17 +1490,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tmmob-ve-mmo-yoneticilerine-erdogana-hakaret-davasinda-beraat-890228"
       },
-      "konular": [
-        "TMMOB",
-        "Makina Mühendisleri Odası",
-        "İzmir"
-      ],
+      "konular": [],
       "yayin": "2017-12-20T22:00:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "TMMOB ve MMO yöneticileri hakkındaki hakaret davası sonuçlandı",
-      "ozet": "İzmir ilinde gerçekleştirilen bir protesto gösterisi sırasında Cumhurbaşkanı Recep Tayyip Erdoğan hakkında hakaret içerikli slogan attıkları gerekçesiyle yargılanan Türk Mühendis ve Mimar Odaları Birliği ile Makina Mühendisleri Odası yöneticileri hakim karşısına çıktı. Mahkeme heyeti, söz konusu iddialarla yargılanan oda yöneticilerinin beraatine karar verdi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-890007",
@@ -1678,8 +1678,8 @@
       "yayin": "2014-12-20T10:30:00+03:00",
       "puan": 9,
       "durum": "elendi",
-      "baslik": "Türkiye Tenis Federasyonu Başkanı Osman Tural görevinden ayrıldı",
-      "ozet": "Türkiye Tenis Federasyonu bünyesinde başkanlık görevini yürüten Osman Tural, görevini bıraktığını duyurdu. Danıştay üyeliğine atanmasının ardından federasyondaki görevinden istifa etme kararı aldı.",
+      "baslik": "Osman Tural Tenis Federasyonu Başkanlığı görevinden ayrıldı",
+      "ozet": "Türkiye Tenis Federasyonu bünyesinde başkanlık görevini yürüten Osman Tural, görevinden istifa ettiğini duyurdu. Danıştay üyeliğine atanmasının ardından federasyondaki görevini bırakan Tural, bu kararıyla tenis camiasındaki yöneticilik sürecini sonlandırdı.",
       "kategori": "Spor"
     },
     {
@@ -1754,28 +1754,15 @@
       },
       "konular": [
         "Türkiye Büyük Millet Meclisi",
-        "Türkiye ekonomisi",
-        "Devlet bütçesi"
+        "Devlet bütçesi",
+        "Türkiye ekonomisi"
       ],
       "yayin": "2012-12-20T13:22:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "2013 Yılı Merkezi Yönetim Bütçesi Türkiye Büyük Millet Meclisi'nde Onaylandı",
-      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, gelecek yılın mali planını içeren bütçe tasarısını oylayarak kabul etti. Söz konusu bütçe kapsamında giderlerin 404 milyar, gelirlerin ise 370,1 milyar lira seviyesinde gerçekleşmesi planlandı. Tasarıda öngörülen bütçe açığı miktarı ise 34 milyar lira olarak belirlendi.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/960px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/500px-IFM_G%C3%B6rsel_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 637,
-        "orijinalGenislik": 4437,
-        "yazar": "Acode37",
-        "lisans": "CC0",
-        "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:IFM_G%C3%B6rsel_(cropped).jpg",
-        "aciklama": "default",
-        "konu": "Türkiye ekonomisi"
-      }
+      "durum": "elendi",
+      "baslik": "2013 Yılı Merkezi Yönetim Bütçe Kanunu Tasarısı Meclis'te Onaylandı",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, 2013 yılına ait merkezi yönetim bütçe kanun tasarısını görüşerek kabul etti. Hazırlanan bütçe planlamasında giderlerin 404 milyar lira, gelirlerin ise 370,1 milyar lira seviyesinde gerçekleşmesi hedeflendi. Bu hesaplamalar doğrultusunda bütçe açığının 34 milyar lira olması öngörüldü.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2012-haber-391968",
@@ -1843,7 +1830,7 @@
       "puan": 7,
       "durum": "elendi",
       "baslik": "Abdüllatif Şener'den Başbakan'ın Sağlık Durumuna İlişkin Açıklama",
-      "ozet": "Abdüllatif Şener, kamuoyunda Başbakan Recep Tayyip Erdoğan'ın sağlık durumu hakkında çok sayıda farklı söylentinin yayıldığını ifade etti. Şener, halk arasında fısıltı yoluyla dolaşan bu iddiaların çeşitliliğine dikkat çekerek konuya dair değerlendirmelerde bulundu.",
+      "ozet": "Abdüllatif Şener, kamuoyunda Başbakan Tayyip Erdoğan'ın sağlık durumu hakkında çeşitli söylentilerin konuşulduğunu belirtti. Şener, toplum içinde fısıltı yoluyla yayılan farklı iddiaların varlığına dikkat çekerek bu konudaki gelişmeleri değerlendirdi.",
       "kategori": "Siyaset"
     }
   ],
