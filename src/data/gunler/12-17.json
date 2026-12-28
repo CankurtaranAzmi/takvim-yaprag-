@@ -1676,10 +1676,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/2024-yili-tahvil-yili-oldu-600-milyar-dolarlik-rekor-giris-gerceklesti-2280182"
       },
-      "konular": [],
+      "konular": [
+        "Tahvil",
+        "Yatırım fonu",
+        "Ekonomi"
+      ],
       "yayin": "2024-12-17T15:50:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Küresel Tahvil Piyasalarında Rekor Sermaye Girişi Yaşandı",
+      "ozet": "Dünya genelindeki tahvil fonları, yatırımcıların yoğun ilgisiyle karşılaştı. Yıl içerisinde bu alana yönlendirilen sermaye miktarı 600 milyar dolar seviyesini geride bırakarak tarihi bir zirveye ulaştı. Söz konusu gelişme, finansal piyasalarda tahvil araçlarının tercih edildiği bir dönem olarak kayıtlara geçti.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/960px-Luchtfoto_van_Lower_Manhattan.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/500px-Luchtfoto_van_Lower_Manhattan.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 5616,
+        "yazar": "Daniele Pieroni",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Luchtfoto_van_Lower_Manhattan.jpg",
+        "aciklama": "Lower Manhattan gezien vanuit het zuidwesten.",
+        "konu": "Ekonomi"
+      }
     },
     {
       "id": "2023-haber-2152656",
@@ -2040,10 +2060,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/otomobil-uretiminde-tarihi-rekor-888163"
       },
-      "konular": [],
+      "konular": [
+        "Otomotiv endüstrisi",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2017-12-17T23:26:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Türkiye otomobil üretiminde bir milyon sınırını geride bıraktı",
+      "ozet": "Türkiye genelinde gerçekleştirilen otomobil üretimi, yılın ilk on bir aylık döneminde önemli bir seviyeye ulaştı. Üretim faaliyetleri sonucunda toplam sayı bir milyon barajını aşarak kayıtlara geçti. Bu gelişme, otomotiv sektöründeki üretim kapasitesinin ulaştığı noktayı gözler önüne serdi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Workers_in_Fiat_factories%2C_Turin.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Workers_in_Fiat_factories%2C_Turin.jpg",
+        "genislik": 950,
+        "yukseklik": 908,
+        "orijinalGenislik": 950,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Workers_in_Fiat_factories,_Turin.jpg",
+        "aciklama": "Workers in Fiat factories, Turin",
+        "konu": "Otomotiv endüstrisi"
+      }
     },
     {
       "id": "2016-haber-647090",
@@ -2266,10 +2305,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmmye-zirhli-arac-butcesi-391054"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Siyaset"
+      ],
       "yayin": "2012-12-17T08:15:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye Büyük Millet Meclisi için yeni zırhlı araç alımı planlandı",
+      "ozet": "Meclis bünyesinde kullanılan iki zırhlı araçtan birinin kiralama süresi sona erdi, diğeri ise Başbakanlık tarafından geri talep edildi. Mevcut araçların eksilmesiyle ortaya çıkan ihtiyacı karşılamak amacıyla 2013 yılı bütçesine yeni bir zırhlı taşıt satın alınması için ödenek ayrıldı. Geçtiğimiz iki yıllık süreçte kiralama yöntemiyle sağlanan araçlar için toplamda 504 bin lira harcama yapılmıştı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2012-haber-391276",
@@ -2282,10 +2327,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/brezilyada-bosanma-sayisinda-rekor-artis-391276"
       },
-      "konular": [],
+      "konular": [
+        "Boşanma",
+        "Brezilya"
+      ],
       "yayin": "2012-12-17T21:48:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Brezilya genelinde boşanma oranlarında tarihi yükseliş",
+      "ozet": "Güney Amerika ülkesi Brezilya'da evliliklerin sona erme oranlarında ciddi bir artış yaşandı. Ülke genelindeki resmi veriler, boşanma sayılarının önceki dönemlere kıyasla rekor seviyeye ulaştığını ortaya koydu. Söz konusu artış eğilimi, toplumdaki aile yapısı ve evlilik kurumuna dair istatistiksel bir değişim olarak kayıtlara geçti.",
+      "kategori": "Toplum"
     },
     {
       "id": "2011-haber-306174",
@@ -2298,10 +2349,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/6-uluslararasi-isci-filmleri-festivali-basladi-306174"
       },
-      "konular": [],
+      "konular": [
+        "İşçi Filmleri Festivali",
+        "Eskişehir"
+      ],
       "yayin": "2011-12-17T17:53:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Eskişehir'de Uluslararası İşçi Filmleri Festivali Başladı",
+      "ozet": "Eskişehir ev sahipliğinde düzenlenen altıncı Uluslararası İşçi Filmleri Festivali, gerçekleştirilen festival yürüyüşü ile resmen açıldı. Emek temalı yapımların izleyiciyle buluştuğu etkinlik, düzenlenen kortej yürüyüşünün ardından faaliyetlerine başladı.",
+      "kategori": "Sanat"
     },
     {
       "id": "2011-haber-306190",
@@ -2314,10 +2371,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/derbide-gulen-taraf-besiktas-306190"
       },
-      "konular": [],
+      "konular": [
+        "Beşiktaş (basketbol takımı)",
+        "Galatasaray (basketbol takımı)",
+        "Basketbol Süper Ligi"
+      ],
       "yayin": "2011-12-17T20:08:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Beşiktaş ve Galatasaray basketbol derbisinde kazanan taraf belli oldu",
+      "ozet": "Beko Basketbol Ligi kapsamında oynanan karşılaşmada Beşiktaş Milangaz ile Galatasaray Medical Park takımları tarihlerindeki yüzüncü randevularına çıktı. Çekişmeli geçen müsabakanın sonunda sahadan galibiyetle ayrılan taraf siyah-beyazlı ekip oldu.",
+      "kategori": "Spor"
     }
   ],
   "haberYillari": [

@@ -1070,7 +1070,7 @@
     "url": "https://tr.wikipedia.org/wiki/19_Aral%C4%B1k",
     "revid": 38850833
   },
-  "guncelleme": "2026-12-27T12:49:08.479Z",
+  "guncelleme": "2026-12-28T15:49:41.392Z",
   "haberler": [
     {
       "id": "2025-haber-2462605",
@@ -1478,8 +1478,8 @@
       "yayin": "2018-12-19T12:30:00+03:00",
       "puan": 10,
       "durum": "yazildi",
-      "baslik": "Ticaret Bakanlığı ABD'nin Ek Vergi Kararına Karşı Hukuki Süreci Kazandı",
-      "ozet": "Ticaret Bakanı Ruhsar Pekcan, Amerika Birleşik Devletleri tarafından uygulanan ek vergilere yönelik başlatılan hukuki mücadelenin olumlu sonuçlandığını belirtti. Bakan, açılan davanın Türkiye lehine neticelendiğini ifade ederek konuyla ilgili kamuoyunu bilgilendirdi.",
+      "baslik": "ABD'nin uyguladığı ek vergilere karşı açılan davada karar çıktı",
+      "ozet": "Ticaret Bakanı Ruhsar Pekcan, Amerika Birleşik Devletleri tarafından yürürlüğe konulan ek vergilere yönelik başlatılan hukuki süreçte ilk aşamanın başarıyla sonuçlandığını duyurdu. Bakan Pekcan, söz konusu vergi uygulamalarına karşı açılan davanın Türkiye lehine neticelendiğini kamuoyuyla paylaştı.",
       "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Handshake_between_Ruhsar_Pekcan_and_Phil_Hogan_%28cropped%29.jpg",
@@ -1508,14 +1508,14 @@
       },
       "konular": [
         "Donald Trump",
-        "ABD Savunma Bakanlığı",
-        "Amerika Birleşik Devletleri"
+        "Amerika Birleşik Devletleri",
+        "Savunma bütçesi"
       ],
       "yayin": "2017-12-19T12:39:00+03:00",
       "puan": 11,
       "durum": "yazildi",
-      "baslik": "ABD savunma bütçesinde büyük artış kararı alındı",
-      "ozet": "Amerika Birleşik Devletleri Başkanı Donald Trump, ülkesinin savunma harcamaları için yeni bir düzenlemeye gitti. Bu kapsamda 2018 yılına ait askeri bütçenin 700 milyar dolara yükseltilmesine yönelik talimat verildi.",
+      "baslik": "Amerika Birleşik Devletleri savunma bütçesini artırma kararı aldı",
+      "ozet": "Amerika Birleşik Devletleri Başkanı Donald Trump, gelecek yıl için planlanan savunma harcamalarının 700 milyar dolar seviyesine yükseltilmesine onay verdi. Bu adım, ülkenin askeri kaynaklarının genişletilmesi ve savunma sanayisine ayrılan payın artırılması hedefiyle atıldı.",
       "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -1679,8 +1679,8 @@
       "yayin": "2014-12-19T16:00:00+03:00",
       "puan": 12,
       "durum": "elendi",
-      "baslik": "Meclis Genel Kurulu'nda Çarşı grubu için atkı açıldı",
-      "ozet": "İstanbul milletvekili Erdoğan Toprak, Türkiye Büyük Millet Meclisi'ndeki oturum sırasında Beşiktaş taraftar grubu Çarşı'ya desteklerini göstermek amacıyla bir atkı açtı. Söz konusu eylem, genel kurul salonunda gerçekleşti.",
+      "baslik": "Türkiye Büyük Millet Meclisi Genel Kurulu'nda Çarşı atkısı gösterildi",
+      "ozet": "İstanbul milletvekili Erdoğan Toprak, Türkiye Büyük Millet Meclisi'ndeki oturum sırasında Beşiktaş'ın taraftar grubu olan Çarşı'ya olan desteğini göstermek amacıyla bir atkı açtı. Toprak'ın meclis çatısı altında gerçekleştirdiği bu eylem, söz konusu taraftar grubuna yönelik bir dayanışma mesajı olarak kayıtlara geçti.",
       "kategori": "Siyaset"
     },
     {
@@ -1720,14 +1720,27 @@
       "konular": [
         "Döviz kuru",
         "Borsa İstanbul",
-        "Ekonomi"
+        "FED"
       ],
       "yayin": "2013-12-19T15:50:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Döviz kurlarında yükseliş ve borsada değer kaybı yaşandı",
-      "ozet": "Amerikan Merkez Bankası tarafından tahvil alımlarının azaltılacağı duyurulduktan sonra döviz piyasalarında hareketlilik gözlendi. İç siyasetteki gelişmelerin de etkisiyle dolar 2.07 seviyesini aşarken, euro 2.8350 ile rekor tazeledi. Aynı süreçte borsa endeksinde de günlük bazda yüzde 3'e yakın bir gerileme kaydedildi.",
-      "kategori": "Ekonomi"
+      "durum": "yazildi",
+      "baslik": "Döviz kurlarında yükseliş ve borsada değer kaybı",
+      "ozet": "Amerikan Merkez Bankası Fed'in tahvil alım programını daraltma kararı almasıyla birlikte piyasalarda hareketlilik yaşandı. İç siyasetteki gelişmelerin de etkisiyle dolar 2.07 seviyesini aşarken, euro 2.8350 ile rekor kırdı. Borsa İstanbul ise güne sert bir düşüşle başlayarak günlük bazda yüzde 3'e yakın bir değer kaybı yaşadı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/South_East_Asia_Exchange_Rates_%286031878489%29.jpg/960px-South_East_Asia_Exchange_Rates_%286031878489%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/South_East_Asia_Exchange_Rates_%286031878489%29.jpg/500px-South_East_Asia_Exchange_Rates_%286031878489%29.jpg",
+        "genislik": 960,
+        "yukseklik": 957,
+        "orijinalGenislik": 1027,
+        "yazar": "Nick Hubbard",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:South_East_Asia_Exchange_Rates_(6031878489).jpg",
+        "aciklama": "Next time I will bring in sterling, and not be ripped of by those money changers back home. Thai baht.",
+        "konu": "Döviz kuru"
+      }
     },
     {
       "id": "2013-haber-20547",
@@ -1808,10 +1821,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskaninin-gorev-suresi-5-yil-306480"
       },
-      "konular": [],
+      "konular": [
+        "Cumhurbaşkanı",
+        "Devlet Bahçeli",
+        "Milliyetçi Hareket Partisi"
+      ],
       "yayin": "2011-12-19T12:19:00+03:00",
       "puan": 5,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanlığı Makamı İçin Beş Yıllık Görev Süresi Belirlendi",
+      "ozet": "MHP Genel Başkanı Devlet Bahçeli, cumhurbaşkanının görev süresinin beş yıl olarak uygulanması gerektiğini ifade etti. Yapılan açıklamada, bu sürenin demokratik sistemin işleyişi açısından taşıdığı önem vurgulandı ve konu hakkındaki görüşler kamuoyuyla paylaşıldı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg",
+        "genislik": 953,
+        "yukseklik": 1271,
+        "orijinalGenislik": 953,
+        "yazar": "Yıldız Yazıcıoğlu",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
+        "aciklama": "This image has been extracted from another file",
+        "konu": "Devlet Bahçeli"
+      }
     }
   ],
   "haberYillari": [

@@ -1256,7 +1256,7 @@
     "url": "https://tr.wikipedia.org/wiki/27_Aral%C4%B1k",
     "revid": 36255212
   },
-  "guncelleme": "2026-12-27T12:49:11.421Z",
+  "guncelleme": "2026-12-28T15:49:44.958Z",
   "haberler": [
     {
       "id": "2025-haber-2464908",
@@ -1295,13 +1295,13 @@
       "konular": [
         "Cumhuriyet Halk Partisi",
         "Erken seçim",
-        "Siyaset"
+        "Türkiye siyaseti"
       ],
       "yayin": "2024-12-27T04:00:00+03:00",
       "puan": 12,
       "durum": "elendi",
       "baslik": "Cumhuriyet Halk Partisi erken seçim talebini gündeme taşıdı",
-      "ozet": "Asgari ücret düzenlemesinin ardından muhalefet partisi yeni bir strateji belirledi. Parti temsilcileri, önümüzdeki dönemde düzenleyecekleri mitinglerle halkın seçim beklentisini organize etmeyi hedeflediklerini ifade etti. Vatandaşların talebi doğrultusunda sandığın kurulması gerektiğini savunan yetkililer, 2025 yılını seçim yılına dönüştürmek için çalışmalarına hız verdi.",
+      "ozet": "Asgari ücret düzenlemesinin ardından muhalefet partisi yeni bir strateji belirledi. Parti temsilcileri, önümüzdeki dönemde düzenleyecekleri mitinglerle halkın seçim beklentisini organize etmeyi hedeflediklerini ifade etti. Seçim talebini toplumsal bir zemine oturtmayı amaçlayan parti yönetimi, sandığın halkın iradesiyle kurulması gerektiğini savundu.",
       "kategori": "Siyaset"
     },
     {
@@ -1713,10 +1713,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-teklifinin-dorduncu-maddesi-kabul-edildi-yedek-vekillik-tekliften-cikarildi-651567"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyeti Anayasası değişiklikleri",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2016-12-27T17:10:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa değişiklik teklifinde dördüncü madde onaylandı",
+      "ozet": "Başkanlık sistemine geçişi öngören anayasa değişikliği teklifinin görüşmeleri devam etti. Seçimlerin beş yıllık periyotlarla düzenlenmesini içeren dördüncü madde mecliste kabul edildi. Ayrıca teklif metninde yer alan yedek milletvekilliği düzenlemesi ise tasarıdan çıkarıldı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2016-haber-651681",
@@ -1910,7 +1917,7 @@
       "puan": 9,
       "durum": "elendi",
       "baslik": "Gürsel Tekin'den Başbakan'ın açıklamalarına yönelik eleştiri",
-      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Gürsel Tekin, Başbakan'ın son dönemdeki ifadelerini değerlendirdi. Tekin, Başbakan'ın yaşanan gelişmeler nedeniyle psikolojik durumunun etkilendiğini veya Uludere konusunu unutturmak amacıyla bu tür bir söylem geliştirdiğini öne sürdü. Her iki durumda da yapılan açıklamaları kabul edilemez bulduğunu belirterek tepkisini dile getirdi.",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkan Yardımcısı Gürsel Tekin, Başbakan'ın son dönemdeki ifadelerini değerlendirdi. Tekin, Başbakan'ın yaşanan gelişmeler nedeniyle psikolojik durumunun etkilendiğini veya gündemi değiştirmek amacıyla bu tür bir söylem geliştirdiğini öne sürdü. Her iki durumda da yapılan açıklamaları kabul edilemez bulduğunu belirterek tepkisini dile getirdi.",
       "kategori": "Siyaset"
     },
     {
