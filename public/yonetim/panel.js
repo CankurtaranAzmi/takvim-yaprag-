@@ -153,7 +153,7 @@
       </div>
       <div class="kart"><h3>Sıradaki günler <small>özet botunun işleyeceği sıra</small></h3>
         ${(ic.siradakiGunler && ic.siradakiGunler.length) ? `<div class="cipler">${ic.siradakiGunler.map((g, i) => `<span class="cip">${i < 3 ? '<b>▸</b> ' : ''}${e(g.ad)} <b>${g.gorunen}/3</b></span>`).join('')}</div>` : (ic.yakinda.length ? `<div class="cipler">${ic.yakinda.map((g) => `<span class="cip">${e(g.ad)}</span>`).join('')}</div>` : '<div class="bos">Sırada bekleyen gün yok</div>')}
-        <p class="not">Sıra bugünden ileriye, sonra geçmiş günlere doğru gider. Rakam, o günün yayına yetecek olay sayısıdır (3 olduğunda gün sayfası açılır). Bot günde ${sayi(ic.gunlukLimit || 400)} özet yazıyor (son çalışmalarda sınıra ulaştı); tüm sıra tahminen <b>${Math.ceil(bekTop / (ic.gunlukLimit || 400))} günde</b> biter.</p>
+        <p class="not">Sıra bugünden ileriye gider, yıl sonunda Ocak ayına sarar. Rakam, o günün yayına yetecek olay sayısıdır (3 olduğunda gün sayfası açılır). Bot günde ${sayi(ic.gunlukLimit || 400)} özet yazıyor (son çalışmalarda sınıra ulaştı); tüm sıra tahminen <b>${Math.ceil(bekTop / (ic.gunlukLimit || 400))} günde</b> biter.</p>
         ${ic.gizliGunde.length ? `<h3 style="margin-top:16px">Yayına yaklaşanlar <small>1–2 olayı hazır</small></h3><div class="cipler">${ic.gizliGunde.slice(0, 10).map((g) => `<span class="cip">${e(g.ad)} <b>${g.gorunen}/3</b></span>`).join('')}</div>` : ''}
       </div>
     </div>

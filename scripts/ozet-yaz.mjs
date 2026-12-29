@@ -174,11 +174,11 @@ async function hedefGunler(args) {
     const [ay, gun] = args[i + 1].split('-').map(Number);
     return [{ ay, gun }];
   }
-  // Verisi çekilmiş günler; bugün ve sonrası önce, geçmiş günler sonra
+  // Verisi çekilmiş günler; bugünden ileriye, yıl sonunda Ocak ayına sararak (takvim döngüsel)
   const b = istanbulBugun();
   const bugunAnahtar = gunAnahtar(b.ay, b.gun);
   const anahtarlar = (await fs.readdir(VERI_DIZINI)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, 5)).sort();
-  const sirali = [...anahtarlar.filter((a) => a >= bugunAnahtar), ...anahtarlar.filter((a) => a < bugunAnahtar).reverse()];
+  const sirali = [...anahtarlar.filter((a) => a >= bugunAnahtar), ...anahtarlar.filter((a) => a < bugunAnahtar)];
   return sirali.map((a) => ({ ay: Number(a.slice(0, 2)), gun: Number(a.slice(3, 5)) }));
 }
 

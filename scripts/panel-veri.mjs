@@ -76,9 +76,9 @@ const veriVar = new Set(dosyalar.map((f) => f.replace('.json', '')));
 const yakinda = sirali.filter((g) => !veriVar.has(gunAnahtar(g.ay, g.gun))).slice(0, 14)
   .map((g) => ({ k: gunAnahtar(g.ay, g.gun), ad: gunAdi(g.ay, g.gun) }));
 
-// ozet-yaz.mjs ile aynı sıra: bugün ve sonrası önce (ileriye), sonra geçmiş günler (geriye doğru)
+// ozet-yaz.mjs ile aynı sıra: bugünden ileriye, yıl sonunda başa sararak
 const anahtarlar = dosyalar.map((f) => f.replace('.json', '')).sort();
-const siraAnahtar = [...anahtarlar.filter((a) => a >= bugunAnahtar), ...anahtarlar.filter((a) => a < bugunAnahtar).reverse()];
+const siraAnahtar = [...anahtarlar.filter((a) => a >= bugunAnahtar), ...anahtarlar.filter((a) => a < bugunAnahtar)];
 const sira = new Map(siraAnahtar.map((a, i) => [a, i]));
 bekleyenler.sort((a, b) => sira.get(a.g) - sira.get(b.g) || b.yil - a.yil);
 gizliGunde.sort((a, b) => sira.get(a.g) - sira.get(b.g));
