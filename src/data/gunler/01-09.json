@@ -15,7 +15,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tremissis-Zeno-RIC_0914.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tremissis-Zeno-RIC_0914.jpg",
@@ -56,7 +55,8 @@
           "aciklama": "Topographical map of Constantinople during the Byzantine period.",
           "konu": "Konstantinopolis"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1788-connecticut-amerika-birlesik-devletleri-anayasasini-onaylayan-5",
@@ -69,8 +69,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1792-osmanli-imparatorlugu-ile-rusya-arasinda-5-yillik",
@@ -84,8 +84,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1839-fransiz-bilimler-akademisi-daguerreotype-adi-verilen-bir",
@@ -97,7 +97,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Daguerreotype_Daguerre_Atelier_1837.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Daguerreotype_Daguerre_Atelier_1837.jpg",
@@ -110,7 +109,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Daguerreotype_Daguerre_Atelier_1837.jpg",
         "aciklama": "L’Atelier de l'artiste : un daguerréotype de 1837, réalisé par l’inventeur de ce procédé photographique, Louis Jacques Mandé Daguerre (1787-1851).",
         "konu": "Daguerreotype"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1853-osmanli-imparatorlugu-icin-hasta-adam-tabiri-ilk",
@@ -122,7 +122,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Franz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg/960px-Franz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Franz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg/500px-Franz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg",
@@ -135,7 +134,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Franz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg",
         "aciklama": null,
         "konu": "I. Nikolay"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1861-mississippi-birlesik-devletlerden-ayrildi",
@@ -148,8 +148,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1900-misirda-kahire-demiryolu-tamamlandi-ve-ilk-tren",
@@ -163,7 +163,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg/960px-Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg/500px-Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg",
@@ -204,7 +203,8 @@
           "aciklama": "New Eurostar class 374 trainset formed of units 4008/4007, based on the Siemens Velaro series, on HS1, near Sellindge, UK",
           "konu": "tren"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1900-italyada-lazio-takimi-kuruldu",
@@ -216,7 +216,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/G.Saray_-_Lazio_me%C5%9Fale.jpg/960px-G.Saray_-_Lazio_me%C5%9Fale.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/G.Saray_-_Lazio_me%C5%9Fale.jpg/500px-G.Saray_-_Lazio_me%C5%9Fale.jpg",
@@ -229,7 +228,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:G.Saray_-_Lazio_me%C5%9Fale.jpg",
         "aciklama": "Lazio - GS match",
         "konu": "SS Lazio"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1905-moskovada-kislik-saraya-yuruyen-iscilerin-uzerine-ates",
@@ -241,7 +241,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/960px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/500px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
@@ -254,7 +253,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
         "aciklama": "A picture of the view in Red Square in Moscow, taken by the U.S. Department of State // Actually, only a small portion of the square can be seen (the blue stands in the center). Most of the square is ",
         "konu": "Moskova"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1916-seddulbahir-muharebeleri-bitti",
@@ -266,7 +266,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sedd-el-Bahr_from_River_Clyde.jpg/960px-Sedd-el-Bahr_from_River_Clyde.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sedd-el-Bahr_from_River_Clyde.jpg/500px-Sedd-el-Bahr_from_River_Clyde.jpg",
@@ -279,7 +278,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Sedd-el-Bahr_from_River_Clyde.jpg",
         "aciklama": "Sedd-el-Bahr fort and village seen from the SS River Clyde, 25 April 1915, during the landing at Cape Helles, Battle of Gallipoli. The lighter in the foreground contains dead from the Royal Munster Fu",
         "konu": "Seddülbahir Muharebeleri"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1916-ingilizlerin-gelibolu-yarimadasindan-cekilip-gitmeleri-uzerine-sabah",
@@ -293,7 +293,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Gallipoli_peninsula_from_space.png/960px-Gallipoli_peninsula_from_space.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Gallipoli_peninsula_from_space.png/500px-Gallipoli_peninsula_from_space.png",
@@ -306,7 +305,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Gallipoli_peninsula_from_space.png",
         "aciklama": null,
         "konu": "Gelibolu Yarımadası"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1922-hatayin-dortyol-ilcesi-fransiz-isgalinden-kurtuldu-itilaf",
@@ -320,7 +320,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Antakya_-_2011-04-10.jpg/960px-Antakya_-_2011-04-10.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Antakya_-_2011-04-10.jpg/500px-Antakya_-_2011-04-10.jpg",
@@ -361,7 +360,8 @@
           "aciklama": "Hatay'ın ilçelerini gösteren harita",
           "konu": "Dörtyol"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1926-piyango-cekilisinin-yalnizca-tayyare-cemiyetine-ait-olduguna",
@@ -374,7 +374,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Texas_Lottery_drawing.jpg/960px-Texas_Lottery_drawing.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Texas_Lottery_drawing.jpg/500px-Texas_Lottery_drawing.jpg",
@@ -415,7 +414,8 @@
           "aciklama": "Türk Hava Kurumu",
           "konu": "Tayyare Cemiyeti"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1936-ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
@@ -430,7 +430,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Dil_ve_Tarih_Co%C4%9Frafya_Fak%C3%BCltesi_Binas%C4%B1%2C_Ankara.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Dil_ve_Tarih_Co%C4%9Frafya_Fak%C3%BCltesi_Binas%C4%B1%2C_Ankara.jpg",
@@ -471,7 +470,8 @@
           "aciklama": "A portrait of Atatürk from the 1930s. Kemal Atatürk (Mustafa Kemal Pasha until 1934, Kamâl Atatürk from 1935 to 1937, commonly referred to as Mustafa Kemal Atatürk; 1881 – 10 November 1938) was a Turk",
           "konu": "Mustafa Kemal Atatürk"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1937-josef-stalinin-surgune-gonderdigi-lev-trocki-meksikaya",
@@ -485,7 +485,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/StalinCropped1943.jpg/960px-StalinCropped1943.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/StalinCropped1943.jpg/500px-StalinCropped1943.jpg",
@@ -526,7 +525,8 @@
           "aciklama": "Leon Trotsky in 1918",
           "konu": "Lev Troçki"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1942-turk-tarih-kurumu-ziya-gokalpin-butun-eserlerinin",
@@ -541,7 +541,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anavatan_1927.jpg/960px-Anavatan_1927.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anavatan_1927.jpg/500px-Anavatan_1927.jpg",
@@ -595,7 +594,8 @@
           "aciklama": "Seventh-century Quran manuscript held by the University of Birmingham. Folio 2 recto (left) and folio 1 verso (right). Folio 2 (left) from the end of Chapter 19 to the beginning of Chapter 20. Folio 1",
           "konu": "Kur'an"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1949-turkiyenin-7-basbakani-hasan-saka-gorevinden-cekildi",
@@ -608,7 +608,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ismet_Inonu_portrait.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ismet_Inonu_portrait.jpg",
@@ -621,7 +620,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Ismet_Inonu_portrait.jpg",
         "aciklama": "İsmet İnönü in 1920s.",
         "konu": "Türkiye başbakanları listesi"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1951-birlesmis-milletler-genel-merkezi-acildi",
@@ -633,8 +633,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1951-washington-capitols-kulubu-kapatildi",
@@ -646,8 +646,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1955-devlet-operasi-sopranosu-leyla-gencer-temsiller-vermek",
@@ -661,7 +661,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/AnkaraStateOpera.JPG/960px-AnkaraStateOpera.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/AnkaraStateOpera.JPG/500px-AnkaraStateOpera.JPG",
@@ -702,7 +701,8 @@
           "aciklama": "Ankara Ankara Opera Sahnesi önünde bulunan Leyla Gencer Anıtı",
           "konu": "Leyla Gencer"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1957-birlesik-krallik-basbakani-anthony-eden-saglik-nedenleriyle",
@@ -715,7 +715,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Anthony_Eden_%28retouched%29.jpg/960px-Anthony_Eden_%28retouched%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Anthony_Eden_%28retouched%29.jpg/500px-Anthony_Eden_%28retouched%29.jpg",
@@ -728,7 +727,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Anthony_Eden_(retouched).jpg",
         "aciklama": "The Secretary of State for Foreign Affairs, Anthony Eden, in 1942.",
         "konu": "Anthony Eden"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1961-basin-ilan-kurumu-kuruldu",
@@ -740,8 +740,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1964-panama-kanali-bolgesinde-cikan-amerikan-karsiti-gosterilerde",
@@ -753,8 +753,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1964-atas-rafinerisindeki-grev-milli-guvenligi-bozucu-nitelikte",
@@ -767,7 +767,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Streik_%C3%B6ffentlicher_Dienst_in_Hamburg_am_12.4.2018.JPG/960px-Streik_%C3%B6ffentlicher_Dienst_in_Hamburg_am_12.4.2018.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Streik_%C3%B6ffentlicher_Dienst_in_Hamburg_am_12.4.2018.JPG/500px-Streik_%C3%B6ffentlicher_Dienst_in_Hamburg_am_12.4.2018.JPG",
@@ -780,7 +779,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Streik_%C3%B6ffentlicher_Dienst_in_Hamburg_am_12.4.2018.JPG",
         "aciklama": "Streik Öffentlicher Dienst in Hamburg am 12. April 2018",
         "konu": "grev"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1968-surveyor-7-adli-uzay-araci-ay-yuzeyine",
@@ -792,8 +792,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1968-ankara-yuksek-ihtisas-hastanesinde-bir-kopegin-kalbi",
@@ -805,8 +805,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1968-meksiko-tarihinde-bilinen-ilk-ve-son-kez",
@@ -818,7 +818,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/960px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/500px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg",
@@ -831,7 +830,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg",
         "aciklama": "Fotografías de la Ciudad de México desde el aire.",
         "konu": "Meksiko"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1969-ortadogu-teknik-universitesi-odtu-bir-ay-sureyle",
@@ -845,7 +845,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lyndon_Johnson_and_Robert_Komer.jpg/960px-Lyndon_Johnson_and_Robert_Komer.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lyndon_Johnson_and_Robert_Komer.jpg/500px-Lyndon_Johnson_and_Robert_Komer.jpg",
@@ -858,7 +857,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_and_Robert_Komer.jpg",
         "aciklama": "Robert Komer meeting with Lyndon B. Johnson",
         "konu": "Robert Komer"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1969-ses-hizini-asan-ilk-yolcu-ucagi-concorde",
@@ -870,7 +870,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/British_Airways_Concorde_G-BOAC_03.jpg/960px-British_Airways_Concorde_G-BOAC_03.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/British_Airways_Concorde_G-BOAC_03.jpg/500px-British_Airways_Concorde_G-BOAC_03.jpg",
@@ -883,7 +882,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg",
         "aciklama": "British Airways Concorde G-BOAC",
         "konu": "Concorde"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1970-birlesik-krallikta-yapilan-aciklamaya-gore-bir-hafta",
@@ -896,8 +896,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1972-rms-queen-elizabeth-yolcu-gemisi-hong-kongun",
@@ -911,8 +911,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1978-akaryakit-sikintisi-had-safhada-akaryakiti-biten-hastaneler",
@@ -922,8 +922,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1978-bir-gunde-14-yer-bombalandi-istanbulda-5",
@@ -938,7 +938,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
@@ -992,7 +991,8 @@
           "aciklama": "kale",
           "konu": "Trabzon"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1978-istanbulda-capa-tip-fakultesi-siddetli-soguk-nedeniyle",
@@ -1005,8 +1005,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1978-tekel-genel-mudur-vekili-esat-guhan-gorevden",
@@ -1020,7 +1020,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Yunus_Emre_Institut_Ulus_Ankara.JPG/960px-Yunus_Emre_Institut_Ulus_Ankara.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Yunus_Emre_Institut_Ulus_Ankara.JPG/500px-Yunus_Emre_Institut_Ulus_Ankara.JPG",
@@ -1033,7 +1032,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Yunus_Emre_Institut_Ulus_Ankara.JPG",
         "aciklama": "Yunus Emre Institut in Ankara (Ulus)",
         "konu": "TEKEL"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1979-ankarada-iki-tren-carpisti-cogu-isci-ve",
@@ -1045,7 +1045,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg/960px-Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg/500px-Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg",
@@ -1058,7 +1057,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg",
         "aciklama": "View from the mall at the base of Atakule TV tower in Ankara, Turkey",
         "konu": "Ankara"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1979-yesilkoy-havalimaninda-kanli-baskini-gerceklestirdikten-sonra-muebbet",
@@ -1071,7 +1071,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ataturk_Airport_Karakas-1.jpg/960px-Ataturk_Airport_Karakas-1.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ataturk_Airport_Karakas-1.jpg/500px-Ataturk_Airport_Karakas-1.jpg",
@@ -1112,7 +1111,8 @@
           "aciklama": "Peasant family of Ramallah. Bauern-familie von Ramallah / American Colony, Jerusalem.",
           "konu": "Filistinliler"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1979-ege-kita-sahanligi-gorusmeleri-viyanada-buyuk-bir",
@@ -1125,7 +1125,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/20180109_Vienna_State_Opera_at_blue_hour_850_9387.jpg/960px-20180109_Vienna_State_Opera_at_blue_hour_850_9387.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/20180109_Vienna_State_Opera_at_blue_hour_850_9387.jpg/500px-20180109_Vienna_State_Opera_at_blue_hour_850_9387.jpg",
@@ -1138,7 +1137,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:20180109_Vienna_State_Opera_at_blue_hour_850_9387.jpg",
         "aciklama": "Vienna State Opera at the blue hour",
         "konu": "Viyana"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1984-yargitay-bir-karar-verdi-emekli-isciye-verilen",
@@ -1150,7 +1150,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Court_of_Cassation_in_Ankara.jpg/960px-Court_of_Cassation_in_Ankara.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Court_of_Cassation_in_Ankara.jpg/500px-Court_of_Cassation_in_Ankara.jpg",
@@ -1163,7 +1162,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Court_of_Cassation_in_Ankara.jpg",
         "aciklama": "Court of Cassation in Ankara",
         "konu": "Yargıtay (Türkiye)"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1986-polaroidin-actigi-patent-davalarini-kaybeden-kodak-firmasi",
@@ -1177,7 +1177,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Polaroid_SX-70_%284462345243%29.jpg/960px-Polaroid_SX-70_%284462345243%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Polaroid_SX-70_%284462345243%29.jpg/500px-Polaroid_SX-70_%284462345243%29.jpg",
@@ -1218,7 +1217,8 @@
           "aciklama": "United States Patent Cover from a real patent issued",
           "konu": "patent"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1987-yargitay-milliyetci-hareket-partisinin-alparslan-turkesin-uzerinde",
@@ -1232,8 +1232,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1991-toplu-tasima-araclarinda-sigara-icilmesi-ve-tutun",
@@ -1243,8 +1243,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1992-karadzic-liderliginde-bosnali-sirplar-bosna-hersek-sirp",
@@ -1256,7 +1256,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/RadovanKaradzic.jpg/960px-RadovanKaradzic.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/RadovanKaradzic.jpg/500px-RadovanKaradzic.jpg",
@@ -1269,7 +1268,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:RadovanKaradzic.jpg",
         "aciklama": "Former Bosnian Serb president Radovan Karadžić",
         "konu": "Karadzic"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1995-guner-umitin-inter-starda-yayinlanan-super-turnike",
@@ -1284,7 +1284,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Star_TV.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Star_TV.png",
@@ -1338,7 +1337,8 @@
           "aciklama": "Ismail declares himself shah by entering Tabriz",
           "konu": "Aleviler"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1996-evrensel-gazetesi-muhabiri-metin-goktepenin-cesedi-eyup",
@@ -1351,7 +1351,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Metin_G%C3%B6ktepe_mezar_ba%C5%9F%C4%B1_anmas%C4%B1_2020.jpg/960px-Metin_G%C3%B6ktepe_mezar_ba%C5%9F%C4%B1_anmas%C4%B1_2020.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Metin_G%C3%B6ktepe_mezar_ba%C5%9F%C4%B1_anmas%C4%B1_2020.jpg/500px-Metin_G%C3%B6ktepe_mezar_ba%C5%9F%C4%B1_anmas%C4%B1_2020.jpg",
@@ -1364,7 +1363,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Metin_G%C3%B6ktepe_mezar_ba%C5%9F%C4%B1_anmas%C4%B1_2020.jpg",
         "aciklama": "Metin Göktepe'nin mezarı, 2020'deki anma Fotoğraf: Eylem Nazlıer/Evrensel Gazetesi",
         "konu": "Evrensel Gazetesi"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1996-sabanci-holding-yonetim-kurulu-uyesi-ozdemir-sabanci",
@@ -1380,8 +1380,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1997-basbakanlik-kriz-yonetimi-merkezi-yonetmeligi-resmi-gazetede",
@@ -1394,7 +1394,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Resm%C3%AE_Gazete_-_1.pdf/page1-960px-Resm%C3%AE_Gazete_-_1.pdf.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Resm%C3%AE_Gazete_-_1.pdf/page1-960px-Resm%C3%AE_Gazete_-_1.pdf.jpg",
@@ -1407,7 +1406,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Resm%C3%AE_Gazete_-_1.pdf",
         "aciklama": "Resmî Gazete - 1",
         "konu": "T.C. Resmî Gazete"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "2003-ikinci-afrika-sosyal-forumu-sona-erdi",
@@ -1419,8 +1419,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2005-mahmud-abbas-filistin-devlet-baskanligina-secildi",
@@ -1433,7 +1433,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Mahmoud_Abbas_2026-01-22.jpg/960px-Mahmoud_Abbas_2026-01-22.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Mahmoud_Abbas_2026-01-22.jpg/500px-Mahmoud_Abbas_2026-01-22.jpg",
@@ -1446,7 +1445,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Mahmoud_Abbas_2026-01-22.jpg",
         "aciklama": "В Кремле состоялись переговоры Владимира Путина с Президентом Государства Палестина Махмудом Аббасом, который прибыл в Россию с рабочим визитом.",
         "konu": "Mahmud Abbas"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "2007-merkez-ussu-ozbekistanin-baskenti-taskentin-200-kilometre",
@@ -1460,7 +1460,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tashkent%2C_Paque_Navoi_3.jpg/960px-Tashkent%2C_Paque_Navoi_3.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tashkent%2C_Paque_Navoi_3.jpg/500px-Tashkent%2C_Paque_Navoi_3.jpg",
@@ -1501,7 +1500,8 @@
           "aciklama": "Quake epicenters: Preliminary Determination of Epicenters, 358,214 Events, 1963 - 1998",
           "konu": "deprem"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "2007-adanadan-iraka-giden-icinde-turk-iscilerinin-bulundugu",
@@ -1517,7 +1517,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Varda_Demiryolu_Koprusu.jpg/960px-Varda_Demiryolu_Koprusu.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Varda_Demiryolu_Koprusu.jpg/500px-Varda_Demiryolu_Koprusu.jpg",
@@ -1571,7 +1570,8 @@
           "aciklama": "This is an aerial view of the former Republican Palace (foreground), which served as both the prime ceremonial palace used by Saddam Hussein and the Headquarters for the now defunct Iraqi Republican G",
           "konu": "Bağdat"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "2009-nazim-hikmetin-turk-vatandasligindan-cikarilmasina-iliskin-1951",
@@ -1583,7 +1583,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/N%C3%A2z%C4%B1m_Hikmet%2C_Berlin_1956_%281%29.jpg/960px-N%C3%A2z%C4%B1m_Hikmet%2C_Berlin_1956_%281%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/N%C3%A2z%C4%B1m_Hikmet%2C_Berlin_1956_%281%29.jpg/500px-N%C3%A2z%C4%B1m_Hikmet%2C_Berlin_1956_%281%29.jpg",
@@ -1596,7 +1595,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:N%C3%A2z%C4%B1m_Hikmet,_Berlin_1956_(1).jpg",
         "aciklama": "Nâzım Hikmet, photographed by Hans-Joachim Koch at the IV German Writers' Congress, 9–14 January 1956, in East Berlin.",
         "konu": "Nâzım Hikmet"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "2011-iran-aire-ait-277-sefer-sayili-ucusu",
@@ -1610,7 +1610,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Homa.jpg/960px-Homa.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Homa.jpg/500px-Homa.jpg",
@@ -1651,7 +1650,8 @@
           "aciklama": "uromia Iran,pareeke jangali",
           "konu": "Urmiye"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "2011-guney-sudanda-bagimsizlik-referandumu-yapildi",
@@ -1663,8 +1663,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2020-cin-sars-cov-2-virusunden-ilk-olumun-gerceklestigini-duyurdu",
@@ -1677,7 +1677,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Novel_Coronavirus_SARS-CoV-2.jpg/960px-Novel_Coronavirus_SARS-CoV-2.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Novel_Coronavirus_SARS-CoV-2.jpg/500px-Novel_Coronavirus_SARS-CoV-2.jpg",
@@ -1690,7 +1689,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2.jpg",
         "aciklama": "This colorized transmission electron microscope image shows SARS-CoV-2—also known as 2019-nCoV, the virus that causes COVID-19—isolated from a patient in the U.S. Virus particles are shown emerging fr",
         "konu": "SARS-CoV-2"
-      }
+      },
+      "durum": "bekliyor"
     }
   ],
   "dogumlar": [
@@ -2481,5 +2481,456 @@
     "url": "https://tr.wikipedia.org/wiki/9_Ocak",
     "revid": 36641071
   },
-  "guncelleme": "2026-10-25T10:56:45.767Z"
+  "guncelleme": "2026-12-30T13:49:59.977Z",
+  "haberler": [
+    {
+      "id": "2025-haber-2287712",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan ile Bahçeli arasında kritik görüşme",
+      "aciklama": "Son dakika haberi... AKP'li Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Genel Başkanı Devlet Bahçeli ile görüştü.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-erdogan-bahceli-zirvesi-basladi-2287712"
+      },
+      "konular": [],
+      "yayin": "2025-01-09T16:38:00+03:00",
+      "puan": 13,
+      "durum": "haber"
+    },
+    {
+      "id": "2024-haber-2161096",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İYİ Parti lideri Meral Akşener: 'Erdoğan ve arkadaşları seçildiğinde telefonla aramıştım...'",
+      "aciklama": "İYİ Parti lideri Meral Akşener",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/iyi-parti-lideri-meral-aksener-erdogan-ve-arkadaslari-secildiginde-2161096"
+      },
+      "konular": [],
+      "yayin": "2024-01-09T16:44:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2024-haber-2160986",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İYİ Parti Antalya yönetiminde toplu istifa: 'Seçimden sonra tabela partisi oluruz'",
+      "aciklama": "İYİ Parti Antalya İl Yönetim Kurulu üyesi 6 kişi, partinin özellikle Antalya'da iktidara talip olmadığını belirtip, il başkanı Vahdet Afşin Karacan'a tepki göstererek görevlerinden istifa etti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/iyi-parti-antalya-yonetiminde-toplu-istifa-secimden-sonra-tabela-2160986"
+      },
+      "konular": [],
+      "yayin": "2024-01-09T12:59:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2019950",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Son şampiyon 5 golle mağlup: Alanyaspor 5-0 Trabzonspor",
+      "aciklama": "Süper Lig'in 18. haftasında son şampiyon Trabzonspor deplasmanda karşılaştığı Alanyaspor'a 5-0 mağlup oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/spor/son-sampiyon-5-golle-maglup-alanyaspor-5-0-trabzonspor-2019950"
+      },
+      "konular": [],
+      "yayin": "2023-01-09T19:04:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2023-haber-2019956",
+      "yil": 2023,
+      "bolge": "dunya",
+      "tur": "haber",
+      "metin": "ABD'de siyasi pazarlıkların merkezinde savaş var: “Artık yeter” dedi, seçimi kazandı",
+      "aciklama": "ABD Temsilciler Meclisi’nde çoğunluğu ele geçiren Cumhuriyetçilerin 15 tur oylama sonucunda seçtiği Meclis Başkanı Kevin McCarthy, “Ukrayna’ya yapılan yardımı kesme” sözü verdi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/abdde-siyasi-pazarliklarin-merkezinde-savas-var-artik-yeter-dedi-secimi-kazandi-2019956"
+      },
+      "konular": [],
+      "yayin": "2023-01-09T18:00:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-1898882",
+      "yil": 2022,
+      "bolge": "dunya",
+      "tur": "haber",
+      "metin": "Elizabeth'e saldırı sonrası Windsor'da güvenlik önlemleri artırıldı: Uçuşa yasak bölge ilan edildi",
+      "aciklama": "İngiltere Kraliçesi II. Elizabeth'in ikamet ettiği Windsor Kalesi'nin hava sahası, güvenlik nedeniyle 27 Ocak’tan itibaren uçuşa yasak bölge ilan edildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/saldiri-sonrasi-windsorda-guvenlik-onlemleri-artirildi-ucusa-yasak-bolge-ilan-edildi-1898882"
+      },
+      "konular": [],
+      "yayin": "2022-01-09T20:01:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2022-haber-1898783",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP’li Salıcı: 'Erdoğan’a kesinlikle oy vermem’ diyenlerin oranı yüzde 50’yi geçmiş durumda!",
+      "aciklama": "CHP Genel Başkan Yardımcısı Salıcı, ana muhalefet partisinin oylarında genel bir yükseliş olduğunu belirterek",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/chpli-salici-erdogana-kesinlikle-oy-vermem-diyenlerin-orani-yuzde-50yi-gecmis-durumda-1898783"
+      },
+      "konular": [],
+      "yayin": "2022-01-09T10:53:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1804877",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İsrail Başbakanı Netanyahu, Covid-19 aşısının ikinci dozunu yaptırdı",
+      "aciklama": "İsrail Başbakanı Binyamin Netanyahu ve Sağlık Bakanı Yuli Edelstein, koronavirüs aşısının 2. dozunu yaptırdı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/israil-basbakani-netanyahu-covid-19-asisinin-ikinci-dozunu-yaptirdi-1804877"
+      },
+      "konular": [],
+      "yayin": "2021-01-09T22:41:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2021-haber-1804721",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Trump gitti, NBA şampiyonu Beyaz Saray'a geri dönüyor",
+      "aciklama": "Lakers, ABD Başkanı seçilen Joe Biden’in resmen göreve başlamasının ardından kutlama için Beyaz Saray’ı ziyaret etmeyi planladığı açıklandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/trump-gitti-nba-sampiyonu-beyaz-saraya-geri-donuyor-1804721"
+      },
+      "konular": [],
+      "yayin": "2021-01-09T09:54:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2020-haber-1713443",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'li Sertel: Basın sektöründeki işsizlik rekor düzeyde",
+      "aciklama": "10 Çalışan Gazeteciler Günü’nün “Çalışamayan Gazeteciler Günü”ne dönüştüğünü vurgulayan CHP İzmir Milletvekili Atila Sertel, “Eskiden gazete dağıtıcısı çocuklar ellerine gazeteleri alıp ‘yazıyor, yazıyor’ diye bağırıp gazete satarlardı. Bugün Türk basını için ‘yazıyor, yazıyor’ d",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chpli-sertel-basin-sektorundeki-issizlik-rekor-duzeyde-1713443"
+      },
+      "konular": [],
+      "yayin": "2020-01-09T16:06:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2020-haber-1713461",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Sosa, şampiyonluk için ne dedi?",
+      "aciklama": "Sosa, çalışmaların iyi geçtiğini söylerken, “Bizim için yeni bir yıl başlıyor. Ligin ikinci yarsıyla yeni bir yıla da giriş yapmış oluyoruz. Çok hırslı çalışıyoruz. Çok sıkı çalışma imkanı bulduk, hedeflerimiz var ve çok sıkı bir çalışmadan geçiyoruz",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/sosa-sampiyonluk-icin-ne-dedi-1713461"
+      },
+      "konular": [],
+      "yayin": "2020-01-09T16:41:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2019-haber-1195615",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Diyarbakır'daki Yüksek Kahve'den Dünya Dama Turnuvası'nda şampiyonluğa",
+      "aciklama": "Kentin meşhur Yüksek Kahvesi'nde ustaların müsabakalarını izleyerek oyununu geliştiren 30 yaşındaki Nihat Aydın, Kuveyt'teki Dünya Dama Turnuvası'nda şampiyon oldu. BBC Türkçe'den Hatice Kamer, genç şampiyonun Diyarbakır'daki kahvehaneden şampiyonluğa giden hikayesini aktarıyor.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/diyarbakirdaki-yuksek-kahveden-dunya-dama-turnuvasinda-sampiyonluga-1195615"
+      },
+      "konular": [],
+      "yayin": "2019-01-09T04:18:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2019-haber-1195801",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Sarı Yelekliler: Polis yumruklayan eski boks şampiyonu için 114 bin Avro toplandı",
+      "aciklama": "Fransa'nın başkenti Paris'te Sarı Yelekliler'in Cumartesi günkü protestolarında bir polis memurunu yumrukladıktan sonra teslim olan eski boks şampiyonu Christophe Dettinger için internette 114 bin Avro toplandı. Fransa hükümeti kampanyaya destek vermenin 'polise mukavemeti özendi",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/sari-yelekliler-polis-yumruklayan-eski-boks-sampiyonu-icin-114-bin-avro-toplandi-1195801"
+      },
+      "konular": [],
+      "yayin": "2019-01-09T11:00:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-901910",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "‘Erdoğan’ı destekleme’ kararı sonrası MHP’de ‘taban’ hesabı",
+      "aciklama": "‘Erdoğan’ı destekleme’ kararıyla tabanın yeniden toplanmasına çalışılıyor.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/erdogani-destekleme-karari-sonrasi-mhpde-taban-hesabi-901910"
+      },
+      "konular": [],
+      "yayin": "2018-01-09T23:05:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2018-haber-901449",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Rasim Ozan borcunu ödemeyince icralık oldu... Savunma: Erdoğan'ı desteklediğim için...",
+      "aciklama": "Beyaz TV'de Boşnaklara karşı ırkçı ve seksist sözleriyle tepki çeken yandaş Rasim Ozan Kütahyalı 2015 yılında mobilya alışverişi yaptığı şirkete parasını ödemediği için davalık oldu.Kütahyalı savunma dilekçesinde,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/rasim-ozan-borcunu-odemeyince-icralik-oldu-savunma-erdogani-destekledigim-icin-901449"
+      },
+      "konular": [],
+      "yayin": "2018-01-09T11:44:00+03:00",
+      "puan": 11,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-657537",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Levent Gültekin: Anayasa teklifi geçtiği gün dolar 4 TL olacak",
+      "aciklama": "AKP'ye sert eleştirileri ile tanınan Levent Gültekin Yeni Anayasa'nın melisten geçmesi durumunda doların 4 TL'yi bulacağını iddia etti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/levent-gultekin-anayasa-teklifi-gectigi-gun-dolar-4-tl-olacak-657537"
+      },
+      "konular": [],
+      "yayin": "2017-01-09T13:00:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2017-haber-657398",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Cenevre'de kritik Kıbrıs görüşmeleri başladı... Yaza referandum gözüküyor",
+      "aciklama": "Cenevre’de Kıbrıs maratonu bugün başladı. Takvimler planlandığı gibi işlerse, 12 Ocak’ta yine aynı kentte ‘5’li Konferans’ yapılacak. Yani Kıbrıs’taki iki toplum liderleri ile Türkiye, Yunanistan ve Büyük Britanya temsilcileri bir araya gelecek.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/cenevrede-kritik-kibris-gorusmeleri-basladi-yaza-referandum-gozukuyor-657398"
+      },
+      "konular": [],
+      "yayin": "2017-01-09T10:12:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-461252",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Kosova yangın yeri: Başbakanlık binasını yakıp polisle çatıştılar",
+      "aciklama": "Kosova'nın başkenti Priştine, son dönemlerin en geniş katılımlı protesto gösterisine sahne oldu. Göstericilerin attıkları molotoflar yüzünden başbakanlık binası alev aldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/kosova-yangin-yeri-basbakanlik-binasini-yakip-polisle-catistilar-461252"
+      },
+      "konular": [],
+      "yayin": "2016-01-09T17:35:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2016-haber-461240",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "MHP Anayasa Uzlaşma Komisyonu üyeleri belli oldu",
+      "aciklama": "MHP Anayasa Uzlaşma Komisyon üyeleri belli oldu. Kurula seçilen üyeler şöyle: MHP Genel Başkan Yardımcısı Oktay Öztürk, Bursa Milletvekili Kadir Koçdemir ve Afyonkarahisar milletvekili Mehmet Parsak.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/mhp-anayasa-uzlasma-komisyonu-uyeleri-belli-oldu-461240"
+      },
+      "konular": [],
+      "yayin": "2016-01-09T17:00:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-181881",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Flash TV'de tenkisat depremi",
+      "aciklama": "Medya dünyasında tenkisatlar devam ediyor. Bu kez tenkisat bakın Flash TV kanalının çalışanlarını vurdu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/flash-tvde-tenkisat-depremi-181881"
+      },
+      "konular": [],
+      "yayin": "2015-01-09T17:49:00+03:00",
+      "puan": 8,
+      "durum": "haber"
+    },
+    {
+      "id": "2015-haber-181705",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Matbaa binasında operasyon başladı",
+      "aciklama": "Fransa'nın başkenti Paris'te Musevilere ait bir markete düzenlenen ve 5 kişinin rehin alındığı saldırıya polis müdahale etti. Polisle saldırganlar arasında çatışma çıktığı ve marketten silah seslerinin yükseldiği bildirildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/matbaa-binasinda-operasyon-basladi-181705"
+      },
+      "konular": [],
+      "yayin": "2015-01-09T14:33:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-396362",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP, üniversite yolsuzluklarını Meclis'e taşıdı",
+      "aciklama": "CHP İstanbul Milletvekili Sezgin Tanrıkulu, Başbakan Erdoğan'a Giresun Üniversitesi Merkezi Araştırma Laboratuarı Kurulumu Projesi kapsamında makine teçhizat alımında yapıldığı iddia edilen usulsüzlükleri sordu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chp-universite-yolsuzluklarini-meclise-tasidi-396362"
+      },
+      "konular": [],
+      "yayin": "2013-01-09T11:53:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
+    {
+      "id": "2013-haber-396374",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Meclis'te AİHM tasarısı yasalaştı",
+      "aciklama": "TBMM Genel Kurulu'nda, Avrupa İnsan Hakları Mahkemesine (AİHM) yapılan bazı başvuruların tazminat ödenmek suretiyle çözümüne ilişkin esas ve usulleri belirleyen kanun tasarısı kabul edilerek yasalaştı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/mecliste-aihm-tasarisi-yasalasti-396374"
+      },
+      "konular": [],
+      "yayin": "2013-01-09T13:39:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-311426",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Başbakanlık'a Beyaz Saray modeli",
+      "aciklama": "Toplu Konut İdaresi Başkanlığı tarafından 150 dönüm arazi üzerine inşa edilecek Başbakanlık kampusu, Türkiye'nin en iyi korunan ve en güvenli kamu kurumlarından biri olacak.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/basbakanlika-beyaz-saray-modeli-311426"
+      },
+      "konular": [],
+      "yayin": "2012-01-09T07:31:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2012-haber-311416",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İçişleri Bakan Yardımcılığına Güneş atandı",
+      "aciklama": "İçişleri Bakan Yardımcılığına, Müsteşar Osman Güneş atandı. Güneş'in ataması Resmi Gazete'nin bugünkü sayısında yayımlandı. Buna göre, İçişleri Bakanlığı Müsteşarı Osman Güneş, Bakan Yardımcılığına atandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/icisleri-bakan-yardimciligina-gunes-atandi-311416"
+      },
+      "konular": [],
+      "yayin": "2012-01-09T07:15:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    },
+    {
+      "id": "2011-haber-211616",
+      "yil": 2011,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'li Köktürk'ten Başbakan Erdoğan'a ajan sorusu",
+      "aciklama": "CHP Zonguldak Milletvekili Ali İhsan Köktürk, Başbakan Recep Tayyip Erdoğan'a,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chpli-kokturkten-basbakan-erdogana-ajan-sorusu-211616"
+      },
+      "konular": [],
+      "yayin": "2011-01-09T09:21:00+03:00",
+      "puan": 7,
+      "durum": "haber"
+    },
+    {
+      "id": "2011-haber-211688",
+      "yil": 2011,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP Manisa İl Başkanı istifa etti",
+      "aciklama": "CHP Manisa İl Başkanı Cahit Kaplan,  milletvekili aday adayı olmak için görevinden istifa etti. CHP İzmir İl Başkanı Rıfat Nalbantoğlu'nun da milletvekili adayı olmak için görevinden yarın istifa etmesi bekleniyor.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chp-manisa-il-baskani-istifa-etti-211688"
+      },
+      "konular": [],
+      "yayin": "2011-01-09T13:29:00+03:00",
+      "puan": 6,
+      "durum": "haber"
+    }
+  ],
+  "haberYillari": [
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012,
+    2011
+  ]
 }
