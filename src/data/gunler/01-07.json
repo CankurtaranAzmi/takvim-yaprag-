@@ -12,9 +12,9 @@
         "Kıta Avrupası",
         "Calais"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Calais'nin Düşüşü ve İngiltere'nin Kıta Avrupası'ndaki Sonu",
+      "ozet": "Fransa ordusu, 7 Ocak 1558 tarihinde Calais şehrini İngilizlerin elinden alarak stratejik bir zafere imza attı. Yüzyıllardır İngiliz egemenliğinde bulunan bu liman kenti, İngiltere'nin Kıta Avrupası üzerindeki son toprak parçası olma özelliğini taşıyordu. Şehrin düşüşü, İngilizlerin bölgedeki askeri ve siyasi varlığının tamamen sona ermesi anlamına geliyordu.\n\nCalais'nin kaybı, İngiltere için hem askeri bir yenilgi hem de prestij kaybı olarak görüldü. İngiliz krallığı, bu limanı Avrupa ile olan ticari ve askeri bağlantılarında bir köprü olarak kullanıyordu. Şehrin Fransız kontrolüne geçmesi, İngiltere'nin kıta üzerindeki nüfuzunu büyük ölçüde kısıtladı ve ülkenin dış politikasını daha çok ada merkezli bir stratejiye yöneltmesine neden oldu. Bu olay, Avrupa tarihindeki güç dengelerinin yeniden şekillenmesinde önemli bir dönüm noktası olarak kabul edilir.",
+      "kategori": "Savaş",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Zone_portuaire_calais_phare.jpg/960px-Zone_portuaire_calais_phare.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Zone_portuaire_calais_phare.jpg/500px-Zone_portuaire_calais_phare.jpg",
@@ -28,7 +28,8 @@
         "aciklama": "Zone portuaire de Calais vu du phare.",
         "konu": "Calais"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1598-boris-godunov-rus-cari-oldu",
@@ -38,9 +39,9 @@
         "Boris Godunov",
         "Çar"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Boris Godunov'un Rus Çarlığı Dönemi Başlıyor",
+      "ozet": "Boris Godunov, Rurik Hanedanı'nın sona ermesinin ardından 1598 yılında Rusya'nın yeni hükümdarı olarak tahta oturdu. Godunov, uzun yıllar boyunca devlet yönetiminde etkili bir isim olduktan sonra çar unvanını alarak Rusya'nın kaderini belirleyen isimlerden biri haline geldi. Ancak onun iktidara gelişi, Rus tarihinde oldukça çalkantılı bir dönemin başlangıcını temsil ediyordu. Godunov'un hükümdarlığı, Rusya'da siyasi ve sosyal istikrarsızlıkların derinleştiği Karışıklık Dönemi'nin başlangıcıyla eş zamanlı olarak gelişti. Bu süreç, ülkenin iç karışıklıklarla boğuştuğu ve merkezi otoritenin sarsıldığı zorlu bir dönemi ifade eder. Godunov'un yönetimi, hem hanedan değişikliğinin getirdiği meşruiyet tartışmaları hem de kıtlık ve toplumsal huzursuzluklar nedeniyle büyük sınavlardan geçti. Onun çar olarak görev yaptığı yıllar, Rusya'nın siyasi yapısının yeniden şekillendiği ve ilerleyen yıllarda Romanov Hanedanı'nın yükselişine zemin hazırlayan kritik bir geçiş süreci olarak tarihe geçti.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Boris_Godunov_by_anonim_%2817th_c.%2C_GIM%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Boris_Godunov_by_anonim_%2817th_c.%2C_GIM%29.jpg",
@@ -54,35 +55,8 @@
         "aciklama": "Boris Godunow Tsar of Russia",
         "konu": "Boris Godunov"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Boris_Godunov_by_anonim_%2817th_c.%2C_GIM%29.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Boris_Godunov_by_anonim_%2817th_c.%2C_GIM%29.jpg",
-          "genislik": 606,
-          "yukseklik": 750,
-          "orijinalGenislik": 606,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Boris_Godunov_by_anonim_(17th_c.,_GIM).jpg",
-          "aciklama": "Boris Godunow Tsar of Russia",
-          "konu": "Boris Godunov"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Michael-I-Romanov-Wedekind.jpg/960px-Michael-I-Romanov-Wedekind.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Michael-I-Romanov-Wedekind.jpg/500px-Michael-I-Romanov-Wedekind.jpg",
-          "genislik": 960,
-          "yukseklik": 1850,
-          "orijinalGenislik": 1150,
-          "yazar": "Johann Heinrich Wedekind",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Michael-I-Romanov-Wedekind.jpg",
-          "aciklama": "Michael I of Russia, the first tsar of the Romanov-Dynasty (1613 - 1645)",
-          "konu": "Çar"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1610-italyan-astronom-galileo-galilei-jupiterin-iki-uydusunu",
@@ -95,64 +69,24 @@
         "Jüpiter",
         "Ganymede (uydu)"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Galileo Galilei ve Jüpiter'in Uydularının Keşfi",
+      "ozet": "İtalyan bilim insanı Galileo Galilei, 1610 yılının Ocak ayında gökyüzüne çevirdiği teleskopuyla modern astronomi tarihinin en önemli keşiflerinden birine imza attı. Jüpiter gezegeninin çevresinde hareket eden gök cisimlerini fark eden Galileo, bu gözlemleriyle gezegenimizin evrenin merkezinde yer aldığına dair yerleşik inancı sarsan somut kanıtlar elde etti. Bu keşif, daha sonra Galileo'nun uyduları olarak adlandırılacak olan dört büyük uydunun ilk adımıydı.\n\nBu keşif, sadece Jüpiter'in yapısını anlamakla kalmadı, aynı zamanda Kopernik'in güneş merkezli evren modelini destekleyen en güçlü gözlemsel verilerden biri haline geldi. O dönemde hakim olan dünya merkezli evren görüşüne karşı çıkan bu bulgular, Galileo'nun bilimsel devrim sürecindeki öncü rolünü pekiştirdi. Gözlemsel astronominin babası olarak kabul edilen Galileo'nun bu çalışması, insanlığın evrene bakış açısını kökten değiştirerek modern fiziğin ve astronominin temellerinin atılmasına büyük katkı sağladı.",
+      "kategori": "Bilim",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg/960px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg/500px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg/960px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg/500px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
         "genislik": 960,
-        "yukseklik": 1136,
-        "orijinalGenislik": 2113,
+        "yukseklik": 1220,
+        "orijinalGenislik": 2500,
         "yazar": "Justus Sustermans",
         "lisans": "Public domain",
         "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
         "aciklama": null,
-        "konu": "astronom"
+        "konu": "Galileo Galilei"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg/960px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg/500px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg",
-          "genislik": 960,
-          "yukseklik": 1136,
-          "orijinalGenislik": 2113,
-          "yazar": "Justus Sustermans",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg",
-          "aciklama": null,
-          "konu": "astronom"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg/960px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg/500px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
-          "genislik": 960,
-          "yukseklik": 1220,
-          "orijinalGenislik": 2500,
-          "yazar": "Justus Sustermans",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
-          "aciklama": null,
-          "konu": "Galileo Galilei"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/960px-Jupiter_OPAL_2024.png",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/500px-Jupiter_OPAL_2024.png",
-          "genislik": 960,
-          "yukseklik": 869,
-          "orijinalGenislik": 1810,
-          "yazar": "NASA/STSCI (S.T.A.R.S)",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
-          "aciklama": "Jupiter in true color by Hubble's \"Outer Planet Atmospheres Legacy\" (OPAL) - January 5 2024",
-          "konu": "Jüpiter"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1634-iv-muradin-emriyle-seyhulislam-ahizade-huseyin-efendi",
@@ -164,9 +98,9 @@
         "Ahîzâde Hüseyin Efendi",
         "Osmanlı İmparatorluğu"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Osmanlı Tarihinde Bir İlk: Şeyhülislamın İdamı",
+      "ozet": "17. yüzyıl Osmanlı İmparatorluğu'nda merkezi otoriteyi yeniden tesis etmeye çalışan IV. Murad, sert yönetim tarzı ve aldığı radikal kararlarla tanınan bir padişahtı. Bu süreçte yaşanan en dikkat çekici olaylardan biri, 7 Ocak 1634 tarihinde Şeyhülislam Ahîzâde Hüseyin Efendi'nin idam edilmesiydi. Bu olay, Osmanlı tarihinde bir şeyhülislamın bizzat padişah emriyle öldürüldüğü ilk vaka olarak kayıtlara geçti.\n\nİdamın temelinde, Ahîzâde Hüseyin Efendi'nin padişahın uygulamalarına yönelik eleştirel tutumu yatıyordu. Özellikle IV. Murad'ın İznik kadısını yargısız bir şekilde infaz ettirmesine karşı çıkan ve bu durumu sert bir dille eleştiren Hüseyin Efendi, padişahın otoritesini sorgulayan bir tavır sergilemişti. Padişahın icraatlarını meclislerde eleştirmesi ve Kösem Sultan'a şikayet mektubu göndermesi, IV. Murad'ın tepkisini çekti. Bu olay, dönemin siyasi atmosferinde padişahın mutlak gücünü pekiştirme çabası ile dini otorite arasındaki çatışmanın en somut ve şiddetli örneklerinden biri olarak tarihe geçti.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Murad_IV.jpg/960px-Murad_IV.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Murad_IV.jpg/500px-Murad_IV.jpg",
@@ -180,35 +114,8 @@
         "aciklama": null,
         "konu": "IV. Murad"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Murad_IV.jpg/960px-Murad_IV.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Murad_IV.jpg/500px-Murad_IV.jpg",
-          "genislik": 960,
-          "yukseklik": 1434,
-          "orijinalGenislik": 2072,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Murad_IV.jpg",
-          "aciklama": null,
-          "konu": "IV. Murad"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Shaykh_al-Isl%C4%81m_in_different_languages.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Shaykh_al-Isl%C4%81m_in_different_languages.jpg",
-          "genislik": 652,
-          "yukseklik": 362,
-          "orijinalGenislik": 652,
-          "yazar": "Mhsheikholeslami",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Shaykh_al-Isl%C4%81m_in_different_languages.jpg",
-          "aciklama": "مقام / منصب شیخ الاسلام در زبانهای مختلف",
-          "konu": "Şeyhülislam"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1714-ingiliz-muhendis-henry-mill-daktilo-makinesinin-patentini",
@@ -219,9 +126,9 @@
         "Henry Mill",
         "daktilo"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Daktilo Makinesinin İlk Patenti Alındı",
+      "ozet": "İngiliz mühendis Henry Mill, 1714 yılının başında yazı yazma sürecini mekanikleştirmeyi amaçlayan bir cihaz için patent alarak daktilonun tarihsel gelişiminde öncü bir rol üstlendi. Mill'in bu icadı, elle yazma zorunluluğunu ortadan kaldırmayı hedefleyen ilk resmi girişimlerden biri olarak kabul edilmektedir. Bu patent, sonraki yüzyıllarda geliştirilecek olan daha pratik ve işlevsel yazı makinelerinin temelini atan teknik bir dönüm noktası niteliğindedir.\n\nMill'in patentini aldığı dönemde yazı makineleri henüz emekleme aşamasındaydı ve yaygın bir kullanım alanına sahip değildi. Takip eden yıllarda William Austin Burt ve Pellegrino Turri gibi mucitler, farklı mekanizmalarla bu teknolojiyi geliştirmeye devam ettiler. 19. yüzyılın ortalarına gelindiğinde ise Christopher Latham Sholes tarafından üretilen pratik modeller, daktilonun ofis hayatında ve edebiyat dünyasında vazgeçilmez bir araç haline gelmesini sağladı. Henry Mill'in 18. yüzyılın başındaki bu girişimi, bilginin kaydedilme biçimini kökten değiştirecek olan mekanik yazı devriminin ilk kıvılcımı olarak tarihe geçti.",
+      "kategori": "Teknoloji",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MEK_II-371.jpg/960px-MEK_II-371.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MEK_II-371.jpg/500px-MEK_II-371.jpg",
@@ -235,7 +142,8 @@
         "aciklama": "a typewriter with the german keyboard layout and some function keys with german description like \"Rücktaste\"/backwards, \"Umschalter\"/shift and \"Umschaltungs Hemmer\"/permanent shift",
         "konu": "daktilo"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1785-fransiz-havaci-jean-pierre-blanchard-ve-amerikali-fizikci",
@@ -248,64 +156,24 @@
         "Balon (hava taşıtı)",
         "Manş Denizi"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Manş Denizi Üzerinde İlk Balon Yolculuğu",
+      "ozet": "Fransız havacı Jean-Pierre Blanchard ve Amerikalı fizikçi John Jeffries, 7 Ocak 1785 tarihinde İngiltere'nin Dover kentinden havalanan bir hidrojen balonuyla Manş Denizi'ni aşarak Fransa'nın Calais kenti yakınlarına inmeyi başardılar. Bu tarihi uçuş, insanlık tarihinde hava yoluyla bir deniz geçişinin gerçekleştirildiği ilk örnek olarak kayıtlara geçti. Yolculuk sırasında balonun ağırlığını dengelemek için ciddi zorluklar yaşayan ikili, denize düşmemek adına yanlarında taşıdıkları tüm eşyaları ve hatta kıyafetlerinin bir kısmını bile atmak zorunda kaldılar. Bu cesur girişim, havacılık tarihinin henüz emekleme döneminde olduğu bir süreçte, balonların sadece kısa mesafeli uçuşlar için değil, uzun mesafeli ve zorlu coğrafi engelleri aşmak için de kullanılabileceğini kanıtladı. Blanchard ve Jeffries'in bu başarısı, sonraki yıllarda geliştirilecek olan hava taşımacılığı teknolojileri için önemli bir motivasyon kaynağı oldu. İkilinin gerçekleştirdiği bu uçuş, havacılık meraklıları ve bilim dünyası tarafından modern havacılığın öncü adımlarından biri olarak kabul edilmektedir.",
+      "kategori": "Ulaşım",
       "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/John_Jeffries_%28crop%29.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/John_Jeffries_%28crop%29.jpg",
-        "genislik": 588,
-        "yukseklik": 740,
-        "orijinalGenislik": 588,
-        "yazar": "Wellington City Council Archives",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:John_Jeffries_(crop).jpg",
-        "aciklama": "Councillor John Jeffries",
-        "konu": "John Jeffries"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hotair_balloons_amk.jpg/960px-Hotair_balloons_amk.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hotair_balloons_amk.jpg/500px-Hotair_balloons_amk.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 2500,
+        "yazar": "user:AngMoKio",
+        "lisans": "CC BY-SA 2.5",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Hotair_balloons_amk.jpg",
+        "aciklama": "Hot-air baloons",
+        "konu": "Balon (hava taşıtı)"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/John_Jeffries_%28crop%29.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/John_Jeffries_%28crop%29.jpg",
-          "genislik": 588,
-          "yukseklik": 740,
-          "orijinalGenislik": 588,
-          "yazar": "Wellington City Council Archives",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:John_Jeffries_(crop).jpg",
-          "aciklama": "Councillor John Jeffries",
-          "konu": "John Jeffries"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hotair_balloons_amk.jpg/960px-Hotair_balloons_amk.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hotair_balloons_amk.jpg/500px-Hotair_balloons_amk.jpg",
-          "genislik": 960,
-          "yukseklik": 640,
-          "orijinalGenislik": 2500,
-          "yazar": "user:AngMoKio",
-          "lisans": "CC BY-SA 2.5",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Hotair_balloons_amk.jpg",
-          "aciklama": "Hot-air baloons",
-          "konu": "Balon (hava taşıtı)"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/English_Channel.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/English_Channel.jpg",
-          "genislik": 441,
-          "yukseklik": 396,
-          "orijinalGenislik": 441,
-          "yazar": "This is part of http://www.lib.utexas.edu/maps/europe/france_pol91.jpg; claimed to be from the CIA (see http://www.lib.utexas.edu/maps/franc",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:English_Channel.jpg",
-          "aciklama": "English Channel map",
-          "konu": "Manş Denizi"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1789-ilk-amerikan-baskanlik-secimleri-yapildi-secmenler-delegeleri",
@@ -314,9 +182,9 @@
       "konular": [
         "George Washington"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Amerika Birleşik Devletleri'nin İlk Başkanlık Seçimleri",
+      "ozet": "Amerika Birleşik Devletleri tarihinde bir dönüm noktası olan ilk başkanlık seçimleri, 7 Ocak 1789 tarihinde gerçekleştirildi. Bu seçim süreci, halkın doğrudan başkanı seçtiği bir sistemden ziyade, seçmenlerin eyaletleri temsil edecek delegeleri belirlediği ve bu delegelerin de nihai kararı verdiği iki aşamalı bir yapıya sahipti. Seçimlerin sonucunda, Amerikan Bağımsızlık Savaşı'nın kahramanı ve Kıta Ordusu'nun başkomutanı George Washington, ülkenin ilk başkanı olarak belirlendi. Bu seçim, genç cumhuriyetin anayasal düzeninin işleyişi açısından büyük bir sınav niteliği taşıyordu. George Washington, Amerikan Devrimi'ndeki liderliği ve bağımsızlık mücadelesindeki kararlı duruşuyla halkın büyük çoğunluğunun güvenini kazanmıştı. Seçimlerin ardından Washington, ülkenin kurucu babalarından biri olarak yeni kurulan devletin temellerini atmak ve demokratik kurumları yerleştirmek üzere göreve başladı. Onun başkanlığı, Amerikan siyasi geleneğinin şekillenmesinde ve devletin merkezi otoritesinin kurulmasında belirleyici bir rol oynadı. Bu süreç, sadece bir lider seçimi değil, aynı zamanda yeni bir ulusun kendi kaderini tayin etme iradesinin kurumsallaşması anlamına geliyordu.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/960px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/500px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
@@ -330,7 +198,8 @@
         "aciklama": "Portrait of George Washington (1732–99)",
         "konu": "George Washington"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1887-thomas-stevens-dunya-capinda-bisiklet-turu-tamamlayan",
@@ -340,9 +209,9 @@
         "Thomas Stevens",
         "bisiklet"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Dünyayı Bisikletle Dolaşan İlk İnsan: Thomas Stevens",
+      "ozet": "İngiliz gezgin Thomas Stevens, 1884 yılında San Francisco'dan başlattığı yolculuğunu 1887'nin başında başarıyla tamamlayarak dünyayı bisikletle dolaşan ilk kişi unvanını elde etti. Stevens, o dönem için oldukça zorlu koşullara sahip olan penny-farthing tipi, ön tekerleği devasa arka tekerleği ise oldukça küçük olan geleneksel bir bisiklet kullanarak üç yıl süren bir maceraya imza attı. Yolculuğu sırasında Amerika'dan Avrupa'ya, oradan da Asya'nın içlerine kadar uzanan geniş bir coğrafyayı pedal çevirerek geçti; İstanbul, Tahran ve Şangay gibi önemli merkezlere uğradı. Bu uzun soluklu serüven, sadece bir ulaşım başarısı değil, aynı zamanda o dönemin dünyasını bisiklet selesinden gözlemleyen eşsiz bir seyahat kaydı niteliği taşıyordu. Stevens, yaşadığı bu deneyimleri daha sonra kaleme aldığı \"Around the World on a Bicycle\" isimli eseriyle ölümsüzleştirdi. Bu eser, hem bisikletin bir ulaşım aracı olarak potansiyelini hem de 19. yüzyılın sonlarında dünyanın farklı kültürlerine dair önemli gözlemleri günümüze taşıyan bir belge haline geldi. Stevens'ın bu cesur girişimi, modern bisiklet turizminin öncüsü olarak kabul edilmekte ve macera tutkunları için ilham kaynağı olmaya devam etmektedir.",
+      "kategori": "Keşif",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Thomas_Stevens_%28cropped%29.jpg/960px-Thomas_Stevens_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Thomas_Stevens_%28cropped%29.jpg/500px-Thomas_Stevens_%28cropped%29.jpg",
@@ -356,35 +225,8 @@
         "aciklama": "Thomas Stevens (24 December 1854 – 24 January 1935)",
         "konu": "Thomas Stevens"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Thomas_Stevens_%28cropped%29.jpg/960px-Thomas_Stevens_%28cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Thomas_Stevens_%28cropped%29.jpg/500px-Thomas_Stevens_%28cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 1289,
-          "orijinalGenislik": 1237,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Thomas_Stevens_(cropped).jpg",
-          "aciklama": "Thomas Stevens (24 December 1854 – 24 January 1935)",
-          "konu": "Thomas Stevens"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Left_side_of_Flying_Pigeon.jpg/960px-Left_side_of_Flying_Pigeon.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Left_side_of_Flying_Pigeon.jpg/500px-Left_side_of_Flying_Pigeon.jpg",
-          "genislik": 960,
-          "yukseklik": 640,
-          "orijinalGenislik": 3556,
-          "yazar": "齐健 from Peking, People's Republic of China",
-          "lisans": "CC BY 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg",
-          "aciklama": "On 5 July 1950, the first Flying Pigeon bicycle was produced. It was the brainchild of a worker named Huo Baoji. He based his classic model on the 1932 English Raleigh Roadster.",
-          "konu": "bisiklet"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1904-ilk-uluslararasi-mors-alfabesi-acil-durum-sinyali",
@@ -394,9 +236,9 @@
         "Mors alfabesi",
         "SOS"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Denizcilikte İlk Acil Durum Sinyali: CQD",
+      "ozet": "Denizcilik tarihinde haberleşmenin hayati önem taşıdığı bir dönemde, 7 Ocak 1904 tarihinde ilk uluslararası acil durum sinyali olarak CQD kabul edildi. Marconi Şirketi tarafından kullanılan bu kod, gemilerin tehlike anında yardım çağrısı yapabilmesi için standart bir yöntem oluşturma çabalarının bir parçasıydı. CQD sinyali, özellikle telsiz operatörleri arasında 'tüm istasyonlara çağrı' anlamına gelen CQ ifadesine, tehlikeyi belirten D harfinin eklenmesiyle oluşturulmuştu.\n\nAncak CQD sinyali, denizcilik dünyasında uzun ömürlü bir standart olamadı. Karmaşık yapısı ve diğer sinyallerle karıştırılabilme riski nedeniyle, sadece iki yıl sonra yerini daha basit ve evrensel olarak tanınan SOS sinyaline bıraktı. SOS, mors alfabesinde üç kısa, üç uzun ve üç kısa sinyalden oluştuğu için hem görsel hem de işitsel olarak çok daha kolay ayırt edilebiliyordu. Bu değişim, deniz güvenliği protokollerinin gelişimi açısından kritik bir adım olarak kabul edilir.",
+      "kategori": "Teknoloji",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mors_Alfabesi_TR.png/960px-Mors_Alfabesi_TR.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mors_Alfabesi_TR.png/500px-Mors_Alfabesi_TR.png",
@@ -410,7 +252,8 @@
         "aciklama": "Morse alphabet Turkish",
         "konu": "Mors alfabesi"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1913-ham-petrolden-benzin-eldesi-patentlendi",
@@ -420,9 +263,9 @@
         "petrol",
         "benzin"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Modern Benzin Üretiminde Patent Dönemi",
+      "ozet": "Yirminci yüzyılın başlarında otomobil kullanımının yaygınlaşması, daha verimli yakıt üretim yöntemlerine olan ihtiyacı artırmıştı. 7 Ocak 1913 tarihinde alınan patent, ham petrolün işlenerek benzin elde edilmesi sürecinde önemli bir teknik gelişmeyi temsil ediyordu. Bu gelişme, petrolün rafinasyon süreçlerini optimize ederek içten yanmalı motorların ihtiyaç duyduğu yüksek performanslı yakıtın daha erişilebilir hale gelmesine katkı sağladı. Petrolün damıtılması ve kimyasal bileşenlerine ayrıştırılması, modern enerji endüstrisinin temel taşlarından biri haline geldi. Ham petrolün ısı ve katalitik işlemlerle parçalanması, sadece ulaşım sektörünü değil, aynı zamanda kimya endüstrisini de kökten değiştirdi. Bu patent, petrolün sadece ham bir madde olarak değil, işlenmiş bir enerji kaynağı olarak değerini artırdı. Günümüzde benzin, 120'den fazla hidrokarbon bileşiğini içeren karmaşık yapısıyla, dünya genelindeki motorlu taşıtların en temel enerji kaynağı olmaya devam etmektedir. Bu teknik ilerleme, enerji verimliliğinin artırılması ve sanayileşme sürecinin hızlanması açısından kritik bir dönüm noktası olarak kabul edilir.",
+      "kategori": "Teknoloji",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Petroleum_sample.jpg/960px-Petroleum_sample.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Petroleum_sample.jpg/500px-Petroleum_sample.jpg",
@@ -436,35 +279,8 @@
         "aciklama": "Crude oil = petroleum in a flask and a small beaker.",
         "konu": "petrol"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Petroleum_sample.jpg/960px-Petroleum_sample.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Petroleum_sample.jpg/500px-Petroleum_sample.jpg",
-          "genislik": 960,
-          "yukseklik": 960,
-          "orijinalGenislik": 2444,
-          "yazar": "Nefronus",
-          "lisans": "CC0",
-          "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Petroleum_sample.jpg",
-          "aciklama": "Crude oil = petroleum in a flask and a small beaker.",
-          "konu": "petrol"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/BP_bensinstasjon%2C_N%C3%B8tter%C3%B8y.JPG/960px-BP_bensinstasjon%2C_N%C3%B8tter%C3%B8y.JPG",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/BP_bensinstasjon%2C_N%C3%B8tter%C3%B8y.JPG/500px-BP_bensinstasjon%2C_N%C3%B8tter%C3%B8y.JPG",
-          "genislik": 960,
-          "yukseklik": 640,
-          "orijinalGenislik": 3456,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:BP_bensinstasjon,_N%C3%B8tter%C3%B8y.JPG",
-          "aciklama": null,
-          "konu": "benzin"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1924-turkiyede-milli-egitim-bakanligi-yabanci-okullarin-binalari",
@@ -488,64 +304,12 @@
         "New York",
         "Londra"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Clouds_over_the_Atlantic_Ocean.jpg/960px-Clouds_over_the_Atlantic_Ocean.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Clouds_over_the_Atlantic_Ocean.jpg/500px-Clouds_over_the_Atlantic_Ocean.jpg",
-        "genislik": 960,
-        "yukseklik": 642,
-        "orijinalGenislik": 3755,
-        "yazar": "Tiago Fioreze",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Clouds_over_the_Atlantic_Ocean.jpg",
-        "aciklama": "Cumulus congestus clouds over the Atlantic Ocean, Salvador, Bahia, Brazil.",
-        "konu": "Okyanus"
-      },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Clouds_over_the_Atlantic_Ocean.jpg/960px-Clouds_over_the_Atlantic_Ocean.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Clouds_over_the_Atlantic_Ocean.jpg/500px-Clouds_over_the_Atlantic_Ocean.jpg",
-          "genislik": 960,
-          "yukseklik": 642,
-          "orijinalGenislik": 3755,
-          "yazar": "Tiago Fioreze",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Clouds_over_the_Atlantic_Ocean.jpg",
-          "aciklama": "Cumulus congestus clouds over the Atlantic Ocean, Salvador, Bahia, Brazil.",
-          "konu": "Okyanus"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/500px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 540,
-          "orijinalGenislik": 8207,
-          "yazar": "Dllu",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
-          "aciklama": "View of the Empire State Building in New York City from the Top of the Rock at 30 Rockefeller Plaza during sunset. The tower was illuminated in green in honor of Climate Week NYC.[1]",
-          "konu": "New York"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/500px-London_Skyline_%28125508655%29.jpeg",
-          "genislik": 960,
-          "yukseklik": 540,
-          "orijinalGenislik": 2048,
-          "yazar": "Ilya Grigorik",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
-          "aciklama": "500px provided description: London Skyline [#sunset ,#architecture ,#cityscape ,#london ,#uk ,#skyline ,#financial district ,#thames ,#london bridge ,#london shard]",
-          "konu": "Londra"
-        }
-      ],
-      "durum": "bekliyor"
+      "baslik": "Okyanus Aşırı İlk Telefon Görüşmesi",
+      "ozet": "Tarihler 7 Ocak 1927'yi gösterdiğinde, New York ve Londra arasında kurulan hat üzerinden ilk okyanus aşırı ticari telefon görüşmesi başarıyla gerçekleştirildi. Bu teknolojik gelişme, o güne kadar sadece telgraf ve radyo sinyalleriyle sınırlı olan kıtalararası iletişimin sesli bir boyuta taşınmasını sağladı. İki büyük metropol arasındaki bu bağlantı, modern telekomünikasyon tarihinin en önemli dönüm noktalarından biri olarak kabul edilir.\n\nBu görüşme, radyo dalgalarının kullanımıyla mümkün kılınan karmaşık bir altyapı sayesinde hayata geçirildi. O dönemde okyanusun altından geçen kablolar henüz ses iletimi için yeterli kapasiteye sahip değildi; bu nedenle sinyallerin atmosferik koşullardan etkilenme riski bulunuyordu. Ancak bu başarılı deneme, küresel iletişimin önündeki fiziksel engellerin aşılabileceğini kanıtladı. Söz konusu gelişme, ilerleyen yıllarda dünya genelinde kurulan telefon ağlarının temelini oluşturarak, ülkeler arasındaki diplomatik ve ticari ilişkilerin hızlanmasına büyük katkı sağladı.",
+      "kategori": "Teknoloji",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1935-italya-diktatoru-benito-mussolini-ile-fransa-disisleri",
@@ -558,9 +322,9 @@
         "Roma",
         "Afrika"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Roma'da İtalya ve Fransa Arasında Afrika Anlaşması",
+      "ozet": "İtalya diktatörü Benito Mussolini ve Fransa Dışişleri Bakanı Pierre Laval, 7 Ocak 1935 tarihinde Roma'da bir araya gelerek iki ülkenin Afrika'daki sömürge topraklarına dair stratejik bir uzlaşıya vardılar. Bu görüşme, dönemin Avrupa diplomasisinde İtalya'nın genişleme politikalarını dengelemek ve Fransa'nın bölgedeki çıkarlarını korumak amacıyla gerçekleştirilen kritik bir diplomatik hamle olarak kayıtlara geçti. Görüşmeler sonucunda imzalanan anlaşmalar, iki devlet arasındaki sınır ihtilaflarını çözmeyi ve Afrika'daki nüfuz alanlarını yeniden düzenlemeyi hedefliyordu.\n\nBu anlaşma, İtalya'nın Habeşistan'a (günümüz Etiyopya) yönelik saldırgan tutumunun arttığı bir dönemde yapılması nedeniyle büyük önem taşımaktadır. Fransa, İtalya'yı Almanya'ya karşı bir müttefik olarak tutabilmek adına bazı tavizler vermeye hazır görünüyordu. Ancak bu diplomatik yakınlaşma, kısa süre sonra İtalya'nın yayılmacı politikalarının Avrupa'daki güç dengelerini sarsmasıyla etkisini yitirdi. Roma'da atılan bu imzalar, İkinci Dünya Savaşı'na giden süreçte Avrupa devletlerinin birbirleriyle olan karmaşık ve kırılgan ilişkilerini gözler önüne seren önemli bir örnek teşkil etmektedir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg",
@@ -574,35 +338,8 @@
         "aciklama": "Portrait of Benito Mussolini from the second edition of Adolf Dresler's Mussolini als Journalist (1939).",
         "konu": "Benito Mussolini"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg",
-          "genislik": 958,
-          "yukseklik": 1297,
-          "orijinalGenislik": 958,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
-          "aciklama": "Portrait of Benito Mussolini from the second edition of Adolf Dresler's Mussolini als Journalist (1939).",
-          "konu": "Benito Mussolini"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg/960px-Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg/500px-Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg",
-          "genislik": 960,
-          "yukseklik": 638,
-          "orijinalGenislik": 3500,
-          "yazar": "Diliff",
-          "lisans": "CC BY 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain,_Rome,_Italy_2_-_May_2007.jpg",
-          "aciklama": "A 5x5 segment panorama taken by myself with a Canon 5D and 24-105mm f/4L IS lens. Stitched with rectilinear projection to keep lines straight. This view is about 100 degrees horizontally, close to the",
-          "konu": "Roma"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1942-hamlet-davasi-sonuclandi-muhsin-ertugrul-peyami-sefa",
@@ -614,51 +351,24 @@
         "Peyami Safa",
         "Celaleddin Ezine"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Hamlet Davası ve Sanatçıların Yargılanması",
+      "ozet": "Türk tiyatro ve edebiyat dünyasının önemli isimleri olan Muhsin Ertuğrul, Peyami Sefa ve Celaleddin Ezine'nin yargılandığı Hamlet davası, 1942 yılının başında karara bağlanmıştır. Söz konusu dava, dönemin kültürel ve siyasi atmosferinde Shakespeare'in ünlü eseri Hamlet'in sahnelenmesi veya bu eser etrafındaki tartışmalarla ilişkilendirilmiş, yargılama sonucunda sanıklara verilen cezalar ertelenmiştir. Bu olay, o dönemde sanatçıların eserleri ve fikirleri nedeniyle hukuki süreçlerle karşı karşıya kalabildiklerini göstermesi açısından dikkat çekicidir.\n\nTürk tiyatrosunun batılı anlamda kurucusu kabul edilen Muhsin Ertuğrul ile Cumhuriyet dönemi edebiyatının güçlü kalemlerinden Peyami Sefa gibi isimlerin aynı davada yer alması, dönemin entelektüel çevresinin yaşadığı zorlukları yansıtmaktadır. Cezaların ertelenmesi, davanın hukuki bir yaptırımdan ziyade bir uyarı veya dönemin siyasi konjonktürüyle ilgili bir süreç olduğunu düşündürmektedir. Bu dava, Türk kültür tarihinde sanatın ve sanatçının devletle olan ilişkisinin karmaşık yapısını belgeleyen olaylardan biri olarak kayıtlara geçmiştir.",
+      "kategori": "Sanat",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg/960px-Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg/500px-Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Muhsinertu%C4%9Frul.JPG/960px-Muhsinertu%C4%9Frul.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Muhsinertu%C4%9Frul.JPG/500px-Muhsinertu%C4%9Frul.JPG",
         "genislik": 960,
-        "yukseklik": 1197,
-        "orijinalGenislik": 2024,
-        "yazar": "Eugène Delacroix",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Hamlet_und_Horatio_auf_dem_Friedhof_(Eug%C3%A8ne_Ferdinand_Victor_Delacroix).jpg",
-        "aciklama": null,
-        "konu": "Hamlet"
+        "yukseklik": 1280,
+        "orijinalGenislik": 2448,
+        "yazar": "Vikiçizer",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Muhsinertu%C4%9Frul.JPG",
+        "aciklama": "Muhsin Ertuğrul heykeli. Ulus, Ankara",
+        "konu": "Muhsin Ertuğrul"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg/960px-Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg/500px-Hamlet_und_Horatio_auf_dem_Friedhof_%28Eug%C3%A8ne_Ferdinand_Victor_Delacroix%29.jpg",
-          "genislik": 960,
-          "yukseklik": 1197,
-          "orijinalGenislik": 2024,
-          "yazar": "Eugène Delacroix",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Hamlet_und_Horatio_auf_dem_Friedhof_(Eug%C3%A8ne_Ferdinand_Victor_Delacroix).jpg",
-          "aciklama": null,
-          "konu": "Hamlet"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Muhsinertu%C4%9Frul.JPG/960px-Muhsinertu%C4%9Frul.JPG",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Muhsinertu%C4%9Frul.JPG/500px-Muhsinertu%C4%9Frul.JPG",
-          "genislik": 960,
-          "yukseklik": 1280,
-          "orijinalGenislik": 2448,
-          "yazar": "Vikiçizer",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Muhsinertu%C4%9Frul.JPG",
-          "aciklama": "Muhsin Ertuğrul heykeli. Ulus, Ankara",
-          "konu": "Muhsin Ertuğrul"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1942-ii-dunya-savasi-dogu-cephesinde-baslayan-moskova",
@@ -670,64 +380,24 @@
         "Moskova Muharebesi",
         "Sovyetler Birliği"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Moskova Muharebesi ve Sovyetlerin Stratejik Zaferi",
+      "ozet": "II. Dünya Savaşı'nın en kritik dönüm noktalarından biri olarak kabul edilen Moskova Muharebesi, 1942 yılının başında Sovyetler Birliği'nin kesin zaferiyle neticelendi. Nazi Almanyası'nın Tayfun Harekâtı adını verdiği bu stratejik taarruz, başkent Moskova'yı ele geçirerek Sovyet direnişini kırmayı hedefliyordu. Ancak Sovyet savunması, ağır kış koşulları ve lojistik zorlukların da etkisiyle Alman ordularının ilerleyişini durdurmayı başardı. Bu zafer, Hitler'in Barbarossa Harekâtı kapsamındaki temel stratejik hedeflerinin başarısızlığa uğradığını tescil etti.\n\nMoskova'nın düşmekten kurtarılması, savaşın gidişatını kökten değiştiren bir gelişme oldu. Alman ordusunun ilk kez bu denli büyük bir ölçekte durdurulması ve geri püskürtülmesi, Nazi Almanyası'nın yenilmezlik imajını yıktı. Sovyetler Birliği için ise bu başarı, savaşın uzamasına ve ülkenin savunma kapasitesinin korunmasına olanak tanıdı. Doğu Cephesi'ndeki bu kritik kırılma, savaşın ilerleyen yıllarında Müttefiklerin üstünlüğü ele geçirmesinde belirleyici bir rol oynadı.",
+      "kategori": "Savaş",
       "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-        "genislik": 400,
-        "yukseklik": 286,
-        "orijinalGenislik": 400,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Changde_battle.jpg",
-        "aciklama": "Pitched battle at Changde.",
-        "konu": "II. Dünya Savaşı"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/RIAN_archive_429_Fresh_forces_going_to_the_front.jpg/960px-RIAN_archive_429_Fresh_forces_going_to_the_front.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/RIAN_archive_429_Fresh_forces_going_to_the_front.jpg/500px-RIAN_archive_429_Fresh_forces_going_to_the_front.jpg",
+        "genislik": 960,
+        "yukseklik": 729,
+        "orijinalGenislik": 1024,
+        "yazar": "Olga Ignatovich / Ольга Игнатович",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:RIAN_archive_429_Fresh_forces_going_to_the_front.jpg",
+        "aciklama": "“Fresh forces going to the front”. Fresh forces going to the front from Moscow.",
+        "konu": "Moskova Muharebesi"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-          "genislik": 400,
-          "yukseklik": 286,
-          "orijinalGenislik": 400,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Changde_battle.jpg",
-          "aciklama": "Pitched battle at Changde.",
-          "konu": "II. Dünya Savaşı"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/EasternFrontWWIIcolage.png",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/EasternFrontWWIIcolage.png",
-          "genislik": 754,
-          "yukseklik": 899,
-          "orijinalGenislik": 754,
-          "yazar": "Paul Siebert",
-          "lisans": "CC BY-SA 3.0 de",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:EasternFrontWWIIcolage.png",
-          "aciklama": "A collage created by me using following images found in the Wikimedia Commons: (From top left, clockwise) File:Berlin.storming.14.jpg (cc-by-sa-4.0 Russia) File:Bundesarchiv Bild 183-J14813, Bei Orel,",
-          "konu": "Doğu Cephesi (II. Dünya Savaşı)"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/RIAN_archive_429_Fresh_forces_going_to_the_front.jpg/960px-RIAN_archive_429_Fresh_forces_going_to_the_front.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/RIAN_archive_429_Fresh_forces_going_to_the_front.jpg/500px-RIAN_archive_429_Fresh_forces_going_to_the_front.jpg",
-          "genislik": 960,
-          "yukseklik": 729,
-          "orijinalGenislik": 1024,
-          "yazar": "Olga Ignatovich / Ольга Игнатович",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:RIAN_archive_429_Fresh_forces_going_to_the_front.jpg",
-          "aciklama": "“Fresh forces going to the front”. Fresh forces going to the front from Moscow.",
-          "konu": "Moskova Muharebesi"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1946-chpden-ayrilan-celal-bayar-ile-adnan-menderes",
@@ -740,9 +410,9 @@
         "Fuat Köprülü",
         "Refik Koraltan"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Türkiye'de Çok Partili Hayata Geçiş: Demokrat Parti Kuruldu",
+      "ozet": "Türkiye siyasi tarihinde bir dönüm noktası olan Demokrat Parti, 7 Ocak 1946 tarihinde Celâl Bayar, Adnan Menderes, Fuad Köprülü ve Refik Koraltan tarafından resmen kuruldu. Cumhuriyet Halk Partisi içerisinde uzun süredir devam eden görüş ayrılıkları ve özellikle ekonomi politikalarına yönelik eleştiriler, bu dört ismin parti içi muhalefeti temsil eden Dörtlü Takrir'i sunmasıyla zirveye ulaşmıştı. Parti yönetiminden bekledikleri demokratikleşme adımlarını göremeyen bu isimler, yollarını ayırarak yeni bir siyasi oluşumun temellerini attılar.\n\nDemokrat Parti'nin kuruluşu, Türkiye'de tek partili dönemin sona ermesi ve çok partili demokratik hayata geçiş sürecinin en önemli adımı olarak kabul edilir. Kuruluşun ardından kısa sürede geniş bir toplumsal tabana yayılan parti, 1950 genel seçimlerinde iktidara gelerek Türkiye'de ilk kez barışçıl bir yolla iktidar değişimini sağladı. Bu süreç, Türk siyasetinde yeni bir dönemi başlatırken, devletin yönetim anlayışında ve toplumsal yapıda köklü değişimlerin önünü açtı.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Celal_Bayar_%28Cropped%29.jpg/960px-Celal_Bayar_%28Cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Celal_Bayar_%28Cropped%29.jpg/500px-Celal_Bayar_%28Cropped%29.jpg",
@@ -756,48 +426,8 @@
         "aciklama": "Mahmut Celalettin Bayar (1883–1986) was a former Member of Turkish Parliament (TBMM) and the 3’rd President of the Republic of Turkey",
         "konu": "Celâl Bayar"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Celal_Bayar_%28Cropped%29.jpg/960px-Celal_Bayar_%28Cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Celal_Bayar_%28Cropped%29.jpg/500px-Celal_Bayar_%28Cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 1275,
-          "orijinalGenislik": 1031,
-          "yazar": "Türkiye Büyük Millet Meclisi Arşivi (TBMM)",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Celal_Bayar_(Cropped).jpg",
-          "aciklama": "Mahmut Celalettin Bayar (1883–1986) was a former Member of Turkish Parliament (TBMM) and the 3’rd President of the Republic of Turkey",
-          "konu": "Celâl Bayar"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Adnan_Menderes_VI._Yasama_D%C3%B6nemi_%28cropped%29.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Adnan_Menderes_VI._Yasama_D%C3%B6nemi_%28cropped%29.jpg",
-          "genislik": 485,
-          "yukseklik": 637,
-          "orijinalGenislik": 485,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_D%C3%B6nemi_(cropped).jpg",
-          "aciklama": "Adnan Menderes'in TBMM Albümü'ndeki fotoğrafı.",
-          "konu": "Adnan Menderes"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Refik_Koraltan.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Refik_Koraltan.jpg",
-          "genislik": 546,
-          "yukseklik": 691,
-          "orijinalGenislik": 546,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Refik_Koraltan.jpg",
-          "aciklama": "Refik Koraltan",
-          "konu": "Refik Koraltan"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1946-ilk-basarili-yuksek-hizli-elektronik-bilgisayar-eniac",
@@ -807,51 +437,24 @@
         "bilgisayar",
         "ENIAC"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Modern Bilişimin Atası: ENIAC Devreye Alındı",
+      "ozet": "İkinci Dünya Savaşı'nın sonlarına doğru geliştirilen ENIAC, modern bilgisayar teknolojisinin temelini atan en önemli teknolojik atılımlardan biri olarak kabul edilir. Pensilvanya Üniversitesi'nde John Mauchly ve J. Presper Eckert liderliğinde tasarlanan bu devasa makine, ordunun topçu atış tablolarını hesaplamak amacıyla üretilmişti. Yaklaşık 18 bin vakum tüpü içeren ve oldukça geniş bir alana yayılan sistem, o dönem için imkansız görülen karmaşık matematiksel problemleri saniyeler içinde çözebilme kapasitesine sahipti. ENIAC, sadece bir hesap makinesi değil, aynı zamanda farklı görevler için programlanabilen ilk genel amaçlı elektronik bilgisayar olma özelliğini taşıyordu. Bu yönüyle, günümüzdeki kişisel bilgisayarların, akıllı telefonların ve internet altyapısının atası sayılmaktadır. 1955 yılına kadar aktif olarak kullanılan bu sistem, insanlığın hesaplama gücünü mekanik yöntemlerden elektronik hıza taşıyarak bilişim çağının kapılarını aralamıştır. ENIAC'ın başarısı, elektronik devrelerin karmaşık mantıksal işlemleri yönetebileceğini kanıtlamış ve bilgisayar biliminin hızla gelişen bir disiplin haline gelmesini sağlamıştır.",
+      "kategori": "Teknoloji",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg/960px-Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg/500px-Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ENIAC_Penn1.jpg/960px-ENIAC_Penn1.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ENIAC_Penn1.jpg/500px-ENIAC_Penn1.jpg",
         "genislik": 960,
-        "yukseklik": 815,
-        "orijinalGenislik": 3428,
-        "yazar": "Jitze Couperus from Los Altos Hills, California, USA",
-        "lisans": "CC BY 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Babbage_Difference_Engine_(Setting_the_input_parameters).jpg",
-        "aciklama": "The beginning state is set up in the counters for the desired series of computations, prior to the actual cycling through the computations via the crank-handle",
-        "konu": "bilgisayar"
+        "yukseklik": 723,
+        "orijinalGenislik": 2592,
+        "yazar": "The original uploader was TexasDex at English Wikipedia.",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:ENIAC_Penn1.jpg",
+        "aciklama": "Two pieces of ENIAC currently on display in the Moore School of Engineering and Applied Science, in room 100 of the Moore building. Photo courtesy of the curator, released under GNU license along with",
+        "konu": "ENIAC"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg/960px-Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg/500px-Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg",
-          "genislik": 960,
-          "yukseklik": 815,
-          "orijinalGenislik": 3428,
-          "yazar": "Jitze Couperus from Los Altos Hills, California, USA",
-          "lisans": "CC BY 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Babbage_Difference_Engine_(Setting_the_input_parameters).jpg",
-          "aciklama": "The beginning state is set up in the counters for the desired series of computations, prior to the actual cycling through the computations via the crank-handle",
-          "konu": "bilgisayar"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ENIAC_Penn1.jpg/960px-ENIAC_Penn1.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ENIAC_Penn1.jpg/500px-ENIAC_Penn1.jpg",
-          "genislik": 960,
-          "yukseklik": 723,
-          "orijinalGenislik": 2592,
-          "yazar": "The original uploader was TexasDex at English Wikipedia.",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:ENIAC_Penn1.jpg",
-          "aciklama": "Two pieces of ENIAC currently on display in the Moore School of Engineering and Applied Science, in room 100 of the Moore building. Photo courtesy of the curator, released under GNU license along with",
-          "konu": "ENIAC"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1950-demokrat-parti-yeni-secim-kanunuyla-ilgili-bildiri",
@@ -874,9 +477,9 @@
         "Kardemir",
         "yüksek fırın"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Türkiye'nin Sanayileşme Yolculuğunda Zeynep Fırını",
+      "ozet": "Türkiye'nin ilk ağır sanayi tesisi olan Karabük Demir ve Çelik Fabrikaları'nda, üretim kapasitesini artırmak amacıyla inşa edilen Zeynep adlı yüksek fırın 1950 yılının başında devreye alındı. Bu gelişme, genç Cumhuriyetin sanayileşme hamlelerinin en somut adımlarından biri olarak kabul edilir. Fabrika, 1937 yılında Mustafa Kemal Atatürk'ün talimatıyla temelleri atıldıktan sonra Türkiye'nin demir-çelik ihtiyacını karşılamak üzere stratejik bir merkez haline gelmişti.\n\nZeynep fırınının faaliyete geçmesi, tesisin üretim gücünü pekiştirirken aynı zamanda Türkiye'de ağır sanayi kültürünün yerleşmesine de katkı sağladı. Karabük'teki bu tesis, sadece bir üretim merkezi olmakla kalmayıp, ilerleyen yıllarda kurulacak olan Erdemir ve İsdemir gibi büyük sanayi kuruluşlarına da teknik bilgi ve deneyimli personel yetiştirerek öncülük etti. Bugün Türkiye'nin en büyük sanayi kuruluşları arasında yer alan Kardemir'in bu erken dönem yatırımları, ülkenin ekonomik bağımsızlığı ve sanayi altyapısının güçlendirilmesi açısından kritik bir dönüm noktasıdır.",
+      "kategori": "Ekonomi",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alto_Horno%2C_Puerto_de_Sagunto%2C_Espa%C3%B1a%2C_2015-01-04%2C_DD_91.JPG/960px-Alto_Horno%2C_Puerto_de_Sagunto%2C_Espa%C3%B1a%2C_2015-01-04%2C_DD_91.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alto_Horno%2C_Puerto_de_Sagunto%2C_Espa%C3%B1a%2C_2015-01-04%2C_DD_91.JPG/500px-Alto_Horno%2C_Puerto_de_Sagunto%2C_Espa%C3%B1a%2C_2015-01-04%2C_DD_91.JPG",
@@ -890,7 +493,8 @@
         "aciklama": "Former blast furnace #2 belonging to the now defunct company Altos Hornos del Mediterráneo S.A. (Mediterranean Blast Furnaces Ltd.), located in Port of Sagunto, Valencian Community, Spain. The company",
         "konu": "yüksek fırın"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1953-amerika-birlesik-devletleri-baskani-harry-truman-ulkesinin",
@@ -900,51 +504,24 @@
         "Harry S. Truman",
         "hidrojen bombası"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "ABD'nin Hidrojen Bombası Geliştirdiği Duyuruldu",
+      "ozet": "Amerika Birleşik Devletleri Başkanı Harry Truman, 7 Ocak 1953 tarihinde yaptığı açıklamayla ülkesinin hidrojen bombası teknolojisine ulaştığını dünyaya ilan etti. Bu gelişme, İkinci Dünya Savaşı sonrasında başlayan ve nükleer silahlanma yarışının hız kazandığı Soğuk Savaş döneminin en kritik dönüm noktalarından biri olarak kabul edildi. Atom bombasından çok daha yüksek bir yıkıcı güce sahip olan bu yeni nesil silah, küresel güç dengelerini kökten değiştiren bir teknolojik sıçramayı temsil ediyordu.\n\nTermonükleer silahlar veya yaygın adıyla hidrojen bombaları, fisyon yerine füzyon prensibine dayanan daha karmaşık ve etkili bir tasarıma sahiptir. İlk kez 1952 yılında gerçekleştirilen başarılı testlerin ardından gelen bu resmi duyuru, ABD'nin nükleer üstünlüğünü koruma çabasının bir parçasıydı. Bu teknoloji, daha az bölünebilir malzeme kullanarak çok daha büyük bir tahrip gücü elde edilmesine olanak tanıyordu. Truman'ın bu açıklaması, Sovyetler Birliği ile olan rekabeti daha da derinleştirerek nükleer silahların dünya siyasetindeki belirleyici rolünü pekiştirdi ve takip eden yıllarda nükleer caydırıcılık doktrininin temelini oluşturdu.",
+      "kategori": "Savaş",
       "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg",
-        "genislik": 900,
-        "yukseklik": 1215,
-        "orijinalGenislik": 900,
-        "yazar": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Operation_Castle_-_Romeo_001.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Operation_Castle_-_Romeo_001.jpg",
+        "genislik": 504,
+        "yukseklik": 576,
+        "orijinalGenislik": 504,
+        "yazar": "United States Department of Energy",
         "lisans": "Public domain",
         "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
-        "aciklama": "Portrait of President Harry S. Truman (ca. 1947).",
-        "konu": "Harry S. Truman"
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Operation_Castle_-_Romeo_001.jpg",
+        "aciklama": "Castle Romeo nuclear test (yield 11 Mt) on Bikini Atoll. It was the first nuclear test conducted on a barge. The barge was located in the Castle Bravo crater.",
+        "konu": "hidrojen bombası"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg",
-          "genislik": 900,
-          "yukseklik": 1215,
-          "orijinalGenislik": 900,
-          "yazar": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library.",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
-          "aciklama": "Portrait of President Harry S. Truman (ca. 1947).",
-          "konu": "Harry S. Truman"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Operation_Castle_-_Romeo_001.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Operation_Castle_-_Romeo_001.jpg",
-          "genislik": 504,
-          "yukseklik": 576,
-          "orijinalGenislik": 504,
-          "yazar": "United States Department of Energy",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Operation_Castle_-_Romeo_001.jpg",
-          "aciklama": "Castle Romeo nuclear test (yield 11 Mt) on Bikini Atoll. It was the first nuclear test conducted on a barge. The barge was located in the Castle Bravo crater.",
-          "konu": "hidrojen bombası"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1954-demokrat-parti-genc-demokratlar-adinda-bir-genclik",
@@ -968,9 +545,9 @@
         "rock and roll",
         "striptiz"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "MTTB'den Rock and Roll ve Striptiz İçin Yasak Talebi",
+      "ozet": "1950'li yılların ortalarında Batı dünyasında hızla yayılan kültürel akımlar, Türkiye'de de çeşitli tartışmaları beraberinde getirmişti. O dönemde milliyetçi ve muhafazakâr bir çizgide faaliyet gösteren Millî Türk Talebe Birliği (MTTB), toplumsal değerleri koruma gerekçesiyle dönemin popüler eğlence anlayışına karşı bir duruş sergiledi. Birlik, özellikle gençlik üzerinde etkili olan rock and roll müziğinin ve gece kulüplerinde yaygınlaşmaya başlayan striptiz gösterilerinin ahlaki yapıyı bozduğunu savunarak bu faaliyetlerin yasaklanması için resmi makamlara çağrıda bulundu.\n\nBu talep, Türkiye'de modernleşme süreci ile geleneksel değerler arasındaki çatışmanın bir yansıması olarak görülebilir. 1950'lerin dünyasında rock and roll, isyankar ve yenilikçi bir gençlik kültürünü temsil ederken, striptiz ise burlesk kökenli bir eğlence biçimi olarak Avrupa ve Amerika'da popülerleşmekteydi. MTTB'nin bu çıkışı, o yıllarda Türkiye'deki sivil toplum kuruluşlarının kültürel değişimlere karşı takındığı tutumu ve toplumsal düzenin korunması konusundaki hassasiyetlerini gözler önüne sermektedir. Söz konusu girişim, dönemin kültürel iklimini ve muhafazakâr kesimin Batı kaynaklı popüler kültüre bakışını anlamak açısından önemli bir örnek teşkil eder.",
+      "kategori": "Toplum",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/960px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/500px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
@@ -984,35 +561,8 @@
         "aciklama": "A photograph promoting the film Jailhouse Rock depicts singer Elvis Presley.",
         "konu": "rock and roll"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/960px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/500px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
-          "genislik": 960,
-          "yukseklik": 1238,
-          "orijinalGenislik": 2673,
-          "yazar": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
-          "aciklama": "A photograph promoting the film Jailhouse Rock depicts singer Elvis Presley.",
-          "konu": "rock and roll"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Striptease.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Striptease.jpg",
-          "genislik": 658,
-          "yukseklik": 855,
-          "orijinalGenislik": 658,
-          "yazar": "Michael Albov (aka mikegoat)",
-          "lisans": "CC BY-SA 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Striptease.jpg",
-          "aciklama": "Lola Bel Aire, striptease from Miss Exotic World 2008, stripping, dancer, stripper, exotic, erotic, burlesque",
-          "konu": "striptiz"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1959-amerika-birlesik-devletleri-fidel-castronun-yeni-kuba",
@@ -1022,9 +572,9 @@
         "Fidel Castro",
         "Küba"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "ABD'nin Yeni Küba Hükûmetini Tanıması",
+      "ozet": "Fidel Castro önderliğindeki 26 Temmuz Hareketi'nin Fulgencio Batista diktatörlüğünü devirmesinin hemen ardından, Amerika Birleşik Devletleri yeni kurulan Küba hükûmetini resmen tanıdığını ilan etti. Bu diplomatik adım, bölgedeki güç dengelerinin değiştiği bir dönemde atıldı ve devrimci yönetimin uluslararası meşruiyet kazanma sürecinde önemli bir dönüm noktası oldu. Ancak bu tanıma süreci, kısa süre sonra iki ülke arasındaki ilişkilerin hızla bozulmasına ve Soğuk Savaş'ın Karayipler'deki en gerilimli dönemlerinden birinin başlamasına engel olamadı.\n\nKüba Devrimi, uzun süredir devam eden Batista rejiminin baskıcı yönetimine karşı halkın ve devrimci grupların birleşmesiyle başarıya ulaşmıştı. ABD'nin başlangıçtaki bu diplomatik hamlesi, yeni yönetimin izleyeceği politikaları gözlemleme ve bölgedeki etkisini koruma çabası olarak değerlendirildi. Ancak Castro'nun kısa süre içinde sanayi ve ticareti kamulaştıran sosyalist reformlara yönelmesi ve Sovyetler Birliği ile yakınlaşması, Washington ile Havana arasındaki ilişkilerin kopmasına ve uzun yıllar sürecek bir ambargo döneminin başlamasına yol açtı.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fidel_Castro_in_Washington.jpg/960px-Fidel_Castro_in_Washington.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fidel_Castro_in_Washington.jpg/500px-Fidel_Castro_in_Washington.jpg",
@@ -1038,7 +588,8 @@
         "aciklama": "Fidel Castro arrives MATS Terminal, Washington, D.C.",
         "konu": "Fidel Castro"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1960-su-altindan-atilabilen-nukleer-polaris-fuzesinin-ilk",
@@ -1047,9 +598,9 @@
       "konular": [
         "Polaris (füze)"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Denizaltından Fırlatılan İlk Nükleer Füze Denemesi",
+      "ozet": "Amerika Birleşik Devletleri, 7 Ocak 1960 tarihinde nükleer caydırıcılık stratejisinde devrim niteliği taşıyan bir adım atarak, su altından fırlatılabilen Polaris füzesinin ilk başarılı denemesini gerçekleştirdi. UGM-27 kod adıyla geliştirilen bu füze sistemi, denizaltıların su altındayken nükleer başlık taşıyan füzeleri ateşleyebilmesine olanak tanıyarak Soğuk Savaş dönemindeki askeri dengeleri kökten değiştirdi. Katı yakıtlı yapısı ve atalet güdüm sistemi sayesinde, önceki sıvı yakıtlı füzelere kıyasla çok daha hızlı ve güvenli bir şekilde ateşlenmeye hazır hale getirilebiliyordu. Polaris füzesinin geliştirilmesi, denizaltıların tespit edilmesini zorlaştırarak nükleer saldırı kapasitesini karadan denize kaydırdı. Bu teknolojik ilerleme, denizaltıların stratejik birer nükleer platforma dönüşmesini sağladı ve ülkelerin ikinci vuruş kapasitesini, yani bir saldırı sonrası misilleme yapabilme gücünü önemli ölçüde artırdı. Polaris projesi, sadece bir silah sistemi değil, aynı zamanda denizaltı teknolojilerinde ve füze güdüm sistemlerinde yeni bir dönemin başlangıcı olarak kabul edilir. Bu deneme, denizaltıların modern orduların en kritik unsurlarından biri haline gelmesinde belirleyici bir rol oynamıştır.",
+      "kategori": "Teknoloji",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Polaris_AX_%28AX-1%29_on_pad_LC-25A_CCAFS_-_1958-09-24.jpg/960px-Polaris_AX_%28AX-1%29_on_pad_LC-25A_CCAFS_-_1958-09-24.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Polaris_AX_%28AX-1%29_on_pad_LC-25A_CCAFS_-_1958-09-24.jpg/500px-Polaris_AX_%28AX-1%29_on_pad_LC-25A_CCAFS_-_1958-09-24.jpg",
@@ -1063,7 +614,8 @@
         "aciklama": "Polaris AX (AX-1) SLBM on Pad LC-25A at Cape Canaveral Air Force Station (CCAFS, now Cape Canaveral Space Force Station (CCSFS))",
         "konu": "Polaris (füze)"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1963-cibali-tutun-fabrikasinda-3500-isci-yemek-boykotu",
@@ -1072,9 +624,9 @@
       "konular": [
         "Cibali Tütün Fabrikası"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Cibali Tütün Fabrikası'nda Büyük İşçi Boykotu",
+      "ozet": "İstanbul'un endüstriyel tarihinde önemli bir yere sahip olan Cibali Tütün Fabrikası, 1963 yılının Ocak ayında büyük bir işçi eylemine sahne oldu. Fabrikada çalışan 3500 işçi, kendilerine sunulan yemeklerin kalitesini ve çalışma koşullarını protesto etmek amacıyla toplu bir yemek boykotu gerçekleştirdi. Bu eylem, dönemin işçi hareketleri ve sendikal faaliyetler açısından dikkat çekici bir tepki olarak kayıtlara geçti.\n\nCibali Tütün Fabrikası, 19. yüzyılın sonlarından itibaren İstanbul'un en büyük üretim merkezlerinden biri olarak binlerce kişiye istihdam sağlamıştır. Fabrika bünyesinde örgütlenen işçilerin gerçekleştirdiği bu boykot, sadece yemek kalitesiyle sınırlı kalmayıp, işçi hakları ve çalışma standartlarının iyileştirilmesi taleplerinin de bir yansımasıydı. O dönemde Türkiye'de işçi sınıfının hak arama mücadelesinin yükselişte olduğu bir süreçte, bu tür eylemler işçilerin kolektif hareket etme bilincini güçlendiren önemli adımlar arasında yer almıştır.",
+      "kategori": "Toplum",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Eskicibalitutunfabrikas%C4%B1.jpg/960px-Eskicibalitutunfabrikas%C4%B1.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Eskicibalitutunfabrikas%C4%B1.jpg/500px-Eskicibalitutunfabrikas%C4%B1.jpg",
@@ -1088,7 +640,8 @@
         "aciklama": "Eski Cibali Tutun Fabrikası Binası (Kadir Has Üniversitesi Yerleskesi)",
         "konu": "Cibali Tütün Fabrikası"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1967-saglik-ve-sosyal-yardim-bakanligi-bir-aciklama",
@@ -1100,64 +653,12 @@
         "cüzam",
         "verem"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Treponema_pallidum.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Treponema_pallidum.jpg",
-        "genislik": 531,
-        "yukseklik": 500,
-        "orijinalGenislik": 531,
-        "yazar": "Photo credit: Content providers(s): CDC / Dr. David Cox",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Treponema_pallidum.jpg",
-        "aciklama": "Electron micrograph of Treponema pallidum on cultures of cotton-tail rabbit epithelium cells (Sf1Ep). Treponema pallidum is the causative agent of syphilis. In the United States, over 35,600 cases of ",
-        "konu": "frengi"
-      },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Treponema_pallidum.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Treponema_pallidum.jpg",
-          "genislik": 531,
-          "yukseklik": 500,
-          "orijinalGenislik": 531,
-          "yazar": "Photo credit: Content providers(s): CDC / Dr. David Cox",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Treponema_pallidum.jpg",
-          "aciklama": "Electron micrograph of Treponema pallidum on cultures of cotton-tail rabbit epithelium cells (Sf1Ep). Treponema pallidum is the causative agent of syphilis. In the United States, over 35,600 cases of ",
-          "konu": "frengi"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Leprosy.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Leprosy.jpg",
-          "genislik": 827,
-          "yukseklik": 1117,
-          "orijinalGenislik": 827,
-          "yazar": "Pierre Arents",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Leprosy.jpg",
-          "aciklama": "Arran Reeve, suffering from leprosy. Copperplate heliogravure by Pierre Arents.",
-          "konu": "cüzam"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Mycobacterium_tuberculosis_8438_lores.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Mycobacterium_tuberculosis_8438_lores.jpg",
-          "genislik": 700,
-          "yukseklik": 475,
-          "orijinalGenislik": 700,
-          "yazar": "Photo Credit: Janice Carr Content Providers(s): CDC/ Dr. Ray Butler; Janice Carr",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Mycobacterium_tuberculosis_8438_lores.jpg",
-          "aciklama": "Under a high magnification of 15549x, this scanning electron micrograph (SEM) depicted some of the ultrastructural details seen in the cell-wall configuration of a number of Gram-positive Mycobacteriu",
-          "konu": "verem"
-        }
-      ],
-      "durum": "bekliyor"
+      "baslik": "Türkiye'de Bulaşıcı Hastalıkların Yaygınlığına Dair Resmi Rapor",
+      "ozet": "Sağlık ve Sosyal Yardım Bakanlığı tarafından 7 Ocak 1967 tarihinde yapılan açıklamada, Türkiye'nin o dönemdeki en önemli halk sağlığı sorunları olan frengi, cüzam ve verem hastalıklarının vaka sayıları kamuoyuna duyuruldu. Bakanlık verilerine göre ülkede 25 bin frengili, 10 bin cüzamlı ve 750 bin veremli vatandaşın bulunduğu belirtildi. Bu veriler, dönemin sağlık politikalarının önceliklerini belirlemek ve salgın hastalıklarla mücadele stratejilerini şekillendirmek adına kritik bir öneme sahipti.\n\nCumhuriyetin ilk yıllarından itibaren Türkiye'de bulaşıcı hastalıklarla mücadele, devletin temel sağlık politikalarının merkezinde yer almıştır. Özellikle verem, o dönemde toplum sağlığını tehdit eden en yaygın hastalıkların başında geliyordu. Bakanlığın paylaştığı bu istatistikler, sağlık hizmetlerinin kırsal bölgelere ulaştırılması ve koruyucu hekimlik uygulamalarının yaygınlaştırılması gerekliliğini bir kez daha gözler önüne serdi. Bu tür resmi açıklamalar, toplumda hastalıklar hakkında farkındalık yaratılmasında ve tedavi süreçlerine erişimin teşvik edilmesinde önemli bir rol oynamıştır.",
+      "kategori": "Toplum",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1979-vietnam-ordusu-kambocyanin-baskenti-phnom-penhi-ele",
@@ -1169,23 +670,12 @@
         "Punom Pen",
         "Kızıl Kmerler"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2016_Phnom_Penh%2C_Muzeum_Narodowe_Kambod%C5%BCy_%2815%29.jpg/960px-2016_Phnom_Penh%2C_Muzeum_Narodowe_Kambod%C5%BCy_%2815%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2016_Phnom_Penh%2C_Muzeum_Narodowe_Kambod%C5%BCy_%2815%29.jpg/500px-2016_Phnom_Penh%2C_Muzeum_Narodowe_Kambod%C5%BCy_%2815%29.jpg",
-        "genislik": 960,
-        "yukseklik": 651,
-        "orijinalGenislik": 5075,
-        "yazar": "Marcin Konsek",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Muzeum_Narodowe_Kambod%C5%BCy_(15).jpg",
-        "aciklama": "National Museum of Cambodia. Phnom Penh, Cambodia.",
-        "konu": "Punom Pen"
-      },
-      "durum": "bekliyor"
+      "baslik": "Kızıl Kmerler Rejiminin Sonu",
+      "ozet": "Vietnam ordusunun 7 Ocak 1979 tarihinde Kamboçya'nın başkenti Phnom Penh'e girmesi, Pol Pot liderliğindeki Kızıl Kmerler rejiminin iktidarını fiilen sona erdirdi. Bu askeri müdahale, bölgedeki sınır çatışmaları ve Kızıl Kmerlerin komşu Vietnam topraklarına yönelik saldırgan tutumunun bir sonucu olarak gerçekleşti. Vietnam güçlerinin başkenti kontrol altına almasıyla birlikte, yaklaşık dört yıl süren ve milyonlarca insanın hayatını kaybettiği radikal komünist yönetim devrilmiş oldu.\n\nKızıl Kmerler dönemi, Kamboçya tarihinde toplumsal yapının tamamen yıkıldığı, zorunlu göçlerin yaşandığı ve kitlesel ölümlerin meydana geldiği karanlık bir süreç olarak kayıtlara geçti. Vietnam'ın müdahalesi, bu yıkıcı rejimi durdururken aynı zamanda Kamboçya'da yeni bir siyasi dönemin kapısını araladı. Ancak bu olay, bölgedeki güç dengelerini değiştirdiği gibi, uzun yıllar sürecek olan iç karışıklıkların ve uluslararası diplomatik gerilimlerin de başlangıcı oldu.",
+      "kategori": "Savaş",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1980-hindistanda-yapilan-secimleri-indira-gandhinin-kongre-partisi",
@@ -1196,9 +686,9 @@
         "İndira Gandi",
         "Hindistan Ulusal Kongresi"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "İndira Gandhi'nin Siyasete Dönüşü ve Seçim Zaferi",
+      "ozet": "Hindistan'da 1980 yılının Ocak ayında düzenlenen genel seçimler, ülkenin siyasi tarihinde önemli bir dönüm noktası oldu. İndira Gandhi liderliğindeki Hindistan Ulusal Kongresi, halkın büyük desteğini alarak sandıktan birinci parti olarak çıktı. Bu sonuç, Gandhi'nin 1977 yılında kaybettiği iktidarı yeniden kazanmasını sağladı ve Hindistan siyasetinde yeni bir dönemin kapılarını araladı. İndira Gandhi, bu zaferle birlikte Hindistan'ın tek kadın başbakanı olarak ikinci kez başbakanlık koltuğuna oturdu.\n\n1977 yılındaki seçim yenilgisinin ardından siyasi kariyeri sorgulanan Gandhi, bu seçim başarısıyla otoritesini yeniden tesis etti. Hindistan'ın en uzun süre görev yapan ikinci başbakanı olan Gandhi, 1984 yılındaki vefatına kadar ülkeyi yönetmeye devam etti. Bu seçim zaferi, sadece bir partinin iktidara dönüşü değil, aynı zamanda Hindistan'ın demokratik süreçlerinde Gandhi ailesinin ve Kongre Partisi'nin etkisinin ne kadar güçlü olduğunun bir göstergesi olarak kabul edilir. Seçim sonuçları, ülkenin iç politik dengelerini yeniden şekillendirirken, Gandhi'nin izlediği politikaların halk nezdindeki karşılığını da net bir şekilde ortaya koydu.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/IndiraGandhi.png/960px-IndiraGandhi.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/IndiraGandhi.png/500px-IndiraGandhi.png",
@@ -1212,7 +702,8 @@
         "aciklama": "Indira Gandhi, Former Prime Minister of the Republic of India.",
         "konu": "İndira Gandi"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1984-basbakan-turgut-ozal-ilk-basin-toplantisini-duzenledi",
@@ -1222,51 +713,24 @@
         "Başbakan",
         "Turgut Özal"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Turgut Özal'ın İlk Basın Toplantısı",
+      "ozet": "1983 genel seçimlerinin ardından Anavatan Partisi lideri olarak Başbakanlık koltuğuna oturan Turgut Özal, 7 Ocak 1984 tarihinde kamuoyuyla doğrudan iletişim kurmak amacıyla ilk basın toplantısını gerçekleştirdi. Bu toplantı, Türkiye'de siyasi iletişim dilinin değişmeye başladığı ve hükümetin icraatlarını halka anlatma biçiminin yeni bir döneme girdiği bir an olarak kayıtlara geçti. Özal, bu buluşmada özellikle ekonomik reformlar ve ülkenin geleceğine dair vizyonunu basın mensupları aracılığıyla kamuoyuna duyurdu.\n\nÖzal'ın başbakanlığı, Türkiye'nin dışa açılma ve serbest piyasa ekonomisine geçiş sürecinin en kritik evrelerinden birini temsil ediyordu. Daha önce 24 Ocak kararlarının mimarlarından biri olarak bürokraside önemli roller üstlenen Özal, başbakanlık döneminde bu ekonomik dönüşümü siyasi bir kararlılıkla sürdürdü. Düzenlediği basın toplantıları, onun halkla doğrudan bağ kurma stratejisinin bir parçası haline geldi. Bu yaklaşım, Türkiye'de siyasetin daha şeffaf ve halkın beklentilerine odaklanan bir yapıya bürünmesinde etkili oldu. Özal'ın bu dönemde başlattığı iletişim tarzı, sonraki yıllarda Türk siyasetinde önemli bir gelenek haline gelerek liderlerin medya ile olan ilişkilerini yeniden tanımladı.",
+      "kategori": "Siyaset",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg/960px-The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg/500px-The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg",
-        "genislik": 960,
-        "yukseklik": 671,
-        "orijinalGenislik": 4089,
-        "yazar": "Frankie Fouganthin",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg",
-        "aciklama": "Press conference with the Nordic and Baltic prime ministers before the Nordic Council Session in Stockholm 2014. From left: Erna Solberg, Norway Algirdas Butkevičius, Lithuania Laimdota Straujuma, Lat",
-        "konu": "Başbakan"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
+        "genislik": 511,
+        "yukseklik": 659,
+        "orijinalGenislik": 511,
+        "yazar": "European Communities / Christian Lambiotte",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
+        "aciklama": "Turgut Özal, Turkish Prime Minister",
+        "konu": "Turgut Özal"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg/960px-The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg/500px-The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg",
-          "genislik": 960,
-          "yukseklik": 671,
-          "orijinalGenislik": 4089,
-          "yazar": "Frankie Fouganthin",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg",
-          "aciklama": "Press conference with the Nordic and Baltic prime ministers before the Nordic Council Session in Stockholm 2014. From left: Erna Solberg, Norway Algirdas Butkevičius, Lithuania Laimdota Straujuma, Lat",
-          "konu": "Başbakan"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
-          "genislik": 511,
-          "yukseklik": 659,
-          "orijinalGenislik": 511,
-          "yazar": "European Communities / Christian Lambiotte",
-          "lisans": "CC BY 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
-          "aciklama": "Turgut Özal, Turkish Prime Minister",
-          "konu": "Turgut Özal"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1990-pisa-kulesi-800-yillik-tarihi-boyunca-ilk",
@@ -1275,9 +739,9 @@
       "konular": [
         "Pisa Kulesi"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Pisa Kulesi Güvenlik Gerekçesiyle Ziyarete Kapatıldı",
+      "ozet": "İtalya'nın simge yapılarından biri olan Pisa Kulesi, 7 Ocak 1990 tarihinde güvenlik gerekçesiyle halkın ziyaretine kapatıldı. Sekiz yüzyıllık tarihi boyunca ilk kez uygulanan bu kısıtlama, yapının giderek artan eğimi ve yapısal bütünlüğünün tehlikeye girmesi nedeniyle zorunlu hale gelmişti. Uzmanlar, kulenin devrilme riskine karşı kapsamlı bir restorasyon ve güçlendirme çalışması yapılması gerektiğine karar verdi.\n\n1173 yılında inşasına başlanan kule, yumuşak zemin yapısı nedeniyle inşaat aşamasından itibaren güneye doğru eğilmeye başlamıştı. Yüzyıllar boyunca bu eğim, yapının hem en büyük sorunu hem de onu dünyaca ünlü kılan en belirgin özelliği haline geldi. 1990 yılındaki kapatma kararı, kulenin geleceğini korumak adına atılan en kritik adımlardan biri oldu. Bu süreç, yapının dengesini sağlamak için yürütülen uzun süreli mühendislik çalışmalarının başlangıcını oluşturdu ve kule yıllar süren restorasyonun ardından tekrar ziyarete açıldı.",
+      "kategori": "Toplum",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg/960px-Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg/500px-Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg",
@@ -1291,7 +755,8 @@
         "aciklama": "Exterior of the Leaning Tower (Pisa) in April 2024",
         "konu": "Pisa Kulesi"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1992-cemal-sureya-siir-odulu-adnan-ozer-ve",
@@ -1330,9 +795,9 @@
         "Amerika Birleşik Devletleri",
         "Bill Clinton"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Bill Clinton'ın Senato'daki Azil Yargılaması Başladı",
+      "ozet": "Amerika Birleşik Devletleri Başkanı Bill Clinton'ın görevden alınması talebiyle başlatılan azil davası, 7 Ocak 1999 tarihinde Senato'da görülmeye başlandı. Bu tarihi süreç, Amerikan siyasi tarihinde başkanlık makamına yönelik gerçekleştirilen en önemli hukuki sınavlardan biri olarak kayıtlara geçti. Clinton, Temsilciler Meclisi tarafından kendisine yöneltilen yalan yere yemin etme ve adaleti engelleme suçlamaları nedeniyle yargı karşısına çıkarıldı.\n\nSöz konusu dava, Clinton'ın özel hayatına ilişkin iddiaların kamuoyuna yansıması ve ardından gelen siyasi gerilimlerin bir sonucuydu. Amerikan anayasal düzeninde başkanın görevden alınması için Senato'da üçte iki çoğunluğun sağlanması gerekiyordu. Uzun süren tartışmalar ve hukuki süreçlerin ardından, Senato'daki oylamada gerekli çoğunluk sağlanamadığı için Clinton görevinde kalmaya devam etti. Bu olay, ABD siyasi tarihinde başkanlık yetkilerinin sınırları ve siyasi kutuplaşmanın etkileri üzerine uzun yıllar sürecek tartışmaları beraberinde getirdi.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/960px-Bill_Clinton.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/500px-Bill_Clinton.jpg",
@@ -1346,7 +811,8 @@
         "aciklama": "Official White House photo of President Bill Clinton, President of the United States.",
         "konu": "Bill Clinton"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "2015-pariste-bulunan-mizah-dergisi-charlie-hebdoya-silahli",
@@ -1370,9 +836,9 @@
         "Maurizio Arrivabene",
         "Mattia Binotto"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Ferrari Formula 1 Takımında Yeni Dönem: Mattia Binotto",
+      "ozet": "Formula 1 dünyasının en köklü ve başarılı ekiplerinden biri olan Scuderia Ferrari, 2019 sezonu öncesinde yönetim kadrosunda önemli bir değişikliğe gitti. 2014 yılından bu yana takım patronluğu görevini yürüten Maurizio Arrivabene ile yolların ayrıldığı duyuruldu. Arrivabene'nin yerine, uzun yıllardır takımın teknik departmanında görev yapan ve mühendislik kökeniyle tanınan Mattia Binotto getirildi. Bu atama, Ferrari'nin yarış yönetimi stratejisinde yeni bir dönemin başlangıcı olarak kabul edildi.\n\nMattia Binotto'nun göreve getirilmesi, takımın teknik yapısının güçlendirilmesi ve pist üzerindeki performansın artırılması hedefiyle atılmış stratejik bir adım olarak değerlendirildi. Binotto, Ferrari bünyesinde motor departmanından teknik direktörlüğe kadar uzanan geniş bir tecrübeye sahipti. Takımın şampiyonluk hasretine son vermek amacıyla yapılan bu yönetim değişikliği, Formula 1 kamuoyunda büyük yankı uyandırdı. Binotto, 2022 yılına kadar sürdürdüğü bu görev süresince takımın teknik gelişimine odaklanan bir liderlik profili çizdi.",
+      "kategori": "Spor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/F12019_Schloss_Gabelhofen_%2814%29.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/F12019_Schloss_Gabelhofen_%2814%29.jpg",
@@ -1386,7 +852,8 @@
         "aciklama": "Formula 1 2019 / Schloss Gabelhofen",
         "konu": "Mattia Binotto"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "2025-bir-dizi-orman-yangini-buyuk-los-angeles",
@@ -1395,23 +862,12 @@
       "konular": [
         "Büyük Los Angeles Alanı"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Los_Angeles_Aerial_view_2013.jpg/960px-Los_Angeles_Aerial_view_2013.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Los_Angeles_Aerial_view_2013.jpg/500px-Los_Angeles_Aerial_view_2013.jpg",
-        "genislik": 960,
-        "yukseklik": 762,
-        "orijinalGenislik": 3425,
-        "yazar": "Tuxyso",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Aerial_view_2013.jpg",
-        "aciklama": "Aerial view of Los Angeles",
-        "konu": "Büyük Los Angeles Alanı"
-      },
-      "durum": "bekliyor"
+      "baslik": "Los Angeles Bölgesini Etkileyen Yıkıcı Orman Yangınları",
+      "ozet": "Kaliforniya'nın en yoğun nüfuslu bölgelerinden biri olan Büyük Los Angeles, büyük bir felaketle sarsıldı. Bölgede etkili olan şiddetli orman yangınları, yerleşim alanlarına sıçrayarak geniş çaplı bir yıkıma neden oldu. Olay sonucunda 16 kişi yaşamını yitirirken, 13.401 yapı tamamen kullanılamaz hale geldi. Yangınların kontrol altına alınması için bölgedeki acil durum ekipleri yoğun bir çaba sarf etti.\n\nBu tür yangınlar, Kaliforniya'nın iklimsel yapısı ve kurak dönemlerde artan rüzgarlar nedeniyle bölge için kronik bir risk oluşturmaktadır. Ancak bu son olay, hem can kaybı hem de maddi hasar boyutuyla son yılların en ağır bilançolarından birini ortaya koydu. Binlerce insanın evsiz kalmasına ve bölge altyapısının ciddi zarar görmesine neden olan bu felaket, yerel yönetimlerin yangınla mücadele stratejilerini ve şehir planlamasındaki güvenlik önlemlerini yeniden tartışmaya açtı.",
+      "kategori": "Afet",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     }
   ],
   "dogumlar": [
@@ -2114,7 +1570,7 @@
     "url": "https://tr.wikipedia.org/wiki/7_Ocak",
     "revid": 38217944
   },
-  "guncelleme": "2026-12-30T13:49:58.262Z",
+  "guncelleme": "2026-12-31T14:00:36.123Z",
   "haberler": [
     {
       "id": "2025-haber-2287068",
@@ -2127,10 +1583,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-medicana-cev-sampiyonlar-liginde-ceyrek-finalde-2287068"
       },
-      "konular": [],
+      "konular": [
+        "Fenerbahçe (kadın voleybol takımı)",
+        "CEV Kadınlar Şampiyonlar Ligi",
+        "Voleybol"
+      ],
       "yayin": "2025-01-07T22:51:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Fenerbahçe Medicana CEV Şampiyonlar Ligi'nde çeyrek finale yükseldi",
+      "ozet": "Fenerbahçe Medicana, CEV Kadınlar Şampiyonlar Ligi mücadelesinde Polonya temsilcisi PGE Grot Budowlani Lodz ile karşı karşıya geldi. Deplasmanda oynanan müsabakayı 3-1 kazanan sarı-lacivertli ekip, bu sonuçla turnuvada adını çeyrek finale yazdırdı.",
+      "kategori": "Spor"
     },
     {
       "id": "2025-haber-2286860",
@@ -2143,10 +1606,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/chpli-meclis-uyesi-mustafa-can-ekicilerin-16-yasindaki-katili-icin-2286860"
       },
-      "konular": [],
+      "konular": [
+        "Süleymanpaşa",
+        "Tekirdağ"
+      ],
       "yayin": "2025-01-07T12:36:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Belediye Meclis Üyesi Cinayeti Davasında Karar Açıklandı",
+      "ozet": "Tekirdağ ilinde bir akaryakıt istasyonunda yaşanan tartışma sonucunda Süleymanpaşa Belediyesi Meclis Üyesi Mustafa Can Ekiciler'i silahla vurarak hayatını kaybetmesine neden olan R.K. isimli şahıs hakim karşısına çıktı. Mahkeme heyeti, on altı yaşındaki sanığın işlediği suç nedeniyle toplamda on beş yıl yedi ay yirmi iki gün hapis cezası ile cezalandırılmasına hükmetti.",
+      "kategori": "Toplum"
     },
     {
       "id": "2024-haber-2160226",
@@ -2159,10 +1628,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/vergi-rekortmeni-olmustu-selcuk-bayraktar-ve-sumeyye-erdogan-vakif-2160226"
       },
-      "konular": [],
+      "konular": [
+        "Selçuk Bayraktar",
+        "Sümeyye Erdoğan",
+        "Resmi Gazete"
+      ],
       "yayin": "2024-01-07T11:26:00+03:00",
       "puan": 17,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kültür ve Medeniyet Vakfı'nın kuruluşu Resmi Gazete'de yer aldı",
+      "ozet": "Selçuk Bayraktar ve Sümeyye Erdoğan Bayraktar tarafından kurulan Kültür ve Medeniyet Vakfı'nın resmi kuruluş süreci tamamlandı. Vakfın kurulduğuna dair bilgiler Resmi Gazete'de yayımlanan ilanla kamuoyuna duyuruldu. Selçuk Bayraktar daha önce 2022 yılı vergi rekortmeni olarak kayıtlara geçmişti.",
+      "kategori": "Toplum"
     },
     {
       "id": "2024-haber-2160267",
@@ -2175,10 +1651,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-akpnin-istanbul-adayi-murat-kurum-mu-oldu-erdogan-2160267"
       },
-      "konular": [],
+      "konular": [
+        "Murat Kurum",
+        "Adalet ve Kalkınma Partisi",
+        "İstanbul"
+      ],
       "yayin": "2024-01-07T14:02:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Adalet ve Kalkınma Partisi yerel seçim adaylarını duyurdu",
+      "ozet": "Haliç Kongre Merkezi'nde düzenlenen toplantıda Adalet ve Kalkınma Partisi'nin yerel seçimlerde yarışacak isimleri kamuoyuna açıklandı. Cumhurbaşkanı Recep Tayyip Erdoğan, aralarında İstanbul'un da yer aldığı 11 büyükşehir ve 15 il için belirlenen belediye başkan adaylarını tanıttı. Yapılan açıklamaya göre İstanbul Büyükşehir Belediye Başkanlığı için Murat Kurum aday gösterildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/AK_Parti_%C4%B0stanbul_Milletvekili_Murat_Kurum_%28cropped%29.jpg/960px-AK_Parti_%C4%B0stanbul_Milletvekili_Murat_Kurum_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/AK_Parti_%C4%B0stanbul_Milletvekili_Murat_Kurum_%28cropped%29.jpg/500px-AK_Parti_%C4%B0stanbul_Milletvekili_Murat_Kurum_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1127,
+        "orijinalGenislik": 1213,
+        "yazar": "Ktpkurdu",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:AK_Parti_%C4%B0stanbul_Milletvekili_Murat_Kurum_(cropped).jpg",
+        "aciklama": "AK Parti İstanbul Milletvekili Murat Kurum",
+        "konu": "Murat Kurum"
+      }
     },
     {
       "id": "2023-haber-2019266",
@@ -2191,10 +1687,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/antalyada-92-yilin-aralik-ayi-maksimum-sicaklik-ortalamasi-rekoru-kirildi-2019266"
       },
-      "konular": [],
+      "konular": [
+        "Antalya",
+        "Meteoroloji Genel Müdürlüğü",
+        "Küresel ısınma"
+      ],
       "yayin": "2023-01-07T10:41:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Antalya'da Aralık Ayı Sıcaklık Rekoru Yenilendi",
+      "ozet": "Meteoroloji 4'üncü Bölge Müdürlüğü tarafından paylaşılan verilere göre Antalya'da hava sıcaklıkları uzun yıllar ortalamasının üzerine çıktı. 1930 yılından beri tutulan kayıtlar incelendiğinde, aralık ayındaki en yüksek sıcaklık ortalaması 19,1 derece olarak belirlendi. Bu değerle birlikte 1960 yılından bu yana korunan önceki rekor seviyesi geride bırakılmış oldu.",
+      "kategori": "Bilim"
     },
     {
       "id": "2023-haber-2019237",
@@ -2207,10 +1710,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/japonya-basbakani-kisida-ukraynaya-sart-kostu-herhangi-bir-karara-varmadim-2019237"
       },
-      "konular": [],
+      "konular": [
+        "Fumio Kişida",
+        "Ukrayna",
+        "Japonya"
+      ],
       "yayin": "2023-01-07T09:16:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Japonya Başbakanı Kişida'nın Ukrayna Ziyareti Belirsizliğini Koruyor",
+      "ozet": "Japonya Başbakanı Fumio Kişida, kendisine iletilen Ukrayna ziyaret davetine ilişkin henüz kesin bir karar almadığını belirtti. Yetkili, konuyla ilgili somut bir planlama yapmadığını ifade ederek ziyaret ihtimali hakkında net bir açıklama yapmaktan kaçındı.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2022-haber-1898411",
@@ -2223,10 +1734,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasindan-botasa-tarihi-dolar-satisi-1898411"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "BOTAŞ",
+        "Döviz"
+      ],
       "yayin": "2022-01-07T14:04:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Merkez Bankası BOTAŞ'a Döviz Satışında Rekor Seviyeye Ulaştı",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası, enerji ithalatı yapan BOTAŞ'a yönelik döviz satış işlemlerini gerçekleştirdi. Yapılan bu işlem, 2014 yılından beri kurumlar arasında gerçekleşen en yüksek hacimli satış olarak kayıtlara geçti.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1804268",
@@ -2239,10 +1757,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/appledan-yeni-rekor-app-storeda-tek-gunde-540-milyon-dolar-harcandi-1804268"
       },
-      "konular": [],
+      "konular": [
+        "App Store",
+        "Apple"
+      ],
       "yayin": "2021-01-07T10:24:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "App Store Üzerinden Bir Günde Yapılan Harcamalarda Yeni Rekor",
+      "ozet": "Apple tarafından yayımlanan güncel veriler, uygulama mağazasındaki harcama hacminin önemli bir seviyeye ulaştığını gösterdi. Yılın ilk gününde kullanıcılar tarafından gerçekleştirilen toplam işlem tutarı 540 milyon dolar olarak kaydedildi. Bu rakam, platformun tek bir gün içerisinde ulaştığı en yüksek harcama miktarı olarak kayıtlara geçti.",
+      "kategori": "Teknoloji"
     },
     {
       "id": "2021-haber-1804275",
@@ -2255,10 +1779,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/trabzonsporda-zirve-hesaplari-basladi-1804275"
       },
-      "konular": [],
+      "konular": [
+        "Trabzonspor",
+        "Süper Lig"
+      ],
       "yayin": "2021-01-07T11:03:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Trabzonspor ligde üst sıralara tırmanışını sürdürüyor",
+      "ozet": "Trabzonspor, Fatih Karagümrük deplasmanından ve sahasında ağırladığı Göztepe mücadelesinden galibiyetle ayrıldı. Elde ettiği bu sonuçlarla puan durumunda yükselişe geçen bordo-mavili ekip, ligin üst basamakları için iddialı bir konuma geldi.",
+      "kategori": "Spor"
     },
     {
       "id": "2020-haber-1712929",
@@ -2271,10 +1801,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/iran-meclisi-abdli-komutanlari-ve-pentagonu-terorist-ilan-etti-1712929"
       },
-      "konular": [],
+      "konular": [
+        "Kasım Süleymani",
+        "İran",
+        "Amerika Birleşik Devletleri"
+      ],
       "yayin": "2020-01-07T09:14:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İran Parlamentosu ABD'li Komutanları Terör Listesine Aldı",
+      "ozet": "Kasım Süleymani'nin hava saldırısı sonucu hayatını kaybetmesinin ardından İran Meclisi bir karar aldı. Bu gelişme doğrultusunda Pentagon ve Amerika Birleşik Devletleri'nin tüm askeri komutanları terörist olarak tanımlandı. Söz konusu karar meclis tarafından onaylanarak yürürlüğe girdi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg/960px-Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg/500px-Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 1296,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Qasem_Soleimani_with_Zolfaghar_Order_(cropped).jpg",
+        "aciklama": "Qasem Soleimani with Order of Zolfaghar",
+        "konu": "Kasım Süleymani"
+      }
     },
     {
       "id": "2020-haber-1713064",
@@ -2287,10 +1837,18 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/irak-basbakani-abd-ordusunun-cekilecegine-dair-bir-mektup-aldik-1713064"
       },
-      "konular": [],
+      "konular": [
+        "Irak",
+        "Amerika Birleşik Devletleri",
+        "Adil Abdulmehdi"
+      ],
       "yayin": "2020-01-07T20:21:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Irak hükümetine ABD askerlerinin çekilme planı iletildi",
+      "ozet": "Irak Başbakanı, Amerika Birleşik Devletleri ordusunun ülkeden ayrılma sürecine dair resmi bir bilgilendirme mektubu ulaştığını duyurdu. Söz konusu yazılı bildirim, bölgedeki askeri varlığın geleceği konusunda atılan önemli bir adım olarak değerlendirildi.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2019-haber-1193859",
@@ -2303,10 +1861,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/brexit-anlasmasinin-oylama-tarihi-belli-oldu-pazarliklar-hizlandi-1193859"
       },
-      "konular": [],
+      "konular": [
+        "Brexit",
+        "Theresa May",
+        "Birleşik Krallık"
+      ],
       "yayin": "2019-01-07T15:27:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İngiltere Parlamentosu Brexit Anlaşmasını Oylamaya Hazırlanıyor",
+      "ozet": "İngiltere hükümetinden gelen bilgiler doğrultusunda, Başbakan Theresa May tarafından sunulan Avrupa Birliği ayrılık taslağının parlamentoda görüşüleceği tarih netleşti. Söz konusu oylamanın 15 Ocak Salı günü gerçekleştirilmesi kararlaştırıldı. Bu gelişmenin ardından taraflar arasındaki müzakere süreci yoğunluk kazandı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg/960px-Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg/500px-Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 1500,
+        "yazar": "Roger Harris",
+        "lisans": "CC BY 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg",
+        "aciklama": "Official portrait of Baroness May of Maidenhead, former prime minister",
+        "konu": "Theresa May"
+      }
     },
     {
       "id": "2019-haber-1193791",
@@ -2319,10 +1897,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/odul-vadettigi-tweet-rekor-kirdi-1193791"
       },
-      "konular": [],
+      "konular": [
+        "Yusaku Maezawa",
+        "Twitter",
+        "Japonya"
+      ],
       "yayin": "2019-01-07T14:38:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Japon iş insanının ödüllü paylaşımı sosyal medyada rekor kırdı",
+      "ozet": "Japon milyarder Yusaku Maezawa tarafından paylaşılan ve takipçilerine para ödülü vadeden bir mesaj, Twitter üzerinde en çok paylaşılan gönderi haline geldi. Söz konusu paylaşım, kullanıcılara dağıtılacak olan 10 milyon yenlik ödül duyurusuyla kısa sürede geniş kitlelere ulaştı ve platformun etkileşim rekorunu yeniledi.",
+      "kategori": "Teknoloji"
     },
     {
       "id": "2018-haber-900350",
@@ -2335,10 +1920,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/secim-yatirimi-gibi-imar-affi-geliyor-kacak-katlar-ruhsatsiz-yapilar-yasallasiyor-900350"
       },
-      "konular": [],
+      "konular": [
+        "İmar affı",
+        "Türkiye"
+      ],
       "yayin": "2018-01-07T14:29:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Türkiye genelinde ruhsatsız yapılar için imar barışı düzenlemesi",
+      "ozet": "Ülke genelinde tapu kaydı bulunmayan gecekondular ile ruhsatsız inşa edilen apartman ve kaçak katlar için yasal bir düzenleme hazırlandı. Söz konusu karar, olası doğal afetlere karşı alınacak tedbirler kapsamında uygulamaya konuldu. Bu çalışma ile mevcut yapı stokunun kayıt altına alınması hedeflendi.",
+      "kategori": "Siyaset",
+      "gorsel": null
     },
     {
       "id": "2018-haber-900188",
@@ -2351,10 +1943,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/beklenen-transfer-gerceklesti-coutinho-rekor-bedelle-barcada-900188"
       },
-      "konular": [],
+      "konular": [
+        "Philippe Coutinho",
+        "FC Barcelona",
+        "Liverpool FC"
+      ],
       "yayin": "2018-01-07T09:43:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Philippe Coutinho Barcelona kadrosuna dahil oldu",
+      "ozet": "Barcelona uzun süredir yürüttüğü transfer görüşmelerini olumlu sonuçlandırdı. İspanyol kulübü Brezilyalı futbolcu Philippe Coutinho için Liverpool takımına 160 milyon Euro bonservis bedeli ödemeyi kabul etti. Bu transfer futbol dünyasında yüksek maliyetli işlemlerden biri olarak kayıtlara geçti.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg/960px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg",
+        "genislik": 960,
+        "yukseklik": 1440,
+        "orijinalGenislik": 2721,
+        "yazar": "Granada",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg",
+        "aciklama": "FIFA Friendly Match Austria vs. Brazil 2018/06/10 in Vienna/Ernst-Happel-Stadium. Picture shows Philippe Coutinho (BRA).",
+        "konu": "Philippe Coutinho"
+      }
     },
     {
       "id": "2017-haber-656942",
@@ -2367,10 +1979,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmmde-anayasa-teklifi-icin-ikinci-asama-pazartesi-basliyor-656942"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Cumhuriyeti Anayasası'nda Değişiklik Yapılması Hakkında Kanun Teklifi",
+        "Türkiye Büyük Millet Meclisi",
+        "Anayasa"
+      ],
       "yayin": "2017-01-07T18:42:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa değişikliği teklifinde ikinci görüşme süreci başlıyor",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulu, Anayasa Komisyonu tarafından onaylanan anayasa değişikliği teklifini ele almak üzere toplanıyor. Söz konusu kanun teklifinin bütünü üzerindeki görüşmelerin pazartesi günü gerçekleştirilmesi planlanıyor. Bu oturumla birlikte anayasa değişikliği sürecinin ikinci aşaması resmen başlamış olacak.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/1950_Constitution_Eng.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/1950_Constitution_Eng.jpg",
+        "genislik": 530,
+        "yukseklik": 645,
+        "orijinalGenislik": 530,
+        "yazar": "Davidelit",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:1950_Constitution_Eng.jpg",
+        "aciklama": "An official translation of the Indonesian 1950 Constitution",
+        "konu": "Anayasa"
+      }
     },
     {
       "id": "2017-haber-656958",
@@ -2383,10 +2015,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskani-erdogan-yeni-bm-genel-sekreteri-guterresle-gorustu-656958"
       },
-      "konular": [],
+      "konular": [
+        "Antonio Guterres",
+        "Recep Tayyip Erdoğan",
+        "Birleşmiş Milletler"
+      ],
       "yayin": "2017-01-07T19:47:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanı Erdoğan ve Birleşmiş Milletler Genel Sekreteri Görüşmesi",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, görevine yeni başlayan Birleşmiş Milletler Genel Sekreteri Antonio Guterres ile bir telefon görüşmesi gerçekleştirdi. İki isim arasındaki bu iletişim, uluslararası kurumun yeni yönetimi ile Türkiye arasındaki diplomatik temaslar kapsamında gerçekleşti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Antonio_Guterres_2025_headshot.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Antonio_Guterres_2025_headshot.jpg",
+        "genislik": 592,
+        "yukseklik": 784,
+        "orijinalGenislik": 592,
+        "yazar": "The White House",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Antonio_Guterres_2025_headshot.jpg",
+        "aciklama": "President Donald Trump participates in a bilateral meeting with U.N. Secretary General Antonio Guterres, Tuesday, September 23, 2025, at United Nations Headquarters in New York City. (Official White H",
+        "konu": "Antonio Guterres"
+      }
     },
     {
       "id": "2016-haber-459843",
@@ -2399,10 +2051,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/dolar-gune-302yle-basladi-459843"
       },
-      "konular": [],
+      "konular": [
+        "Dolar",
+        "Ekonomi"
+      ],
       "yayin": "2016-01-07T09:55:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Dolar kuru piyasalarda 3.02 seviyesine yükseldi",
+      "ozet": "Dünya genelinde yaşanan siyasi gerilimler ve Çin ekonomisinin geleceğine dair oluşan kaygılar finans piyasalarını etkiledi. Bu gelişmelerin ardından dolar kuru 3.02 lira seviyesine kadar çıktı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2016-haber-460143",
@@ -2415,10 +2073,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/otomotiv-uretimi-rekor-kirdi-460143"
       },
-      "konular": [],
+      "konular": [
+        "Otomotiv endüstrisi",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2016-01-07T15:25:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Türkiye otomotiv sektöründe üretim hacmi zirveye ulaştı",
+      "ozet": "Türkiye otomotiv endüstrisi, Avrupa pazarındaki ekonomik iyileşmenin sağladığı ivmeyle üretim faaliyetlerinde tarihi bir seviyeye ulaştı. İhracat odaklı büyüme stratejisiyle hareket eden sektör, yıl genelinde elde ettiği yüksek üretim rakamlarıyla dikkat çekici bir başarıya imza attı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2015-haber-179543",
@@ -2431,10 +2095,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/charlie-hebdonun-bagdadili-son-tweeti-paylasim-rekoru-kirdi-179543"
       },
-      "konular": [],
+      "konular": [
+        "Charlie Hebdo saldırısı",
+        "Paris",
+        "Fransa"
+      ],
       "yayin": "2015-01-07T16:19:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Paris'teki dergi binasına düzenlenen silahlı saldırıda 12 kişi hayatını kaybetti",
+      "ozet": "Fransa'nın başkenti Paris'te yayın yapan haftalık mizah dergisi Charlie Hebdo'nun merkezine yönelik silahlı bir saldırı gerçekleştirildi. Olay sonucunda 12 kişi yaşamını yitirdi. Saldırıdan kısa bir süre önce derginin sosyal medya hesabından paylaşılan bir karikatür ise internet üzerinde yoğun ilgi görerek çok sayıda kullanıcı tarafından paylaşıldı.",
+      "kategori": "Toplum",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Charlie-Hebdo-2015-10.JPG/960px-Charlie-Hebdo-2015-10.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Charlie-Hebdo-2015-10.JPG/500px-Charlie-Hebdo-2015-10.JPG",
+        "genislik": 960,
+        "yukseklik": 658,
+        "orijinalGenislik": 3888,
+        "yazar": "Thierry Caro",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Charlie-Hebdo-2015-10.JPG",
+        "aciklama": "Vue de la zone du 11e arrondissement (rue Nicolas Appert) interdite aux badauds par la police après la fusillade au siège de Charlie Hebdo, prise avec l'aide du journaliste de LCP Jérémie Hartmann.",
+        "konu": "Charlie Hebdo saldırısı"
+      }
     },
     {
       "id": "2015-haber-179279",
@@ -2447,10 +2131,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bolu-dagi-ulasima-acildi-179279"
       },
-      "konular": [],
+      "konular": [
+        "Bolu Dağı Tüneli",
+        "D-100",
+        "Bolu"
+      ],
       "yayin": "2015-01-07T12:12:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Bolu Dağı geçişlerinde trafik akışı yeniden sağlandı",
+      "ozet": "TEM otoyolu Bolu Dağı Tüneli ve D-100 Karayolu Ankara istikametinde yaşanan ulaşım aksaklığı giderildi. Karayolları ekiplerinin yolda kayan bir tırın çevresine tuz dökerek aracı hareket ettirmesiyle birlikte güzergahlar kısa sürede tekrar trafiğe açıldı.",
+      "kategori": "Ulaşım"
     },
     {
       "id": "2013-haber-395876",
@@ -2463,10 +2154,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kapadokyada-turist-rekoru-kirildi-395876"
       },
-      "konular": [],
+      "konular": [
+        "Kapadokya",
+        "Turizm"
+      ],
       "yayin": "2013-01-07T10:00:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Kapadokya bölgesinde ziyaretçi sayısı zirveye ulaştı",
+      "ozet": "Peribacaları ve kayadan oyma yapılarıyla tanınan Kapadokya, turizm faaliyetleri açısından oldukça hareketli bir dönem geçirdi. Bölgeye gelen yerli ve yabancı turistlerin toplam sayısı iki milyon beş yüz yetmiş iki bini aştı. Sıcak hava balonculuğu gibi etkinliklerin de etkisiyle bölge, yıl genelinde yoğun bir ilgiyle karşılaştı.",
+      "kategori": "Toplum"
     },
     {
       "id": "2013-haber-395920",
@@ -2479,10 +2176,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/metan-gazi-faciasi-8-isci-hayatini-kaybetti-395920"
       },
-      "konular": [],
+      "konular": [
+        "Kozlu maden faciası",
+        "Zonguldak",
+        "Maden kazası"
+      ],
       "yayin": "2013-01-07T11:52:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Zonguldak Kozlu maden ocağında metan gazı patlaması yaşandı",
+      "ozet": "Zonguldak ilinin Kozlu ilçesinde bulunan bir kömür madeninde metan gazı kaynaklı bir patlama meydana geldi. Yaşanan bu elim olay sonucunda sekiz maden işçisi hayatını kaybetti. Bölgeye sevk edilen ekipler tarafından yürütülen çalışmalarla kazanın etkileri kontrol altına alınmaya çalışıldı.",
+      "kategori": "Afet",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Zonguldak_51.jpg/960px-Zonguldak_51.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Zonguldak_51.jpg/500px-Zonguldak_51.jpg",
+        "genislik": 960,
+        "yukseklik": 540,
+        "orijinalGenislik": 5333,
+        "yazar": "İncelemeelemani",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Zonguldak_51.jpg",
+        "aciklama": "Zonguldak",
+        "konu": "Zonguldak"
+      }
     },
     {
       "id": "2012-haber-311124",
@@ -2495,10 +2212,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chavezden-abdyi-kizdiracak-bakan-secimi-311124"
       },
-      "konular": [],
+      "konular": [
+        "Henry Rangel Silva",
+        "Hugo Chavez",
+        "Venezuela"
+      ],
       "yayin": "2012-01-07T12:00:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Venezuela Savunma Bakanlığına Yeni Atama Yapıldı",
+      "ozet": "Venezuela Devlet Başkanı Hugo Chavez, savunma bakanlığı görevine Orgeneral Henry Rangel Silva'yı getirdi. Amerika Birleşik Devletleri tarafından uyuşturucu ticaretiyle bağlantılı olduğu iddiasıyla suçlanan Silva'nın bu göreve atanması dikkat çekti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Hugo_Rafael_Ch%C3%A1vez_Fr%C3%ADas.jpeg/960px-Hugo_Rafael_Ch%C3%A1vez_Fr%C3%ADas.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Hugo_Rafael_Ch%C3%A1vez_Fr%C3%ADas.jpeg/500px-Hugo_Rafael_Ch%C3%A1vez_Fr%C3%ADas.jpeg",
+        "genislik": 960,
+        "yukseklik": 1208,
+        "orijinalGenislik": 1026,
+        "yazar": "Office of the President of Brazil",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Hugo_Rafael_Ch%C3%A1vez_Fr%C3%ADas.jpeg",
+        "aciklama": "Brasília-DF, 06/06/2011. Presidente Dilma Rousseff durante Cerimônia oficial de chegada do presidente da Venezuela, Hugo Chávez. Foto: Roberto stuckert Filho/PR.",
+        "konu": "Hugo Chavez"
+      }
     },
     {
       "id": "2012-haber-311164",
@@ -2511,10 +2248,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cezayirden-erdogana-sok-sozler-311164"
       },
-      "konular": [],
+      "konular": [
+        "Cezayir",
+        "Türkiye-Fransa ilişkileri",
+        "Recep Tayyip Erdoğan"
+      ],
       "yayin": "2012-01-07T15:40:00+03:00",
       "puan": 5,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cezayir Başbakanı'ndan Fransa ve Türkiye İlişkilerine Dair Açıklama",
+      "ozet": "Cezayir Başbakanı, Türkiye ile Fransa arasında yaşanan gerilime ilişkin değerlendirmelerde bulundu. İki ülke arasındaki diplomatik süreçleri konu alan bu açıklamalar, bölgedeki siyasi atmosferin bir yansıması olarak kayıtlara geçti. Söz konusu beyanlar, uluslararası ilişkiler bağlamında dikkat çeken bir gelişme olarak değerlendirildi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2011-haber-211322",
@@ -2527,10 +2271,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gazze-seridinden-ates-acildi-5-israil-askeri-yarali-211322"
       },
-      "konular": [],
+      "konular": [
+        "Gazze Şeridi",
+        "İsrail-Filistin çatışması"
+      ],
       "yayin": "2011-01-07T19:33:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Gazze sınırında yaşanan çatışmada beş İsrail askeri yaralandı",
+      "ozet": "Gazze Şeridi bölgesindeki silahlı gruplar tarafından sınır hattında görev yapan İsrail askerlerine yönelik ateş açıldı. Gerçekleşen saldırı sonucunda beş asker yaralanırken, yaralılardan ikisinin sağlık durumunun ciddiyetini koruduğu ifade edildi.",
+      "kategori": "Savaş",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Occupied_Palestinian_Territories.jpg/960px-Occupied_Palestinian_Territories.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Occupied_Palestinian_Territories.jpg/500px-Occupied_Palestinian_Territories.jpg",
+        "genislik": 960,
+        "yukseklik": 1464,
+        "orijinalGenislik": 1895,
+        "yazar": "Wickey-nl",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Occupied_Palestinian_Territories.jpg",
+        "aciklama": "Map of the Occupied Palestinian Territories (West Bank and Gaza Strip), marked by the Green Line. Based on Reference Map: occupied Palestinian territory: Overview Map, as of December 2011. Published b",
+        "konu": "İsrail-Filistin çatışması"
+      }
     },
     {
       "id": "2011-haber-211138",
@@ -2543,10 +2306,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chpli-secim-timleri-secime-hazirlaniyor-211138"
       },
-      "konular": [],
+      "konular": [
+        "Cumhuriyet Halk Partisi",
+        "Kemal Kılıçdaroğlu"
+      ],
       "yayin": "2011-01-07T08:26:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Cumhuriyet Halk Partisi seçim hazırlıklarına hız verdi",
+      "ozet": "Cumhuriyet Halk Partisi Genel Başkanı Kemal Kılıçdaroğlu'nun direktifleri ile kurulan özel ekipler, ülke genelindeki teşkilatları incelemek ve kamuoyu araştırmaları yürütmek üzere görevlendirildi. Seksen bir ile dağılacak olan bu gruplar, saha çalışmalarını tamamladıktan sonra genel merkeze sunulmak üzere hazırlanan raporları dolduracaklar. Söz konusu çalışma ile partinin seçim sürecine yönelik hazırlıklarının güçlendirilmesi hedeflendi.",
+      "kategori": "Siyaset"
     }
   ],
   "haberYillari": [
