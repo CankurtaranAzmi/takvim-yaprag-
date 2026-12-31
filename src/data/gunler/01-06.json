@@ -10,9 +10,9 @@
         "Samuel Morse",
         "telgraf"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Modern İletişimin Doğuşu: Samuel Morse ve Telgraf",
+      "ozet": "Amerikalı mucit ve ressam Samuel Morse, 6 Ocak 1838 tarihinde geliştirdiği elektrikli telgraf sistemini halka açık bir gösterimle tanıttı. Bu etkinlik, uzun mesafeli haberleşme teknolojilerinde devrim yaratacak olan sistemin pratik ve ticari potansiyelini gözler önüne seren ilk önemli adımlardan biri oldu. Morse'un bu icadı, bilginin fiziksel taşıyıcılara ihtiyaç duymadan, elektrik sinyalleri aracılığıyla neredeyse anlık olarak uzak noktalara iletilmesine olanak tanıdı.\n\nTelgraf sistemi, bir verici olan maniple, bir alıcı ve bu iki noktayı birbirine bağlayan elektrik hattından oluşuyordu. Morse'un geliştirdiği ve kendi adıyla anılan alfabe, elektrik akımının nokta ve çizgilerden oluşan bir kod dizisine dönüştürülmesine dayanıyordu. Bu yöntem, karmaşık mesajların hızlı ve güvenilir bir şekilde iletilmesini mümkün kıldı. Zamanla sesli alıcıların da eklenmesiyle operatörler, tıkırtı seslerini dinleyerek mesajları kolayca çözebilir hale geldi. Morse'un çalışmaları, küresel ölçekte iletişimi hızlandırarak modern telekomünikasyonun temelini attı ve dünyayı birbirine bağlayan ilk büyük teknolojik ağın kurulmasına öncülük etti.",
+      "kategori": "Teknoloji",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/960px-Samuel_Morse.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/500px-Samuel_Morse.jpg",
@@ -26,35 +26,8 @@
         "aciklama": "Samuel F. B. Morse (between 1855 and 1865) Photoportrait by Mathew Brady",
         "konu": "Samuel Morse"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/960px-Samuel_Morse.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/500px-Samuel_Morse.jpg",
-          "genislik": 960,
-          "yukseklik": 1280,
-          "orijinalGenislik": 1200,
-          "yazar": "Mathew Benjamin Brady",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Samuel_Morse.jpg",
-          "aciklama": "Samuel F. B. Morse (between 1855 and 1865) Photoportrait by Mathew Brady",
-          "konu": "Samuel Morse"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/L-Telegraph1.png",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/L-Telegraph1.png",
-          "genislik": 605,
-          "yukseklik": 400,
-          "orijinalGenislik": 605,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:L-Telegraph1.png",
-          "aciklama": null,
-          "konu": "telgraf"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1907-maria-montessori-tarafindan-kurulan-ilk-cocuk-okulu",
@@ -63,9 +36,9 @@
       "konular": [
         "Maria Montessori"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Eğitimde Yeni Bir Dönem: İlk Montessori Okulu Açıldı",
+      "ozet": "İtalyan doktor ve eğitimci Maria Montessori, Roma'nın yoksul bir semti olan San Lorenzo'da, çocukların kendi hızlarında öğrenmelerine olanak tanıyan özgün eğitim modelini uygulamak üzere Casa dei Bambini yani Çocuklar Evi'ni kurdu. Bu okul, geleneksel eğitim anlayışının aksine, çocukların doğal meraklarını ve öğrenme arzularını merkeze alan bir yaklaşımla tasarlandı. Montessori, çocukların çevreleriyle etkileşim kurarak kendi kendilerini eğitebilecekleri bir ortam yaratmayı hedefledi.\n\nBu okulun açılışı, modern pedagoji tarihinde bir dönüm noktası olarak kabul edilir. Montessori'nin geliştirdiği yöntem, çocukların bireysel gelişimine odaklanan, özgürlük ve sorumluluk dengesini gözeten bir yapıya sahipti. Kısa sürede büyük ilgi gören bu model, sadece İtalya'da değil, dünya genelinde eğitim sistemlerini derinden etkiledi. Bugün hala birçok ülkede uygulanan Montessori yöntemi, çocuğun potansiyelini en üst düzeye çıkarmayı amaçlayan, öğrenci merkezli bir eğitim felsefesinin temelini oluşturmaktadır.",
+      "kategori": "Bilim",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Maria_Montessori_%28portrait%29.jpg/960px-Maria_Montessori_%28portrait%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Maria_Montessori_%28portrait%29.jpg/500px-Maria_Montessori_%28portrait%29.jpg",
@@ -79,7 +52,8 @@
         "aciklama": "Doctor Maria Montessori (1870-1952) Italiaans pedagoog en arts",
         "konu": "Maria Montessori"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1912-new-mexico-47-eyalet-olarak-amerika-birlesik",
@@ -104,64 +78,24 @@
         "Afyonkarahisar (il)",
         "Birinci İnönü Muharebesi"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Kurtuluş Savaşı'nda Birinci İnönü Muharebesi Başladı",
+      "ozet": "6 Ocak 1921 tarihinde Yunan kuvvetleri, Ankara Hükümeti'ne bağlı birlikleri etkisiz hale getirmek ve stratejik öneme sahip Eskişehir ile Afyon bölgelerini ele geçirmek amacıyla iki koldan taarruza geçti. Bu saldırı, Türk Kurtuluş Savaşı'nın Batı Cephesi'nde gerçekleşen ilk büyük çaplı savunma muharebelerinden biri olan I. İnönü Muharebesi'nin başlangıcını oluşturdu. Yunan ordusu, Türk birliklerinin o dönemde iç karışıklıklarla ve Çerkez Ethem kuvvetlerinin tenkiliyle meşgul olmasını bir fırsat olarak değerlendirmişti. İlk günlerde örtme ve emniyet kuvvetleri arasında yaşanan çatışmalar, 10 Ocak tarihinde İnönü mevzilerinde şiddetli bir muharebeye dönüştü. Türk ordusunun kararlı savunması karşısında ilerleyişi durdurulan Yunan kuvvetleri, 11 Ocak itibarıyla taarruz çıkış hatlarına geri çekilmek zorunda kaldı. Bu muharebe, düzenli ordunun Batı Cephesi'ndeki ilk ciddi sınavı olması bakımından büyük bir öneme sahiptir. Elde edilen bu savunma başarısı, hem Ankara Hükümeti'nin otoritesini pekiştirmiş hem de düzenli orduya olan güveni artırarak milli mücadele sürecinde moral verici bir dönüm noktası oluşturmuştur.",
+      "kategori": "Savaş",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sazova_Park_2.jpg/960px-Sazova_Park_2.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sazova_Park_2.jpg/500px-Sazova_Park_2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png/960px-Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png/500px-Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
         "genislik": 960,
-        "yukseklik": 493,
-        "orijinalGenislik": 3072,
-        "yazar": "BSRF",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Sazova_Park_2.jpg",
-        "aciklama": "Sazova Park in Eskişehir, Turkey.",
-        "konu": "Eskişehir"
+        "yukseklik": 715,
+        "orijinalGenislik": 1200,
+        "yazar": "The original uploader was Tony92 at French Wikipedia.",
+        "lisans": "GPL",
+        "lisansUrl": "http://www.gnu.org/licenses/gpl.html",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
+        "aciklama": "Mustafa Kemal à la fin de la Bataille d'Inonu.",
+        "konu": "Birinci İnönü Muharebesi"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sazova_Park_2.jpg/960px-Sazova_Park_2.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sazova_Park_2.jpg/500px-Sazova_Park_2.jpg",
-          "genislik": 960,
-          "yukseklik": 493,
-          "orijinalGenislik": 3072,
-          "yazar": "BSRF",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Sazova_Park_2.jpg",
-          "aciklama": "Sazova Park in Eskişehir, Turkey.",
-          "konu": "Eskişehir"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Afyonkarahisar_Kalesi_9.jpg/960px-Afyonkarahisar_Kalesi_9.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Afyonkarahisar_Kalesi_9.jpg/500px-Afyonkarahisar_Kalesi_9.jpg",
-          "genislik": 960,
-          "yukseklik": 640,
-          "orijinalGenislik": 3000,
-          "yazar": "Şenol zümrüt",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Afyonkarahisar_Kalesi_9.jpg",
-          "aciklama": "Afyonkarahisar castle",
-          "konu": "Afyonkarahisar (il)"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png/960px-Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png/500px-Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
-          "genislik": 960,
-          "yukseklik": 715,
-          "orijinalGenislik": 1200,
-          "yazar": "The original uploader was Tony92 at French Wikipedia.",
-          "lisans": "GPL",
-          "lisansUrl": "http://www.gnu.org/licenses/gpl.html",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
-          "aciklama": "Mustafa Kemal à la fin de la Bataille d'Inonu.",
-          "konu": "Birinci İnönü Muharebesi"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1926-turkiyenin-ilk-ic-ve-dis-istihbarat-orgutu",
@@ -188,9 +122,9 @@
         "Yugoslavya Krallığı",
         "I. Aleksandar"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Yugoslavya'da Kraliyet Diktatörlüğü Dönemi Başladı",
+      "ozet": "Yugoslavya Kralı I. Aleksandar, 1929 yılının başında parlamentoyu feshederek tüm yetkileri kendi elinde topladığı bir askeri diktatörlük dönemi başlattı. Bu radikal karar, Sırp, Hırvat ve Slovenlerin bir arada yaşadığı genç krallıkta derinleşen etnik ve siyasi ayrılıkları bastırma girişimi olarak değerlendirildi. Kral, bu hamlesiyle parlamenter sistemin yarattığı istikrarsızlığı sonlandırmayı ve merkezi otoriteyi güçlendirmeyi hedefledi. Bu olay, ülkenin siyasi tarihinde bir dönüm noktası oluşturdu ve devletin yönetim yapısını kökten değiştirdi. Kısa bir süre sonra, aynı yılın ilerleyen aylarında devletin ismi resmen Yugoslavya Krallığı olarak değiştirildi. Birleştirici Kral olarak anılan Aleksandar, bu otoriter yönetimle farklı etnik grupları tek bir çatı altında daha sıkı bir şekilde birleştirmeyi amaçlasa da, alınan kararlar ülkede uzun vadeli toplumsal gerilimlerin sürmesine neden oldu. Bu diktatörlük dönemi, 1934 yılında Kral'ın Marsilya'da uğradığı suikast sonucu hayatını kaybetmesine kadar devam etti.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kralj_aleksandar1.jpg/960px-Kralj_aleksandar1.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kralj_aleksandar1.jpg/500px-Kralj_aleksandar1.jpg",
@@ -204,7 +138,8 @@
         "aciklama": "Alexander I, King of Yugoslavia",
         "konu": "I. Aleksandar"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1930-ilk-dizel-motorlu-otomobil-indianapolisten-new-yorka",
@@ -215,64 +150,12 @@
         "Indianapolis",
         "New York"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bequer-B100-SOJA-SOYBEAM.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bequer-B100-SOJA-SOYBEAM.jpg",
-        "genislik": 480,
-        "yukseklik": 547,
-        "orijinalGenislik": 480,
-        "yazar": "Leandro Maranghetti Lourenço",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Bequer-B100-SOJA-SOYBEAM.jpg",
-        "aciklama": "Biodiesel de soja (B100); Soybean Biodiesel (B100)",
-        "konu": "dizel"
-      },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bequer-B100-SOJA-SOYBEAM.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bequer-B100-SOJA-SOYBEAM.jpg",
-          "genislik": 480,
-          "yukseklik": 547,
-          "orijinalGenislik": 480,
-          "yazar": "Leandro Maranghetti Lourenço",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Bequer-B100-SOJA-SOYBEAM.jpg",
-          "aciklama": "Biodiesel de soja (B100); Soybean Biodiesel (B100)",
-          "konu": "dizel"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Indianapolis-1872528.jpg/960px-Indianapolis-1872528.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Indianapolis-1872528.jpg/500px-Indianapolis-1872528.jpg",
-          "genislik": 960,
-          "yukseklik": 721,
-          "orijinalGenislik": 2199,
-          "yazar": "tpsdave",
-          "lisans": "CC0",
-          "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Indianapolis-1872528.jpg",
-          "aciklama": "Aerial looking east northeast across downtown Indianapolis. The Indiana Statehouse is visible in the foreground.",
-          "konu": "Indianapolis"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/500px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 540,
-          "orijinalGenislik": 8207,
-          "yazar": "Dllu",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
-          "aciklama": "View of the Empire State Building in New York City from the Top of the Rock at 30 Rockefeller Plaza during sunset. The tower was illuminated in green in honor of Climate Week NYC.[1]",
-          "konu": "New York"
-        }
-      ],
-      "durum": "bekliyor"
+      "baslik": "Dizel Motorlu Otomobilin İlk Uzun Yolculuğu",
+      "ozet": "Otomotiv tarihinde önemli bir dönüm noktası olan bu yolculuk, dizel motorların sadece ağır sanayi ve denizcilikte değil, binek araçlarda da kullanılabileceğini kanıtladı. 6 Ocak 1930 tarihinde Indianapolis'ten yola çıkan dizel motorlu araç, New York'a ulaşarak dönemin benzinli motorlarına karşı ciddi bir alternatif olduğunu gösterdi. Bu başarı, dizel teknolojisinin verimlilik ve dayanıklılık konusundaki potansiyelini gözler önüne serdi.\n\nRudolf Diesel tarafından 1892 yılında geliştirilen dizel motorlar, başlangıçta büyük boyutları ve ağır devirli yapıları nedeniyle daha çok endüstriyel alanlarda tercih ediliyordu. Ancak zamanla mühendislerin motor boyutlarını küçültüp devir sayılarını artırması, bu teknolojinin otomobillere entegre edilmesinin önünü açtı. Benzinli motorlara kıyasla daha yüksek termik verim sunan dizel motorlar, bu başarılı yolculukla birlikte ulaşım sektöründe yeni bir dönemin kapılarını aralamış oldu.",
+      "kategori": "Teknoloji",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1931-thomas-edison-son-patent-basvurusunu-yapti",
@@ -281,9 +164,9 @@
       "konular": [
         "Thomas Edison"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Thomas Edison'un Son Patent Başvurusu",
+      "ozet": "Modern dünyanın şekillenmesinde büyük rol oynayan Amerikalı mucit Thomas Edison, 6 Ocak 1931 tarihinde kariyerinin son patent başvurusunu yaparak uzun ve üretken çalışma hayatına bir nokta koydu. Hayatı boyunca elektrik enerjisi, ses kaydı ve sinema teknolojileri gibi pek çok alanda devrim niteliğinde icatlara imza atan Edison, bu başvuruyla birlikte toplamda binin üzerinde patentin sahibi olarak tarihe geçti. Edison, sadece bireysel bir mucit değil, aynı zamanda endüstriyel araştırma laboratuvarı kavramını hayata geçiren bir vizyoner olarak da tanınmaktadır. Takım çalışmasını ve sistematik deney yöntemlerini icat süreçlerine entegre ederek, modern sanayi çağının temellerinin atılmasına öncülük etmiştir. Bu son başvuru, onun onlarca yıl süren yoğun çalışma temposunun ve teknolojik gelişime olan sarsılmaz bağlılığının sembolik bir finali niteliğindedir. Edison, bu başvurudan kısa bir süre sonra, aynı yılın Ekim ayında hayata veda etmiştir. Onun mirası, bugün kullandığımız pek çok teknolojinin temelinde yaşamaya devam etmektedir.",
+      "kategori": "Teknoloji",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/960px-Thomas_Edison2.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/500px-Thomas_Edison2.jpg",
@@ -297,7 +180,8 @@
         "aciklama": "\"Thomas Alva Edison, three-quarter length portrait, seated, facing front\". Photographic print.",
         "konu": "Thomas Edison"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1938-nazi-baskisindan-kacan-sigmund-freud-londraya-gitti",
@@ -308,9 +192,9 @@
         "Sigmund Freud",
         "Londra"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Sigmund Freud'un Viyana'dan Londra'ya Sürgünü",
+      "ozet": "Psikanaliz biliminin kurucusu olan Avusturyalı nörolog Sigmund Freud, 1938 yılında Nazi rejiminin Avrupa'da yükselen baskıcı politikaları ve Yahudi karşıtı tehditleri nedeniyle hayatının büyük bir kısmını geçirdiği Viyana'yı terk etmek zorunda kaldı. Nazi Almanyası'nın Avusturya üzerindeki etkisi giderek artarken, Freud'un çalışmaları ve kimliği nedeniyle maruz kaldığı tehlike, onu güvenli bir liman arayışına itti. Bu zorunlu göç, sadece bir bilim insanının yer değiştirmesi değil, aynı zamanda Avrupa entelektüel dünyasının yaşadığı büyük sarsıntının da bir sembolü haline geldi.\n\nFreud, Londra'ya ulaştıktan sonra çalışmalarına burada devam etme imkanı buldu. Ancak sağlığı, yaşadığı bu zorlu süreçlerin ve ilerleyen yaşının etkisiyle giderek kötüleşti. Londra'daki sürgün yılları, onun için hem kişisel bir huzur arayışı hem de psikanalitik kuramlarını geliştirmeye devam ettiği bir dönem oldu. 1939 yılında hayatını kaybedene kadar İngiltere'de yaşayan Freud, geride modern psikolojinin temellerini atan devrim niteliğinde eserler ve klinik yöntemler bıraktı. Onun bu göçü, 20. yüzyılın en karanlık dönemlerinden birinde bilimin ve düşüncenin nasıl baskı altına alındığını gösteren tarihi bir dönüm noktası olarak kabul edilir.",
+      "kategori": "Bilim",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/960px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/500px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg",
@@ -324,35 +208,8 @@
         "aciklama": "Photographic portrait of Sigmund Freud, signed by the sitter (\"Prof. Sigmund Freud\")",
         "konu": "Sigmund Freud"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/960px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/500px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 1306,
-          "orijinalGenislik": 1647,
-          "yazar": "Max Halberstadt",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
-          "aciklama": "Photographic portrait of Sigmund Freud, signed by the sitter (\"Prof. Sigmund Freud\")",
-          "konu": "Sigmund Freud"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/500px-London_Skyline_%28125508655%29.jpeg",
-          "genislik": 960,
-          "yukseklik": 540,
-          "orijinalGenislik": 2048,
-          "yazar": "Ilya Grigorik",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
-          "aciklama": "500px provided description: London Skyline [#sunset ,#architecture ,#cityscape ,#london ,#uk ,#skyline ,#financial district ,#thames ,#london bridge ,#london shard]",
-          "konu": "Londra"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1944-ii-dunya-savasi-kizil-ordu-birlikleri-polonyaya",
@@ -363,23 +220,12 @@
         "Kızıl Ordu",
         "Polonya"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-        "genislik": 400,
-        "yukseklik": 286,
-        "orijinalGenislik": 400,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Changde_battle.jpg",
-        "aciklama": "Pitched battle at Changde.",
-        "konu": "II. Dünya Savaşı"
-      },
-      "durum": "bekliyor"
+      "baslik": "Kızıl Ordu Birlikleri Polonya Sınırlarına Girdi",
+      "ozet": "II. Dünya Savaşı'nın en kritik dönemeçlerinden biri olan 1944 yılının başında, Sovyetler Birliği'ne bağlı Kızıl Ordu birlikleri Polonya topraklarına adım attı. Bu hamle, Nazi Almanyası'nın 1939 yılında Polonya'yı işgal etmesiyle başlayan savaşın seyrini değiştiren Doğu Cephesi'ndeki ilerleyişin önemli bir parçasıydı. Sovyet güçlerinin bu hareketi, savaşın ilerleyen safhalarında Nazi işgali altındaki bölgelerin kurtarılması ve nihayetinde Berlin'e ulaşacak olan büyük taarruzun öncüsü niteliğindeydi.\n\nKızıl Ordu, savaş boyunca Müttefik devletlerin Avrupa'daki en büyük kara gücü olarak öne çıkmıştı. Polonya'ya giriş yapılması, sadece stratejik bir askeri ilerleme değil, aynı zamanda savaşın Avrupa'daki dengelerini tamamen Sovyetler Birliği lehine çeviren bir gelişmeydi. Bu ilerleyiş, Nazi Almanyası'nın Doğu Cephesi'ndeki savunma hatlarının çöküşünü hızlandırdı ve savaşın sonuna giden yolda Avrupa coğrafyasının yeniden şekillenmesinde belirleyici bir rol oynadı.",
+      "kategori": "Savaş",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1945-gelecegin-amerika-birlesik-devletleri-baskani-george-h",
@@ -391,9 +237,9 @@
         "Barbara Bush",
         "New York"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "George H. W. Bush ve Barbara Pierce'in Evliliği",
+      "ozet": "İlerleyen yıllarda Amerika Birleşik Devletleri'nin 41. başkanı olacak olan George H. W. Bush, 6 Ocak 1945 tarihinde Barbara Pierce ile New York'ta hayatını birleştirdi. İkinci Dünya Savaşı'nın devam ettiği bir dönemde gerçekleşen bu evlilik, çiftin uzun yıllar sürecek olan birlikteliklerinin başlangıcı oldu. Bush, savaştan döndükten kısa bir süre sonra gerçekleşen bu törenle, hayatının geri kalanında hem siyasi hem de kişisel yaşamında en büyük destekçisi olacak eşiyle dünyaevine girmişti.\n\nÇiftin tanışıklığı, Barbara Bush henüz 17 yaşındayken katıldığı bir dans partisine dayanıyordu. Savaş yıllarının getirdiği zorluklara rağmen nişanlanan ikili, savaşın ardından Yale Üniversitesi'ndeki eğitim sürecini tamamlayarak Teksas'a yerleşti. Bu evlilikten, ileride yine ABD başkanlığı yapacak olan George W. Bush ve Florida valisi Jeb Bush dahil olmak üzere altı çocukları dünyaya geldi. Barbara Bush, eşinin başkanlık döneminde First Lady olarak görev yaparak Amerikan siyasi tarihinde önemli bir figür haline geldi ve çift, 70 yılı aşkın süren evlilikleriyle Amerikan kamuoyunda uzun süreli birliktelikleriyle de hatırlanan bir aile oldu.",
+      "kategori": "Toplum",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg/960px-George_H._W._Bush_presidential_portrait_%28cropped%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg/500px-George_H._W._Bush_presidential_portrait_%28cropped%29.jpg",
@@ -407,48 +253,8 @@
         "aciklama": "George H. W. Bush's presidential portrait",
         "konu": "George H. W. Bush"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg/960px-George_H._W._Bush_presidential_portrait_%28cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg/500px-George_H._W._Bush_presidential_portrait_%28cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 1260,
-          "orijinalGenislik": 1600,
-          "yazar": "David Valdez",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped).jpg",
-          "aciklama": "George H. W. Bush's presidential portrait",
-          "konu": "George H. W. Bush"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Barbara_Bush_portrait.jpg/960px-Barbara_Bush_portrait.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Barbara_Bush_portrait.jpg/500px-Barbara_Bush_portrait.jpg",
-          "genislik": 960,
-          "yukseklik": 1256,
-          "orijinalGenislik": 1411,
-          "yazar": "David Valdez",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Barbara_Bush_portrait.jpg",
-          "aciklama": "First Lady Barbara Bush",
-          "konu": "Barbara Bush"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/500px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 540,
-          "orijinalGenislik": 8207,
-          "yazar": "Dllu",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
-          "aciklama": "View of the Empire State Building in New York City from the Top of the Rock at 30 Rockefeller Plaza during sunset. The tower was illuminated in green in honor of Climate Week NYC.[1]",
-          "konu": "New York"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1950-birlesik-krallik-cinin-komunist-hukumetini-tanidi",
@@ -473,9 +279,9 @@
         "İsmâil el-Ezherî",
         "Sudan"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Sudan'ın İlk Başbakanı İsmail el-Ezheri Göreve Başladı",
+      "ozet": "İsmail el-Ezheri, 1954 yılında Sudan'ın ilk başbakanı seçilerek ülkenin siyasi tarihinde yeni bir dönemin kapılarını araladı. Ulusal Birlik Partisi'nin lideri olarak parlamentoda çoğunluğu sağlayan el-Ezheri, Sudan'ın bağımsızlık sürecinde kritik bir rol üstlendi. Göreve geldiği dönem, ülkenin hem iç siyasi dengelerinin kurulması hem de Mısır ile olan ilişkilerin yeniden tanımlanması açısından oldukça hassas bir sürece denk geliyordu. El-Ezheri, başbakanlığı süresince Sudan'ın bağımsızlık hareketine öncülük ederek ülkenin egemenlik kazanma yolundaki en önemli figürlerinden biri haline geldi. Parlamentoya sunduğu bağımsızlık önerisi, Sudan'ın sömürge sonrası dönemde kendi kaderini tayin etme iradesinin bir yansımasıydı. Kariyeri boyunca hem başbakanlık hem de ilerleyen yıllarda devlet başkanlığı görevlerini üstlenen el-Ezheri, Sudan siyasetinin en etkili isimlerinden biri olarak kabul edilir. 1969 yılındaki askeri darbeye kadar aktif siyasetin içinde yer alan el-Ezheri, Sudan'ın modern devlet yapısının temellerinin atılmasında ve bağımsızlık mücadelesinin kurumsallaşmasında belirleyici bir etkiye sahip olmuştur.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ismail_al-Azhari.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ismail_al-Azhari.png",
@@ -489,7 +295,8 @@
         "aciklama": "A photograph image of Ismail al-Azhari",
         "konu": "İsmâil el-Ezherî"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1955-on-iki-ada-karasulari-sinirinin-saptanmasi-icin",
@@ -500,9 +307,9 @@
         "Türkiye",
         "Yunanistan"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "On İki Ada Karasuları İçin Diplomatik Görüşmeler Başladı",
+      "ozet": "Türkiye ve Yunanistan, Ege Denizi'ndeki On İki Ada bölgesinin karasuları sınırlarını netleştirmek ve olası anlaşmazlıkları gidermek amacıyla 6 Ocak 1955 tarihinde resmi görüşmelere başladı. İki ülke arasındaki deniz sınırlarının belirlenmesi, bölgedeki egemenlik haklarının ve deniz yetki alanlarının düzenlenmesi açısından kritik bir adım olarak değerlendirildi. Bu görüşmeler, İkinci Dünya Savaşı sonrasında bölgedeki statünün yeniden şekillenmesi ve komşuluk ilişkilerinin hukuki bir zemine oturtulması çabalarının bir parçasıydı.\n\nOn İki Ada'nın İkinci Dünya Savaşı'nın ardından İtalya'dan Yunanistan'a devredilmesi, bölgedeki deniz sınırlarının yeniden tanımlanmasını zorunlu kılmıştı. Türkiye ve Yunanistan arasındaki bu müzakere süreci, Ege'deki deniz sınırlarının karmaşık yapısı ve adaların konumu nedeniyle uzun yıllar boyunca diplomatik gündemin önemli bir maddesi olmaya devam etti. Söz konusu görüşmeler, iki ülke arasındaki deniz hukuku tartışmalarının erken dönem örneklerinden birini oluşturması bakımından tarihsel bir öneme sahiptir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nomos_Dodekanisou.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nomos_Dodekanisou.png",
@@ -516,7 +323,8 @@
         "aciklama": "Locator map of Dodecanese prefecture (Νομός Δωδεκανήσου) in Greece",
         "konu": "On İki Ada"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1956-kanadada-14-ulkenin-katildigi-hava-gosterisi-yarismalarinda",
@@ -540,9 +348,9 @@
         "Orta Doğu Teknik Üniversitesi",
         "Robert Komer"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "ODTÜ'de Büyükelçi Komer'in Makam Aracının Yakılması",
+      "ozet": "1969 yılının Ocak ayında, dönemin ABD Ankara Büyükelçisi Robert Komer'in Orta Doğu Teknik Üniversitesi'ni ziyareti sırasında üniversite öğrencileri tarafından protesto eylemi gerçekleştirildi. Protestoların şiddetlenmesiyle birlikte Komer'in içinde bulunduğu makam aracı öğrenciler tarafından çevrilerek ateşe verildi. Olay sırasında büyükelçi yara almadan kurtulmayı başarsa da, bu eylem Türkiye'deki öğrenci hareketlerinin ve anti-emperyalist protestoların en sembolik anlarından biri olarak tarihe geçti.\n\nBu olay, 1960'ların sonunda Türkiye'de yükselen siyasi tansiyonun ve 12 Mart Muhtırası'na giden süreçteki toplumsal kutuplaşmanın önemli bir göstergesi kabul edilir. O dönemde üniversite gençliği arasında ABD'nin dış politikasına ve Türkiye üzerindeki etkisine yönelik ciddi bir tepki hakimdi. Komer'in ziyareti, bu tepkilerin doğrudan bir hedefi haline geldi. Yaşanan bu hadise, hem Türkiye'deki öğrenci hareketlerinin radikalleşmesini hem de dönemin siyasi atmosferinin ne denli gergin olduğunu gözler önüne seren kritik bir dönüm noktası olmuştur.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lyndon_Johnson_and_Robert_Komer.jpg/960px-Lyndon_Johnson_and_Robert_Komer.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lyndon_Johnson_and_Robert_Komer.jpg/500px-Lyndon_Johnson_and_Robert_Komer.jpg",
@@ -556,7 +364,8 @@
         "aciklama": "Robert Komer meeting with Lyndon B. Johnson",
         "konu": "Robert Komer"
       },
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1977-dev-genc-istanbul-baskani-pasa-guven-yakalandi-istanbul",
@@ -596,9 +405,9 @@
         "Cem Karaca",
         "Cumhurbaşkanlığı Kabinesi#Türkiye'de Bakanlar Kurulu (1920–2018)"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Yılmaz Güney ve Cem Karaca'nın Vatandaşlıktan Çıkarılması",
+      "ozet": "Türkiye'de 12 Eylül 1980 askeri darbesinin ardından siyasi atmosferin oldukça gergin olduğu bir dönemde, sinemacı Yılmaz Güney ve müzisyen Cem Karaca hakkında önemli bir idari karar alındı. 6 Ocak 1983 tarihinde Bakanlar Kurulu tarafından alınan kararla, her iki sanatçı da Türk vatandaşlığından çıkarıldı. Bu karar, o dönemde yurt dışında bulunan ve Türkiye'deki siyasi rejimle fikir ayrılıkları yaşayan sanatçılara yönelik baskıların bir yansıması olarak değerlendirildi.\n\nSinema dünyasında toplumsal gerçekçi filmleriyle tanınan Yılmaz Güney, siyasi görüşleri ve hukuki süreçleri nedeniyle uzun yıllar hapis yatmış, ardından yurt dışına çıkmıştı. Anadolu rock müziğinin öncülerinden Cem Karaca ise 12 Eylül sonrası dönemde hakkında açılan davalar nedeniyle Almanya'da bulunuyordu. Vatandaşlıktan çıkarılma kararı, sanatçıların Türkiye ile olan resmi bağlarını koparan sembolik ve hukuki bir adım oldu. Her iki isim de yıllar sonra, değişen siyasi koşullar altında vatandaşlık haklarını geri kazanmış ve Türkiye'ye dönmüşlerdir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2021_09_15_Moda_Cem_Karaca_Heykeli.jpg/960px-2021_09_15_Moda_Cem_Karaca_Heykeli.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2021_09_15_Moda_Cem_Karaca_Heykeli.jpg/500px-2021_09_15_Moda_Cem_Karaca_Heykeli.jpg",
@@ -612,35 +421,8 @@
         "aciklama": "Kadıköy Moda'da Cem Karaca Heykeli",
         "konu": "Cem Karaca"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2021_09_15_Moda_Cem_Karaca_Heykeli.jpg/960px-2021_09_15_Moda_Cem_Karaca_Heykeli.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2021_09_15_Moda_Cem_Karaca_Heykeli.jpg/500px-2021_09_15_Moda_Cem_Karaca_Heykeli.jpg",
-          "genislik": 960,
-          "yukseklik": 1360,
-          "orijinalGenislik": 2746,
-          "yazar": "HalitBaris",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:2021_09_15_Moda_Cem_Karaca_Heykeli.jpg",
-          "aciklama": "Kadıköy Moda'da Cem Karaca Heykeli",
-          "konu": "Cem Karaca"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg/960px-Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg/500px-Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg",
-          "genislik": 960,
-          "yukseklik": 710,
-          "orijinalGenislik": 1331,
-          "yazar": "Ex13",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg",
-          "aciklama": "New Presidential Compound in Ankara, AOÇ (Beştepe)",
-          "konu": "Cumhurbaşkanlığı Kabinesi#Türkiye'de Bakanlar Kurulu (1920–2018)"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1984-tunusta-ekmek-fiyatlarinin-1-5-oraninda-artmasi",
@@ -651,51 +433,24 @@
         "ekmek",
         "sıkıyönetim"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
+      "baslik": "Tunus'ta Ekmek Ayaklanması",
+      "ozet": "Tunus'ta 1984 yılının Ocak ayında, temel gıda maddesi olan ekmeğin fiyatına yapılan zamlar halkın büyük tepkisine neden oldu. Hükümetin aldığı bu ekonomik karar, zaten zorlu yaşam koşullarıyla mücadele eden halkın sokaklara dökülmesine yol açtı. Başkent Tunus'tan başlayarak ülkenin dört bir yanına yayılan protestolar, kısa sürede güvenlik güçleri ile göstericiler arasında şiddetli çatışmalara dönüştü. Olaylar sırasında 75 kişinin hayatını kaybetmesi, ülkede ciddi bir toplumsal krizin yaşandığını gözler önüne serdi.\n\nYaşanan bu geniş çaplı huzursuzluk ve kamu düzeninin bozulması üzerine yönetim, kontrolü sağlamak amacıyla sıkıyönetim ilan etmek zorunda kaldı. Askeri otoritenin yönetimi devraldığı bu süreç, Tunus'un yakın tarihindeki en önemli toplumsal olaylardan biri olarak kayıtlara geçti. Ekmek fiyatlarındaki küçük bir artışın tetiklediği bu ayaklanma, halkın ekonomik refah beklentileri ile devlet politikaları arasındaki derin uçurumu ortaya koyması bakımından tarihsel bir öneme sahiptir.",
+      "kategori": "Toplum",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/960px-Korb_mit_Br%C3%B6tchen.JPG",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/500px-Korb_mit_Br%C3%B6tchen.JPG",
-        "genislik": 960,
-        "yukseklik": 720,
-        "orijinalGenislik": 3456,
-        "yazar": "3268zauber",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
-        "aciklama": "Frühstückskorb mit Sesambrötchen, Mehrkornbrötchen, Roggenbrötchen, Schrippe und Krusti",
-        "konu": "ekmek"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/T-55A_Martial_law_Poland.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/T-55A_Martial_law_Poland.jpg",
+        "genislik": 800,
+        "yukseklik": 598,
+        "orijinalGenislik": 800,
+        "yazar": "Jacek Żołnierkiewicz",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:T-55A_Martial_law_Poland.jpg",
+        "aciklama": "T-55A on the streets of Zbąszyń during Martial law in Poland.",
+        "konu": "sıkıyönetim"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/960px-Korb_mit_Br%C3%B6tchen.JPG",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/500px-Korb_mit_Br%C3%B6tchen.JPG",
-          "genislik": 960,
-          "yukseklik": 720,
-          "orijinalGenislik": 3456,
-          "yazar": "3268zauber",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
-          "aciklama": "Frühstückskorb mit Sesambrötchen, Mehrkornbrötchen, Roggenbrötchen, Schrippe und Krusti",
-          "konu": "ekmek"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/T-55A_Martial_law_Poland.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/T-55A_Martial_law_Poland.jpg",
-          "genislik": 800,
-          "yukseklik": 598,
-          "orijinalGenislik": 800,
-          "yazar": "Jacek Żołnierkiewicz",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:T-55A_Martial_law_Poland.jpg",
-          "aciklama": "T-55A on the streets of Zbąszyń during Martial law in Poland.",
-          "konu": "sıkıyönetim"
-        }
-      ],
-      "durum": "bekliyor"
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "2015-istanbul-sultanahmette-bomba-patladi-canli-bomba-ile",
@@ -705,51 +460,12 @@
         "İstanbul",
         "Sultanahmet Meydanı"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
-        "genislik": 960,
-        "yukseklik": 494,
-        "orijinalGenislik": 2048,
-        "yazar": "Alexxx Malev",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
-        "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
-        "konu": "İstanbul"
-      },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
-          "genislik": 960,
-          "yukseklik": 494,
-          "orijinalGenislik": 2048,
-          "yazar": "Alexxx Malev",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
-          "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
-          "konu": "İstanbul"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sultanahmet_Square%2C_Obelisk_of_Theodosius%2C_Istanbul_%2852121868925%29.jpg/960px-Sultanahmet_Square%2C_Obelisk_of_Theodosius%2C_Istanbul_%2852121868925%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sultanahmet_Square%2C_Obelisk_of_Theodosius%2C_Istanbul_%2852121868925%29.jpg/500px-Sultanahmet_Square%2C_Obelisk_of_Theodosius%2C_Istanbul_%2852121868925%29.jpg",
-          "genislik": 960,
-          "yukseklik": 708,
-          "orijinalGenislik": 4511,
-          "yazar": "Ninara",
-          "lisans": "CC BY 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Sultanahmet_Square,_Obelisk_of_Theodosius,_Istanbul_(52121868925).jpg",
-          "aciklama": "Hippodrome of Constantinople, built in th 3rd century. Obelisk of Theodosius, from Luxor.",
-          "konu": "Sultanahmet Meydanı"
-        }
-      ],
-      "durum": "bekliyor"
+      "baslik": "Sultanahmet'te Canlı Bomba Saldırısı",
+      "ozet": "İstanbul'un tarihi merkezlerinden biri olan Sultanahmet Meydanı'ndaki bir polis noktasına 6 Ocak 2015 tarihinde canlı bomba saldırısı düzenlendi. Saldırı sonucunda görev başındaki bir polis memuru hayatını kaybederken, bir diğer polis memuru da yaralandı. Olay, şehrin en yoğun turistik ve tarihi bölgelerinden birinde gerçekleşmesi nedeniyle büyük bir güvenlik endişesine yol açtı. Saldırganın olay yerinde etkisiz hale getirildiği saldırı, bölgedeki güvenlik önlemlerinin yeniden gözden geçirilmesine neden oldu. Saldırının ardından yapılan incelemelerde, eylemin planlı bir terör saldırısı olduğu tespit edildi. Bu olay, Türkiye'nin o dönemde karşı karşıya kaldığı güvenlik tehditlerinin bir yansıması olarak kayıtlara geçti ve kamuoyunda geniş yankı uyandırdı.",
+      "kategori": "Siyaset",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "2019-malezya-krali-sultan-v-muhammed-tahtini-birakti",
@@ -773,23 +489,12 @@
         "Amerika Birleşik Devletleri",
         "Joe Biden"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/960px-Joe_Biden_presidential_portrait.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/500px-Joe_Biden_presidential_portrait.jpg",
-        "genislik": 960,
-        "yukseklik": 1200,
-        "orijinalGenislik": 2400,
-        "yazar": "Adam Schultz",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
-        "aciklama": "U.S. President Joe Biden's official portrait, 2021",
-        "konu": "Joe Biden"
-      },
-      "durum": "bekliyor"
+      "baslik": "ABD Kongre Binası Baskını ve Seçim Sonuçları",
+      "ozet": "Amerika Birleşik Devletleri'nde 2020 başkanlık seçimlerinin ardından Joe Biden'ın zaferinin resmileştirileceği 6 Ocak 2021 günü, Washington'daki Kongre binası büyük bir kargaşaya sahne oldu. Seçim sonuçlarına itiraz eden bir grup protestocu, Kongre'nin toplandığı binaya girerek oturumu kesintiye uğrattı. Bu olay, Amerikan demokrasi tarihinde kurumların işleyişine yönelik ciddi bir müdahale olarak kayıtlara geçti ve dünya genelinde geniş yankı uyandırdı. Çıkan çatışmalar ve yaşanan kaos sonucunda dört kişi hayatını kaybetti.\n\nOlaylar, seçim sürecine dair tartışmaların zirveye ulaştığı bir dönemde gerçekleşti. Kongre binasının güvenliğinin aşılması ve yasama faaliyetlerinin durdurulması, ülkedeki siyasi kutuplaşmanın boyutlarını gözler önüne serdi. Güvenlik güçlerinin müdahalesiyle bina kontrol altına alınsa da, yaşananlar Amerikan siyasi tarihinde derin bir iz bıraktı. Bu baskın, seçim sonuçlarının tescil sürecini geciktirse de, Kongre ilerleyen saatlerde çalışmalarına devam ederek Joe Biden'ın başkanlığını resmen onayladı.",
+      "kategori": "Siyaset",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     }
   ],
   "dogumlar": [
@@ -1497,7 +1202,7 @@
     "url": "https://tr.wikipedia.org/wiki/6_Ocak",
     "revid": 36613417
   },
-  "guncelleme": "2026-12-30T13:49:57.811Z",
+  "guncelleme": "2026-12-31T14:00:35.776Z",
   "haberler": [
     {
       "id": "2025-haber-2286359",
@@ -1510,10 +1215,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/eski-basbakan-oldu-ulusal-yas-ilan-edildi-2286359"
       },
-      "konular": [],
+      "konular": [
+        "Kostas Simitis",
+        "Yunanistan"
+      ],
       "yayin": "2025-01-06T07:42:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Yunanistan eski başbakanı Kostas Simitis yaşamını yitirdi",
+      "ozet": "Yunanistan'da geçmiş dönemlerde başbakanlık görevini üstlenmiş olan Kostas Simitis hayatını kaybetti. Bu gelişmenin ardından ülkede dört gün sürecek bir ulusal yas dönemi başlatıldı. Vefat haberi üzerine devlet kurumlarında bayraklar yarıya indirildi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Costas_Simitis_2003.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Costas_Simitis_2003.jpg",
+        "genislik": 537,
+        "yukseklik": 743,
+        "orijinalGenislik": 537,
+        "yazar": "Pantelis Saitas",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Costas_Simitis_2003.jpg",
+        "aciklama": "Handshake between Croatian Prime Minister Ivica Račan, on the right, and Greek Prime Minister Costas Simitis",
+        "konu": "Kostas Simitis"
+      }
     },
     {
       "id": "2025-haber-2286654",
@@ -1526,10 +1250,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/mhpli-meclis-uyesi-partisinden-istifa-etti-susturamayacaklar-2286654"
       },
-      "konular": [],
+      "konular": [
+        "Milliyetçi Hareket Partisi",
+        "Bilecik",
+        "Siyaset"
+      ],
       "yayin": "2025-01-06T18:25:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Bilecik Belediye Meclis Üyesi MHP'den ayrıldı",
+      "ozet": "Bilecik Belediye Meclis Üyesi Buket Köse, Milliyetçi Hareket Partisi üyeliğinden ayrıldığını duyurdu. Köse, istifa kararına gerekçe olarak partisinin kendisine yeterli desteği vermemesini gösterdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2024-haber-2159919",
@@ -1542,10 +1273,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/yatirimcilar-dikkat-bu-hafta-altin-borsa-ve-dolar-kazandirdi-en-2159919"
       },
-      "konular": [],
+      "konular": [
+        "Borsa İstanbul",
+        "BIST 100",
+        "Yatırım"
+      ],
       "yayin": "2024-01-06T11:06:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Finansal piyasalarda haftalık kazanç verileri açıklandı",
+      "ozet": "Haftalık süreçte altın, döviz ve borsa yatırımcılarına getiri sağladı. Borsa İstanbul bünyesindeki BIST 100 endeksi, haftalık işlemleri yüzde 2,12 oranında bir artışla kapattı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2023-haber-2018933",
@@ -1558,10 +1296,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/akp-myk-toplantisinda-zam-konusmasi-vermezsek-bu-secimi-alamayiz-2018933"
       },
-      "konular": [],
+      "konular": [
+        "Adalet ve Kalkınma Partisi",
+        "Türkiye'de emeklilik",
+        "Türkiye'de siyaset"
+      ],
       "yayin": "2023-01-06T09:56:00+03:00",
       "puan": 14,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "İktidar Partisinin Merkez Yürütme Kurulu Toplantısında Maaş Zammı Gündemi",
+      "ozet": "Adalet ve Kalkınma Partisi Merkez Yürütme Kurulu toplantısında memur ve emekli maaşlarına yapılacak zam oranları değerlendirildi. Toplantı sırasında bir parti yöneticisi, maaş artışlarının seçim sonuçları üzerindeki etkisine dikkat çekerek konuyla ilgili görüşlerini paylaştı.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2023-haber-2019098",
@@ -1574,10 +1319,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/castrolun-buyume-rekoru-turkiyeden-geldi-2019098"
       },
-      "konular": [],
+      "konular": [
+        "Castrol",
+        "Türkiye",
+        "Madeni yağ"
+      ],
       "yayin": "2023-01-06T15:47:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Castrol Türkiye operasyonları küresel ölçekte büyüme rekoru kırdı",
+      "ozet": "Dünya genelinde faaliyet gösteren madeni yağ üreticisi Castrol, Türkiye pazarındaki performansıyla dikkatleri üzerine çekti. Şirket, Türkiye'deki operasyonları sayesinde küresel çapta önemli bir büyüme oranına ulaştığını duyurdu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2022-haber-1898081",
@@ -1590,10 +1342,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/tbmmde-yasalasti-limanlar-49-yilligina-devredilecek-1898081"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Özelleştirme",
+        "Liman"
+      ],
       "yayin": "2022-01-06T08:37:00+03:00",
       "puan": 13,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Türkiye Büyük Millet Meclisinde Liman İşletme Süreleri Düzenlendi",
+      "ozet": "Türkiye Büyük Millet Meclisi Genel Kurulunda kabul edilen yeni düzenleme ile limanların işletme haklarına ilişkin sözleşme süreleri yeniden belirlendi. Bu kapsamda, daha önce 49 yıldan daha kısa süreli sözleşmelerle devredilen limanların işletme hakları, başlangıç tarihinden itibaren toplam 49 yıla kadar uzatıldı. Muhalefet kanadının kamu yararı ve ekonomik kayıplar üzerinden eleştirdiği bu yasal değişiklik, limanların özelleştirilmesi sürecinde yeni bir uygulama başlattı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/960px-Government-Vedder-Highsmith-detail-1.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/500px-Government-Vedder-Highsmith-detail-1.jpeg",
+        "genislik": 960,
+        "yukseklik": 609,
+        "orijinalGenislik": 3696,
+        "yazar": "Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol Highsmith (1946–), who explicitly placed the photograph in the public domain.",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg",
+        "aciklama": "Detail from Government. Mural by Elihu Vedder. Lobby to Main Reading Room, Library of Congress Thomas Jefferson Building, Washington, D.C. Main figure is seated atop a pedestal saying \"GOVERNMENT\" and",
+        "konu": "Özelleştirme"
+      }
     },
     {
       "id": "2022-haber-1898137",
@@ -1606,10 +1378,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/chpli-bakan-meclise-tasidi-narlidere-huzurevinde-neler-oluyor-1898137"
       },
-      "konular": [],
+      "konular": [
+        "Narlıdere Huzurevi",
+        "Murat Bakan",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2022-01-06T11:34:00+03:00",
       "puan": 10,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Narlıdere Huzurevi hakkındaki iddialar Meclis gündemine getirildi",
+      "ozet": "Cumhuriyet Halk Partisi İzmir Milletvekili Murat Bakan, Narlıdere Huzurevi ile ilgili ortaya atılan çeşitli iddiaları Türkiye Büyük Millet Meclisi'ne taşıdı. Huzurevi sakinlerinin dile getirdiği şikayetler arasında koronavirüs testi pozitif çıkan personelin görevine devam ettirilmesi, hijyen koşullarının yetersizliği ve dördüncü doz aşıların yapılamaması gibi konular yer aldı. Milletvekili, bu durumun açıklığa kavuşturulması amacıyla konuyu resmi bir soru önergesiyle meclis kayıtlarına geçirdi.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2021-haber-1804037",
@@ -1622,10 +1401,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gida-urunlerindeki-artis-yuzde-20yi-asti-2020-yilin-zam-sampiyonu-belli-oldu-1804037"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye İstatistik Kurumu",
+        "Enflasyon",
+        "Türkiye ekonomisi"
+      ],
       "yayin": "2021-01-06T11:39:00+03:00",
       "puan": 12,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TÜİK verilerine göre yıllık enflasyon ve gıda fiyatlarındaki değişim",
+      "ozet": "Türkiye İstatistik Kurumu tarafından paylaşılan verilere göre yıllık enflasyon oranı yüzde 14,6 seviyesinde gerçekleşti. Gıda ürünlerinde yaşanan fiyat artışları ise yüzde 20 sınırını geride bıraktı. Hazır sütlü tatlılar, yüzde 674 oranındaki yükselişle yılın en fazla fiyat artışı görülen ürünü oldu.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2021-haber-1804003",
@@ -1638,10 +1424,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/prof-sozbilir-izmir-depremi-68lik-deprem-uretebilen-faylari-tetikledi-1804003"
       },
-      "konular": [],
+      "konular": [
+        "2020 Ege Denizi depremi",
+        "Hasan Sözbilir",
+        "İzmir"
+      ],
       "yayin": "2021-01-06T10:11:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İzmir depreminin bölgedeki diğer fay hatlarını tetiklediği belirtildi",
+      "ozet": "Dokuz Eylül Üniversitesi Deprem Araştırma ve Uygulama Merkezi Müdürü Hasan Sözbilir, İzmir açıklarında yaşanan ve çok sayıda can kaybına yol açan sarsıntının çevredeki fay hatlarını harekete geçirdiğini ifade etti. Sözbilir, bölgede 6.8 büyüklüğünde deprem üretme potansiyeli bulunan fayların tetiklendiğine dair değerlendirmelerde bulundu.",
+      "kategori": "Bilim",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2020_Aegean_Sea_earthquake_search_and_rescue_efforts_2.jpg/960px-2020_Aegean_Sea_earthquake_search_and_rescue_efforts_2.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2020_Aegean_Sea_earthquake_search_and_rescue_efforts_2.jpg/500px-2020_Aegean_Sea_earthquake_search_and_rescue_efforts_2.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 2592,
+        "yazar": "Oğulcan Bakiler (VOA)",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:2020_Aegean_Sea_earthquake_search_and_rescue_efforts_2.jpg",
+        "aciklama": "search and rescue efforts due of 2020 Aegean Sea earthquake",
+        "konu": "2020 Ege Denizi depremi"
+      }
     },
     {
       "id": "2020-haber-1712824",
@@ -1654,10 +1460,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kasim-suleymani-ingiltere-basbakani-johnson-iran-devrim-muhafizlari-kudus-gucu-komutaninin-arkasindan-aglamayacagiz-1712824"
       },
-      "konular": [],
+      "konular": [
+        "Kasım Süleymani",
+        "Boris Johnson",
+        "İran-Amerika Birleşik Devletleri ilişkileri"
+      ],
       "yayin": "2020-01-06T15:36:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "İngiltere Başbakanı Boris Johnson Kasım Süleymani hakkında açıklama yaptı",
+      "ozet": "İngiltere Başbakanı Boris Johnson, Irak topraklarında düzenlenen operasyonla hayatını kaybeden İranlı komutan Kasım Süleymani ile ilgili değerlendirmelerde bulundu. Johnson, Süleymani'nin sorumluluğunda gerçekleşen eylemlerin çok sayıda masum insanın yaşamını yitirmesine yol açtığını ifade etti. Başbakan, bu gelişmenin ardından yaptığı açıklamada üzüntü duymadıklarını belirtti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg/960px-Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg/500px-Qasem_Soleimani_with_Zolfaghar_Order_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 1296,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Qasem_Soleimani_with_Zolfaghar_Order_(cropped).jpg",
+        "aciklama": "Qasem Soleimani with Order of Zolfaghar",
+        "konu": "Kasım Süleymani"
+      }
     },
     {
       "id": "2020-haber-1712800",
@@ -1670,10 +1496,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/finlandiyali-genc-basbakandan-ilk-icraat-sanna-marin-haftada-4-gun-calisma-sistemini-onerdi-1712800"
       },
-      "konular": [],
+      "konular": [
+        "Sanna Marin",
+        "Finlandiya",
+        "Çalışma saati"
+      ],
       "yayin": "2020-01-06T13:55:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Finlandiya Başbakanı Sanna Marin haftalık çalışma süresini azaltmayı önerdi",
+      "ozet": "Finlandiya Başbakanı Sanna Marin, çalışma hayatında yeni bir düzenlemeye gidilmesini gündeme getirdi. Marin, ülke genelinde haftalık çalışma süresinin dört güne indirilmesini ve mesailerin günlük altı saat olarak uygulanmasını teklif etti. Bu yeni sistemin çalışma verimliliğini ve dengesini artırması hedefleniyor.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/SannaMarin-byPhilipRomano.jpg/960px-SannaMarin-byPhilipRomano.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/SannaMarin-byPhilipRomano.jpg/500px-SannaMarin-byPhilipRomano.jpg",
+        "genislik": 960,
+        "yukseklik": 1443,
+        "orijinalGenislik": 4024,
+        "yazar": "PhilipRomano",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:SannaMarin-byPhilipRomano.jpg",
+        "aciklama": "Sanna Marin at the 2026 Edinburgh International Book Festival",
+        "konu": "Sanna Marin"
+      }
     },
     {
       "id": "2019-haber-1192663",
@@ -1686,10 +1532,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/3-sayi-rekoru-kirilan-macta-warriors-kingsi-devirdi-1192663"
       },
-      "konular": [],
+      "konular": [
+        "Golden State Warriors",
+        "Sacramento Kings",
+        "NBA"
+      ],
       "yayin": "2019-01-06T12:12:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "NBA maçında üç sayılık atış rekoru kırıldı",
+      "ozet": "Golden State Warriors ile Sacramento Kings arasında oynanan karşılaşma, toplamda kırk bir adet üç sayılık isabetle lig tarihine geçti. Çekişmeli geçen mücadeleyi Golden State Warriors, rakibine karşı yüz yirmi yediye yüz yirmi üçlük skorla üstünlük sağlayarak kazandı.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-899887",
@@ -1702,10 +1555,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/mete-gazoz-turkiye-sampiyonu-oldu-899887"
       },
-      "konular": [],
+      "konular": [
+        "Mete Gazoz",
+        "Okçuluk",
+        "Samsun"
+      ],
       "yayin": "2018-01-06T14:42:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Mete Gazoz Salon Okçuluk Türkiye Şampiyonası'nda Birinci Oldu",
+      "ozet": "Samsun ev sahipliğinde gerçekleştirilen Salon Türkiye Şampiyonası kapsamında müsabakalar yapıldı. Klasik Yay Genç Erkekler kategorisinde yarışan milli sporcu Mete Gazoz, rakiplerini geride bırakarak Türkiye şampiyonluğuna ulaştı. Başarılı okçu, turnuvayı altın madalya ile tamamlayarak önemli bir derece elde etti.",
+      "kategori": "Spor"
     },
     {
       "id": "2018-haber-899727",
@@ -1718,10 +1578,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/isid-hamasa-infaz-videosuyla-savas-ilan-etti-899727"
       },
-      "konular": [],
+      "konular": [
+        "IŞİD",
+        "Hamas",
+        "Kudüs"
+      ],
       "yayin": "2018-01-06T11:25:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "IŞİD örgütü Hamas'a karşı çatışma başlattığını duyurdu",
+      "ozet": "Mısır merkezli IŞİD grubu, Amerika Birleşik Devletleri'nin Kudüs kararı sonrasında Hamas'ın tutumunu yetersiz bularak örgüte karşı savaş açtığını ilan etti. Bu karar, bir Hamas mensubunun infaz edildiği görüntülerin yayınlanmasıyla kamuoyuna açıklandı. Söz konusu video kaydı üzerinden Hamas'ın Kudüs konusundaki faaliyetleri eleştirildi.",
+      "kategori": "Savaş",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg/960px-Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg/500px-Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 486,
+        "orijinalGenislik": 3412,
+        "yazar": "askii",
+        "lisans": "CC BY-SA 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg",
+        "aciklama": "Dome of the Rock seen from the Mount of Olives in Jerusalem Jerusalem",
+        "konu": "Kudüs"
+      }
     },
     {
       "id": "2017-haber-656594",
@@ -1734,10 +1614,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/akpliler-sahte-pusula-verdi-meclis-pazartesi-gunune-kadar-kapandi-656594"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Adalet ve Kalkınma Partisi"
+      ],
       "yayin": "2017-01-06T21:48:00+03:00",
       "puan": 11,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "TBMM Genel Kurulu'nda Pusula Tartışması Nedeniyle Çalışmalara Ara Verildi",
+      "ozet": "Türkiye Büyük Millet Meclisi'nde Emekli Sandığı Kanunu ile ilgili düzenlemelerin görüşüldüğü oturumda gergin anlar yaşandı. İktidar partisi milletvekillerinin sahte pusula kullandığı iddiası üzerine meclis çalışmalarına pazartesi gününe kadar ara verilmesi kararlaştırıldı. Yaşanan bu gelişme sonrasında genel kurul faaliyetleri geçici olarak durduruldu.",
+      "kategori": "Siyaset"
     },
     {
       "id": "2017-haber-656582",
@@ -1750,10 +1636,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/ataturk-havalimaninda-pistler-acildi-656582"
       },
-      "konular": [],
+      "konular": [
+        "Atatürk Havalimanı",
+        "İstanbul",
+        "Havacılık"
+      ],
       "yayin": "2017-01-06T21:03:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Atatürk Havalimanı'nda hava trafiği normale döndü",
+      "ozet": "İstanbul genelinde etkisini gösteren şiddetli kar yağışı sebebiyle bir süreliğine durdurulan uçuş faaliyetleri yeniden başlatıldı. Atatürk Havalimanı'ndaki pistlerin temizlenmesinin ardından hava ulaşımı tekrar hizmet vermeye başladı.",
+      "kategori": "Ulaşım"
     },
     {
       "id": "2016-haber-459359",
@@ -1766,10 +1659,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/antalyaspor-yeni-hocasini-buldu-resmi-sozlesme-imzalandi-459359"
       },
-      "konular": [],
+      "konular": [
+        "Antalyaspor",
+        "Jose Morais",
+        "Teknik direktör"
+      ],
       "yayin": "2016-01-06T12:42:00+03:00",
       "puan": 9,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Antalyaspor teknik direktörlük görevine Jose Morais getirildi",
+      "ozet": "Antalyaspor yönetimi, teknik direktörlük pozisyonu için Portekizli çalıştırıcı Jose Morais ile anlaşmaya vardı. Taraflar arasında bir buçuk yıllık resmi sözleşme imzalanarak görev değişimi tamamlandı.",
+      "kategori": "Spor"
     },
     {
       "id": "2016-haber-459546",
@@ -1782,10 +1682,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/robin-van-persie-depremi-459546"
       },
-      "konular": [],
+      "konular": [
+        "Robin van Persie",
+        "Fenerbahçe (futbol takımı)"
+      ],
       "yayin": "2016-01-06T16:50:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Fenerbahçe'de Robin Van Persie sakatlığı",
+      "ozet": "Fenerbahçe'nin Hollandalı futbolcusu Robin Van Persie, sezonun ikinci yarısı için yapılan ilk antrenmanda sakatlık yaşadı. Oyuncunun daha önce geçirdiği sakatlığın tekrar nüksettiği bilgisi paylaşıldı.",
+      "kategori": "Spor"
     },
     {
       "id": "2015-haber-178630",
@@ -1798,10 +1704,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogandan-4-bakan-icin-tbmmye-talimat-178630"
       },
-      "konular": [],
+      "konular": [
+        "17-25 Aralık yolsuzluk ve rüşvet soruşturması",
+        "Recep Tayyip Erdoğan",
+        "Türkiye Büyük Millet Meclisi"
+      ],
       "yayin": "2015-01-06T13:40:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanı Erdoğan'dan Dört Bakanın Yüce Divan Sürecine İlişkin Mesaj",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Yolsuzlukları Araştırma Komisyonu tarafından dört eski bakan hakkında verilen Yüce Divan kararını değerlendirdi. Erdoğan, konuyla ilgili olarak Türkiye Büyük Millet Meclisi'ne yönelik bir yönlendirmede bulundu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2015-haber-178779",
@@ -1814,10 +1740,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/cizrede-cikan-olaylarda-14-yasindaki-cocuk-hayatini-kaybetti-178779"
       },
-      "konular": [],
+      "konular": [
+        "Cizre",
+        "Şırnak",
+        "PKK"
+      ],
       "yayin": "2015-01-06T22:51:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Cizre'deki çatışmalarda bir çocuk yaşamını yitirdi",
+      "ozet": "Şırnak'ın Cizre ilçesinde güvenlik birimleri ile PKK'nın gençlik yapılanması arasında yaşanan gerginlik sırasında silahlı çatışma meydana geldi. Olaylar esnasında on dört yaşındaki Ümit Kurt göğsüne isabet eden mermi nedeniyle hayatını kaybetti. Çatışmalar sonucunda bir kişinin daha yaralandığı bildirildi.",
+      "kategori": "Savaş",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cizre-July2012-01.JPG/960px-Cizre-July2012-01.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cizre-July2012-01.JPG/500px-Cizre-July2012-01.JPG",
+        "genislik": 960,
+        "yukseklik": 540,
+        "orijinalGenislik": 3000,
+        "yazar": "Rehman Abubakr",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Cizre-July2012-01.JPG",
+        "aciklama": "Aerial view of Cizre and Tigris, Turkey.",
+        "konu": "Cizre"
+      }
     },
     {
       "id": "2013-haber-395772",
@@ -1830,10 +1776,16 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/polis-aracinin-gecisi-sirasinda-patlama-395772"
       },
-      "konular": [],
+      "konular": [
+        "Şırnak",
+        "Türkiye'de terörizm"
+      ],
       "yayin": "2013-01-06T19:52:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Şırnak'ta polis aracına yönelik patlama girişimi",
+      "ozet": "Şırnak bölgesinde güvenlik güçlerine ait bir aracın seyir halinde olduğu sırada patlama yaşandı. Olayın gerçekleştiği esnada herhangi bir can kaybı ya da yaralanma durumu rapor edilmedi.",
+      "kategori": "Savaş"
     },
     {
       "id": "2013-haber-395698",
@@ -1846,10 +1798,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/benzin-zamminin-faturasi-agir-oldu-395698"
       },
-      "konular": [],
+      "konular": [
+        "Bangladeş",
+        "Akaryakıt",
+        "Protesto"
+      ],
       "yayin": "2013-01-06T09:51:00+03:00",
       "puan": 6,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Bangladeş'te akaryakıt zammı protestolarında gerginlik",
+      "ozet": "Bangladeş genelinde uygulanan benzin fiyat artışlarına karşı çıkan göstericiler ile güvenlik birimleri arasında arbede yaşandı. Protestolar sırasında meydana gelen şiddet olaylarında toplam yirmi beş kişi yaralandı. Yetkililer, yaşanan çatışmaların ardından bölgedeki güvenlik önlemlerini artırdı.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2012-haber-310820",
@@ -1862,10 +1821,30 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanin-kirmizi-hatti-desifre-oldu-310820"
       },
-      "konular": [],
+      "konular": [
+        "Ergenekon soruşturması",
+        "Recep Tayyip Erdoğan",
+        "İstanbul Adliyesi"
+      ],
       "yayin": "2012-01-06T08:32:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Başbakanın kullandığı özel iletişim hatları adliyede ortaya çıktı",
+      "ozet": "Ergenekon soruşturması süreci içerisinde Başbakan Recep Tayyip Erdoğanın kullandığı kırmızı hat dahil olmak üzere tüm telefon görüşmelerine dair kayıtlar İstanbul Adliyesinde gün yüzüne çıktı. Söz konusu belgelerin adli süreçteki incelemeler sırasında deşifre edilmesiyle birlikte devletin üst düzey iletişim kanalları kamuoyunun gündemine taşındı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
     },
     {
       "id": "2012-haber-309796",
@@ -1878,10 +1857,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/marmaris-limani-yolcu-rekoru-kirdi-309796"
       },
-      "konular": [],
+      "konular": [
+        "Marmaris",
+        "Kruvaziyer turizmi",
+        "Liman"
+      ],
       "yayin": "2012-01-06T06:59:00+03:00",
       "puan": 7,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Marmaris Limanı kruvaziyer turizminde en yüksek yolcu sayısına ulaştı",
+      "ozet": "Marmaris Liman İşletmeciliği yetkilileri tarafından yapılan açıklamada, limana bir yıl içerisinde 87 adet kruvaziyer gemisinin yanaştığı belirtildi. Bu gemilerle kente gelen toplam yolcu sayısı 175 bin 415 olarak kaydedildi. Söz konusu rakamın liman tarihinde ulaşılan en yüksek seviye olduğu ifade edildi.",
+      "kategori": "Ekonomi"
     },
     {
       "id": "2011-haber-211056",
@@ -1894,10 +1880,17 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/besiktasa-dunya-kupasi-piyangosu-211056"
       },
-      "konular": [],
+      "konular": [
+        "Beşiktaş (futbol takımı)",
+        "FIFA Dünya Kupası",
+        "Filip Hološko"
+      ],
       "yayin": "2011-01-06T15:39:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "elendi",
+      "baslik": "Beşiktaş'a Dünya Kupası'ndan Ödeme Yapıldı",
+      "ozet": "Beşiktaş'ın eski oyuncuları Holosko ve Tello'nun Güney Afrika'da düzenlenen Dünya Kupası'nda milli takımlarında görev almaları kulübe maddi katkı sağladı. FIFA tarafından yapılan ödeme kapsamında siyah beyazlı kulübün kasasına yaklaşık 105 bin avro girdi.",
+      "kategori": "Spor"
     },
     {
       "id": "2011-haber-211004",
@@ -1910,10 +1903,29 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/anayasa-mahkemesi-tff-kararlarini-acikladi-211004"
       },
-      "konular": [],
+      "konular": [
+        "Türkiye Futbol Federasyonu",
+        "Anayasa Mahkemesi"
+      ],
       "yayin": "2011-01-06T14:14:00+03:00",
       "puan": 8,
-      "durum": "haber"
+      "durum": "yazildi",
+      "baslik": "Anayasa Mahkemesinden Türkiye Futbol Federasyonu Kanunu Kararı",
+      "ozet": "Anayasa Mahkemesi, Türkiye Futbol Federasyonu Kuruluş ve Görevleri Hakkında Kanun kapsamında yer alan bazı maddeleri iptal etme kararı aldı. Yüksek mahkeme, 5894 sayılı kanunun ilgili hükümlerinin hukuki denetimini tamamlayarak söz konusu düzenlemeleri yürürlükten kaldırdı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1926_10_10_Gol_TICI.jpg/960px-1926_10_10_Gol_TICI.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1926_10_10_Gol_TICI.jpg/500px-1926_10_10_Gol_TICI.jpg",
+        "genislik": 960,
+        "yukseklik": 591,
+        "orijinalGenislik": 1627,
+        "yazar": "Gol Dergisi",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:1926_10_10_Gol_TICI.jpg",
+        "aciklama": "10 Ekim 1926 tarihli Gol dergisinde Ankara'da toplanan Spor Kongresine katılanlar",
+        "konu": "Türkiye Futbol Federasyonu"
+      }
     }
   ],
   "haberYillari": [
