@@ -1034,8 +1034,40 @@
     "url": "https://tr.wikipedia.org/wiki/25_Aral%C4%B1k",
     "revid": 38879513
   },
-  "guncelleme": "2026-12-31T14:00:31.374Z",
+  "guncelleme": "2027-01-01T14:40:32.538Z",
   "haberler": [
+    {
+      "id": "2026-haber-2567928",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Trablus Uluslararası Havalimanı 12 yıl aradan sonra yeniden açıldı",
+      "aciklama": "Libya’nın başkenti Trablus’taki Uluslararası Havalimanı’nın ilk yolcu terminali, 2014’teki saldırının ardından 12 yıl sonra düzenlenen törenle yeniden hizmete açıldı. Başbakan Abdülhamid Dibeybe, ikinci yolcu terminalinin Libya, Katar ve Türkiye ortaklığında inşa edileceğini duyu",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/trablus-uluslararasi-havalimani-12-yil-aradan-sonra-yeniden-acildi-2567928"
+      },
+      "konular": [],
+      "yayin": "2026-12-25T00:27:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2026-haber-2568123",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan’a yönelik sloganlar ve dövizler dava konusu olmuştu: Yedi genç hakkında beraat kararı",
+      "aciklama": "İstanbul’da 19 Mart protestolarının ardından tutuklanan öğrencilere destek amacıyla Maçka Parkı’nda düzenlenen eyleme ilişkin yedi öğrenci hakkında açılan “Cumhurbaşkanına hakaret” davasında beraat kararı çıktı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/erdogan-a-yonelik-sloganlar-ve-dovizler-dava-konusu-olmustu-yedi-genc-hakkinda-beraat-karari-2568123"
+      },
+      "konular": [],
+      "yayin": "2026-12-25T22:11:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
     {
       "id": "2025-haber-2464606",
       "yil": 2025,
@@ -1387,41 +1419,10 @@
       "yayin": "2012-12-25T16:10:00+03:00",
       "puan": 12,
       "durum": "haber"
-    },
-    {
-      "id": "2011-haber-308010",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Yerel Basın Zirvesi İstanbul'da başladı",
-      "aciklama": "Demokrasinin güçlenmesi ve halkın gerçekleri öğrenme hakkının sağlanması için yerel medyayı destekleyen Türkiye Gazeteciler Cemiyeti'nin (TGC), Konrad Adenauer Stiftung&#8217; la (KAS ) birlikte düzenlediği yerel basın seminerlerinin 61'incisi dün başladı. Seminere Adapazarı, Bur",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/yerel-basin-zirvesi-istanbulda-basladi-308010"
-      },
-      "konular": [],
-      "yayin": "2011-12-25T10:20:00+03:00",
-      "puan": 9,
-      "durum": "haber"
-    },
-    {
-      "id": "2011-haber-308068",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Süveyş Kanalı gelir rekor kırdı",
-      "aciklama": "Süveyş Kanalı, geçiş ücretleri konusunda kurulduğu günden bu yana en yüksek geliri 15 Kasım günü elde ederek rekor kırdı.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/suveys-kanali-gelir-rekor-kirdi-308068"
-      },
-      "konular": [],
-      "yayin": "2011-12-25T14:11:00+03:00",
-      "puan": 7,
-      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -1434,7 +1435,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }

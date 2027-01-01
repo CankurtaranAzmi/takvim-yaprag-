@@ -1575,8 +1575,40 @@
     "url": "https://tr.wikipedia.org/wiki/24_Aral%C4%B1k",
     "revid": 38872346
   },
-  "guncelleme": "2026-12-31T14:00:31.008Z",
+  "guncelleme": "2027-01-01T14:40:31.433Z",
   "haberler": [
+    {
+      "id": "2026-haber-2567718",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "ABD-Çin ticaret savaşında yeni karar: Vergi ateşkesi 6 ay daha uzatıldı",
+      "aciklama": "ABD ile Çin arasındaki ticaret gerilimini sınırlamayı amaçlayan Busan Mutabakatı'nın süresi 6 ay uzatıldı. Karar, iki ülke arasındaki ekonomik ilişkilerde belirsizliği azaltırken kritik sektörlerdeki üretim ve tedarik zincirlerinin geleceği açısından da önem taşıyor.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/abd-cin-ticaret-savasinda-yeni-karar-vergi-ateskesi-6-ay-daha-uzatildi-2567718"
+      },
+      "konular": [],
+      "yayin": "2026-12-24T12:08:00+03:00",
+      "puan": 13,
+      "durum": "haber"
+    },
+    {
+      "id": "2026-haber-2567656",
+      "yil": 2026,
+      "bolge": "dunya",
+      "tur": "haber",
+      "metin": "BM'nin geçici lideri Catherine Pollard oldu: BM tarihinin 'ilk kadın' Genel Sekreteri...",
+      "aciklama": "Birleşmiş Milletler Genel Kurulu, Antonio Guterres’in görev süresinin sona ermesinin ardından görevi devralacak Guyanalı Catherine Pollard’ın geçici Genel Sekreterliğini oy birliğiyle onayladı. Pollard, BM tarihinde bu göreve getirilen ilk kadın oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/bm-nin-gecici-lideri-catherine-pollard-oldu-bm-tarihinin-ilk-kadin-genel-sekreteri-2567656"
+      },
+      "konular": [],
+      "yayin": "2026-12-24T00:10:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
     {
       "id": "2025-haber-2464104",
       "yil": 2025,
@@ -1960,41 +1992,10 @@
       "yayin": "2012-12-24T15:52:00+03:00",
       "puan": 7,
       "durum": "haber"
-    },
-    {
-      "id": "2011-haber-307810",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "CHP'li Dibek'ten Başbakan'a 'gizli anlaşma' sorusu",
-      "aciklama": "CHP Kırklareli Milletvekili Turgut Dibek, Başbakan Recep Tayyip Erdoğan'a, Cumhurbaşkanı Abdullah Gül ile arasında bir yazılı anlaşma olup olmadığını sordu.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/chpli-dibekten-basbakana-gizli-anlasma-sorusu-307810"
-      },
-      "konular": [],
-      "yayin": "2011-12-24T10:11:00+03:00",
-      "puan": 10,
-      "durum": "haber"
-    },
-    {
-      "id": "2011-haber-307872",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Van depreminin kesin hasar tespit sonucu açıklandı",
-      "aciklama": "Van Valisi Münir Karaloğlu, yapılan çalışmalar sonucu 111 bin 709 konuttan 28 bin 532'si yıkık ve ağır hasarlı, 11 bin 317'sinin de orta hasarlı olarak rapor edildiğini bildirdi.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/van-depreminin-kesin-hasar-tespit-sonucu-aciklandi-307872"
-      },
-      "konular": [],
-      "yayin": "2011-12-24T13:07:00+03:00",
-      "puan": 8,
-      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -2007,7 +2008,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }

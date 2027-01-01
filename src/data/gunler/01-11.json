@@ -14,7 +14,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Prayer_in_Cairo_1865.jpg/960px-Prayer_in_Cairo_1865.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Prayer_in_Cairo_1865.jpg/500px-Prayer_in_Cairo_1865.jpg",
@@ -68,7 +67,8 @@
           "aciklama": "The name of Muhammad in calligraphy",
           "konu": "Muhammed bin Abdullah"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1055-theodora-bizans-imparatorlugu-tahtina-oturdu-makedonyalilar-hanedaninin",
@@ -82,8 +82,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1454-buyuk-istanbul-yangini",
@@ -92,23 +92,12 @@
       "konular": [
         "İstanbul"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
-        "genislik": 960,
-        "yukseklik": 494,
-        "orijinalGenislik": 2048,
-        "yazar": "Alexxx Malev",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
-        "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
-        "konu": "İstanbul"
-      }
+      "baslik": "İstanbul'da Tarihi Bir Yangın Felaketi",
+      "ozet": "İstanbul'un Osmanlı İmparatorluğu tarafından fethedilmesinden kısa bir süre sonra, 1454 yılının Ocak ayında şehirde büyük bir yangın felaketi yaşandı. Henüz şehir yeniden imar edilmeye ve düzenlenmeye çalışılırken meydana gelen bu olay, genç başkentin karşılaştığı ilk büyük sınavlardan biri olarak kayıtlara geçti. Yangının tam olarak hangi bölgede başladığına veya ne kadar geniş bir alanı etkilediğine dair detaylı bilgiler sınırlı olsa da, dönemin ahşap mimarisi ve şehrin sıkışık yapılaşması felaketin boyutlarını artırmış olabilir. Osmanlı yönetimi, fethin hemen ardından İstanbul'u bir merkez haline getirmek için yoğun bir iskan ve inşa politikası izliyordu. Bu tür yangınlar, şehrin fiziksel dokusunu şekillendiren ve zamanla daha dayanıklı malzemelerin kullanımını zorunlu kılan bir sürecin parçasıydı. Yaşanan bu olay, şehrin tarihsel gelişiminde bir dönüm noktası oluşturmasa da, Osmanlı'nın İstanbul'u yeniden ayağa kaldırma çabalarının ne kadar zorlu koşullar altında yürütüldüğünü gözler önüne sermektedir.",
+      "kategori": "Afet",
+      "gorsel": null,
+      "durum": "incele",
+      "bolge": "turkiye"
     },
     {
       "id": "1569-ilk-piyango-cekilisi-birlesik-krallikta-yapildi",
@@ -121,7 +110,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Texas_Lottery_drawing.jpg/960px-Texas_Lottery_drawing.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Texas_Lottery_drawing.jpg/500px-Texas_Lottery_drawing.jpg",
@@ -134,7 +122,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Texas_Lottery_drawing.jpg",
         "aciklama": "A drawing for the Texas Lottery, being conducted at the lottery's television studio in Austin.",
         "konu": "piyango"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1575-kapikulu-gulgulesi-basladi",
@@ -144,8 +133,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1693-etna-yanardagi-sicilya-faaliyete-gecti",
@@ -158,7 +147,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Etna_eruption_seen_from_the_International_Space_Station.jpg/960px-Etna_eruption_seen_from_the_International_Space_Station.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Etna_eruption_seen_from_the_International_Space_Station.jpg/500px-Etna_eruption_seen_from_the_International_Space_Station.jpg",
@@ -171,7 +159,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Etna_eruption_seen_from_the_International_Space_Station.jpg",
         "aciklama": "ISS005-E-19024 --- The three-member crew of the Expedition Five mission onboard the International Space Station was able to observe Mt. Etna’s spectacular eruption, and photograph the details of the e",
         "konu": "Etna"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1861-alabama-birlesik-devletlerden-ayrildi",
@@ -184,8 +173,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1878-sut-ilk-defa-siselenerek-satildi",
@@ -195,8 +184,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1905-mustafa-kemal-harp-akademisinden-kurmay-yuzbasi-olarak",
@@ -209,7 +198,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg",
@@ -222,7 +210,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg",
         "aciklama": "A portrait of Atatürk from the 1930s. Kemal Atatürk (Mustafa Kemal Pasha until 1934, Kamâl Atatürk from 1935 to 1937, commonly referred to as Mustafa Kemal Atatürk; 1881 – 10 November 1938) was a Turk",
         "konu": "Mustafa Kemal Atatürk"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1921-birinci-inonu-muharebesinin-sonu-yunan-kuvvetleri-geri",
@@ -234,7 +223,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png/960px-Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png/500px-Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
@@ -247,7 +235,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_at_the_end_of_the_First_Battle_of_%C4%B0n%C3%B6n%C3%BC.png",
         "aciklama": "Mustafa Kemal à la fin de la Bataille d'Inonu.",
         "konu": "Birinci İnönü Muharebesi"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1922-kanadanin-toronto-sehrinde-bir-hastanede-yatan-14",
@@ -263,7 +252,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CC_2022-06-18_193-Pano_%28cropped%29_01.jpg/960px-CC_2022-06-18_193-Pano_%28cropped%29_01.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CC_2022-06-18_193-Pano_%28cropped%29_01.jpg/500px-CC_2022-06-18_193-Pano_%28cropped%29_01.jpg",
@@ -317,7 +305,8 @@
           "aciklama": "Robarts Library at the University of Toronto",
           "konu": "Toronto Üniversitesi"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1927-turkiye-ile-almanya-arasinda-ticaret-ve-ikamet",
@@ -330,8 +319,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1929-turkiyede-eski-yazili-kitaplari-yeni-harflere-cevirmek",
@@ -343,8 +332,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1929-sovyetler-birliginde-calisma-suresi-7-saate-indirildi",
@@ -356,8 +345,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1935-amelia-earhart-hawaiiden-kaliforniyaya-tek-kisilik-ucus",
@@ -371,7 +360,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Earhart.jpg/960px-Earhart.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Earhart.jpg/500px-Earhart.jpg",
@@ -384,7 +372,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Earhart.jpg",
         "aciklama": "Portrait of American aviation pioneer Amelia Earhart.",
         "konu": "Amelia Earhart"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1939-aydinda-koyluye-toprak-dagitildi",
@@ -396,7 +385,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/MonumentAyd%C4%B1n_%283%29.JPG/960px-MonumentAyd%C4%B1n_%283%29.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/MonumentAyd%C4%B1n_%283%29.JPG/500px-MonumentAyd%C4%B1n_%283%29.JPG",
@@ -409,7 +397,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:MonumentAyd%C4%B1n_(3).JPG",
         "aciklama": "Monument to Turkish War of Independence in Aydın, Turkey",
         "konu": "Aydın"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1940-ankara-devlet-konservatuvari-tatbikat-sahnesi-oyunculari-ilk",
@@ -418,23 +407,12 @@
       "konular": [
         "Ankara Devlet Konservatuvarı"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hacettepe_%C3%9Cniversitesi_Ankara_Devlet_Konservatuvar%C4%B1%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_2021_02.jpg/960px-Hacettepe_%C3%9Cniversitesi_Ankara_Devlet_Konservatuvar%C4%B1%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_2021_02.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hacettepe_%C3%9Cniversitesi_Ankara_Devlet_Konservatuvar%C4%B1%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_2021_02.jpg/500px-Hacettepe_%C3%9Cniversitesi_Ankara_Devlet_Konservatuvar%C4%B1%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_2021_02.jpg",
-        "genislik": 960,
-        "yukseklik": 720,
-        "orijinalGenislik": 3648,
-        "yazar": "Gargarapalvin",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Hacettepe_%C3%9Cniversitesi_Ankara_Devlet_Konservatuvar%C4%B1,_Beytepe_Kamp%C3%BCs%C3%BC,_2021_02.jpg",
-        "aciklama": "Hacettepe Üniversitesi Ankara Devlet Konservatuvarı, Beytepe Kampüsü, 2021",
-        "konu": "Ankara Devlet Konservatuvarı"
-      }
+      "baslik": "Ankara Devlet Konservatuvarı Tatbikat Sahnesi İlk Oyununu Sergiledi",
+      "ozet": "Cumhuriyet tarihinin ilk konservatuvarı olan Ankara Devlet Konservatuvarı bünyesinde kurulan Tatbikat Sahnesi, 11 Ocak 1940 tarihinde ilk kez izleyici karşısına çıktı. Türk tiyatrosunun kurumsallaşma sürecinde kritik bir dönemeç olan bu adım, konservatuvar öğrencilerinin eğitimleri sırasında edindikleri teorik bilgileri profesyonel bir sahnede pratiğe dökmelerini sağlamak amacıyla atıldı. Tatbikat Sahnesi, sadece bir okul uygulaması olmanın ötesine geçerek, Türkiye'de modern tiyatro anlayışının yerleşmesinde ve profesyonel oyuncu yetiştirilmesinde temel bir rol üstlendi. Bu sahne, ilerleyen yıllarda Devlet Tiyatroları'nın kurulmasına giden yolda en önemli yapı taşlarından biri haline geldi. Konservatuvarın müzik, tiyatro ve bale alanındaki eğitim disiplini, Tatbikat Sahnesi'nin sahnelediği eserlerle halka ulaştı ve Türk sahne sanatlarının gelişimine büyük katkı sağladı. Bugün Hacettepe Üniversitesi bünyesinde faaliyetlerini sürdüren konservatuvar, bu ilk adımla birlikte Türkiye'de sanat eğitiminin ve sahne sanatlarının standartlarını belirleyen öncü bir kurum olma kimliğini kazandı.",
+      "kategori": "Sanat",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1943-kizil-ordu-stalingrad-kusatmasini-kirdi",
@@ -447,7 +425,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Volgograd_Russia.jpg/960px-Volgograd_Russia.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Volgograd_Russia.jpg/500px-Volgograd_Russia.jpg",
@@ -460,7 +437,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Volgograd_Russia.jpg",
         "aciklama": "Mamayev Kurgan, Volgograd, Russia",
         "konu": "Stalingrad"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1944-italyada-5-kisi-vatana-ihanetten-asildi-benito",
@@ -474,7 +452,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg",
@@ -515,7 +492,8 @@
           "aciklama": "Count Galeazzo Ciano, Mussolini's foreign minister and son-in-law at his desk in Palazzo Chigi, Rome in 1937.",
           "konu": "Galeazzo Ciano"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1946-enver-hoca-arnavutluk-sosyalist-halk-cumhuriyetini-ilan",
@@ -529,7 +507,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Enver_Hoxha_%28i_ri%29.jpg/960px-Enver_Hoxha_%28i_ri%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Enver_Hoxha_%28i_ri%29.jpg/500px-Enver_Hoxha_%28i_ri%29.jpg",
@@ -570,7 +547,8 @@
           "aciklama": "Zog I Skanderbeg III King of the Albanians (1895–1961)",
           "konu": "Ahmet Zogoğlu"
         }
-      ]
+      ],
+      "durum": "bekliyor"
     },
     {
       "id": "1948-ankara-universitesi-senatosu-bazi-ogretim-uyelerini-sol",
@@ -583,10 +561,9 @@
         "Niyazi Berkes",
         "Mediha Berkes"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "DTCF'de Akademik Tasfiye: 1948 Olayları",
+      "ozet": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi'nde görev yapan bir grup akademisyen, 1948 yılının Ocak ayında üniversite senatosunun aldığı bir kararla görevlerinden ihraç edildi. Bu karar, Türkiye'de akademik özgürlük ve üniversite özerkliği tartışmalarında önemli bir kırılma noktası olarak kabul edilmektedir. Görevden uzaklaştırılan isimler arasında Pertev Naili Boratav, Behice Boran, Niyazi Berkes, Mediha Berkes, Adnan Cemgil ve Azra Erhat gibi Türk akademi dünyasının önde gelen entelektüelleri yer alıyordu. Söz konusu akademisyenlerin tasfiyesi, dönemin siyasi atmosferi ve üniversite üzerindeki ideolojik baskıların bir yansıması olarak değerlendirilmiştir. Bu olay, fakültenin kuruluş felsefesinde yer alan özgür düşünce ortamının zedelenmesine yol açmış ve Türkiye'deki sosyal bilimler geleneği üzerinde uzun süreli etkiler bırakmıştır. İhraç edilen isimlerin birçoğu daha sonraki yıllarda akademik çalışmalarını yurt dışında sürdürmek zorunda kalmış veya farklı alanlarda çalışmalarına devam etmiştir. Bu gelişme, Türkiye'de üniversite yönetimlerinin siyasi iktidarlarla olan ilişkileri ve akademik kadroların korunması konusundaki tartışmaları günümüze kadar taşıyan bir örnek teşkil etmektedir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Dil_ve_Tarih_Co%C4%9Frafya_Fak%C3%BCltesi_Binas%C4%B1%2C_Ankara.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Dil_ve_Tarih_Co%C4%9Frafya_Fak%C3%BCltesi_Binas%C4%B1%2C_Ankara.jpg",
@@ -599,7 +576,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Dil_ve_Tarih_Co%C4%9Frafya_Fak%C3%BCltesi_Binas%C4%B1,_Ankara.jpg",
         "aciklama": "Dil ve Tarih Coğrafya Fakültesi",
         "konu": "Dil ve Tarih-Coğrafya Fakültesi"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1954-turkiye-vakiflar-bankasi-kurulus-kanunu-kabul-edildi",
@@ -608,23 +587,12 @@
       "konular": [
         "Türkiye Vakıflar Bankası"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Vak%C4%B1fbank_genel_m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC.jpg/960px-Vak%C4%B1fbank_genel_m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Vak%C4%B1fbank_genel_m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC.jpg/500px-Vak%C4%B1fbank_genel_m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC.jpg",
-        "genislik": 960,
-        "yukseklik": 1379,
-        "orijinalGenislik": 9180,
-        "yazar": "Erişim",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Vak%C4%B1fbank_genel_m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC.jpg",
-        "aciklama": "E-80 otobanından İstanbul Finans Merkezi",
-        "konu": "Türkiye Vakıflar Bankası"
-      }
+      "baslik": "Türkiye'nin Köklü Finans Kuruluşu VakıfBank Kuruldu",
+      "ozet": "Türkiye Vakıflar Bankası, 11 Ocak 1954 tarihinde kabul edilen özel bir kanunla faaliyetlerine başlamak üzere kuruldu. Bankanın temel amacı, vakıf kaynaklarını en verimli şekilde değerlendirmek ve bu fonları ülke ekonomisine kazandırmaktı. Dönemin ekonomik ihtiyaçları doğrultusunda, vakıf paralarının atıl kalmasını önlemek ve modern bankacılık sistemine entegre etmek hedefleniyordu. Kuruluşundan itibaren Türkiye'nin finansal yapısında önemli bir yer edinen kurum, zamanla geniş bir hizmet ağına ulaşarak ülkenin en büyük bankalarından biri haline geldi. VakıfBank, bugün hem ticari bankacılık faaliyetlerini sürdürmekte hem de vakıf kültürünün finansal alandaki temsilcisi olma misyonunu devam ettirmektedir. Bankanın kurulması, Türkiye'de kamu sermayeli bankacılık anlayışının gelişimi ve vakıf varlıklarının profesyonelce yönetilmesi açısından bir dönüm noktası olarak kabul edilir.",
+      "kategori": "Ekonomi",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1962-perudaki-nevado-huascaran-volkaninin-faaliyete-gecmesiyle-olusan",
@@ -637,7 +605,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cristo_redentor.JPG/960px-Cristo_redentor.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cristo_redentor.JPG/500px-Cristo_redentor.JPG",
@@ -650,7 +617,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Cristo_redentor.JPG",
         "aciklama": "Vista del nevado Huascarán desde el pueblo de Yungay, el Cristo redentor fue construido observando al nevado como recuerdo del alúd que bajó del nevado.",
         "konu": "Huascarán Dağı"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1963-tbmmde-komunizmle-mucadele-amaciyla-komisyon-kuruldu",
@@ -662,8 +630,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1964-amerika-birlesik-devletleri-saglik-bakani-luther-terry",
@@ -676,8 +644,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1969-danistay-orta-dogu-teknik-universitesinin-bir-ay",
@@ -687,10 +655,9 @@
         "Danıştay (Türkiye)",
         "Orta Doğu Teknik Üniversitesi"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Danıştay'dan ODTÜ'nün Kapatılmasına Yürütmeyi Durdurma Kararı",
+      "ozet": "1969 yılının Ocak ayında, Orta Doğu Teknik Üniversitesi'nde yaşanan gerginlikler ve protestolar neticesinde üniversitenin bir ay süreyle tatil edilmesine karar verilmişti. Ancak bu idari tasarruf, yargı denetimine takıldı. Danıştay, üniversite yönetiminin veya ilgili makamların aldığı bu kapatma kararının yürütmesini durdurarak, eğitim ve öğretim hakkının korunması noktasında önemli bir hukuki emsal oluşturdu.\n\nBu karar, Türkiye'de üniversite özerkliği ve idari yargının üniversite yönetimi üzerindeki denetim yetkisi açısından kritik bir dönemeç olarak kabul edilir. O dönemde ODTÜ, hem akademik yapısı hem de öğrenci hareketlerinin yoğunluğuyla Türkiye'nin gündeminde merkezi bir yere sahipti. Danıştay'ın bu müdahalesi, idari işlemlerin hukuka uygunluk denetiminin yükseköğretim kurumları için de geçerli olduğunu göstermesi bakımından hukuk tarihimizde dikkat çekici bir örnek teşkil etmiştir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Council_of_State_%28Turkey%29.jpg/960px-Council_of_State_%28Turkey%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Council_of_State_%28Turkey%29.jpg/500px-Council_of_State_%28Turkey%29.jpg",
@@ -703,7 +670,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Council_of_State_(Turkey).jpg",
         "aciklama": "Council of State (Danıştay) in Ankara, Turkey",
         "konu": "Danıştay (Türkiye)"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1969-cevizlide-kartal-singer-fabrikasinda-isgalcilere-polis-mudahale",
@@ -717,7 +686,6 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kartal%2C_Istanbul.jpg/960px-Kartal%2C_Istanbul.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kartal%2C_Istanbul.jpg/500px-Kartal%2C_Istanbul.jpg",
@@ -730,7 +698,8 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Kartal,_Istanbul.jpg",
         "aciklama": "Skyline of Kartal district, Istanbul, Turkey.",
         "konu": "Kartal, İstanbul"
-      }
+      },
+      "durum": "bekliyor"
     },
     {
       "id": "1969-turkiyede-ilk-sinema-grevi-istanbul-sehzadebasindaki-yeni",
@@ -743,8 +712,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1971-turkiye-is-bankasi-ankara-emek-subesi-silahli",
@@ -757,64 +726,12 @@
         "Türkiye Cumhuriyeti İçişleri Bakanlığı",
         "Deniz Gezmiş"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%C4%B0%C5%9F_Bank_Tower.jpg/960px-%C4%B0%C5%9F_Bank_Tower.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%C4%B0%C5%9F_Bank_Tower.jpg/500px-%C4%B0%C5%9F_Bank_Tower.jpg",
-        "genislik": 960,
-        "yukseklik": 1440,
-        "orijinalGenislik": 4160,
-        "yazar": "Adem",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0%C5%9F_Bank_Tower.jpg",
-        "aciklama": "İş Bank Tower, Levent Financial Center, Istanbul, Turkey",
-        "konu": "Türkiye İş Bankası"
-      },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%C4%B0%C5%9F_Bank_Tower.jpg/960px-%C4%B0%C5%9F_Bank_Tower.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%C4%B0%C5%9F_Bank_Tower.jpg/500px-%C4%B0%C5%9F_Bank_Tower.jpg",
-          "genislik": 960,
-          "yukseklik": 1440,
-          "orijinalGenislik": 4160,
-          "yazar": "Adem",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0%C5%9F_Bank_Tower.jpg",
-          "aciklama": "İş Bank Tower, Levent Financial Center, Istanbul, Turkey",
-          "konu": "Türkiye İş Bankası"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg/960px-Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg/500px-Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg",
-          "genislik": 960,
-          "yukseklik": 540,
-          "orijinalGenislik": 7735,
-          "yazar": "A.Savin",
-          "lisans": "FAL",
-          "lisansUrl": "http://artlibre.org/licence/lal/en",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Ankara_asv2021-10_img11_view_from_Atakule_mall.jpg",
-          "aciklama": "View from the mall at the base of Atakule TV tower in Ankara, Turkey",
-          "konu": "Ankara"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/InteriorMinistryTR.png/960px-InteriorMinistryTR.png",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/InteriorMinistryTR.png/500px-InteriorMinistryTR.png",
-          "genislik": 960,
-          "yukseklik": 960,
-          "orijinalGenislik": 1024,
-          "yazar": "Turkish Ministry of the Interior",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:InteriorMinistryTR.png",
-          "aciklama": "Logo of the Turkish Ministry of the Interior",
-          "konu": "Türkiye Cumhuriyeti İçişleri Bakanlığı"
-        }
-      ]
+      "baslik": "İş Bankası Emek Şubesi Soygunu",
+      "ozet": "Türkiye'nin siyasi tarihinde önemli bir kırılma noktası olarak kabul edilen olay, 1971 yılının Ocak ayında Ankara'da gerçekleşti. Türkiye İş Bankası'nın Emek şubesine düzenlenen silahlı soygun, dönemin İçişleri Bakanlığı tarafından kamuoyuna duyuruldu. Bakanlık, yapılan incelemeler ve elde edilen bulgular neticesinde, eylemi gerçekleştiren grubun içerisinde Türkiye Halk Kurtuluş Ordusu (THKO) kurucularından Deniz Gezmiş ve Yusuf Arslan'ın yer aldığını bildirdi. Bu olay, Türkiye'de 1960'lı yılların sonundan itibaren yükselişe geçen öğrenci hareketlerinin ve radikal sol örgütlenmelerin devlet nezdindeki takibini hızlandıran kritik bir gelişme oldu.\n\nSoygun, o dönemde Türkiye'nin içinde bulunduğu siyasi çalkantıların ve kutuplaşmanın bir yansıması olarak değerlendirildi. Deniz Gezmiş ve arkadaşlarının gerçekleştirdiği bu eylem, hem banka soygunu suçlamasıyla hem de dönemin siyasi atmosferi içerisinde devlet otoritesine karşı bir başkaldırı olarak kayıtlara geçti. Bu olaydan kısa bir süre sonra, 12 Mart 1971 tarihinde gerçekleşen askeri muhtıra ile Türkiye'de siyasi dengeler tamamen değişti. Soygun, hem faillerin yakalanma sürecini hızlandıran bir etken oldu hem de dönemin devrimci gençlik hareketlerinin yöntemleri ve hedefleri üzerine uzun yıllar sürecek tartışmaların merkezinde yer aldı.",
+      "kategori": "Siyaset",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1972-dogu-pakistan-banglades-oldu",
@@ -827,8 +744,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1973-istanbul-turk-demir-dokum-fabrikalarinda-99-gun",
@@ -840,8 +757,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1974-istanbul-belediyesi-sehir-tiyatrolari-genel-sanat-yonetmenligine",
@@ -853,10 +770,9 @@
         "Muhsin Ertuğrul",
         "Vasfi Rıza Zobu"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Muhsin Ertuğrul Şehir Tiyatroları'nın Başına Geçti",
+      "ozet": "Türk tiyatrosunun batılı anlamda kurucusu kabul edilen Muhsin Ertuğrul, 11 Ocak 1974 tarihinde İstanbul Belediyesi Şehir Tiyatroları Genel Sanat Yönetmenliği görevini üstlendi. Bu atama, bir gün önce görevinden istifa eden Vasfi Rıza Zobu'nun boşalttığı koltuğu doldurmak amacıyla gerçekleştirildi. Ertuğrul'un bu göreve gelişi, Türk tiyatro camiasında köklü bir değişimin ve kurumsallaşma çabalarının yeni bir evresi olarak değerlendirildi. Türk tiyatrosunun modernleşmesinde ve profesyonel bir yapıya kavuşmasında öncü rol oynayan Ertuğrul, daha önce de Darülbedayi'nin devamı niteliğindeki bu kurumda çeşitli dönemlerde yöneticilik yapmıştı. Onun sanatsal vizyonu, Şehir Tiyatroları'nın repertuvar seçimlerinden sahneleme tekniklerine kadar geniş bir yelpazede etkisini gösterdi. Ertuğrul'un bu görevi üstlenmesi, kurumun sanatsal kalitesini artırma ve tiyatroyu daha geniş kitlelerle buluşturma hedefi doğrultusunda atılmış önemli bir adım olarak kabul edilir. Sanatçı, yaşamı boyunca Türk tiyatrosuna ve sinemasına yaptığı katkılarla, Türkiye'de sahne sanatlarının gelişiminde temel bir figür olmaya devam etmiştir.",
+      "kategori": "Sanat",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Muhsinertu%C4%9Frul.JPG/960px-Muhsinertu%C4%9Frul.JPG",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Muhsinertu%C4%9Frul.JPG/500px-Muhsinertu%C4%9Frul.JPG",
@@ -869,7 +785,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Muhsinertu%C4%9Frul.JPG",
         "aciklama": "Muhsin Ertuğrul heykeli. Ulus, Ankara",
         "konu": "Muhsin Ertuğrul"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1974-olmeden-bebeklik-cagini-atlattiklari-kayda-gecen-ilk",
@@ -879,23 +797,12 @@
         "Cape Town",
         "Güney Afrika Cumhuriyeti"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bo-Kaap_from_roof_of_Strand_South_hotel%2C_Cape_Town.jpg/960px-Bo-Kaap_from_roof_of_Strand_South_hotel%2C_Cape_Town.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bo-Kaap_from_roof_of_Strand_South_hotel%2C_Cape_Town.jpg/500px-Bo-Kaap_from_roof_of_Strand_South_hotel%2C_Cape_Town.jpg",
-        "genislik": 960,
-        "yukseklik": 543,
-        "orijinalGenislik": 6048,
-        "yazar": "Daniel Case",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Bo-Kaap_from_roof_of_Strand_South_hotel,_Cape_Town.jpg",
-        "aciklama": "Looking toward the houses of Bo-Kaap from the roof of the Strand South hotel at dawn",
-        "konu": "Cape Town"
-      }
+      "baslik": "Tıp Tarihinde Bir İlk: Hayatta Kalan İlk Altızlar",
+      "ozet": "Güney Afrika'nın Cape Town şehrinde 11 Ocak 1974 tarihinde dünyaya gelen Rosenkowitz altızları, tıp dünyasında büyük bir yankı uyandırdı. Susan Rosenkowitz tarafından doğurulan üçü kız ve üçü erkek olan bu bebekler, doğumdan sonraki kritik bebeklik dönemini sağlıklı bir şekilde atlatmayı başaran ilk altızlar olarak tarihe geçti. Bu olay, o dönem için çoğul gebeliklerin takibi ve yenidoğan bakımı konusundaki tıbbi imkanların sınırlarını zorlayan ve başarıyla sonuçlanan nadir vakalardan biri olarak kabul edildi.\n\nAltızların hayatta kalması, hem kamuoyunda büyük bir ilgiyle karşılandı hem de tıp literatüründe çoğul gebeliklerin yönetimi üzerine önemli veriler sağladı. Bebeklerin sağlıklı bir şekilde büyümesi, dönemin sağlık teknolojileri ve uzman hekimlerin çabalarıyla mümkün oldu. Bu olay, sadece bir aile için değil, aynı zamanda modern tıbbın gelişim süreci açısından da önemli bir başarı hikayesi olarak hafızalara kazındı.",
+      "kategori": "Bilim",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1975-kibris-harekatinda-484-kisinin-catismada-kaybedildigi-aciklandi",
@@ -907,8 +814,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1977-lockheed-martin-ucak-sirketinin-turkiye-temsilcisi-nezih",
@@ -921,8 +828,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1980-14-yasindaki-nigel-short-uluslararasi-usta-unvanini",
@@ -932,10 +839,9 @@
         "Nigel Short",
         "satranç"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Nigel Short'un Satrançtaki Erken Başarısı",
+      "ozet": "11 Ocak 1980 tarihinde, henüz 14 yaşında olan İngiliz satranç oyuncusu Nigel Short, Uluslararası Usta (IM) unvanını elde ederek satranç dünyasında büyük bir yankı uyandırdı. Bu başarı, Short'u o tarihe kadar bu unvana ulaşan en genç oyuncu konumuna getirerek, genç yaşta gösterdiği üstün stratejik yeteneği ve oyun zekasını tescillemiş oldu. Short'un bu rekoru, satranç dünyasında genç yeteneklerin yükselişini simgeleyen önemli bir dönüm noktası olarak kabul edildi.\n\nNigel Short, bu başarısının ardından kariyerini başarıyla sürdürerek dünya satranç sahnesinde kalıcı bir yer edindi. 1988 yılında dünya sıralamasında üçüncülüğe kadar yükselen Short, sadece bir oyuncu olarak değil, aynı zamanda satranç dünyasının idari süreçlerinde de aktif rol alarak oyunun gelişimine katkıda bulundu. 14 yaşında kırdığı bu rekor, onun ilerleyen yıllarda dünya şampiyonluğu mücadelesine kadar uzanan parlak kariyerinin ilk büyük adımıydı. Bugün hala satranç tarihinin en dikkat çekici figürlerinden biri olan Short, genç yaşta elde ettiği bu unvanla pek çok genç oyuncuya ilham kaynağı olmaya devam etmektedir.",
+      "kategori": "Spor",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nigel_Short_%282018%29.jpg/960px-Nigel_Short_%282018%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nigel_Short_%282018%29.jpg/500px-Nigel_Short_%282018%29.jpg",
@@ -949,34 +855,8 @@
         "aciklama": "Nigel Short in 2018",
         "konu": "Nigel Short"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nigel_Short_%282018%29.jpg/960px-Nigel_Short_%282018%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nigel_Short_%282018%29.jpg/500px-Nigel_Short_%282018%29.jpg",
-          "genislik": 960,
-          "yukseklik": 720,
-          "orijinalGenislik": 1141,
-          "yazar": "GibChess",
-          "lisans": "CC BY 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Nigel_Short_(2018).jpg",
-          "aciklama": "Nigel Short in 2018",
-          "konu": "Nigel Short"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ChessSet.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ChessSet.jpg",
-          "genislik": 828,
-          "yukseklik": 762,
-          "orijinalGenislik": 828,
-          "yazar": "Alan Light",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg",
-          "aciklama": "Chess pieces – left to right: king, rook, queen, pawn, knight and bishop.",
-          "konu": "satranç"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1984-michael-jackson-thriller-adli-albumuyle-8-grammy",
@@ -987,10 +867,9 @@
         "Thriller (albüm)",
         "Grammy ödülü"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Michael Jackson'ın Thriller Albümüyle Grammy Zaferi",
+      "ozet": "11 Ocak 1984 tarihinde gerçekleşen 26. Grammy Ödülleri töreni, müzik tarihinin en ikonik anlarından birine sahne oldu. Michael Jackson, 1982 yılında yayımlanan ve kısa sürede küresel bir fenomene dönüşen Thriller albümüyle geceye damgasını vurdu. Sanatçı, tek bir gecede kazandığı 8 ödülle o dönem için kırılması güç bir rekora imza atarak popüler müzik dünyasındaki hakimiyetini tescilledi. Bu ödüller arasında Yılın Albümü gibi prestijli kategoriler de yer alıyordu.\n\nThriller albümü, sadece ticari başarısıyla değil, müzik endüstrisinde yarattığı yapısal değişimlerle de hatırlanır. Funk, pop, rock ve R&B gibi türleri ustalıkla harmanlayan albüm, müzik videolarının bir sanat formu olarak kabul edilmesinde öncü rol oynadı. Jackson'ın bu başarısı, ırksal engellerin müzik endüstrisinde aşılmasına katkıda bulunurken, onu dünya çapında bir kültürel figür haline getirdi. Bugün hala tüm zamanların en çok satan albümü olma unvanını koruyan Thriller, Jackson'ın Popun Kralı olarak anılmasını sağlayan kariyerinin zirve noktalarından biri olarak kabul edilmektedir.",
+      "kategori": "Sanat",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/960px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/500px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
@@ -1003,7 +882,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
         "aciklama": "Michael Jackson in a press photo dated to 1983.",
         "konu": "Michael Jackson"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1993-berlin-ulumulhikme-okulunun-kurulusu",
@@ -1013,23 +894,12 @@
         "Berlin",
         "Ulumulhikme okulu"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Museumsinsel_Berlin_Juli_2021_1_%28cropped%29.jpg/960px-Museumsinsel_Berlin_Juli_2021_1_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Museumsinsel_Berlin_Juli_2021_1_%28cropped%29.jpg/500px-Museumsinsel_Berlin_Juli_2021_1_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 560,
-        "orijinalGenislik": 5464,
-        "yazar": "Kasa Fue",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin_Juli_2021_1_(cropped).jpg",
-        "aciklama": "Museumsinsel in Berlin, im Hintergrund der Fernsehturm am Alexanderplatz, Juli 2021",
-        "konu": "Berlin"
-      }
+      "baslik": "Berlin'de Ulumulhikme Okulu'nun Kuruluşu",
+      "ozet": "Almanya'nın başkenti Berlin'de 11 Ocak 1993 tarihinde eğitim faaliyetlerine başlayan Ulumulhikme okulu, bölgedeki kültürel ve entelektüel çalışmaların bir parçası olarak hayata geçirildi. Okul, isminden de anlaşılacağı üzere hikmet ve ilim odaklı bir eğitim anlayışını benimseyerek, farklı disiplinleri bir araya getiren bir yapı kurmayı hedefledi.\n\nBu tür kurumlar, özellikle Avrupa'daki göçmen topluluklarının kendi kültürel ve akademik birikimlerini koruma ve geliştirme çabalarının bir yansıması olarak değerlendirilmektedir. Ulumulhikme'nin kuruluşu, Berlin'in çok kültürlü yapısı içerisinde eğitim ve düşünce dünyasına katkı sağlamayı amaçlayan bir girişim olarak kayıtlara geçmiştir.",
+      "kategori": "Toplum",
+      "gorsel": null,
+      "durum": "elendi",
+      "bolge": "dunya"
     },
     {
       "id": "1999-turkiyenin-56-hukumeti-kuruldu-demokratik-sol-parti",
@@ -1045,8 +915,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2012-turkiye-cumhuriyeti-milli-egitim-bakanligi-19-mayis",
@@ -1056,10 +926,9 @@
         "Türkiye Cumhuriyeti Millî Eğitim Bakanlığı",
         "19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "19 Mayıs Kutlamalarında Stadyum Uygulaması Değişti",
+      "ozet": "Millî Eğitim Bakanlığı tarafından 2012 yılının Ocak ayında yayımlanan genelge ile 19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı kutlamalarının kapsamı ve icra biçimi yeniden düzenlendi. Bu karara göre, bayramın başkent Ankara dışındaki illerde stadyumlarda kitlesel gösterilerle kutlanması uygulamasına son verilerek, etkinliklerin sadece okul bahçeleri ve kapalı alanlarda gerçekleştirilmesi kararlaştırıldı. Söz konusu düzenleme, uzun yıllardır süregelen stadyum merkezli kutlama geleneğinin sona ermesi bakımından önemli bir dönüm noktası oldu.\n\n19 Mayıs 1919 tarihinde Mustafa Kemal Atatürk'ün Samsun'a çıkarak Kurtuluş Savaşı'nı başlatması anısına kutlanan bu bayram, Türk gençliğine armağan edilmiş millî bir gündür. On yıllar boyunca stadyumlarda binlerce öğrencinin katılımıyla gerçekleştirilen koreografiler ve spor gösterileri, bayramın en belirgin sembollerinden biri haline gelmişti. Bakanlığın aldığı bu karar, kutlamaların daha çok eğitim kurumları bünyesinde ve akademik bir çerçevede yapılması hedefini taşıyordu. Bu değişiklik, kamuoyunda kutlamaların içeriği ve biçimi üzerine geniş çaplı tartışmaları da beraberinde getirdi.",
+      "kategori": "Toplum",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Festival_of_Youth_and_Sports%2C_1939%2C_Turkey.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Festival_of_Youth_and_Sports%2C_1939%2C_Turkey.jpg",
@@ -1072,7 +941,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Festival_of_Youth_and_Sports,_1939,_Turkey.jpg",
         "aciklama": "Festival of Youth and Sports, 1939, Turkey",
         "konu": "19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "2016-ocak-2016-irak-saldirilarinda-132-kisi-oldu",
@@ -1084,8 +955,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     }
   ],
   "dogumlar": [
@@ -1778,5 +1649,692 @@
     "url": "https://tr.wikipedia.org/wiki/11_Ocak",
     "revid": 36790046
   },
-  "guncelleme": "2026-10-25T10:56:47.872Z"
+  "guncelleme": "2027-01-01T14:40:41.056Z",
+  "haberler": [
+    {
+      "id": "2026-haber-2469091",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Türkiye Kupası'nda şampiyon Fenerbahçe Opet: 15. kez mutlu sona ulaştı!",
+      "aciklama": "Fenerbahçe Opet, Basketbol Kadınlar Türkiye Kupası finalinde karşılaştığı Galatasaray Çağdaş Faktoring'i 86-66 mağlup ederek şampiyon oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/spor/turkiye-kupasi-nda-sampiyon-fenerbahce-opet-15-kez-mutlu-sona-ulasti-2469091"
+      },
+      "konular": [
+        "Fenerbahçe (kadın basketbol takımı)",
+        "Türkiye Kupası (kadın basketbol)"
+      ],
+      "yayin": "2026-01-11T17:51:00+03:00",
+      "puan": 12,
+      "durum": "elendi",
+      "baslik": "Fenerbahçe Opet Kadın Basketbol Takımı Türkiye Kupası'nı Kazandı",
+      "ozet": "Basketbol Kadınlar Türkiye Kupası final mücadelesinde Fenerbahçe Opet ile Galatasaray Çağdaş Faktoring karşı karşıya geldi. Rakibini 86-66 skorla mağlup etmeyi başaran Fenerbahçe Opet, kupayı müzesine götürdü. Bu sonuçla birlikte sarı lacivertli ekip, tarihinde 15. kez bu organizasyonda şampiyonluk sevinci yaşadı.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2026-haber-2468950",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Galatasaray’ı Olimpiyat Stadı’nda 2-0 yenip Süper Kupa’yı kazandı: F. Bahçe fırtınası",
+      "aciklama": "Fenerbahçe, Galatasaray’ı 1-0 yenerek Turkcell Süper Kupa’yı kazandı. Sarı-Lacivertlilerin yeni transferi Guendouzi, ilk maçında attığı golle kupayı getirdi. Derbiye tribün olayları ve olumsuz hava koşulları damga vurdu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/spor/galatasaray-i-olimpiyat-stadi-nda-2-0-yenip-super-kupa-yi-kazandi-f-bahce-firtinasi-2468950"
+      },
+      "konular": [
+        "Süper Kupa",
+        "Fenerbahçe (futbol takımı)",
+        "Galatasaray (futbol takımı)"
+      ],
+      "yayin": "2026-01-11T04:00:00+03:00",
+      "puan": 12,
+      "durum": "elendi",
+      "baslik": "Fenerbahçe Süper Kupa finalinde Galatasaray'ı mağlup etti",
+      "ozet": "Olimpiyat Stadı'nda oynanan Süper Kupa mücadelesinde Fenerbahçe, rakibi Galatasaray'ı tek golle geçerek kupanın sahibi oldu. Takımın yeni oyuncusu Guendouzi, çıktığı ilk karşılaşmada fileleri havalandırarak galibiyette önemli rol oynadı. Zorlu hava şartları altında gerçekleşen derbi mücadelesi, tribünlerde yaşanan bazı istenmeyen olaylarla da gündeme geldi.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2025-haber-2288283",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'nin önerisinden 3 gün sonra kayyum atandı: ‘Masayı Erdoğan devirir’",
+      "aciklama": "CHP’nin terör örgütü PKK lideri Abdullah Öcalan ile görüşen DEM Parti heyetine, süreç için ilk samimiyet testi olarak kayyum uygulamalarının kaldırılmasını önermesinden kısa bir süre sonra Mersin Akdeniz Belediyesi'ne kayyum atandı. İktidarın daha sürecin başında samimiyetsizliği",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/chpnin-onerisinden-3-gun-sonra-kayyum-atandi-masayi-erdogan-devirir-2288283"
+      },
+      "konular": [
+        "Akdeniz Belediyesi",
+        "Mersin",
+        "Kayyum"
+      ],
+      "yayin": "2025-01-11T15:01:00+03:00",
+      "puan": 12,
+      "durum": "elendi",
+      "baslik": "Mersin Akdeniz Belediyesine Kayyum Ataması Gerçekleşti",
+      "ozet": "Cumhuriyet Halk Partisinin terör örgütü lideriyle görüşen DEM Parti heyetine kayyum uygulamalarının sonlandırılması yönündeki önerisinden kısa bir süre sonra Mersin Akdeniz Belediyesine kayyum atandı. Söz konusu gelişme muhalefet kanadında iktidarın çözüm sürecine yönelik tutumunun samimiyetsiz olduğu şeklinde değerlendirildi.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2025-haber-2288259",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "2025 ocak evde bakım maaşı ne kadar oldu? Zamlı evde bakım maaşları ne zaman yatacak?",
+      "aciklama": "Ocak ayının ikinci haftasına girilmesiyle birlikte zamlı evde bakım maaşlarının ödeneceği tarih merak ediliyor. Peki, 2025 ocak evde bakım maaşı ne kadar oldu? Zamlı evde bakım maaşları ne zaman yatacak?",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/2025-ocak-evde-bakim-maasi-ne-kadar-oldu-zamli-evde-bakim-maaslari-ne-2288259"
+      },
+      "konular": [
+        "Evde bakım maaşı",
+        "Türkiye"
+      ],
+      "yayin": "2025-01-11T13:39:00+03:00",
+      "puan": 11,
+      "durum": "elendi",
+      "baslik": "Ocak ayı evde bakım ödemeleri ve zam oranları hakkında bilgilendirme",
+      "ozet": "Ocak ayının ikinci haftası itibarıyla evde bakım desteği alan vatandaşlar, yeni zamlı ödeme miktarlarını ve hesaplara yatırılacak tarihleri araştırmaya başladı. İlgili kurumlar tarafından belirlenen güncel tutarlar ve ödeme takvimi, hak sahipleri tarafından yakından takip ediliyor.",
+      "kategori": "Ekonomi"
+    },
+    {
+      "id": "2024-haber-2161796",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "2024 Erkekler Avrupa Hentbol Şampiyonası'nda seyirci rekoru kırıldı",
+      "aciklama": "Hentbolda 2024 Erkekler Avrupa Şampiyonası, Almanya'nın Düsseldorf kentinde başladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/spor/2024-erkekler-avrupa-hentbol-sampiyonasinda-seyirci-rekoru-kirildi-2161796"
+      },
+      "konular": [
+        "2024 Erkekler Avrupa Hentbol Şampiyonası",
+        "Hentbol",
+        "Düsseldorf"
+      ],
+      "yayin": "2024-01-11T14:41:00+03:00",
+      "puan": 13,
+      "durum": "yazildi",
+      "baslik": "Avrupa Erkekler Hentbol Şampiyonası Almanya'da Başladı",
+      "ozet": "Almanya'nın Düsseldorf şehrinde düzenlenen 2024 Erkekler Avrupa Hentbol Şampiyonası müsabakaları başladı. Turnuvanın açılış gününde gerçekleştirilen karşılaşmalar, hentbol tarihinde yeni bir seyirci rekoruna sahne oldu. Organizasyon, spor dünyasında geniş yankı uyandıran yüksek katılımlı bir başlangıçla kapılarını açtı.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Elda_Prestigio_Krim.jpg/960px-Elda_Prestigio_Krim.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Elda_Prestigio_Krim.jpg/500px-Elda_Prestigio_Krim.jpg",
+        "genislik": 960,
+        "yukseklik": 720,
+        "orijinalGenislik": 1600,
+        "yazar": "Luis David Pérez",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Elda_Prestigio_Krim.jpg",
+        "aciklama": "Fotografía realizada durante el partido que enfrentaba al Orsan Elda Prestigio contra el Krim.",
+        "konu": "Hentbol"
+      }
+    },
+    {
+      "id": "2024-haber-2161697",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Kahvaltı da lüks oldu! Simidin fiyatına yüzde 45 zam",
+      "aciklama": "Kütahya’nın Gediz ilçesinde 7 liradan satılan simit, yapılan zammın ardından 10 liradan satılmaya başladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/kahvalti-da-luks-oldu-simidin-fiyatina-yuzde-45-zam-2161697"
+      },
+      "konular": [
+        "Simit",
+        "Gediz",
+        "Kütahya"
+      ],
+      "yayin": "2024-01-11T11:51:00+03:00",
+      "puan": 9,
+      "durum": "elendi",
+      "baslik": "Kütahya Gediz ilçesinde simit fiyatlarına zam yapıldı",
+      "ozet": "Kütahya ilinin Gediz ilçesinde simit satış fiyatı güncellendi. Daha önce yedi liradan alıcı bulan simit, uygulanan yüzde kırk beşlik fiyat artışının ardından on liradan satılmaya başlandı.",
+      "kategori": "Ekonomi"
+    },
+    {
+      "id": "2023-haber-2020604",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Toyota'dan tüm zamanların rekoru",
+      "aciklama": "Toyota, geçen yıla göre hafif ticari satışlarını yüzde 74,3 artırdı. 2022 yılında Türkiye’de 11 bin 661 adetlik hafif ticari araç satışı gerçekleştirdi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/toyotadan-tum-zamanlarin-rekoru-2020604"
+      },
+      "konular": [
+        "Toyota",
+        "Otomotiv sektörü",
+        "Türkiye"
+      ],
+      "yayin": "2023-01-11T15:37:00+03:00",
+      "puan": 12,
+      "durum": "elendi",
+      "baslik": "Toyota Türkiye hafif ticari araç satışlarında önemli bir artış yakaladı",
+      "ozet": "Otomotiv üreticisi Toyota, hafif ticari araç segmentindeki satış rakamlarını bir önceki yıla kıyasla ciddi oranda yükseltti. Şirket, Türkiye pazarında gerçekleştirdiği satışlarla toplamda 11 bin 661 adetlik bir hacme ulaştı. Bu sonuçlarla birlikte marka, hafif ticari araç kategorisinde satışlarını yüzde 74,3 oranında artırmayı başardı.",
+      "kategori": "Ekonomi"
+    },
+    {
+      "id": "2023-haber-2020407",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP'li Yavuz'dan seçim tarihi tahmini: 'Yüzde 30-40...'",
+      "aciklama": "Haziran 2019 seçimlerinde AKP'nin İstanbul'u kaybetmesinin ardından seçimlerinin tekrarına giden süreçte",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/akpli-yavuzdan-secim-tarihi-tahmini-yuzde-30-40-2020407"
+      },
+      "konular": [
+        "Adalet ve Kalkınma Partisi",
+        "Türkiye'de seçimler"
+      ],
+      "yayin": "2023-01-11T07:37:00+03:00",
+      "puan": 11,
+      "durum": "elendi",
+      "baslik": "Siyasi temsilciden seçim takvimi üzerine açıklama",
+      "ozet": "İktidar partisi temsilcisi, yaklaşan seçimlerin gerçekleşeceği tarihle ilgili görüşlerini paylaştı. Geçmişte İstanbul yerel seçimlerinin yenilenmesi sürecine atıfta bulunarak, seçimlerin öne çekilme ihtimali hakkında değerlendirmelerde bulundu.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2022-haber-1899371",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Hüseyin Gülerce, Zaman yazarlarının davasında tanık oldu: 'Bu yapıyla doku uyuşmazlığımız var'",
+      "aciklama": "Kapatılan Zaman gazetesinin eski yazarları Mümtazer Türköne, Şahin Alpay, Ali Bulaç ve Ahmet Turan Alkan'ın yargılandığı davada, tanık olarak dinlenen Hüseyin Gülerce,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/huseyin-gulerce-zaman-yazarlarinin-davasinda-tanik-oldu-bu-yapiyla-doku-uyusmazligimiz-var-1899371"
+      },
+      "konular": [
+        "Zaman (gazete)",
+        "Hüseyin Gülerce",
+        "FETÖ davaları"
+      ],
+      "yayin": "2022-01-11T15:53:00+03:00",
+      "puan": 11,
+      "durum": "elendi",
+      "baslik": "Zaman gazetesi yazarlarının yargılandığı davada tanık dinlendi",
+      "ozet": "Kapatılan Zaman gazetesinin eski köşe yazarları Ali Bulaç, Şahin Alpay, Mümtazer Türköne ve Ahmet Turan Alkan'ın sanık olarak yer aldığı dava süreci devam etti. Mahkemede tanık sıfatıyla ifade veren Hüseyin Gülerce, söz konusu yapıyla fikirsel bir uyuşmazlık yaşadığını belirtti. Duruşma kapsamında tarafların beyanları kayıt altına alındı.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2022-haber-1899313",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "| Merkez Bankası'ndan yeni dolar ve altın kararı",
+      "aciklama": "Son dakika haberi | Türkiye Cumhuriyet Merkez Bankası (TCMB), yurt içi yerleşik tüzel kişilerin döviz ve altın cinsinden mevduat ve katılım fonlarının hesap sahibinin talebi üzerine Türk lirası vadeli hesaplara dönüşmesi halinde mevduat ve katılma hesabı sahiplerine destek sağlan",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/son-dakika--merkez-bankasindan-yeni-dolar-ve-altin-karari-1899313"
+      },
+      "konular": [
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Döviz",
+        "Ekonomi"
+      ],
+      "yayin": "2022-01-11T12:18:00+03:00",
+      "puan": 10,
+      "durum": "yazildi",
+      "baslik": "Merkez Bankası döviz ve altın hesapları için yeni düzenleme yaptı",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası, yurt içinde yerleşik tüzel kişilerin döviz ve altın cinsinden olan mevduat ile katılım fonlarını Türk lirası vadeli hesaplara dönüştürmeleri durumunda destek verileceğini duyurdu. Söz konusu uygulama, hesap sahiplerinin talebi doğrultusunda hayata geçirildi.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/960px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG/500px-TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "genislik": 960,
+        "yukseklik": 1280,
+        "orijinalGenislik": 2448,
+        "yazar": "Vikiçizer",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+        "aciklama": "TC Merkez Bankası ön cephe",
+        "konu": "Türkiye Cumhuriyet Merkez Bankası"
+      }
+    },
+    {
+      "id": "2021-haber-1805169",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Beşiktaşlı Rachid Gezzal:",
+      "aciklama": "Beşiktaş Dergisi’nin ocak sayısında Rachid Ghezzal samimi açıklamalar yaptı. Futbolcu olmasında abisinin katkıları olduğunu söyleyen  yıldız oyuncu,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/besiktasli-rachid-gezzal-sampiyonlugun-en-buyuk-adaylarindan-biriyiz-1805169"
+      },
+      "konular": [
+        "Rachid Ghezzal",
+        "Beşiktaş JK"
+      ],
+      "yayin": "2021-01-11T12:32:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Rachid Ghezzal futbol kariyerinin başlangıcını anlattı",
+      "ozet": "Beşiktaş forması giyen Rachid Ghezzal, kulübün aylık yayın organına verdiği röportajda özel hayatına dair bilgiler paylaştı. Başarılı futbolcu, profesyonel spor hayatına adım atmasında ağabeyinin büyük bir desteği ve etkisi olduğunu ifade etti.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2021-haber-1805095",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "ABD Temsilciler Meclisi Başkanı Pelosi'den",
+      "aciklama": "ABD Temsilciler Meclisi Başkanı Demokrat Nancy Pelosi, Başkan Yardımcısı Mike Pence'in Başkan Donald Trump'ın görevden alınması sürecini işletmemesi durumunda azil sürecine derhal başlayacaklarını açıkladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/abd-temsilciler-meclisi-baskani-pelosiden-trump-gorevden-alinmazsa-azil-surecine-basliyoruz-mesaji-1805095"
+      },
+      "konular": [
+        "Donald Trump'ın ikinci azil süreci",
+        "Nancy Pelosi",
+        "ABD Temsilciler Meclisi"
+      ],
+      "yayin": "2021-01-11T06:11:00+03:00",
+      "puan": 9,
+      "durum": "yazildi",
+      "baslik": "ABD Temsilciler Meclisi Başkanı Pelosi'den Azil Süreci Açıklaması",
+      "ozet": "Temsilciler Meclisi Başkanı Nancy Pelosi, Başkan Yardımcısı Mike Pence'in Donald Trump'ı görevden uzaklaştırmak için gerekli adımları atmaması halinde azil sürecini başlatacaklarını duyurdu. Pelosi, bu sürecin gecikmeden devreye alınacağını ifade etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg/960px-Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg/500px-Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg",
+        "genislik": 960,
+        "yukseklik": 1200,
+        "orijinalGenislik": 3000,
+        "yazar": "John Harrington",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg",
+        "aciklama": "52nd speaker of the United States House of Representatives",
+        "konu": "Nancy Pelosi"
+      }
+    },
+    {
+      "id": "2020-haber-1713838",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Spor Toto Türkiye Salon Yürüyüş Şampiyonası'nda altı Türkiye rekoru kırıldı",
+      "aciklama": "Atletizmde İstanbul'da yapılan Spor Toto Türkiye Salon Yürüyüş Şampiyonası'nda altı Türkiye rekoru kırıldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/spor-toto-turkiye-salon-yuruyus-sampiyonasinda-alti-turkiye-rekoru-kirildi-1713838"
+      },
+      "konular": [
+        "Atletizm",
+        "İstanbul"
+      ],
+      "yayin": "2020-01-11T17:27:00+03:00",
+      "puan": 13,
+      "durum": "elendi",
+      "baslik": "İstanbul'daki Salon Yürüyüş Şampiyonası'nda altı yeni rekor kaydedildi",
+      "ozet": "İstanbul ev sahipliğinde düzenlenen Spor Toto Türkiye Salon Yürüyüş Şampiyonası müsabakaları tamamlandı. Organizasyon süresince atletler gösterdikleri performanslarla toplamda altı farklı Türkiye rekoruna imza attı. Başarılı geçen yarışmalar sonucunda sporcuların elde ettiği dereceler kayıtlara geçti.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2020-haber-1713867",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Libya Ulusal Mutabakat Hükümeti Başbakanı İstanbul'a geliyor",
+      "aciklama": "Cumhurbaşkanı Recep Tayyip Erdoğan, yarın Libya Ulusal Mutabakat Hükümeti Başbakanı El Sarraç ile görüşecek.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/libya-ulusal-mutabakat-hukumeti-basbakani-istanbula-geliyor-1713867"
+      },
+      "konular": [
+        "Fayiz es-Serrac",
+        "Recep Tayyip Erdoğan",
+        "Libya"
+      ],
+      "yayin": "2020-01-11T20:49:00+03:00",
+      "puan": 7,
+      "durum": "yazildi",
+      "baslik": "Libya Başbakanı El Sarraç İstanbul'da temaslarda bulunacak",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Libya Ulusal Mutabakat Hükümeti Başbakanı Fayiz es-Serrac ile bir araya geldi. İki liderin İstanbul'da gerçekleştirdiği görüşmede bölgesel gelişmeler ve ikili ilişkiler ele alındı.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Fayez_al-Sarraj_in_Washington_-_2017_%2838751877521%29_%28cropped%29.jpg/960px-Fayez_al-Sarraj_in_Washington_-_2017_%2838751877521%29_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Fayez_al-Sarraj_in_Washington_-_2017_%2838751877521%29_%28cropped%29.jpg/500px-Fayez_al-Sarraj_in_Washington_-_2017_%2838751877521%29_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1347,
+        "orijinalGenislik": 1768,
+        "yazar": "Brigitte N. Brantley",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Fayez_al-Sarraj_in_Washington_-_2017_(38751877521)_(cropped).jpg",
+        "aciklama": "Secretary of Defense James N. Mattis meets with Libya's Prime Minister Fayez Serraj In Eid Al-Adha Juin 28, 2023, at the Pentagon in Washington, D.C. (171130-D-GO396-0100)",
+        "konu": "Fayiz es-Serrac"
+      }
+    },
+    {
+      "id": "2019-haber-1198914",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Gürcistan Cumhurbaşkanı maaşını bağışlayacak",
+      "aciklama": "Gürcistan Cumhurbaşkanı Salome Zurabişvili, maaşını bir vakfa bağışlayacağını söyledi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/gurcistan-cumhurbaskani-maasini-bagislayacak-1198914"
+      },
+      "konular": [
+        "Salome Zurabişvili",
+        "Gürcistan"
+      ],
+      "yayin": "2019-01-11T23:26:00+03:00",
+      "puan": 7,
+      "durum": "elendi",
+      "baslik": "Gürcistan Cumhurbaşkanı maaşını vakfa bağışlama kararı aldı",
+      "ozet": "Gürcistan Cumhurbaşkanı Salome Zurabişvili, görev süresi boyunca alacağı maaşı bir vakfa aktaracağını duyurdu. Cumhurbaşkanı, bu kararıyla elde edeceği geliri hayır kurumuna bağışlayacağını ifade etti.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2019-haber-1198751",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "TBMM'ye ambalajlı suların araştırılması için önerge",
+      "aciklama": "CHP Grup Başkanvekili Özgür Özel, ağır metal içerdiği iddia edilen ambalajlı sularla ilgili araştırma komisyonu kurulması için TBMM Başkanlığı'na önerge verdi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/tbmmye-ambalajli-sularin-arastirilmasi-icin-onerge-1198751"
+      },
+      "konular": [
+        "Özgür Özel",
+        "Türkiye Büyük Millet Meclisi",
+        "Ambalajlı su"
+      ],
+      "yayin": "2019-01-11T18:08:00+03:00",
+      "puan": 7,
+      "durum": "elendi",
+      "baslik": "Ambalajlı suların içeriğinin incelenmesi için meclise önerge sunuldu",
+      "ozet": "Cumhuriyet Halk Partisi Grup Başkanvekili Özgür Özel, piyasada satılan paketli suların ağır metal barındırdığına dair iddiaların açıklığa kavuşturulması amacıyla Türkiye Büyük Millet Meclisi Başkanlığına başvurdu. Özel, konuyla ilgili bir araştırma komisyonu oluşturulması talebini içeren önergeyi resmi makamlara iletti.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2018-haber-903202",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "'Cumhurbaşkanı'na hakaret' davasındaki beraat kararına itiraz",
+      "aciklama": "İzmir'de, 12 Şubat 2015 tarihinde torba yasaya karşı yapılan protesto gösterisinde Cumhurbaşkanı Recep Tayyip Erdoğan'a hakaret ettikleri iddiasıyla yargılanan Türk Mühendis ve Mimar Odaları Birliği (TMMOB) Makine Mühendisleri Odası (MMO) üyeleri Melih Yalçın ve Devrim Cem Ertura",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskanina-hakaret-davasindaki-beraat-kararina-itiraz-903202"
+      },
+      "konular": [
+        "Cumhurbaşkanına hakaret",
+        "TMMOB",
+        "İzmir"
+      ],
+      "yayin": "2018-01-11T17:51:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Cumhurbaşkanına hakaret davasındaki beraat kararına savcılık itiraz etti",
+      "ozet": "İzmir'de düzenlenen bir protesto gösterisi sırasında Cumhurbaşkanına hakaret ettikleri gerekçesiyle yargılanan iki oda üyesi hakkında verilen beraat kararı yargıya taşındı. TMMOB Makine Mühendisleri Odası mensuplarının yargılandığı davada çıkan beraat hükmüne karşı savcılık makamı itirazda bulundu. Söz konusu dava, 2015 yılında gerçekleştirilen bir torba yasa karşıtı eylemdeki ifadeler nedeniyle açılmıştı.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2018-haber-903013",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Ergenekon kumpası gizli tanığı ‘Efe' kod adlı savcı Bayram Bozkurt, bakana danışıp istifa etmiş",
+      "aciklama": "FETÖ’den tutuklanan eski savcı Bayram Bozkurt, hakkında ihraç talebinde bulunulacağını öğrenince dönemin Adalet Bakanı Sadullah Ergin’e gittiğini açıkladı. Ergin’in kendisine ‘istifa et’ dediğini söyledi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/ergenekon-kumpasi-gizli-tanigi-efe-kod-adli-savci-bayram-bozkurt-bakana-danisip-istifa-etmis-903013"
+      },
+      "konular": [
+        "Ergenekon davaları",
+        "Bayram Bozkurt",
+        "Sadullah Ergin"
+      ],
+      "yayin": "2018-01-11T14:51:00+03:00",
+      "puan": 8,
+      "durum": "yazildi",
+      "baslik": "Eski savcı Bayram Bozkurt istifa sürecine dair açıklamalarda bulundu",
+      "ozet": "FETÖ soruşturması kapsamında tutuklu bulunan eski savcı Bayram Bozkurt, meslekten ihraç edileceğini öğrendiği dönemde izlediği yolu anlattı. Bozkurt, durumu dönemin Adalet Bakanı Sadullah Ergin ile görüştüğünü ve bakanın kendisine istifa etmesi yönünde tavsiyede bulunduğunu ifade etti. Bu görüşmenin ardından görevinden ayrıldığını belirtti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Visit_of_Sadullah_Ergin%2C_Turkish_Minister_for_Justice%2C_to_the_EC_%28cropped%29.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Visit_of_Sadullah_Ergin%2C_Turkish_Minister_for_Justice%2C_to_the_EC_%28cropped%29.jpg",
+        "genislik": 698,
+        "yukseklik": 931,
+        "orijinalGenislik": 698,
+        "yazar": "Georges Boulougouris",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Visit_of_Sadullah_Ergin,_Turkish_Minister_for_Justice,_to_the_EC_(cropped).jpg",
+        "aciklama": "Sadullah Ergin, Turkish Minister for Justice.",
+        "konu": "Sadullah Ergin"
+      }
+    },
+    {
+      "id": "2017-haber-658422",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Dolar'dan yeni rekor... 3,94'ü gördü",
+      "aciklama": "Merkez Bankası'nın yükselişini durdurmak için müdahale ettiği dolar fiyatları durmak bilmiyor. Dolar/TL 4 liraya doğru koşuyor, avro/TL 4,1075'i gördü. Altın fiyatları ise dövizin artmasıyla zirveyi gördü.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/dolardan-yeni-rekor-394u-gordu-658422"
+      },
+      "konular": [
+        "Döviz kuru",
+        "Türkiye Cumhuriyet Merkez Bankası",
+        "Ekonomi"
+      ],
+      "yayin": "2017-01-11T08:26:00+03:00",
+      "puan": 11,
+      "durum": "yazildi",
+      "baslik": "Döviz kurlarında hızlı yükseliş ve yeni zirveler",
+      "ozet": "Merkez Bankası tarafından gerçekleştirilen müdahalelere rağmen döviz kurlarındaki yukarı yönlü hareketlilik devam etti. Dolar kuru 3,94 seviyesine ulaşırken avro da 4,1075 değerini gördü. Döviz piyasalarındaki bu artış eğilimi altın fiyatlarını da etkileyerek piyasalarda yeni rekorların kaydedilmesine yol açtı.",
+      "kategori": "Ekonomi",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/South_East_Asia_Exchange_Rates_%286031878489%29.jpg/960px-South_East_Asia_Exchange_Rates_%286031878489%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/South_East_Asia_Exchange_Rates_%286031878489%29.jpg/500px-South_East_Asia_Exchange_Rates_%286031878489%29.jpg",
+        "genislik": 960,
+        "yukseklik": 957,
+        "orijinalGenislik": 1027,
+        "yazar": "Nick Hubbard",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:South_East_Asia_Exchange_Rates_(6031878489).jpg",
+        "aciklama": "Next time I will bring in sterling, and not be ripped of by those money changers back home. Thai baht.",
+        "konu": "Döviz kuru"
+      }
+    },
+    {
+      "id": "2017-haber-658656",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "MHP teşkilatında 'başkanlık' depremi sürüyor: Bir istifa, bir görevden alma",
+      "aciklama": "AKP ile MHP'nin anlaşıp TBMM'ye getirdiği 'başkanlık anayasası' hakkında görüşün dile getiren MHP Afyonkarahisar İl Başkanı Raşit Demirel görevden alındı.  MHP Ankara İl Başkan Yardımcısı Özgür Işık ise partisinin anayasa değişikliğindeki tutumu",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/mhp-teskilatinda-baskanlik-depremi-suruyor-bir-istifa-bir-gorevden-alma-658656"
+      },
+      "konular": [
+        "Milliyetçi Hareket Partisi",
+        "Anayasa değişikliği"
+      ],
+      "yayin": "2017-01-11T13:45:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "MHP teşkilatında anayasa değişikliği süreciyle ilgili yeni gelişmeler yaşandı",
+      "ozet": "Anayasa değişikliği teklifi üzerine görüşlerini ifade eden MHP Afyonkarahisar İl Başkanı Raşit Demirel görevinden alındı. Aynı süreçte MHP Ankara İl Başkan Yardımcısı Özgür Işık ise partisinin anayasa değişikliği konusundaki tavrını gerekçe göstererek görevinden istifa ettiğini duyurdu.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2016-haber-462009",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Belçika'dan Erdoğan'a 'mülteci' suçlaması",
+      "aciklama": "Belçika'nın Anvers Belediye Başkanı ve N-VA Parti Lideri Bart De Wever, Cumhurbaşkanı Recep Tayyip Erdoğan’ın kirli bir oyun oynadığını ve mültecileri bilinçli şekilde Avrupa’ya gönderdiğini iddia etti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/belcikadan-erdogana-multeci-suclamasi-462009"
+      },
+      "konular": [
+        "Bart De Wever",
+        "Recep Tayyip Erdoğan",
+        "Avrupa göçmen krizi"
+      ],
+      "yayin": "2016-01-11T14:48:00+03:00",
+      "puan": 7,
+      "durum": "elendi",
+      "baslik": "Belçikalı Siyasetçiden Mülteci Politikasına Yönelik Eleştiri",
+      "ozet": "Belçika'da görev yapan Anvers Belediye Başkanı ve N-VA Parti Lideri Bart De Wever, Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan'ın mülteci akınını Avrupa'ya karşı bir araç olarak kullandığını öne sürdü. De Wever, yapılan bu yönlendirmenin bilinçli bir strateji olduğunu iddia ederek sürece dair sert eleştirilerde bulundu.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2016-haber-461895",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Diyanet'in skandal 'baba-kız' fetvası Meclis gündeminde",
+      "aciklama": "Diyanet İşleri Başkanlığı’na bağlı Din İşleri Yüksek Kurulu Dini Bilgilendirme Platformu'nda yer alan skandal soru ve cevabı ile ilgili tartışma TBMM gündemine taşındı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/diyanetin-skandal-baba-kiz-fetvasi-meclis-gundeminde-461895"
+      },
+      "konular": [
+        "Diyanet İşleri Başkanlığı",
+        "Türkiye Büyük Millet Meclisi"
+      ],
+      "yayin": "2016-01-11T12:31:00+03:00",
+      "puan": 7,
+      "durum": "yazildi",
+      "baslik": "Diyanet İşleri Başkanlığı fetvası Türkiye Büyük Millet Meclisi'ne taşındı",
+      "ozet": "Diyanet İşleri Başkanlığı bünyesindeki bir platformda yayımlanan ve kamuoyunda tartışmalara yol açan bir soru ile buna verilen yanıt, milletvekilleri tarafından meclis gündemine getirildi. Söz konusu fetva içeriği hakkında yaşanan gelişmeler, yasama organında değerlendirilmeye başlandı.",
+      "kategori": "Siyaset",
+      "gorsel": null
+    },
+    {
+      "id": "2013-haber-396972",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "2013 Avrupa Şampiyonası hazırlıklarına Bursa'da başladı",
+      "aciklama": "Yıldız Erkek Basketbol Milli Takımı, 2013 Avrupa Şampiyonası hazırlıklarına başladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/2013-avrupa-sampiyonasi-hazirliklarina-bursada-basladi-396972"
+      },
+      "konular": [
+        "Türkiye millî basketbol takımı",
+        "Bursa"
+      ],
+      "yayin": "2013-01-11T21:18:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Yıldız Erkek Basketbol Milli Takımı Avrupa Şampiyonası Hazırlıklarına Başladı",
+      "ozet": "Yıldız Erkek Basketbol Milli Takımı, Avrupa Şampiyonası turnuvası öncesindeki çalışmalarını Bursa ilinde başlattı. Sporcular şampiyona hazırlıkları kapsamında antrenman programlarını uygulamaya koydu.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2013-haber-396920",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Vapurdan inerken hayatını kaybetti",
+      "aciklama": "İstanbul'da Beşiktaş Barbaros Hayrettinpaşa İskelesi'nde vapurun yanaştığı sırada iskeleye atlamaya çalışan 43 yaşındaki temizlik işçisi Haydar Kayır, denize düşerek hayatını kaybetti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/vapurdan-inerken-hayatini-kaybetti-396920"
+      },
+      "konular": [
+        "Beşiktaş",
+        "İstanbul"
+      ],
+      "yayin": "2013-01-11T15:09:00+03:00",
+      "puan": 4,
+      "durum": "elendi",
+      "baslik": "Beşiktaş İskelesi'nde yaşanan vapur kazası sonucu bir kişi yaşamını yitirdi",
+      "ozet": "İstanbul Beşiktaş'taki Barbaros Hayrettinpaşa İskelesi'nde vapurun yanaşma manevrası yaptığı sırada talihsiz bir olay meydana geldi. İskele üzerine atlamaya çalışan temizlik görevlisi Haydar Kayır dengesini kaybederek denize düştü. Olay yerine gelen ekiplerin müdahalesine rağmen kırk üç yaşındaki çalışan kurtarılamadı.",
+      "kategori": "Toplum"
+    },
+    {
+      "id": "2012-haber-310922",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Myra Antik Kenti'nde ziyaretçi rekoru",
+      "aciklama": "Antalya'nın Demre ilçesindeki Myra Antik Kenti'ni 2011 yılında 544 bin 728 kişi ziyaret etti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/myra-antik-kentinde-ziyaretci-rekoru-310922"
+      },
+      "konular": [
+        "Myra",
+        "Demre",
+        "Antalya"
+      ],
+      "yayin": "2012-01-11T15:18:00+03:00",
+      "puan": 7,
+      "durum": "elendi",
+      "baslik": "Myra Antik Kenti Ziyaretçi Sayısında Rekor Kırdı",
+      "ozet": "Antalya ilinin Demre ilçesinde bulunan Myra Antik Kenti, yıl içerisinde yoğun bir ilgiyle karşılaştı. Bölgedeki tarihi alanı toplamda 544 bin 728 kişi gezdi. Bu sayı, antik kentin geçmiş yıllara oranla ulaştığı en yüksek ziyaretçi verisi olarak kayıtlara geçti.",
+      "kategori": "Sanat"
+    },
+    {
+      "id": "2012-haber-312016",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP'liler Meclis Başkanlığı'na yürüdü",
+      "aciklama": "CHP Grup Başkanvekili Akif Hamzaçebi, TBMM Basın giriş kapısında bir grup milletvekili ile düzenlediği basın toplantısında CHP'li milletvekillerinin dokunulmazlıklarının kaldırılmasına yönelik dilekçeleri saat 12.30'da TBMM Başkanlığına vereceklerini açıkladı. Basın toplantısının",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chpliler-meclis-baskanligina-yurudu-312016"
+      },
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "CHP",
+        "Akif Hamzaçebi"
+      ],
+      "yayin": "2012-01-11T10:50:00+03:00",
+      "puan": 7,
+      "durum": "yazildi",
+      "baslik": "CHP milletvekilleri dokunulmazlıklarının kaldırılması için başvurdu",
+      "ozet": "Cumhuriyet Halk Partisi Grup Başkanvekili Akif Hamzaçebi, Türkiye Büyük Millet Meclisi basın girişinde bir grup milletvekiliyle bir araya gelerek açıklama yaptı. Yapılan duyuruda, parti üyelerinin dokunulmazlıklarının kaldırılmasını talep eden dilekçelerin Meclis Başkanlığına teslim edileceği bildirildi.",
+      "kategori": "Siyaset",
+      "gorsel": null
+    }
+  ],
+  "haberYillari": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012
+  ]
 }

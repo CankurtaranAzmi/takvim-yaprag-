@@ -3608,7 +3608,7 @@
     "url": "https://tr.wikipedia.org/wiki/26_Aral%C4%B1k",
     "revid": 38886027
   },
-  "guncelleme": "2026-12-31T14:00:31.741Z",
+  "guncelleme": "2027-01-01T14:40:33.020Z",
   "haberler": [
     {
       "id": "2025-haber-2464646",
@@ -4041,41 +4041,10 @@
       "yayin": "2012-12-26T15:02:00+03:00",
       "puan": 6,
       "durum": "haber"
-    },
-    {
-      "id": "2011-haber-308182",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Deprem Sigortası'nda metrekare bedeline zam",
-      "aciklama": "Zorunlu Deprem Sigortası'nda sigorta bedeli hesabına esas metrekare bedelleri, çelik, betonarme, karkas yapılarda 640 TL, yığma kagir yapılarda 460 TL, diğer yapılarda ise 240 TL olarak belirlendi.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/deprem-sigortasinda-metrekare-bedeline-zam-308182"
-      },
-      "konular": [],
-      "yayin": "2011-12-26T09:13:00+03:00",
-      "puan": 10,
-      "durum": "haber"
-    },
-    {
-      "id": "2011-haber-308246",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Cumhurbaşkanlığı Kültür, Sanat Büyük Ödülleri sahiplerini buldu",
-      "aciklama": "Cumhurbaşkanlığı tarafından verilen Kültür, Sanat Büyük Ödülleri sahiplerini buldu. Çankaya Köşkü'nde düzenlenen törene edebiyat dalında ödüle layık görülen ve ilk defa bir ödül kabul eden şair Sezai Karakoç katılmazken, ödül alan sanatçıların heyecanı duygusal anların yaşanmasın",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/cumhurbaskanligi-kultur-sanat-buyuk-odulleri-sahiplerini-buldu-308246"
-      },
-      "konular": [],
-      "yayin": "2011-12-26T12:53:00+03:00",
-      "puan": 7,
-      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -4089,7 +4058,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }

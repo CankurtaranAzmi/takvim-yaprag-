@@ -871,8 +871,24 @@
     "url": "https://tr.wikipedia.org/wiki/29_Aral%C4%B1k",
     "revid": 38907667
   },
-  "guncelleme": "2026-12-31T14:00:32.896Z",
+  "guncelleme": "2027-01-01T14:40:34.818Z",
   "haberler": [
+    {
+      "id": "2026-haber-2568753",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "BOTAŞ’ta Cumhurbaşkanı Kararı’na uyulmadan ödemeler yapılmış: Şanslı personel!",
+      "aciklama": "Boru Hatları ile Petrol Taşıma AŞ’de (BOTAŞ) personele Cumhurbaşkanı Kararı’nda belirtilen sınırların dışında ödeme yapıldığı belirlendi. Bunun dışında 333 personele “nöbet ücreti” adı altında ödeme de yapıldı. Ancak bu ödemeler Cumhurbaşkanı Kararı ile belirlenen limit hesapları",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/botas-ta-cumhurbaskani-karari-na-uyulmadan-odemeler-yapilmis-sansli-personel-2568753"
+      },
+      "konular": [],
+      "yayin": "2026-12-29T04:00:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
     {
       "id": "2025-haber-2465536",
       "yil": 2025,
@@ -1256,41 +1272,10 @@
       "yayin": "2012-12-29T21:19:00+03:00",
       "puan": 9,
       "durum": "haber"
-    },
-    {
-      "id": "2011-haber-309006",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Dolardan yeni rekor (29.12.2011)",
-      "aciklama": "İstanbul serbest piyasada dolar 1,9230 liraya çıktı.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/dolardan-yeni-rekor-309006"
-      },
-      "konular": [],
-      "yayin": "2011-12-29T17:17:00+03:00",
-      "puan": 8,
-      "durum": "haber"
-    },
-    {
-      "id": "2011-haber-309056",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "30 milyon dolarlık anlaşma tamam",
-      "aciklama": "ABD'nin, Ortadoğu'da kilit bir müttefikİ olan Suudi Arabistan'a 30 milyar dolar değerinde F-15 savaş uçakları satışına ilişkin anlaşmanın sonuçlandırıldığı bildirildi.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/30-milyon-dolarlik-anlasma-tamam-309056"
-      },
-      "konular": [],
-      "yayin": "2011-12-29T17:32:00+03:00",
-      "puan": 7,
-      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -1304,7 +1289,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }

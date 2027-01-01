@@ -1256,8 +1256,40 @@
     "url": "https://tr.wikipedia.org/wiki/27_Aral%C4%B1k",
     "revid": 36255212
   },
-  "guncelleme": "2026-12-31T14:00:32.113Z",
+  "guncelleme": "2027-01-01T14:40:33.721Z",
   "haberler": [
+    {
+      "id": "2026-haber-2568368",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP döneminde seçim vaatlerine dönüşen asgari ücret, milyonların geçimine yetmiyor: Asgari ‘sandık’ ücreti",
+      "aciklama": "AKP iktidarında seçim dönemlerinde yapılan yüksek zamlar, asgari ücretlinin geçim sorununu çözmedi. 2027 için 36 bin 521 liraya çıkarılan net asgari ücret, TÜRK-İŞ'in kasım ayı araştırmasına göre 39 bin 508 lira olan açlık sınırının altında kaldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/akp-doneminde-secim-vaatlerine-donusen-asgari-ucret-milyonlarin-gecimine-yetmiyor-asgari-sandik-ucreti-2568368"
+      },
+      "konular": [],
+      "yayin": "2026-12-27T04:00:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
+    {
+      "id": "2026-haber-2568494",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Tribünlerde olaylar çıkmıştı: Galatasaray - Fenerbahçe finaline erteleme kararı!",
+      "aciklama": "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasında oynanan Halkbank Kadınlar Türkiye Kupası finalinde hakemler soyunma odasına gitti. Dev derbide tribünde yaşanan olaylar nedeniyle hakemler üçüncü çeyrekte bir kez daha soyunma odasına gitti. Çıkan olayların ardından Türk",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-olaylar-cikmisti-galatasaray-fenerbahce-finaline-erteleme-karari-2568494"
+      },
+      "konular": [],
+      "yayin": "2026-12-27T18:53:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
     {
       "id": "2025-haber-2464908",
       "yil": 2025,
@@ -1689,41 +1721,10 @@
       "yayin": "2012-12-27T12:43:00+03:00",
       "puan": 9,
       "durum": "haber"
-    },
-    {
-      "id": "2011-haber-308578",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Komşuda erken seçim tarihi belli oldu",
-      "aciklama": "Yunanistan'da erken genel seçimlerin nisan ayı sonunda yapılacağı açıklandı.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/komsuda-erken-secim-tarihi-belli-oldu-308578"
-      },
-      "konular": [],
-      "yayin": "2011-12-27T21:59:00+03:00",
-      "puan": 8,
-      "durum": "haber"
-    },
-    {
-      "id": "2011-haber-308498",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "CHP'nin, Erdoğan hakkında açtığı 3 davaya red",
-      "aciklama": "Başbakan Recep Tayyip Erdoğan'ın, genel seçimler öncesindeki bazı miting konuşmalarında ''CHP'nin tüzel kişiliğine hakaret ettiği'' iddiasıyla açılan 3 ayrı tazminat davasının reddine karar verildi.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/chpnin-erdogan-hakkinda-actigi-3-davaya-red-308498"
-      },
-      "konular": [],
-      "yayin": "2011-12-27T17:32:00+03:00",
-      "puan": 7,
-      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -1737,7 +1738,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }
