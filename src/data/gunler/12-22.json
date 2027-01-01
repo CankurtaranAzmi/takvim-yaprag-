@@ -1141,8 +1141,40 @@
     "url": "https://tr.wikipedia.org/wiki/22_Aral%C4%B1k",
     "revid": 38867109
   },
-  "guncelleme": "2026-12-31T14:00:30.289Z",
+  "guncelleme": "2027-01-01T14:40:29.695Z",
   "haberler": [
+    {
+      "id": "2026-haber-2566990",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "2027 bütçesi TBMM Genel Kurulu’nda kabul edildi: İktidardan ‘enflasyon’ itirafı",
+      "aciklama": "2027 Bütçesi, TBMM Genel Kurulu’nda kabul edilirken, son gün iktidardan enflasyon itirafları geldi. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, “Programda yeterince mesafe kaydedemediğimiz en önemli alan enflasyon” dedi. AKP Grup Başkanvekili Özlem Zengin, “Ben de evin alışverişini k",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/2027-butcesi-tbmm-genel-kurulu-nda-kabul-edildi-iktidardan-enflasyon-itirafi-2566990"
+      },
+      "konular": [],
+      "yayin": "2026-12-22T04:00:00+03:00",
+      "puan": 17,
+      "durum": "haber"
+    },
+    {
+      "id": "2026-haber-2567307",
+      "yil": 2026,
+      "bolge": "dunya",
+      "tur": "haber",
+      "metin": "Tarihi belli oldu: ABD'li Bakan Hegseth Senato'ya ifade verecek",
+      "aciklama": "ABD'li Demokrat Senatör Jack Reed, ABD Savunma Bakanı Pete Hegseth'in 12 Ocak'ta Senato Silahlı Kuvvetler Komitesi'nde İran savaşıyla ilgili ifade vermesi için çağrıldığını duyurdu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/tarihi-belli-oldu-abd-li-bakan-hegseth-senato-ya-ifade-verecek-2567307"
+      },
+      "konular": [],
+      "yayin": "2026-12-22T23:10:00+03:00",
+      "puan": 12,
+      "durum": "haber"
+    },
     {
       "id": "2025-haber-2463710",
       "yil": 2025,
@@ -1558,41 +1590,10 @@
       "yayin": "2012-12-22T15:28:00+03:00",
       "puan": 7,
       "durum": "haber"
-    },
-    {
-      "id": "2011-haber-307368",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "New York borsası yükselişle açıldı (22.12.2011)",
-      "aciklama": "New York Borsası açılışta değer kazandı.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/new-york-borsasi-yukselisle-acildi-307368"
-      },
-      "konular": [],
-      "yayin": "2011-12-22T15:21:00+03:00",
-      "puan": 9,
-      "durum": "haber"
-    },
-    {
-      "id": "2011-haber-307328",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Çin'le Türkiye arasında",
-      "aciklama": "2012 yılını",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/cinle-turkiye-arasinda-bilisim-ipek-yolu-acildi-307328"
-      },
-      "konular": [],
-      "yayin": "2011-12-22T12:57:00+03:00",
-      "puan": 9,
-      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -1606,7 +1607,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }

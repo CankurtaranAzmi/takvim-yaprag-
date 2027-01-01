@@ -1177,8 +1177,40 @@
     "url": "https://tr.wikipedia.org/wiki/31_Aral%C4%B1k",
     "revid": 38918903
   },
-  "guncelleme": "2026-12-31T14:00:33.625Z",
+  "guncelleme": "2027-01-01T14:40:35.941Z",
   "haberler": [
+    {
+      "id": "2026-haber-2569562",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Eski metin yazarından AKP kulisi: 'Erdoğan bürokrasiden şikayetçi, kabine değişikliği gündemde!'",
+      "aciklama": "AKP'li Cumhurbaşkanı Erdoğan'ın eski metin yazarı Aydın Ünal, Erdoğan'ın MYK toplantısında bürokrasiden şikayetçi olduğunu söyledi. Cumhurbaşkanlığı Hükümet Sistemi 'ne geçiş ile AKP'nin siyasetten uzaklaştığı belirten Ünsal, kabinede değişiklik olabileceğini belirtti.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/eski-metin-yazarindan-akp-kulisi-erdogan-burokrasiden-sikayetci-kabine-degisikligi-gundemde-2569562"
+      },
+      "konular": [],
+      "yayin": "2026-12-31T14:12:00+03:00",
+      "puan": 10,
+      "durum": "haber"
+    },
+    {
+      "id": "2026-haber-2569693",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "2027 yılının MTV zammı belli oldu: Hangi araca ne kadar vergi ödenecek?",
+      "aciklama": "Motorlu Taşıtlar Vergisi tutarları yeniden değerleme oranı olan yüzde 27.83 oranında artırılırken otomobilden motosiklete, minibüsten kamyona kadar tüm taşıtlar için 2027 yılında uygulanacak vergi tarifeleri açıklandı. İşte ayrıntılar...",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/2027-yilinin-mtv-zammi-belli-oldu-hangi-araca-ne-kadar-vergi-odenecek-2569693"
+      },
+      "konular": [],
+      "yayin": "2026-12-31T21:43:00+03:00",
+      "puan": 9,
+      "durum": "haber"
+    },
     {
       "id": "2025-haber-2466124",
       "yil": 2025,
@@ -1190,17 +1222,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/2025-in-zam-sampiyonu-belli-oldu-hem-tarlada-hem-tezgahta-o-urun-zirvede-2466124"
       },
-      "konular": [
-        "Türkiye Ziraat Odaları Birliği",
-        "Şemsi Bayraktar",
-        "Tarım ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2025-12-31T17:47:00+03:00",
       "puan": 16,
-      "durum": "elendi",
-      "baslik": "Türkiye Ziraat Odaları Birliği 2025 yılı fiyat değişimlerini açıkladı",
-      "ozet": "Türkiye Ziraat Odaları Birliği Genel Başkanı Şemsi Bayraktar, yıl sonu itibarıyla tarım ürünlerinde yaşanan fiyat hareketliliğini değerlendirdi. Üretici ve market fiyatları arasındaki farkın altını çizen Bayraktar, bazı ürün gruplarında belirgin artışlar yaşanırken diğerlerinde düşüşler gözlemlendiğini ifade etti. Yapılan açıklamada, tarımsal ürünlerin tarladan tezgaha ulaşana kadar geçirdiği fiyat değişimleri detaylandırıldı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2466121",
@@ -1213,16 +1238,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/altin-dolar-ve-borsayi-geride-birakan-yatirim-araci-2025-in-sampiyonu-o-oldu-2466121"
       },
-      "konular": [
-        "Yatırım",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2025-12-31T17:40:00+03:00",
       "puan": 13,
-      "durum": "elendi",
-      "baslik": "2025 Yılında En Yüksek Reel Getiriyi Sağlayan Yatırım Aracı Belli Oldu",
-      "ozet": "Yatırımcılar yıl boyunca enflasyon verilerini göz önünde bulundurarak çeşitli finansal araçların performansını takip etti. Altın ve gümüş değer kazanarak piyasada öne çıkarken, borsa, döviz ve kripto para birimleri dalgalı bir grafik çizdi. Yılın sonunda yapılan değerlendirmeler, reel getiri oranlarının yatırımcıların tercihlerini doğrudan etkilediğini gösterdi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2284590",
@@ -1235,16 +1254,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/dis-ticaret-aciginda-kasimda-rekor-75-milyar-dolari-asti-2284590"
       },
-      "konular": [
-        "Dış ticaret açığı",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2024-12-31T10:26:00+03:00",
       "puan": 14,
-      "durum": "elendi",
-      "baslik": "Kasım ayında dış ticaret açığı rekor seviyeye ulaştı",
-      "ozet": "Kasım ayı verilerine göre dış ticaret açığı ciddi bir yükseliş kaydederek 7,5 milyar dolar sınırını geçti. İhracat ile ithalat arasındaki makasın açıldığı bu süreçte, enerji ve altın kalemleri dışındaki ticari faaliyetlerde de önemli değişimler gözlemlendi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2284664",
@@ -1257,17 +1270,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/kayseride-iyi-partili-meclis-uyeleri-istifa-edip-chpye-gecti-2284664"
       },
-      "konular": [
-        "Yeşilhisar",
-        "İYİ Parti",
-        "Cumhuriyet Halk Partisi"
-      ],
+      "konular": [],
       "yayin": "2024-12-31T12:20:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Yeşilhisar Belediye Meclis Üyeleri Parti Değiştirdi",
-      "ozet": "Kayseri ilinin Yeşilhisar ilçesinde görev yapan belediye meclis üyeleri Mustafa Balak ve Teyfik Tiryaki, üyesi oldukları İYİ Parti'den ayrılma kararı aldı. İstifa işlemlerini tamamlayan meclis üyeleri, siyasi yaşamlarına Cumhuriyet Halk Partisi çatısı altında devam edeceklerini duyurdu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2157762",
@@ -1280,16 +1286,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/tip-yerel-secim-kararini-verdi-13-ilde-kendi-logosuyla-giriyor-2157762"
       },
-      "konular": [
-        "Türkiye İşçi Partisi",
-        "2024 Türkiye yerel seçimleri"
-      ],
+      "konular": [],
       "yayin": "2023-12-31T13:06:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Türkiye İşçi Partisi yerel seçim stratejisini belirledi",
-      "ozet": "Türkiye İşçi Partisi, yaklaşan yerel seçimlerde 13 farklı ilde kendi parti amblemi ve adaylarıyla yarışacağını duyurdu. Parti yönetimi, İstanbul ve Ankara seçim bölgelerindeki adaylık süreçlerini ise yeniden değerlendirmeye alacağını açıkladı.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2157849",
@@ -1302,30 +1302,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/bafta-odullu-gazeteci-john-pilger-84-yasinda-hayatini-kaybetti-2157849"
       },
-      "konular": [
-        "John Pilger",
-        "Gazetecilik",
-        "Belgesel"
-      ],
+      "konular": [],
       "yayin": "2023-12-31T17:51:00+03:00",
       "puan": 8,
-      "durum": "yazildi",
-      "baslik": "Gazeteci ve belgesel yapımcısı John Pilger yaşamını yitirdi",
-      "ozet": "Emmy ve BAFTA gibi prestijli ödüllerin sahibi olan deneyimli gazeteci ve belgeselci John Pilger, seksen dört yaşında hayata gözlerini yumdu. Kariyeri boyunca hazırladığı başarılı belgesel çalışmalarıyla tanınan Pilger, dünya genelinde birçok önemli ödüle layık görülmüştü.",
-      "kategori": "Sanat",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/John_Pilger_in_August_2011.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/John_Pilger_in_August_2011.jpg",
-        "genislik": 866,
-        "yukseklik": 983,
-        "orijinalGenislik": 866,
-        "yazar": "SCU Media Students",
-        "lisans": "CC BY 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:John_Pilger_in_August_2011.jpg",
-        "aciklama": "John Pilger",
-        "konu": "John Pilger"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2017175",
@@ -1338,18 +1318,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/spor/trabzonspor-2022de-sampiyonluk-hasretini-sonlandirdi-2017175"
       },
-      "konular": [
-        "Trabzonspor",
-        "Süper Lig",
-        "Türkiye Süper Kupası"
-      ],
+      "konular": [],
       "yayin": "2022-12-31T11:23:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Trabzonspor uzun süren şampiyonluk bekleyişini noktaladı",
-      "ozet": "Trabzonspor, otuz yedi sezonluk aranın ardından lig şampiyonluğuna ulaşarak taraftarlarının bekleyişini sona erdirdi. Bordo mavili ekip, başarılı geçen yılı Süper Kupa zaferiyle taçlandırarak müzesine bir kupa daha ekledi.",
-      "kategori": "Spor",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2022-haber-2017176",
@@ -1362,17 +1334,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/bu-hafta-yatirim-araclari-performansi-borsa-altin-ve-dolar-kazandirdi-2017176"
       },
-      "konular": [
-        "Borsa İstanbul",
-        "BIST 100",
-        "Yatırım"
-      ],
+      "konular": [],
       "yayin": "2022-12-31T11:24:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Haftalık piyasa verilerinde yatırım araçları değer kazandı",
-      "ozet": "Yatırım piyasalarında hareketli bir hafta geride kaldı. Borsa İstanbul bünyesindeki BIST 100 endeksi haftalık bazda yüzde 1 oranında artış gösterdi. Aynı dönem içerisinde altın ve dolar da yatırımcısına kazanç sağlayan araçlar arasında yer aldı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1896868",
@@ -1385,17 +1350,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika--akaryakitta-rekor-zam-pompa-fiyatina-yansiyacak-1896868"
       },
-      "konular": [
-        "Akaryakıt",
-        "EPGİS",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2021-12-31T20:06:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Akaryakıt ürünlerinde fiyat artışı gerçekleşti",
-      "ozet": "Enerji Petrol Gaz İkmal İstasyonları İşveren Sendikası tarafından yapılan açıklamaya göre akaryakıt fiyatlarında düzenlemeye gidildi. Bu kapsamda motorin, benzin ve LPG gruplarında gece yarısından itibaren geçerli olacak şekilde fiyat artışları uygulandı. Söz konusu zamlar doğrudan pompa fiyatlarına yansıtıldı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1896827",
@@ -1408,17 +1366,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika--besinci-doz-koronavirus-asisi-icin-randevular-acildi-1896827"
       },
-      "konular": [
-        "COVID-19 aşıları",
-        "Sağlık Bakanlığı"
-      ],
+      "konular": [],
       "yayin": "2021-12-31T16:28:00+03:00",
       "puan": 10,
-      "durum": "yazildi",
-      "baslik": "Beşinci doz koronavirüs aşı randevuları erişime açıldı",
-      "ozet": "Daha önce iki doz Sinovac ve iki doz BioNTech aşısı olan bireyler için beşinci doz aşı uygulaması başlatıldı. Bu düzenleme öncelikli olarak sağlık personellerini kapsadı. Ayrıca Omicron varyantının küresel çapta yayılım göstermesi nedeniyle hatırlatma dozu için gerekli olan bekleme süresi altı aydan üç aya indirildi.",
-      "kategori": "Toplum",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1802636",
@@ -1431,29 +1382,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bitcoin-29-bin-dolarin-uzerine-cikarak-2020nin-son-gununde-de-rekor-tazeledi-1802636"
       },
-      "konular": [
-        "Bitcoin",
-        "Kripto para"
-      ],
+      "konular": [],
       "yayin": "2020-12-31T09:19:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Bitcoin yılın son gününde değerini artırarak yeni bir zirveye ulaştı",
-      "ozet": "Dijital para birimi Bitcoin, yılın son gününde yükseliş eğilimini koruyarak 29 bin dolar sınırını geçti. Aralık ayı içerisinde yüzde 50 oranında değer kazanan kripto para, yıl genelinde ise yatırımcısına yüzde 300 civarında bir getiri sağladı.",
-      "kategori": "Ekonomi",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/960px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/500px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
-        "genislik": 960,
-        "yukseklik": 960,
-        "orijinalGenislik": 2448,
-        "yazar": "Alexandr Gromov",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg",
-        "aciklama": "Подготовка к отправке заказа: mining kit на основе чипа Golden Nonce.",
-        "konu": "Kripto para"
-      }
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1802617",
@@ -1466,30 +1398,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/abdnin-baeye-23-milyar-dolarlik-silah-satisina-karsi-dava-acildi-1802617"
       },
-      "konular": [
-        "Birleşik Arap Emirlikleri",
-        "Mike Pompeo",
-        "Amerika Birleşik Devletleri"
-      ],
+      "konular": [],
       "yayin": "2020-12-31T01:46:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Birleşik Arap Emirlikleri'ne yönelik silah satışına karşı dava süreci",
-      "ozet": "Amerika Birleşik Devletleri yönetimi tarafından Birleşik Arap Emirlikleri'ne yapılması planlanan 23 milyar dolar değerindeki silah satışının durdurulması amacıyla hukuki bir girişim başlatıldı. Söz konusu satışın engellenmesi talebiyle Dışişleri Bakanı Mike Pompeo hedef alınarak dava dosyası mahkemeye sunuldu.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mike_Pompeo_official_photo.jpg/960px-Mike_Pompeo_official_photo.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mike_Pompeo_official_photo.jpg/500px-Mike_Pompeo_official_photo.jpg",
-        "genislik": 960,
-        "yukseklik": 1200,
-        "orijinalGenislik": 2824,
-        "yazar": "United States Department of State",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Mike_Pompeo_official_photo.jpg",
-        "aciklama": "Mike Pompeo, 70th United States Secretary of State, official photo",
-        "konu": "Mike Pompeo"
-      }
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1711782",
@@ -1502,17 +1414,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdoganin-kirlettik-dedigi-ayder-yaylasinda-santiye-kuruldu-1711782"
       },
-      "konular": [
-        "Ayder Yaylası",
-        "Çamlıhemşin",
-        "Rize"
-      ],
+      "konular": [],
       "yayin": "2019-12-31T09:53:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Ayder Yaylası kentsel dönüşüm projesinde ilk inşaat çalışmaları başladı",
-      "ozet": "Rize ilinin Çamlıhemşin ilçesinde yer alan Ayder Yaylası için hazırlanan kentsel dönüşüm projesinin ilk aşaması hayata geçirildi. Bölgedeki trafik yoğunluğunu ve park yeri sıkıntısını çözmeyi hedefleyen bin yedi yüz araçlık yer altı otoparkının yapımı için ihaleyi kazanan şirket inşaat faaliyetlerine girişti.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1711885",
@@ -1525,30 +1430,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/emine-erdogandan-hdp-onunde-nobet-tutan-annelere-ziyaret-1711885"
       },
-      "konular": [
-        "Diyarbakır anneleri",
-        "Emine Erdoğan",
-        "Halkların Demokratik Partisi"
-      ],
+      "konular": [],
       "yayin": "2019-12-31T16:24:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Emine Erdoğan HDP binası önündeki ailelerle bir araya geldi",
-      "ozet": "Emine Erdoğan, çocuklarına kavuşma ümidiyle HDP il binası önünde bekleyişini sürdüren anneleri ziyaret etti. Gerçekleştirilen bu ziyarette ailelerin yaşadığı sürece dair bilgi alındı ve kendileriyle görüşüldü.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sit-in_of_mothers_from_Diyarbakir_against_PKK_2.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sit-in_of_mothers_from_Diyarbakir_against_PKK_2.jpg",
-        "genislik": 798,
-        "yukseklik": 449,
-        "orijinalGenislik": 798,
-        "yazar": "Mahmut Bozarslan (VOA)",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Sit-in_of_mothers_from_Diyarbakir_against_PKK_2.jpg",
-        "aciklama": "Sit-in of mothers from Diyarbakir against PKK, in front of HDP building",
-        "konu": "Diyarbakır anneleri"
-      }
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1186371",
@@ -1561,18 +1446,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/banglades-17-kisinin-oldugu-secimlerde-seyh-hasina-ucuncu-kez-basbakan-secildi-1186371"
       },
-      "konular": [
-        "Bangladeş genel seçimleri (2018)",
-        "Şeyh Hasina",
-        "Bangladeş"
-      ],
+      "konular": [],
       "yayin": "2018-12-31T06:39:00+03:00",
       "puan": 13,
-      "durum": "yazildi",
-      "baslik": "Bangladeş seçimlerinde Şeyh Hasina yeniden başbakan oldu",
-      "ozet": "Bangladeş genelinde düzenlenen seçimler, iktidar ve muhalefet destekçileri arasında yaşanan şiddetli çatışmaların gölgesinde gerçekleşti. Seçim günü meydana gelen olaylarda 17 kişi yaşamını yitirdi. Muhalefet kanadının usulsüzlük yapıldığına dair iddialarına rağmen, seçim kurulu sonuçları açıklayarak Şeyh Hasina'nın üçüncü kez başbakanlık görevine getirildiğini duyurdu.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2018-haber-1187125",
@@ -1585,16 +1462,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/turk-basketbolunda-2-sampiyonluk-1187125"
       },
-      "konular": [
-        "Türkiye Basketbol Federasyonu",
-        "Basketbol"
-      ],
+      "konular": [],
       "yayin": "2018-12-31T23:18:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Türk basketbolu 2018 yılında iki uluslararası kupa kazandı",
-      "ozet": "Türkiye basketbol branşında uluslararası arenada önemli bir başarıya imza attı. Yıl boyunca düzenlenen çeşitli organizasyonlarda mücadele eden Türk takımları, toplamda iki kez şampiyonluk sevinci yaşadı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-895929",
@@ -1607,17 +1478,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-asgari-ucreti-beyefendiler-begenmiyor-ya-eline-diline-dursun-895929"
       },
-      "konular": [
-        "Asgari ücret",
-        "Recep Tayyip Erdoğan",
-        "Türkiye ekonomisi"
-      ],
+      "konular": [],
       "yayin": "2017-12-31T08:28:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan asgari ücret artış oranlarını değerlendirdi",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, asgari ücrette yapılan yeni düzenlemeye ilişkin açıklamalarda bulundu. 2002 yılından bu yana asgari ücretin yaklaşık dokuz kat yükseldiğini belirten Erdoğan, yapılan artışın enflasyon oranının üzerinde tutulduğunu ifade etti. Bin 603 liraya ulaşan yeni rakamın yüzde 14,3 oranında bir artışa tekabül ettiğini vurguladı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2017-haber-896083",
@@ -1630,30 +1494,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakan-yildirimdan-cok-sert-khk-cikisi-itiraz-edenlerin-bizim-icin-darbecilerden-farki-yoktur-896083"
       },
-      "konular": [
-        "Kanun hükmünde kararname",
-        "Binali Yıldırım",
-        "Türkiye siyaseti"
-      ],
+      "konular": [],
       "yayin": "2017-12-31T14:08:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Başbakan Yıldırım'dan KHK düzenlemesine yönelik eleştirilere yanıt",
-      "ozet": "Başbakan Binali Yıldırım, sivillere yargı muafiyeti sağlayan kanun hükmünde kararnameye yönelik yükselen tepkileri değerlendirdi. Düzenlemeye karşı çıkanların tutumunu eleştiren Yıldırım, bu kişilerin darbecilerle aynı çizgide olduğunu ifade etti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Binali_Y%C4%B1ld%C4%B1r%C4%B1m_%282018-08-18%29_%28cropped%29.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Binali_Y%C4%B1ld%C4%B1r%C4%B1m_%282018-08-18%29_%28cropped%29.jpg",
-        "genislik": 794,
-        "yukseklik": 1104,
-        "orijinalGenislik": 794,
-        "yazar": "duma.gov.ru",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Binali_Y%C4%B1ld%C4%B1r%C4%B1m_(2018-08-18)_(cropped).jpg",
-        "aciklama": "Председатель Великого национального собрания Турции Бинали Йылдырым",
-        "konu": "Binali Yıldırım"
-      }
+      "durum": "haber"
     },
     {
       "id": "2016-haber-653274",
@@ -1666,30 +1510,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/chp-anayasa-degisikligini-halka-anlatacak-tabuta-18inci-civiyi-caktilar-653274"
       },
-      "konular": [
-        "2017 Türkiye anayasa değişikliği referandumu",
-        "Bülent Tezcan",
-        "Cumhuriyet Halk Partisi"
-      ],
+      "konular": [],
       "yayin": "2016-12-31T06:44:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "CHP anayasa değişikliği teklifine karşı tepkisini dile getirdi",
-      "ozet": "Anayasa değişikliği teklifinin komisyonda kabul edilmesinin ardından Cumhuriyet Halk Partisi üyeleri sürece yönelik eleştirilerde bulundu. Partinin genel başkan yardımcısı, yapılan düzenlemelerin meclisin işlevini zayıflattığını savunarak süreci sert bir dille eleştirdi. CHP temsilcileri, anayasa değişikliği sürecini halka anlatmak için çalışma başlatacaklarını duyurdu.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/B%C3%BClent_Tezcan_adalet.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/B%C3%BClent_Tezcan_adalet.jpg",
-        "genislik": 810,
-        "yukseklik": 1080,
-        "orijinalGenislik": 810,
-        "yazar": "Cumhuriyet Halk Partisi",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:B%C3%BClent_Tezcan_adalet.jpg",
-        "aciklama": "Adalet Kurultayında Bülent Tezcan ile yapılan röportajdan bir kare.",
-        "konu": "Bülent Tezcan"
-      }
+      "durum": "haber"
     },
     {
       "id": "2016-haber-653563",
@@ -1702,29 +1526,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bmgk-suriyede-ateskes-kararini-kabul-etti-653563"
       },
-      "konular": [
-        "Suriye İç Savaşı",
-        "Birleşmiş Milletler Güvenlik Konseyi"
-      ],
+      "konular": [],
       "yayin": "2016-12-31T21:24:00+03:00",
       "puan": 6,
-      "durum": "yazildi",
-      "baslik": "Birleşmiş Milletler Güvenlik Konseyi Suriye Ateşkesini Onayladı",
-      "ozet": "Birleşmiş Milletler Güvenlik Konseyi Suriye genelinde uygulanması planlanan ateşkes sürecine ilişkin kararı resmi olarak kabul etti. Söz konusu gelişme ile çatışmaların durdurulması yönündeki uluslararası mutabakat kayıt altına alındı. Konsey üyelerinin onay verdiği bu karar bölgedeki huzur ortamının sağlanması adına atılan önemli bir adım olarak duyuruldu.",
-      "kategori": "Savaş",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
-        "genislik": 704,
-        "yukseklik": 499,
-        "orijinalGenislik": 704,
-        "yazar": "jan Sefti",
-        "lisans": "CC BY-SA 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Anti_Assad_graffiti_on_walls_march_2011_syria.jpg",
-        "aciklama": "The phrase \"Down with Bashar\" (yaskut Baššār), during the Syrian Uprising 2011.",
-        "konu": "Suriye İç Savaşı"
-      }
+      "durum": "haber"
     },
     {
       "id": "2015-haber-456765",
@@ -1737,17 +1542,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/kral-emir-verdi-erdogan-icin-kabenin-kapisi-acildi-456765"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Kabe",
-        "Suudi Arabistan"
-      ],
+      "konular": [],
       "yayin": "2015-12-31T13:13:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan Suudi Arabistan ziyaretinde umre yaptı",
-      "ozet": "Resmi temaslarda bulunmak amacıyla Suudi Arabistan'a giden Cumhurbaşkanı Recep Tayyip Erdoğan, ziyaret programı kapsamında umre ibadetini gerçekleştirdi. Suudi Arabistan Kralı'nın özel izniyle Kabe'nin kapısı Erdoğan için açıldı ve Cumhurbaşkanı burada ibadet etme imkanı buldu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2015-haber-456569",
@@ -1760,30 +1558,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/eski-basbakan-yardimcisi-hayatini-kaybetti-456569"
       },
-      "konular": [
-        "Ekrem Pakdemirli",
-        "Başbakan Yardımcısı",
-        "Manisa"
-      ],
+      "konular": [],
       "yayin": "2015-12-31T09:28:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "Eski Başbakan Yardımcısı Ekrem Pakdemirli vefat etti",
-      "ozet": "Daha önce Başbakan Yardımcılığı görevini üstlenmiş olan Ekrem Pakdemirli, tedavi sürecini geçirdiği Manisa'daki bir sağlık kuruluşunda yaşamını yitirdi. Uzun süredir tıbbi müdahale altında bulunan siyasetçinin vefatı, tedavi gördüğü hastanede gerçekleşti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg/960px-Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg/500px-Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
-        "genislik": 960,
-        "yukseklik": 638,
-        "orijinalGenislik": 4288,
-        "yazar": "Dosseman",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
-        "aciklama": "The mosque was built between 1583 and 1586 for the Ottoman sultan Murad III. Though designed by Mimar Sinan it was built by the architect Mahmud Halife until his death and then from January 1586 by th",
-        "konu": "Manisa"
-      }
+      "durum": "haber"
     },
     {
       "id": "2014-haber-176355",
@@ -1796,17 +1574,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/fenerbahce-ulker-besiktas-integral-forex-derbisinin-tarihi-aciklandi-176355"
       },
-      "konular": [
-        "Türkiye Basketbol Ligi",
-        "Fenerbahçe (basketbol takımı)",
-        "Beşiktaş (basketbol takımı)"
-      ],
+      "konular": [],
       "yayin": "2014-12-31T16:57:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Türkiye Basketbol Ligi on beşinci hafta karşılaşmalarının takvimi belirlendi",
-      "ozet": "Türkiye Basketbol Ligi kapsamında oynanacak olan on beşinci hafta müsabakalarının programı kamuoyuyla paylaşıldı. Bu kapsamda Fenerbahçe Ülker ile Beşiktaş Integral Forex takımları arasında gerçekleşecek derbi mücadelesinin tarihi de netleşmiş oldu.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2014-haber-176237",
@@ -1819,17 +1590,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/aselsandan-154-milyon-dolarlik-anlasma-176237"
       },
-      "konular": [
-        "ASELSAN",
-        "Jandarma Genel Komutanlığı",
-        "JEMUS"
-      ],
+      "konular": [],
       "yayin": "2014-12-31T12:12:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "ASELSAN ve Jandarma Arasında Yeni İletişim Sistemi Sözleşmesi",
-      "ozet": "ASELSAN ile Jandarma Genel Komutanlığı arasında Jandarma Entegre Muhabere ve Bilgi Sistemi projesinin yürütülmesi amacıyla bir sözleşme yapıldı. Yaklaşık 154 milyon dolar değerindeki bu anlaşma ile kurumların haberleşme altyapısının geliştirilmesi hedeflendi.",
-      "kategori": "Teknoloji"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-24459",
@@ -1842,16 +1606,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bon-joviden-bilet-satis-rekoru-24459"
       },
-      "konular": [
-        "Bon Jovi",
-        "Müzik"
-      ],
+      "konular": [],
       "yayin": "2013-12-31T12:30:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Bon Jovi yılın en fazla bilet satılan müzik grubu oldu",
-      "ozet": "Amerikalı müzik grubu Bon Jovi, gerçekleştirdiği konser turneleriyle yıl içerisinde dünya genelinde en yüksek bilet satış rakamına ulaştı. Grup, sahne performanslarına gösterilen yoğun ilgi sayesinde yılın en çok bilet satan müzik topluluğu unvanını elde etti.",
-      "kategori": "Sanat"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-24393",
@@ -1864,30 +1622,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gunay-hepsini-basbakan-yapti-24393"
       },
-      "konular": [
-        "Ertuğrul Günay",
-        "Recep Tayyip Erdoğan",
-        "İstanbul"
-      ],
+      "konular": [],
       "yayin": "2013-12-31T10:20:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Ertuğrul Günay İstanbul'daki Yapılaşma Sürecine İlişkin Açıklamalarda Bulundu",
-      "ozet": "Adalet ve Kalkınma Partisi'nden istifa eden eski Kültür Bakanı Ertuğrul Günay, parti yönetimine yönelik eleştirilerini dile getirdi. Günay, İstanbul genelinde inşa edilen yüksek katlı binaların tamamının dönemin Başbakanı Recep Tayyip Erdoğan'ın bilgisi ve onayı dahilinde gerçekleştirildiğini ifade etti.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ertu%C4%9Frul_G%C3%BCnay.jpg/960px-Ertu%C4%9Frul_G%C3%BCnay.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ertu%C4%9Frul_G%C3%BCnay.jpg/500px-Ertu%C4%9Frul_G%C3%BCnay.jpg",
-        "genislik": 960,
-        "yukseklik": 1197,
-        "orijinalGenislik": 2310,
-        "yazar": "Suha.bacanakgil",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Ertu%C4%9Frul_G%C3%BCnay.jpg",
-        "aciklama": "Kültür ve Turizm Bakanı Ertuğrul GÜNAY",
-        "konu": "Ertuğrul Günay"
-      }
+      "durum": "haber"
     },
     {
       "id": "2012-haber-394438",
@@ -1900,16 +1638,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/rekor-ikramiye-bugun-sahibini-buluyor-394438"
       },
-      "konular": [
-        "Milli Piyango İdaresi",
-        "Piyango"
-      ],
+      "konular": [],
       "yayin": "2012-12-31T12:33:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Milli Piyango yılbaşı özel çekilişi için heyecanlı bekleyiş sürüyor",
-      "ozet": "Milli Piyango yılbaşı özel çekilişi kapsamında verilecek olan 45 milyon liralık büyük ikramiye için geri sayım başladı. Vatandaşların yoğun ilgi gösterdiği çekilişle birlikte büyük ödülün kime çıkacağı merakla bekleniyor.",
-      "kategori": "Toplum"
+      "durum": "haber"
     },
     {
       "id": "2012-haber-394342",
@@ -1922,66 +1654,14 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/basbakanin-goruntuleri-bir-grubun-elinde-394342"
       },
-      "konular": [
-        "Ahmet Ersin",
-        "Cumhuriyet Halk Partisi",
-        "Siyaset"
-      ],
+      "konular": [],
       "yayin": "2012-12-31T07:48:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Eski milletvekilinden özel görüntüler hakkında iddia",
-      "ozet": "Eski Cumhuriyet Halk Partisi İzmir Milletvekili Ahmet Ersin, dönemin başbakanına ait bazı görüntülerin bir grubun elinde bulunduğunu öne sürdü. Ersin, bu durumun siyasi çevrelerde tartışmalara yol açtığını ifade ederek konuya ilişkin açıklamalarda bulundu.",
-      "kategori": "Siyaset"
-    },
-    {
-      "id": "2011-haber-309464",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "DSP'de gençlik kolları depremi",
-      "aciklama": "DSP Gençlik Kolları Genel Başkanı Seyit Tosun ve Gençlik Kolları MYK üyeleri partiden istifa ettiler. Seyit Tosun ile birlikte, bir çok ilin gençlik kolları başkanı ve yönetim kurulu üyeleri de partilerinden istifa etti.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/dspde-genclik-kollari-depremi-309464"
-      },
-      "konular": [
-        "Demokratik Sol Parti",
-        "Seyit Tosun",
-        "Siyaset"
-      ],
-      "yayin": "2011-12-31T12:06:00+03:00",
-      "puan": 8,
-      "durum": "elendi",
-      "baslik": "Demokratik Sol Parti Gençlik Kollarında Toplu İstifa Kararı",
-      "ozet": "Demokratik Sol Parti Gençlik Kolları Genel Başkanı Seyit Tosun ve Merkez Yürütme Kurulu üyeleri görevlerinden ayrıldıklarını duyurdu. Bu istifa kararına çeşitli illerdeki gençlik kolları başkanları ile yönetim kurulu üyeleri de katıldı. Parti bünyesinde yaşanan bu ayrılıklar geniş bir katılımla gerçekleşti.",
-      "kategori": "Siyaset"
-    },
-    {
-      "id": "2011-haber-309496",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Kasırga can almaya devam ediyor: 42 ölü",
-      "aciklama": "Hindistan'ın güneydoğu sahilini vuran Thane kasırgasında ölenlerin sayısı 42'ye yükseldi.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/kasirga-can-almaya-devam-ediyor-42-olu-309496"
-      },
-      "konular": [
-        "Thane Kasırgası",
-        "Hindistan"
-      ],
-      "yayin": "2011-12-31T15:18:00+03:00",
-      "puan": 6,
-      "durum": "yazildi",
-      "baslik": "Hindistan'da Thane Kasırgası Nedeniyle Can Kaybı Arttı",
-      "ozet": "Hindistan'ın güneydoğu kıyılarını etkisi altına alan Thane kasırgası bölgede ciddi yıkıma yol açtı. Doğal afet sonucunda hayatını kaybedenlerin sayısı 42 kişiye ulaştı. Yetkililer bölgedeki olumsuz hava koşullarının etkilerinin sürdüğünü belirtti.",
-      "kategori": "Afet",
-      "gorsel": null
+      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -1995,7 +1675,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }

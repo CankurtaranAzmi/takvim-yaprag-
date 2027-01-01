@@ -1056,8 +1056,40 @@
     "url": "https://tr.wikipedia.org/wiki/30_Aral%C4%B1k",
     "revid": 38914740
   },
-  "guncelleme": "2026-12-31T14:00:33.276Z",
+  "guncelleme": "2027-01-01T14:40:35.473Z",
   "haberler": [
+    {
+      "id": "2026-haber-2569153",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Rekor bütçe açıklandı, tiyatroların sorunları sürüyor: ‘Oyun başına destek yaklaşık 298 bin lira’",
+      "aciklama": "Kültür ve Turizm Bakanlığı’nın özel tiyatrolara 2026-2027 sanat sezonu için açıkladığı 116 milyon 396 bin TL’lik destek, tiyatro kuruluşlarının tepkisini beraberinde getirdi. Tiyatro Kooperatifi Genel Sekreteri Fisun Eşki, sahne kiralarından vergi yüküne kadar sektörün sorunların",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/rekor-butce-aciklandi-tiyatrolarin-sorunlari-suruyor-oyun-basina-destek-yaklasik-298-bin-lira-2569153"
+      },
+      "konular": [],
+      "yayin": "2026-12-30T04:00:00+03:00",
+      "puan": 14,
+      "durum": "haber"
+    },
+    {
+      "id": "2026-haber-2569318",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Müsavat Dervişoğlu'ndan 'seçim tarihi' çıkışı: 'Erken, baskın ya da zamanında…'",
+      "aciklama": "İYİ Parti Genel Başkanı Müsavat Dervişoğlu, erken seçim tartışmalarına ilişkin Kasım 2027’yi işaret etti. İktidarın yakın zamanda seçime hazırlanmadığı görüşünü dile getiren Dervişoğlu, Erdoğan’ın yeniden aday olabilmesi için çeşitli siyasi ve hukuki senaryoların devreye sokulabi",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/musavat-dervisoglu-ndan-secim-tarihi-cikisi-erken-baskin-ya-da-zamaninda-2569318"
+      },
+      "konular": [],
+      "yayin": "2026-12-30T16:46:00+03:00",
+      "puan": 13,
+      "durum": "haber"
+    },
     {
       "id": "2024-haber-2284356",
       "yil": 2024,
@@ -1457,41 +1489,10 @@
       "yayin": "2012-12-30T11:04:00+03:00",
       "puan": 7,
       "durum": "haber"
-    },
-    {
-      "id": "2011-haber-309260",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "'Kasımpaşalı Erdoğan'dan mı korkacağım?'",
-      "aciklama": "Mehmet Baransu'nun, Şırnak Uludere'de 35 kişinin ölümü üzerine, Taraf gazetesindeki",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/kasimpasali-erdogandan-mi-korkacagim-309260"
-      },
-      "konular": [],
-      "yayin": "2011-12-30T12:38:00+03:00",
-      "puan": 7,
-      "durum": "haber"
-    },
-    {
-      "id": "2011-haber-309362",
-      "yil": 2011,
-      "bolge": "turkiye",
-      "tur": "haber",
-      "metin": "Yılın son derbisi Fenerbahçe'nin",
-      "aciklama": "Beko Basketbol Ligi'ndeki derbi maçta Fenerbahçe Ülker, Galatasaray Medical Park'ı 80-79 yendi.",
-      "haberKaynagi": {
-        "ad": "Cumhuriyet",
-        "url": "https://www.cumhuriyet.com.tr/haber/yilin-son-derbisi-fenerbahcenin-309362"
-      },
-      "konular": [],
-      "yayin": "2011-12-30T22:00:00+03:00",
-      "puan": 6,
-      "durum": "haber"
     }
   ],
   "haberYillari": [
+    2026,
     2025,
     2024,
     2023,
@@ -1505,7 +1506,6 @@
     2015,
     2014,
     2013,
-    2012,
-    2011
+    2012
   ]
 }
