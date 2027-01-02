@@ -12,8 +12,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1920-son-osmanli-mebusan-meclisi-istanbulda-gorusmelere-basladi",
@@ -23,23 +23,12 @@
         "Mebusan Meclisi",
         "İstanbul"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
-        "genislik": 960,
-        "yukseklik": 494,
-        "orijinalGenislik": 2048,
-        "yazar": "Alexxx Malev",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
-        "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
-        "konu": "İstanbul"
-      }
+      "baslik": "Son Osmanlı Mebusan Meclisi İstanbul'da Toplandı",
+      "ozet": "Osmanlı İmparatorluğu'nun son yasama dönemi, 12 Ocak 1920 tarihinde İstanbul'da toplanan Mebusan Meclisi ile başladı. Birinci Dünya Savaşı'nın ardından işgal altındaki başkentte bir araya gelen mebuslar, imparatorluğun geleceğini belirlemek ve işgale karşı siyasi bir duruş sergilemek amacıyla çalışmalarına başladı. Bu meclis, Osmanlı'nın parlamenter tarihindeki son temsil organı olma özelliğini taşımaktadır.\n\nMeclisin en önemli icraatı, 28 Ocak 1920 tarihinde kabul edilen Misak-ı Millî kararları olmuştur. Bu metin, Türk milletinin bağımsızlık sınırlarını ve vatanın bölünmez bütünlüğünü dünyaya ilan eden bir belge niteliği taşıyordu. Ancak meclisin aldığı bu kararlar, İtilaf Devletleri'nin tepkisini çekti ve kısa süre sonra İstanbul'un resmen işgal edilmesine, ardından da meclisin dağıtılmasına yol açtı. Bu süreç, Ankara'da toplanacak olan Türkiye Büyük Millet Meclisi'nin kuruluşuna giden yolda kritik bir dönüm noktası oluşturmuştur.",
+      "kategori": "Siyaset",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1923-paristeki-pasteur-enstitusunde-tetanoza-karsi-antiserum-gelistirildi",
@@ -51,64 +40,24 @@
         "tetanoz",
         "antiserum"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Tıpta Büyük Adım: Tetanoz Antiserumu Geliştirildi",
+      "ozet": "Paris'te bulunan Pasteur Enstitüsü'ndeki bilim insanları, 1923 yılının başında tetanoz hastalığına karşı koruma sağlayan antiserumun geliştirilmesinde önemli bir başarıya imza attılar. Bu gelişme, Clostridium tetani bakterisinin neden olduğu ve kasılmalarla seyreden ölümcül enfeksiyonla mücadelede tıp dünyası için kritik bir dönüm noktası oldu.\n\nTetanoz, toprakta spor formunda yaşayan bakterilerin yaralar yoluyla vücuda girmesiyle ortaya çıkan ve sinir sistemini etkileyen ciddi bir hastalıktır. Pasteur Enstitüsü, kuruluşundan bu yana bulaşıcı hastalıkların önlenmesi ve aşı teknolojilerinin geliştirilmesi konusunda dünya çapında öncü bir rol üstlenmiştir. Bu antiserumun geliştirilmesi, özellikle yaralanmalarda ortaya çıkan enfeksiyon riskinin kontrol altına alınmasında ve hastalığın ölümcül etkilerinin azaltılmasında büyük bir tıbbi ilerleme sağlamıştır.",
+      "kategori": "Bilim",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/960px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/500px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Centre-medical-de-l%27institute-pasteur.jpg/960px-Centre-medical-de-l%27institute-pasteur.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Centre-medical-de-l%27institute-pasteur.jpg/500px-Centre-medical-de-l%27institute-pasteur.jpg",
         "genislik": 960,
-        "yukseklik": 600,
-        "orijinalGenislik": 4592,
-        "yazar": "Yann Caradec from Paris, France",
-        "lisans": "CC BY-SA 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
-        "aciklama": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris.",
-        "konu": "Paris"
+        "yukseklik": 639,
+        "orijinalGenislik": 2000,
+        "yazar": "Edal Anton Lefterov",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Centre-medical-de-l%27institute-pasteur.jpg",
+        "aciklama": "Medical center of the Pasteur Institute",
+        "konu": "Pasteur Enstitüsü"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/960px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/500px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
-          "genislik": 960,
-          "yukseklik": 600,
-          "orijinalGenislik": 4592,
-          "yazar": "Yann Caradec from Paris, France",
-          "lisans": "CC BY-SA 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
-          "aciklama": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris.",
-          "konu": "Paris"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Centre-medical-de-l%27institute-pasteur.jpg/960px-Centre-medical-de-l%27institute-pasteur.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Centre-medical-de-l%27institute-pasteur.jpg/500px-Centre-medical-de-l%27institute-pasteur.jpg",
-          "genislik": 960,
-          "yukseklik": 639,
-          "orijinalGenislik": 2000,
-          "yazar": "Edal Anton Lefterov",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Centre-medical-de-l%27institute-pasteur.jpg",
-          "aciklama": "Medical center of the Pasteur Institute",
-          "konu": "Pasteur Enstitüsü"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Opisthotonus_in_a_patient_suffering_from_tetanus_-_Painting_by_Sir_Charles_Bell_-_1809.jpg/960px-Opisthotonus_in_a_patient_suffering_from_tetanus_-_Painting_by_Sir_Charles_Bell_-_1809.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Opisthotonus_in_a_patient_suffering_from_tetanus_-_Painting_by_Sir_Charles_Bell_-_1809.jpg/500px-Opisthotonus_in_a_patient_suffering_from_tetanus_-_Painting_by_Sir_Charles_Bell_-_1809.jpg",
-          "genislik": 960,
-          "yukseklik": 734,
-          "orijinalGenislik": 1200,
-          "yazar": "Sir Charles Bell",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Opisthotonus_in_a_patient_suffering_from_tetanus_-_Painting_by_Sir_Charles_Bell_-_1809.jpg",
-          "aciklama": null,
-          "konu": "tetanoz"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1932-hattie-wyatt-caraway-amerika-birlesik-devletleri-senatosuna",
@@ -118,10 +67,9 @@
         "Hattie Wyatt Caraway",
         "Amerika Birleşik Devletleri"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "ABD Senatosu'nun İlk Kadın Üyesi: Hattie Wyatt Caraway",
+      "ozet": "Hattie Wyatt Caraway, 1932 yılında Amerika Birleşik Devletleri Senatosu'na seçilen ilk kadın siyasetçi olarak tarihe geçti. Arkansas eyaletini temsil etmek üzere göreve başlayan Caraway, Amerikan siyasi tarihinde kadınların karar alma mekanizmalarında yer alması adına önemli bir dönüm noktasını temsil etti. Başlangıçta eşinin vefatı üzerine boşalan koltuğu doldurmak için atanan Caraway, daha sonra kendi gücüyle seçimi kazanarak bu görevi sürdüren ilk kadın oldu. Caraway'in senatörlük dönemi, sadece bir kadın olarak meclise girmesiyle değil, aynı zamanda Senato'ya başkanlık eden ilk kadın olmasıyla da dikkat çekmektedir. Louisiana Senatörü Huey Long'un desteğiyle girdiği seçimlerde elde ettiği başarı, o dönem için oldukça sıra dışı bir gelişmeydi. Caraway'in bu başarısı, Amerika'da kadınların siyasi hayata katılımı ve temsil gücü konusunda toplumsal bir kırılma yarattı. Onun açtığı bu yol, ilerleyen yıllarda daha fazla kadının federal düzeyde görev almasına zemin hazırlayan sembolik ve pratik bir adım olarak kabul edilmektedir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Hattie_Caraway_by_Harris_%26_Ewing%2C_1914.jpg/960px-Hattie_Caraway_by_Harris_%26_Ewing%2C_1914.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Hattie_Caraway_by_Harris_%26_Ewing%2C_1914.jpg/500px-Hattie_Caraway_by_Harris_%26_Ewing%2C_1914.jpg",
@@ -134,7 +82,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Hattie_Caraway_by_Harris_%26_Ewing,_1914.jpg",
         "aciklama": "Hattie Caraway, later first female member of United States Senate (from Arkansas). Full-length studio portrait, sitting, facing front. As stated on the Library of Congress information page, this photo",
         "konu": "Hattie Wyatt Caraway"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1934-yunanistanin-eski-basbakani-elefterios-venizelos-ataturku-nobel",
@@ -146,64 +96,24 @@
         "Mustafa Kemal Atatürk",
         "Nobel Barış Ödülü"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Atatürk'ün Nobel Barış Ödülü'ne Aday Gösterilmesi",
+      "ozet": "Yunanistan'ın eski Başbakanı Elefterios Venizelos, 12 Ocak 1934 tarihinde Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ü Nobel Barış Ödülü'ne resmen aday gösterdi. Bu tarihi adım, sadece iki lider arasındaki kişisel saygıyı değil, aynı zamanda Türk-Yunan ilişkilerinde Kurtuluş Savaşı sonrasında başlayan yeni ve barışçıl dönemin en somut göstergelerinden biri olarak kabul edildi. Venizelos'un bu girişimi, bölgedeki gerginliklerin yerini diplomatik iş birliğine bıraktığı bir sürecin zirvesini temsil ediyordu.\n\nVenizelos, geçmişte iki ülke arasında yaşanan çatışmalara rağmen, Atatürk'ün gerçekleştirdiği reformların ve Türkiye'nin bölgedeki istikrarı sağlama çabalarının barışa büyük katkı sunduğuna inanıyordu. Bu adaylık, Atatürk'ün \"Yurtta sulh, cihanda sulh\" ilkesinin uluslararası arenada kazandığı takdirin bir yansımasıydı. İki devlet adamının bu uzlaşmacı tavrı, Balkan Antantı gibi bölgesel barış girişimlerinin de önünü açarak, iki komşu ülke arasında uzun yıllar sürecek bir dostluk döneminin temelini atmıştır.",
+      "kategori": "Siyaset",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg/960px-%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg/500px-%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg",
-        "genislik": 960,
-        "yukseklik": 1421,
-        "orijinalGenislik": 973,
-        "yazar": "Photoprint copyrighted by Harris & Ewing (No known restrictions on publication)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg",
+        "genislik": 732,
+        "yukseklik": 987,
+        "orijinalGenislik": 732,
+        "yazar": "Bilinmeyen yazar",
         "lisans": "Public domain",
         "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg",
-        "aciklama": "Eleftherios Venizelos (1864-1936), one of the most significant politicians of modern Greece.",
-        "konu": "Elefterios Venizelos"
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg",
+        "aciklama": "A portrait of Atatürk from the 1930s. Kemal Atatürk (Mustafa Kemal Pasha until 1934, Kamâl Atatürk from 1935 to 1937, commonly referred to as Mustafa Kemal Atatürk; 1881 – 10 November 1938) was a Turk",
+        "konu": "Mustafa Kemal Atatürk"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg/960px-%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg/500px-%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg",
-          "genislik": 960,
-          "yukseklik": 1421,
-          "orijinalGenislik": 973,
-          "yazar": "Photoprint copyrighted by Harris & Ewing (No known restrictions on publication)",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82_%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%82.jpg",
-          "aciklama": "Eleftherios Venizelos (1864-1936), one of the most significant politicians of modern Greece.",
-          "konu": "Elefterios Venizelos"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg",
-          "genislik": 732,
-          "yukseklik": 987,
-          "orijinalGenislik": 732,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg",
-          "aciklama": "A portrait of Atatürk from the 1930s. Kemal Atatürk (Mustafa Kemal Pasha until 1934, Kamâl Atatürk from 1935 to 1937, commonly referred to as Mustafa Kemal Atatürk; 1881 – 10 November 1938) was a Turk",
-          "konu": "Mustafa Kemal Atatürk"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/1933_Nobel_Peace_Prize_awarded_to_Norman_Angell.JPG",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/1933_Nobel_Peace_Prize_awarded_to_Norman_Angell.JPG",
-          "genislik": 845,
-          "yukseklik": 840,
-          "orijinalGenislik": 845,
-          "yazar": "Photograph: en:User:Anubis3 Medal: Gustav Vigeland",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:1933_Nobel_Peace_Prize_awarded_to_Norman_Angell.JPG",
-          "aciklama": "1933 Nobel Peace Prize awarded to Norman Angell on exhibit to the public at the Imperial War Museum, London, England",
-          "konu": "Nobel Barış Ödülü"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1940-ii-dunya-savasi-rusya-finlandiyayi-bombaliyor",
@@ -214,23 +124,12 @@
         "Rusya",
         "Finlandiya"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Changde_battle.jpg",
-        "genislik": 400,
-        "yukseklik": 286,
-        "orijinalGenislik": 400,
-        "yazar": "Bilinmeyen yazar",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Changde_battle.jpg",
-        "aciklama": "Pitched battle at Changde.",
-        "konu": "II. Dünya Savaşı"
-      }
+      "baslik": "Kış Savaşı Sırasında Finlandiya'ya Hava Saldırısı",
+      "ozet": "II. Dünya Savaşı'nın ilk aylarında, Sovyetler Birliği ile Finlandiya arasında yaşanan Kış Savaşı şiddetini artırarak devam ediyordu. 12 Ocak 1940 tarihinde Sovyet hava kuvvetleri, Finlandiya'nın çeşitli bölgelerini hedef alan geniş çaplı bombardıman operasyonları gerçekleştirdi. Bu saldırılar, savaşın stratejik bir parçası olarak hem askeri tesisleri hem de sivil yerleşim alanlarını etkileyerek bölgedeki gerilimi tırmandırdı.\n\nKış Savaşı, Sovyetler Birliği'nin Finlandiya'dan toprak talepleriyle başlayan ve 1939'un sonlarında fiili çatışmaya dönüşen bir süreçti. Finlandiya, sayıca çok daha üstün olan Sovyet ordusuna karşı zorlu kış koşullarını ve coğrafi avantajlarını kullanarak direniş gösteriyordu. Ancak Sovyetler Birliği'nin hava üstünlüğünü kullanarak gerçekleştirdiği bu tür bombardımanlar, ülkenin savunma kapasitesini zayıflatmayı ve halk üzerinde baskı kurmayı amaçlıyordu. Bu olay, II. Dünya Savaşı'nın genel seyri içerisinde küçük bir devletin büyük bir güce karşı verdiği varoluş mücadelesinin en kritik anlarından biri olarak tarihe geçti.",
+      "kategori": "Savaş",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1944-genelkurmayda-ilk-devir-teslim-maresal-fevzi-cakmak",
@@ -241,10 +140,9 @@
         "Fevzi Çakmak",
         "Kâzım Orbay"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Genelkurmay Başkanlığında Tarihi Devir Teslim",
+      "ozet": "Türk Silahlı Kuvvetleri'nin kuruluşundan itibaren uzun yıllar Genelkurmay Başkanlığı görevini yürüten Mareşal Fevzi Çakmak, 12 Ocak 1944 tarihinde yaş haddinden emekliye ayrılarak görevini bıraktı. Bu gelişme, Cumhuriyetin ilk yıllarından itibaren ordu yönetiminde istikrarı temsil eden Çakmak döneminin sona ermesi ve Türk askeri hiyerarşisinde yeni bir dönemin başlaması anlamına geliyordu. Çakmak'ın yerine bu göreve Kâzım Orbay getirildi.\n\nFevzi Çakmak, Kurtuluş Savaşı'nın kazanılmasında ve genç Cumhuriyetin ordu yapısının şekillendirilmesinde kritik bir rol oynamıştı. Mustafa Kemal Atatürk'ten sonra Türkiye'nin ikinci mareşali unvanına sahip olan Çakmak, 1924 yılından itibaren aralıksız sürdürdüğü Genelkurmay Başkanlığı göreviyle Türk askeri tarihinin en uzun süre görev yapan isimlerinden biri olmuştur. Onun emekliliği, Türkiye'nin İkinci Dünya Savaşı'nın devam ettiği hassas bir dönemde askeri kadrolarında yaşanan önemli bir idari değişim olarak kayıtlara geçmiştir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%C4%B0stanbul_milletvekili_Fevzi_%C3%87akmak.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%C4%B0stanbul_milletvekili_Fevzi_%C3%87akmak.png",
@@ -258,34 +156,8 @@
         "aciklama": "Türkiye Büyük Millet Meclisi 8. Dönem İstanbul Milletvekili Mustafa Fevzi Çakmak.",
         "konu": "Fevzi Çakmak"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%C4%B0stanbul_milletvekili_Fevzi_%C3%87akmak.png",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%C4%B0stanbul_milletvekili_Fevzi_%C3%87akmak.png",
-          "genislik": 550,
-          "yukseklik": 735,
-          "orijinalGenislik": 550,
-          "yazar": "TBMM",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_milletvekili_Fevzi_%C3%87akmak.png",
-          "aciklama": "Türkiye Büyük Millet Meclisi 8. Dönem İstanbul Milletvekili Mustafa Fevzi Çakmak.",
-          "konu": "Fevzi Çakmak"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Orgeneral_Kaz%C4%B1m_Orbay.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Orgeneral_Kaz%C4%B1m_Orbay.jpg",
-          "genislik": 893,
-          "yukseklik": 1200,
-          "orijinalGenislik": 893,
-          "yazar": "Bilinmeyen yazar",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Orgeneral_Kaz%C4%B1m_Orbay.jpg",
-          "aciklama": "Kazım Orbay.",
-          "konu": "Kâzım Orbay"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1945-ii-dunya-savasi-sovyet-birlikleri-dogu-avrupada",
@@ -297,23 +169,12 @@
         "Avrupa",
         "Nazi"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Soviet_people_dressed_on_foreign_fashion.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Soviet_people_dressed_on_foreign_fashion.jpg",
-        "genislik": 817,
-        "yukseklik": 889,
-        "orijinalGenislik": 817,
-        "yazar": "Vitold Muratov",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Soviet_people_dressed_on_foreign_fashion.jpg",
-        "aciklama": "Советские дети одетые по-заграничному",
-        "konu": "Sovyet halkı"
-      }
+      "baslik": "Sovyetler Birliği'nin Doğu Avrupa'daki Büyük Taarruzu",
+      "ozet": "İkinci Dünya Savaşı'nın son dönemine girilirken, 12 Ocak 1945 tarihinde Sovyet Kızıl Ordusu, Doğu Avrupa cephesinde Nazi güçlerine karşı geniş çaplı bir saldırı harekâtı başlattı. Bu taarruz, savaşın gidişatını kesin olarak Müttefikler lehine çeviren ve Almanya'nın savunma hatlarını çökerten kritik bir dönüm noktası oldu. Sovyet birlikleri, stratejik üstünlüğü ele geçirerek Nazi işgali altındaki bölgeleri hızla geri almaya başladı.\n\nBu büyük askeri hamle, savaşın Avrupa'daki kaderini belirleyen en önemli operasyonlardan biri olarak kabul edilir. Sovyetler Birliği'nin endüstriyel ve askeri kapasitesini tam anlamıyla seferber ettiği bu süreç, Nazi Almanyası'nın askeri gücünü tüketerek savaşın sona ermesini hızlandırdı. Bu taarruzun başarısı, sadece askeri bir zafer değil, aynı zamanda Avrupa'nın siyasi haritasının yeniden şekillenmesinde ve savaş sonrası düzenin kurulmasında belirleyici bir rol oynadı.",
+      "kategori": "Savaş",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1951-uluslararasi-soykirim-sucunun-onlenmesi-ve-cezalandirilmasi-sozlesmesi",
@@ -322,23 +183,12 @@
       "konular": [
         "Soykırım"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ambassador_Morgenthau%27s_Story_p314.jpg/960px-Ambassador_Morgenthau%27s_Story_p314.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ambassador_Morgenthau%27s_Story_p314.jpg/500px-Ambassador_Morgenthau%27s_Story_p314.jpg",
-        "genislik": 960,
-        "yukseklik": 656,
-        "orijinalGenislik": 3999,
-        "yazar": "Henry Morgenthau",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Ambassador_Morgenthau%27s_Story_p314.jpg",
-        "aciklama": "Picture showing Armenians killed during the Armenian Genocide. Image taken from Ambassador Morgenthau's Story, written by Henry Morgenthau, Sr. and published in 1918. Original description: \"THOSE WHO ",
-        "konu": "Soykırım"
-      }
+      "baslik": "Soykırım Suçunu Önleme Sözleşmesi Yürürlüğe Girdi",
+      "ozet": "Birleşmiş Milletler tarafından kabul edilen Soykırım Suçunun Önlenmesi ve Cezalandırılması Sözleşmesi, 12 Ocak 1951 tarihinde uluslararası hukukta bağlayıcı bir metin olarak yürürlüğe girdi. Bu sözleşme, insanlık tarihinin en ağır suçlarından biri olan soykırımı tanımlayan ve devletlere bu suçu önleme ile cezalandırma yükümlülüğü getiren ilk kapsamlı uluslararası düzenleme olma özelliğini taşımaktadır. Sözleşme, ulusal, etnik, ırksal veya dinsel bir grubun tamamen ya da kısmen yok edilmesi amacıyla gerçekleştirilen eylemleri soykırım suçu kapsamında değerlendirerek, bu tür trajedilerin tekrarlanmaması için hukuki bir çerçeve oluşturmayı hedeflemiştir. Sözleşmenin ikinci maddesi, sadece fiziksel öldürme eylemlerini değil, aynı zamanda bir grubun yaşam koşullarının kasıtlı olarak bozulması, doğumların engellenmesi veya çocukların zorla başka bir gruba nakledilmesi gibi yöntemleri de soykırım tanımı içine dahil etmiştir. Bu hukuki adım, uluslararası toplumun bireysel ve toplumsal hakların korunması konusundaki kararlılığını simgelemektedir. Sözleşmenin yürürlüğe girmesiyle birlikte, soykırım suçu işleyenlerin uluslararası hukuk önünde hesap verebilir kılınması amaçlanmış ve devletlerin kendi sınırları içinde veya dışında bu tür suçlara karşı sessiz kalmaması gerektiği ilkesi benimsenmiştir. Günümüzde de soykırımın önlenmesi ve faillerin yargılanması süreçlerinde temel referans kaynağı olarak kabul edilen bu metin, insan hakları hukukunun en önemli yapı taşlarından biri olarak kabul edilmektedir.",
+      "kategori": "Siyaset",
+      "gorsel": null,
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1952-abd-yonetimi-marshall-plani-cercevesinde-turkiyeye-58",
@@ -348,10 +198,9 @@
         "Amerika Birleşik Devletleri",
         "Marshall Planı"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Türkiye'ye Marshall Planı Kapsamında Askeri Yardım Onayı",
+      "ozet": "Amerika Birleşik Devletleri yönetimi, 12 Ocak 1952 tarihinde Marshall Planı çerçevesinde Türkiye'ye 58 milyon dolarlık askeri yardım sağlanmasına resmi onay verdi. Bu karar, İkinci Dünya Savaşı sonrasında şekillenen küresel güç dengeleri içerisinde Türkiye'nin Batı bloğu ile olan ilişkilerini pekiştiren önemli bir adım olarak kayıtlara geçti. Söz konusu yardım, Türkiye'nin savunma kapasitesini artırmayı ve ekonomik kalkınma süreçlerini desteklemeyi hedefleyen stratejik bir hamleydi.\n\nMarshall Planı, özünde Avrupa ülkelerinin savaş sonrası toparlanmasını amaçlayan ekonomik bir paket olsa da, zamanla antikomünist bir savunma ve iş birliği mekanizmasına dönüştü. Türkiye'nin bu yardımdan yararlanması, ülkenin Soğuk Savaş dönemindeki dış politika tercihlerini ve NATO'ya giriş sürecindeki kararlılığını yansıtmaktaydı. Bu mali destek, Türkiye'nin askeri modernizasyon ihtiyaçlarının karşılanmasında ve Batı ittifakı içerisindeki yerinin sağlamlaştırılmasında kritik bir rol oynadı.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Marshall_Plan_poster.JPG",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Marshall_Plan_poster.JPG",
@@ -364,7 +213,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Marshall_Plan_poster.JPG",
         "aciklama": "One of a number of posters created by the Economic Cooperation Administration, an agency of the U.S. government, to sell the Marshall Plan in Europe. Includes versions of the flags of those Western Eu",
         "konu": "Marshall Planı"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "1959-sovyet-uzay-araci-luna-1-gunes-cevresindeki",
@@ -375,10 +226,9 @@
         "Luna 1",
         "yer çekimi"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Uzay Çağında Bir İlk: Luna 1'in Güneş Yörüngesine Girişi",
+      "ozet": "Sovyetler Birliği tarafından geliştirilen Luna 1 uzay aracı, 1959 yılının Ocak ayında hedeflenen Ay yörüngesine giremese de insanlık tarihine geçecek çok daha önemli bir başarıya imza attı. Planlanan rotasından saparak Ay'ın yaklaşık 6 bin kilometre uzağından geçen araç, Dünya'nın yer çekimi etkisinden tamamen kurtuldu. Bu olayla birlikte Luna 1, Güneş çevresinde kendi yörüngesine oturan ilk insan yapımı nesne unvanını kazandı. Başlangıçta Meçta yani Rüya ismiyle anılan araç, uzay çalışmaları tarihinde önemli bir dönüm noktası olarak kabul edilir. Ay'ı hedefleyen bir görev olarak tasarlanmış olmasına rağmen, yaşanan teknik bir aksaklık aracın rotasını değiştirerek onu derin uzayın ilk yapay gezegeni haline getirdi. Bu başarı, Sovyetler Birliği'nin uzay teknolojisindeki ilerleyişini kanıtlamasının yanı sıra, insanların Dünya sınırlarını aşarak Güneş sisteminin daha geniş alanlarına ulaşabileceğini gösteren ilk somut örneklerden biri oldu. Luna 1'in bu yolculuğu, sonraki yıllarda gerçekleştirilecek olan gezegenler arası keşif görevlerinin de önünü açan cesur bir adım olarak kabul edilmektedir.",
+      "kategori": "Bilim",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
@@ -392,34 +242,8 @@
         "aciklama": "“Interplanetary station Luna 1”. Interplanetary station Luna 1 exhibited in the \"Kosmos\" pavilion of the Exhibition of Achievements of National Economy of the USSR (VDNKh).",
         "konu": "Luna 1"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
-          "genislik": 808,
-          "yukseklik": 1024,
-          "orijinalGenislik": 808,
-          "yazar": "RIAN_archive_510848_Interplanetary_station_Luna_1.jpg: Alexander Mokletsov / Александр Моклецов derivative work: Craigboy (talk)",
-          "lisans": "CC BY-SA 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
-          "aciklama": "“Interplanetary station Luna 1”. Interplanetary station Luna 1 exhibited in the \"Kosmos\" pavilion of the Exhibition of Achievements of National Economy of the USSR (VDNKh).",
-          "konu": "Luna 1"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/GRACE_globe_1.png",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/GRACE_globe_1.png",
-          "genislik": 530,
-          "yukseklik": 530,
-          "orijinalGenislik": 530,
-          "yazar": "NASA/JPL/University of Texas Center for Space Research. [As stated on source Wikipedia page]",
-          "lisans": "Public domain",
-          "lisansUrl": null,
-          "kaynak": "https://commons.wikimedia.org/wiki/File:GRACE_globe_1.png",
-          "aciklama": "Single frame extracted from Wikipedia file \"GRACE globe animation.gif\"",
-          "konu": "yer çekimi"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1966-lyndon-b-johnson-amerika-birlesik-devletlerinin-komunist",
@@ -430,10 +254,9 @@
         "Amerika Birleşik Devletleri",
         "Vietnam"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "ABD'nin Vietnam Savaşı'ndaki Kararlılık Mesajı",
+      "ozet": "Amerika Birleşik Devletleri Başkanı Lyndon B. Johnson, 12 Ocak 1966 tarihinde yaptığı açıklamada, Vietnam Savaşı'na dair ülkesinin stratejik duruşunu net bir şekilde ortaya koydu. Johnson, Güney Vietnam'daki Amerikan askeri varlığının, bölgedeki komünist saldırganlık tamamen sona erene kadar süreceğini belirterek, savaşın uzun soluklu olacağının sinyallerini verdi. Bu açıklama, Soğuk Savaş döneminin en kritik çatışmalarından biri olan Vietnam Savaşı'nda ABD'nin geri adım atmayacağını ve bölgedeki müttefiklerini desteklemeye devam edeceğini dünyaya ilan eden önemli bir dönüm noktası oldu.\n\nBu kararlı tutum, ABD'nin Vietnam'daki askeri müdahalesinin derinleştiği ve savaşın hem bölgesel hem de küresel çapta etkilerinin arttığı bir döneme denk geliyordu. Johnson yönetimi, komünizmin Güneydoğu Asya'da yayılmasını engelleme hedefiyle hareket ederken, bu açıklama aynı zamanda Amerikan kamuoyunda savaşın maliyeti ve gerekliliği üzerine süregelen tartışmaları da tetikledi. Söz konusu politika, Vietnam Savaşı'nın ilerleyen yıllarında ABD'nin bölgedeki asker sayısını ciddi oranda artırmasına ve çatışmaların şiddetlenmesine yol açan temel stratejik yaklaşımlardan biri olarak tarihe geçti.",
+      "kategori": "Savaş",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/37_Lyndon_Johnson_3x4.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/37_Lyndon_Johnson_3x4.jpg",
@@ -446,7 +269,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:37_Lyndon_Johnson_3x4.jpg",
         "aciklama": "Photo portrait of President Lyndon B. Johnson in the Oval Office, leaning on a chair.",
         "konu": "Lyndon B. Johnson"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1967-dr-james-bedford-gelecekte-tekrar-canlandirilmak-uzere",
@@ -456,10 +281,9 @@
         "James Bedford",
         "kriyojenik"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Kriyojenik Yöntemle Dondurulan İlk İnsan: James Bedford",
+      "ozet": "Amerikalı psikoloji profesörü James Bedford, 12 Ocak 1967 tarihinde hayatını kaybettikten kısa bir süre sonra kriyojenik yöntemle dondurulan ilk insan olarak tarihe geçti. Bedford'un bedeni, o dönemde henüz deneysel bir aşamada olan ve gelecekteki tıbbi gelişmelerle yeniden canlandırılabileceği umudunu taşıyan kriyonik sürecine tabi tutuldu. Bu işlem, Bedford'un vücudunun çok düşük sıcaklıklarda korunarak hücresel bozulmanın durdurulması prensibine dayanıyordu.\n\nBedford'un bu tercihi, tıp dünyasında ve toplumda büyük bir tartışma başlattı. Kriyoni, yani insan vücudunun gelecekteki bir tarihte tedavi edilmek üzere dondurulması fikri, o günden bu yana bilimsel, etik ve felsefi açıdan yoğun bir şekilde sorgulanmaya devam ediyor. Bedford'un dondurulması, kriyonik teknolojisinin öncü bir adımı olarak kabul edilirken, günümüzde bu alanda çalışan kuruluşlar için de sembolik bir öneme sahiptir. Hatta Bedford'un dondurulduğu gün, bazı çevrelerde \"Bedford Günü\" olarak anılmaktadır.",
+      "kategori": "Bilim",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Liquidnitrogen.jpg/960px-Liquidnitrogen.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Liquidnitrogen.jpg/500px-Liquidnitrogen.jpg",
@@ -472,7 +296,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Liquidnitrogen.jpg",
         "aciklama": "Liquid nitrogen",
         "konu": "kriyojenik"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1969-led-zeppelin-ilk-albumlerini-led-zeppelin-cikardi",
@@ -482,10 +308,9 @@
         "Led Zeppelin",
         "Led Zeppelin (albüm)"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Rock Müziğin Efsanesi Led Zeppelin İlk Albümünü Yayınladı",
+      "ozet": "Jimmy Page, Robert Plant, John Paul Jones ve John Bonham tarafından kurulan İngiliz rock grubu Led Zeppelin, müzik dünyasına girişini kendi adlarını taşıyan ilk albümleriyle yaptı. Londra'daki Olympic Studios'ta kaydedilen bu çalışma, grubun blues ve rock türlerini harmanlayan özgün tarzının ilk somut örneği olarak kayıtlara geçti. Albüm, grubun dört üyesinin de yaratıcı katkılarıyla şekillenerek müzik tarihinde yeni bir dönemin kapılarını araladı.\n\nAlbüm piyasaya çıktığı dönemde müzik eleştirmenlerinden karışık tepkiler alsa da, ticari anlamda büyük bir başarı yakaladı ve grubun geniş kitlelerce tanınmasını sağladı. Zamanla rock müziğin en önemli yapı taşlarından biri olarak kabul edilen bu albüm, Rolling Stone dergisinin tüm zamanların en iyi albümleri listesinde üst sıralarda yer alarak kalıcılığını kanıtladı. Led Zeppelin, bu ilk adımla birlikte heavy metalin öncülerinden biri olarak kabul edilecek ve dünya genelinde yüz milyonlarca satış rakamına ulaşacak efsanevi kariyerinin temellerini atmış oldu.",
+      "kategori": "Sanat",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Led_Zeppelin_2007.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Led_Zeppelin_2007.jpg",
@@ -498,7 +323,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Led_Zeppelin_2007.jpg",
         "aciklama": "A reunited Led Zeppelin in December 2007 at The O2 in London for the Ahmet Ertegün tribute show. From left to right: John Paul Jones, Robert Plant, and Jimmy Page. On drums is Jason Bonham, the son of",
         "konu": "Led Zeppelin"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1972-mucibur-rahman-bangladesin-basbakani-oldu",
@@ -508,10 +335,9 @@
         "Mucibur Rahman",
         "Bangladeş"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Bangladeş'in Kurucu Lideri Mucibur Rahman Başbakan Oldu",
+      "ozet": "Bangladeş'in bağımsızlık mücadelesinin sembol ismi olan Şeyh Mucibur Rahman, 1972 yılının başında ülkenin ilk başbakanı olarak yemin ederek görevine başladı. Uzun yıllar süren siyasi mücadelesi ve Pakistan yönetimine karşı yürüttüğü özerklik talepleriyle halkın büyük desteğini kazanan Rahman, ülkenin yeni kurulan siyasi yapısında en kritik rolü üstlendi. Bu atama, Bangladeş'in bağımsız bir devlet olarak uluslararası arenada tanınma sürecinde önemli bir dönüm noktası oldu.\n\nMucibur Rahman, gençlik yıllarından itibaren bağımsızlık hareketlerinin içinde yer almış ve Avami Birliği'nin lideri olarak Doğu Pakistan'ın haklarını savunmuştu. 1970 seçimlerinde elde ettiği büyük zaferin ardından yaşanan siyasi kriz ve bağımsızlık savaşı, onun liderliğinde nihayete erdi. Başbakanlık görevi, ülkenin savaş sonrası yeniden inşası ve demokratik kurumların oluşturulması sürecinde merkezi bir otorite sağladı. Bangabandhu yani 'Bengal'in Dostu' olarak anılan Rahman, ülkenin modern tarihindeki en etkili figürlerden biri olarak kabul edilmektedir.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sheikh_Mujibur_Rahman_in_1950.jpg",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sheikh_Mujibur_Rahman_in_1950.jpg",
@@ -524,7 +350,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Sheikh_Mujibur_Rahman_in_1950.jpg",
         "aciklama": "Sheikh Mujibur Rahman during the fifties",
         "konu": "Mucibur Rahman"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1976-bm-guvenlik-konseyi-1e-karsi-11-oyla",
@@ -534,10 +362,9 @@
         "BM Güvenlik Konseyi",
         "Filistin Kurtuluş Örgütü"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "FKÖ'nün Birleşmiş Milletler Güvenlik Konseyi'ne Katılımı",
+      "ozet": "Birleşmiş Milletler Güvenlik Konseyi, 12 Ocak 1976 tarihinde gerçekleştirdiği oturumda, Filistin Kurtuluş Örgütü'nün (FKÖ) konsey bünyesindeki tartışmalara katılmasına yönelik tarihi bir karar aldı. 11 üyenin kabul oyu verdiği ve yalnızca bir üyenin karşı çıktığı bu oylama sonucunda, FKÖ'ye oy kullanma hakkı olmaksızın görüşmelerde temsil edilme imkanı tanındı. Bu gelişme, Filistin davasının uluslararası platformlarda siyasi bir muhatap olarak kabul görmesi açısından önemli bir dönüm noktası olarak değerlendirildi.\n\nFilistin halkının bağımsızlık mücadelesini temsil eden FKÖ, bu kararla birlikte dünya siyasetinin en güçlü karar alma mekanizmalarından biri olan Güvenlik Konseyi'nde sesini duyurma fırsatı yakaladı. Örgütün bu şekilde uluslararası arenada meşruiyet kazanması, Orta Doğu'daki diplomatik süreçlerin seyrini etkileyen kritik bir adım oldu. Birleşmiş Milletler'in barış ve güvenlikten sorumlu bu organında Filistin temsilcilerinin yer alması, örgütün sadece bölgesel bir yapı değil, küresel diplomasi masasında dikkate alınan bir aktör haline geldiğini tescilledi.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg/960px-UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg",
         "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg/500px-UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg",
@@ -550,7 +377,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg",
         "aciklama": "United Nations Security Council on the United Nations Headquarters in New York City",
         "konu": "BM Güvenlik Konseyi"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "1991-amerika-birlesik-devletleri-kongresi-irak-birliklerinin-kuveytten",
@@ -564,8 +393,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "1998-19-avrupa-ulkesi-insan-klonlanmasinin-yasaklanmasi-konusunda",
@@ -578,8 +407,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2000-turkiye-cumhuriyeti-hukumetini-olusturan-partilerin-genel-baskanlari",
@@ -589,10 +418,9 @@
         "Avrupa İnsan Hakları Mahkemesi",
         "Abdullah Öcalan"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Öcalan Hakkında AİHM Kararına Uyma Kararı",
+      "ozet": "Türkiye'de 1999 yılında yakalanan ve yargılama süreci sonunda idam cezasına çarptırılan PKK lideri Abdullah Öcalan'ın durumu, 2000 yılının başında uluslararası hukuk zemininde kritik bir dönemece girdi. Avrupa İnsan Hakları Mahkemesi, Türkiye'ye gönderdiği bir ihtiyati tedbir kararı ile Öcalan hakkındaki idam cezasının infazının, mahkemedeki dava süreci sonuçlanana kadar durdurulmasını talep etti. Bu gelişme üzerine dönemin koalisyon hükümetini oluşturan siyasi partilerin genel başkanları bir araya gelerek konuyu değerlendirdi ve Türkiye'nin uluslararası hukuk yükümlülükleri çerçevesinde AİHM'in bu kararına uyulması yönünde uzlaşmaya vardı.\n\nBu karar, Türkiye'nin Avrupa Konseyi üyesi olarak Avrupa İnsan Hakları Sözleşmesi'ne ve mahkemenin yargı yetkisine olan bağlılığının bir göstergesi olarak kabul edildi. Söz konusu adım, Türkiye'nin Avrupa Birliği'ne uyum süreci ve demokratikleşme reformları açısından da önemli bir dönüm noktası oluşturdu. İdam cezasının infazının durdurulması, ilerleyen yıllarda Türkiye'de idam cezasının tamamen kaldırılmasına giden hukuki ve siyasi sürecin de önünü açan temel gelişmelerden biri olarak tarihe geçti.",
+      "kategori": "Siyaset",
       "gorsel": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Abdullah_%C3%96calan.png",
         "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Abdullah_%C3%96calan.png",
@@ -605,7 +433,9 @@
         "kaynak": "https://commons.wikimedia.org/wiki/File:Abdullah_%C3%96calan.png",
         "aciklama": "Abdullah Öcalan, founder of the PKK.",
         "konu": "Abdullah Öcalan"
-      }
+      },
+      "durum": "yayinda",
+      "bolge": "turkiye"
     },
     {
       "id": "2001-36-yildir-suren-ic-savasta-130-binden",
@@ -619,8 +449,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2006-minada-suudi-arabistan-seytan-taslama-sirasinda-cikan",
@@ -631,51 +461,24 @@
         "Suudi Arabistan",
         "şeytan taşlama"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Mina'da Hac İbadeti Sırasında Büyük İzdiham",
+      "ozet": "Mekke yakınlarındaki Mina vadisinde, hac ibadetinin en önemli aşamalarından biri olan şeytan taşlama ritüeli sırasında büyük bir izdiham meydana geldi. 12 Ocak 2006 tarihinde gerçekleşen bu trajik olayda, bölgedeki yoğun kalabalığın kontrol edilememesi sonucu 362 hacı adayı hayatını kaybetti. Hac dönemlerinde milyonlarca insanın aynı anda dar bir alanda bulunması, güvenlik ve lojistik açıdan ciddi zorlukları beraberinde getirmektedir. Olayın ardından bölgedeki güvenlik önlemleri ve hacıların hareket akışını düzenleyen altyapı çalışmaları tekrar gündeme gelmiştir. Şeytan taşlama ritüelinin yapıldığı Cemerat bölgesi, geçmişte de benzer izdihamların yaşandığı bir nokta olması nedeniyle Suudi Arabistan yönetimi tarafından daha önce genişletilmiş ve çok katlı yapılarla düzenlenmişti. Ancak bu önlemlere rağmen yaşanan facia, hac organizasyonlarının yönetimi konusundaki hassasiyeti bir kez daha gözler önüne serdi. Bu tür olaylar, İslam dünyasında hac ibadetinin güvenli bir şekilde yerine getirilmesi için alınan tedbirlerin sürekli olarak gözden geçirilmesi gerekliliğini hatırlatmaktadır.",
+      "kategori": "Toplum",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mina_Overview.JPG/960px-Mina_Overview.JPG",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mina_Overview.JPG/500px-Mina_Overview.JPG",
-        "genislik": 960,
-        "yukseklik": 720,
-        "orijinalGenislik": 2048,
-        "yazar": "Mubeen Rahman",
-        "lisans": "CC BY 3.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Mina_Overview.JPG",
-        "aciklama": "Photo from mountainside of the tented areas covering the Plain of Mina, Saudi Arabia",
-        "konu": "Mina, Mekke"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Amellie_-_Stoning_of_the_devil_2006_Hajj.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Amellie_-_Stoning_of_the_devil_2006_Hajj.jpg",
+        "genislik": 800,
+        "yukseklik": 600,
+        "orijinalGenislik": 800,
+        "yazar": "Amellie from Brisbane, Australia",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Amellie_-_Stoning_of_the_devil_2006_Hajj.jpg",
+        "aciklama": "Stoning of the devil — 2006 Hajj. After reconstruction because of earlier stampedes.Jumrah Al-Aqabah",
+        "konu": "şeytan taşlama"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mina_Overview.JPG/960px-Mina_Overview.JPG",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mina_Overview.JPG/500px-Mina_Overview.JPG",
-          "genislik": 960,
-          "yukseklik": 720,
-          "orijinalGenislik": 2048,
-          "yazar": "Mubeen Rahman",
-          "lisans": "CC BY 3.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Mina_Overview.JPG",
-          "aciklama": "Photo from mountainside of the tented areas covering the Plain of Mina, Saudi Arabia",
-          "konu": "Mina, Mekke"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Amellie_-_Stoning_of_the_devil_2006_Hajj.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Amellie_-_Stoning_of_the_devil_2006_Hajj.jpg",
-          "genislik": 800,
-          "yukseklik": 600,
-          "orijinalGenislik": 800,
-          "yazar": "Amellie from Brisbane, Australia",
-          "lisans": "CC BY 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Amellie_-_Stoning_of_the_devil_2006_Hajj.jpg",
-          "aciklama": "Stoning of the devil — 2006 Hajj. After reconstruction because of earlier stampedes.Jumrah Al-Aqabah",
-          "konu": "şeytan taşlama"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "2010-haitide-7-0-siddetinde-deprem-meydana-geldi",
@@ -688,8 +491,8 @@
       "baslik": null,
       "ozet": null,
       "kategori": null,
-      "durum": "bekliyor",
-      "gorsel": null
+      "gorsel": null,
+      "durum": "bekliyor"
     },
     {
       "id": "2012-17-aralik-2011-tarihinde-olen-kuzey-kore",
@@ -700,51 +503,24 @@
         "Kim Cong-il",
         "Kumsusan Güneş Sarayı"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Kim Cong-il'in Naaşı Kumsusan Güneş Sarayı'na Nakledildi",
+      "ozet": "Kuzey Kore'nin uzun yıllar boyunca liderliğini üstlenen Kim Cong-il'in vefatının ardından, naaşının ebedi istirahatgahına nakli için resmi bir tören düzenlendi. 17 Aralık 2011 tarihinde hayatını kaybeden liderin mumyalanmış bedeni, başkent Pyongyang'da bulunan ve ülkenin kurucusu Kim İl-sung'un da anıt mezarının bulunduğu Kumsusan Güneş Sarayı'na taşındı. Bu tören, ülkedeki iktidar geçişinin ve liderlik kültünün sembolik bir parçası olarak gerçekleştirildi. Kumsusan Güneş Sarayı, başlangıçta sadece Kim İl-sung'a adanmış bir yapı olsa da, Kim Cong-il'in vefatından sonra her iki liderin de anısını yaşatan bir anıt mezara dönüştürüldü. Komünist liderlere ithaf edilen yapılar arasında dünyanın en büyüklerinden biri olma özelliğini taşıyan bu saray, Kuzey Kore'nin siyasi ideolojisi ve devlet geleneği açısından merkezi bir öneme sahiptir. Liderin naaşının buraya nakledilmesi, ülkedeki hanedanlık benzeri yönetim yapısının ve liderlik kültünün devamlılığını vurgulayan bir adım olarak değerlendirilmiştir.",
+      "kategori": "Siyaset",
       "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kim_Jong-il_on_August_24%2C_2011.jpg",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kim_Jong-il_on_August_24%2C_2011.jpg",
-        "genislik": 658,
-        "yukseklik": 971,
-        "orijinalGenislik": 658,
-        "yazar": "Presidential Press and Information Office",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Kim_Jong-il_on_August_24,_2011.jpg",
-        "aciklama": "Chairman Kim Jong-il of the National Defence Commission of North Korea at North Korea–Russia talks in Ulan-Ude, Russia in 2011.",
-        "konu": "Kim Cong-il"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kumsusan_Memorial_Palace%2C_Pyongyang.jpg/960px-Kumsusan_Memorial_Palace%2C_Pyongyang.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kumsusan_Memorial_Palace%2C_Pyongyang.jpg/500px-Kumsusan_Memorial_Palace%2C_Pyongyang.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 3888,
+        "yazar": "Mark Scott Johnson from Sydney, Australia",
+        "lisans": "CC BY 2.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Kumsusan_Memorial_Palace,_Pyongyang.jpg",
+        "aciklama": "Kumsusan Memorial Palace",
+        "konu": "Kumsusan Güneş Sarayı"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kim_Jong-il_on_August_24%2C_2011.jpg",
-          "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kim_Jong-il_on_August_24%2C_2011.jpg",
-          "genislik": 658,
-          "yukseklik": 971,
-          "orijinalGenislik": 658,
-          "yazar": "Presidential Press and Information Office",
-          "lisans": "CC BY 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Kim_Jong-il_on_August_24,_2011.jpg",
-          "aciklama": "Chairman Kim Jong-il of the National Defence Commission of North Korea at North Korea–Russia talks in Ulan-Ude, Russia in 2011.",
-          "konu": "Kim Cong-il"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kumsusan_Memorial_Palace%2C_Pyongyang.jpg/960px-Kumsusan_Memorial_Palace%2C_Pyongyang.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kumsusan_Memorial_Palace%2C_Pyongyang.jpg/500px-Kumsusan_Memorial_Palace%2C_Pyongyang.jpg",
-          "genislik": 960,
-          "yukseklik": 640,
-          "orijinalGenislik": 3888,
-          "yazar": "Mark Scott Johnson from Sydney, Australia",
-          "lisans": "CC BY 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Kumsusan_Memorial_Palace,_Pyongyang.jpg",
-          "aciklama": "Kumsusan Memorial Palace",
-          "konu": "Kumsusan Güneş Sarayı"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "dunya"
     },
     {
       "id": "2016-istanbuldaki-sultanahmet-camii-yakinlarinda-bombali-bir-saldirida",
@@ -754,51 +530,24 @@
         "Sultan Ahmet Camii",
         "2016 Sultanahmet saldırısı"
       ],
-      "baslik": null,
-      "ozet": null,
-      "kategori": null,
-      "durum": "bekliyor",
+      "baslik": "Sultanahmet Meydanı'nda Terör Saldırısı",
+      "ozet": "İstanbul'un tarihi merkezlerinden biri olan Sultanahmet Meydanı, 12 Ocak 2016 sabahında büyük bir terör saldırısına sahne oldu. Suriye kökenli IŞİD militanı Nebil Fadli, bölgede bulunan bir turist kafilesinin arasına karışarak üzerindeki patlayıcı düzeneği infilak ettirdi. Olay yerinde saldırgan dahil olmak üzere 11 kişi yaşamını yitirirken, çok sayıda kişi de yaralandı. İlerleyen günlerde hastanede tedavi gören yaralılardan ikisinin daha hayatını kaybetmesiyle saldırının toplam can kaybı 13'e yükseldi.\n\nSaldırıda hayatını kaybedenlerin tamamının Alman vatandaşı olması, olayın uluslararası boyutta büyük yankı uyandırmasına neden oldu. Yaralananlar arasında ise farklı ülkelerden turistler bulunuyordu. Türkiye'nin en önemli turistik noktalarından biri olan ve her gün binlerce yerli ve yabancı ziyaretçiyi ağırlayan Sultanahmet Meydanı'nda gerçekleşen bu eylem, güvenlik önlemlerinin ve terörle mücadelenin önemini bir kez daha gündeme taşıdı. Olay, Türkiye'nin o dönemde karşı karşıya kaldığı güvenlik tehditlerinin ve bölgesel istikrarsızlığın bir yansıması olarak kayıtlara geçti.",
+      "kategori": "Siyaset",
       "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/500px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg/960px-Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg/500px-Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg",
         "genislik": 960,
-        "yukseklik": 809,
-        "orijinalGenislik": 3000,
-        "yazar": "Pedro Szekely from Los Angeles, USA",
-        "lisans": "CC BY-SA 2.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg",
-        "aciklama": "Blue Mosque, Istanbul, Turkey",
-        "konu": "Sultan Ahmet Camii"
+        "yukseklik": 540,
+        "orijinalGenislik": 5312,
+        "yazar": "Maurice Flesier",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Sultanahmet_Square_(Hippodrome),_Istanbul.jpg",
+        "aciklama": "Sultanahmet Square (Hippodrome), İstanbul, Turkey.",
+        "konu": "2016 Sultanahmet saldırısı"
       },
-      "gorselAdaylari": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/500px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
-          "genislik": 960,
-          "yukseklik": 809,
-          "orijinalGenislik": 3000,
-          "yazar": "Pedro Szekely from Los Angeles, USA",
-          "lisans": "CC BY-SA 2.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg",
-          "aciklama": "Blue Mosque, Istanbul, Turkey",
-          "konu": "Sultan Ahmet Camii"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg/960px-Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg",
-          "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg/500px-Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg",
-          "genislik": 960,
-          "yukseklik": 540,
-          "orijinalGenislik": 5312,
-          "yazar": "Maurice Flesier",
-          "lisans": "CC BY-SA 4.0",
-          "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "kaynak": "https://commons.wikimedia.org/wiki/File:Sultanahmet_Square_(Hippodrome),_Istanbul.jpg",
-          "aciklama": "Sultanahmet Square (Hippodrome), İstanbul, Turkey.",
-          "konu": "2016 Sultanahmet saldırısı"
-        }
-      ]
+      "durum": "yayinda",
+      "bolge": "turkiye"
     }
   ],
   "dogumlar": [
@@ -1521,7 +1270,767 @@
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/12_Ocak",
-    "revid": 36644603
+    "revid": 38735426
   },
-  "guncelleme": "2026-10-25T10:56:48.786Z"
+  "guncelleme": "2027-01-02T13:14:01.260Z",
+  "haberler": [
+    {
+      "id": "2026-haber-2469359",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İYİ Parti’de kurultay için geri sayım başladı: 'Seçim odaklı' yenilenme",
+      "aciklama": "İYİ Parti, 18 Ocak’ta yapılacak 4. Olağan Kurultay ile kapsamlı bir yeniden yapılanma sürecine giriyor. Tek adaylı yapılacak kurultay, Genel Başkan Müsavat Dervişoğlu'nun ilk kurultayı olma özelliğini taşıyor.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/iyi-parti-de-kurultay-icin-geri-sayim-basladi-secim-odakli-yenilenme-2469359"
+      },
+      "konular": [
+        "İYİ Parti",
+        "Müsavat Dervişoğlu",
+        "Siyaset"
+      ],
+      "yayin": "2026-01-12T15:08:00+03:00",
+      "puan": 12,
+      "durum": "elendi",
+      "baslik": "İYİ Parti dördüncü olağan kurultayına hazırlanıyor",
+      "ozet": "İYİ Parti, önümüzdeki günlerde düzenlenecek dördüncü olağan kurultay ile teşkilat yapısında kapsamlı bir değişim sürecini başlatma kararı aldı. Genel Başkan Müsavat Dervişoğlu'nun liderliğinde tek adaylı olarak gerçekleştirilecek bu toplantı, partinin gelecek dönemdeki seçim stratejilerini belirlemek adına önemli bir adım olarak değerlendirildi.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2026-haber-2469271",
+      "yil": 2026,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "En düşük emekli maaşı için gözler Meclis'te: Düzenleme tarihi belli oldu!",
+      "aciklama": "En düşük emekli aylığını artırmaya yönelik düzenleme teklifi, TBMM’de görüşülmek üzere gündeme alındı. Emekli maaşlarında oluşan farkların giderilmesini hedefleyen çalışmanın, kök aylıkları da kapsayacak şekilde yeniden düzenlenmesi amaçlanıyor. Gözler, Meclis’teki komisyon sürec",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/en-dusuk-emekli-maasi-icin-gozler-meclis-te-duzenleme-tarihi-belli-oldu-2469271"
+      },
+      "konular": [
+        "Emekli maaşı",
+        "Türkiye Büyük Millet Meclisi"
+      ],
+      "yayin": "2026-01-12T11:52:00+03:00",
+      "puan": 11,
+      "durum": "elendi",
+      "baslik": "Emekli maaşlarında düzenleme süreci Türkiye Büyük Millet Meclisi'ne taşındı",
+      "ozet": "En düşük emekli aylıklarının yükseltilmesini öngören yasal düzenleme teklifi, Türkiye Büyük Millet Meclisi gündemine dahil edildi. Maaşlar arasındaki dengesizlikleri gidermeyi amaçlayan bu çalışma, kök aylıkların da yeni düzenlemeye dahil edilmesini hedefliyor. Söz konusu teklifin detayları ve uygulama süreci, Meclis bünyesindeki komisyonlarda yapılacak görüşmelerin ardından netleşecek.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2025-haber-2288586",
+      "yil": 2025,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erbakan'dan Erdoğan'a 'milli görüş' çıkışı: 'Gömleği çıkarırsan yapamazsın'",
+      "aciklama": "Yeniden Refah Partisi Genel Başkanı Fatih Erbakan, AKP'li Cumhurbaşkanı Erdoğan'a seslenerek asgari ücret rakamına ilişkin",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/siyaset/erbakandan-erdogana-milli-gorus-cikisi-gomlegi-cikarirsan-2288586"
+      },
+      "konular": [
+        "Fatih Erbakan",
+        "Recep Tayyip Erdoğan",
+        "Yeniden Refah Partisi"
+      ],
+      "yayin": "2025-01-12T18:41:00+03:00",
+      "puan": 12,
+      "durum": "elendi",
+      "baslik": "Fatih Erbakan'dan Asgari Ücret ve Milli Görüş Vurgulu Eleştiri",
+      "ozet": "Yeniden Refah Partisi Genel Başkanı Fatih Erbakan, asgari ücret seviyesine yönelik değerlendirmelerde bulundu. Cumhurbaşkanı Recep Tayyip Erdoğan'a hitaben konuşan Erbakan, geçmişteki siyasi duruşa atıfta bulunarak eleştirilerini dile getirdi.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2025-haber-2288528",
+      "yil": 2025,
+      "bolge": "dunya",
+      "tur": "haber",
+      "metin": "Eski UFC şampiyonu, tartışma sonrası uçaktan indirildi",
+      "aciklama": "Eski UFC şampiyonu Habib Nurmagomedov, bir uçuş görevlisiyle yaşadığı tartışmanın ardından ABD'ye giden bir uçaktan indirildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/eski-ufc-sampiyonu-tartisma-sonrasi-ucaktan-indirildi-2288528"
+      },
+      "konular": [
+        "Habib Nurmagomedov",
+        "UFC"
+      ],
+      "yayin": "2025-01-12T15:03:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Habib Nurmagomedov uçuş sırasında yaşanan gerginlik nedeniyle uçaktan çıkarıldı",
+      "ozet": "Dövüş sporları dünyasının eski şampiyonlarından Habib Nurmagomedov, Amerika Birleşik Devletleri seferini gerçekleştiren bir uçakta yer aldı. Uçuş görevlisiyle girdiği sözlü tartışma neticesinde sporcunun uçaktan indirilmesine karar verildi. Yaşanan bu olay sonrası uçuş planında değişiklik meydana geldi.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2024-haber-2162283",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Anayasa Mahkemesi Başkanı Zühtü Arslan: 'AYM kararına uyulmamasının hiçbir gerekçesi olamaz!'",
+      "aciklama": "Hukuk fakültesi öğrencilerine konuşan Başkan Zühtü Arslan, Anayasa Mahkemesi kararının icra edilmemesinin hiçbir şekilde gerekçesinin olamayacağını belirterek,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/anayasa-mahkemesi-baskani-zuhtu-arslan-aym-kararina-uyulmamasinin-2162283"
+      },
+      "konular": [
+        "Anayasa Mahkemesi",
+        "Zühtü Arslan",
+        "Hukuk devleti"
+      ],
+      "yayin": "2024-01-12T18:39:00+03:00",
+      "puan": 11,
+      "durum": "yazildi",
+      "baslik": "Anayasa Mahkemesi Başkanı Arslan'dan Yargı Kararları Üzerine Açıklama",
+      "ozet": "Anayasa Mahkemesi Başkanı Zühtü Arslan, hukuk fakültesi öğrencileriyle bir araya geldiği etkinlikte önemli değerlendirmelerde bulundu. Yüksek mahkeme tarafından alınan kararların uygulanması gerektiğini vurgulayan Arslan, bu kararlara uyulmamasının hukuki açıdan hiçbir geçerli mazeretinin bulunmadığını ifade etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Z%C3%BCht%C3%BC_Arslan.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Z%C3%BCht%C3%BC_Arslan.jpg",
+        "genislik": 463,
+        "yukseklik": 476,
+        "orijinalGenislik": 463,
+        "yazar": "TSJ Venezuela",
+        "lisans": "CC BY 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Z%C3%BCht%C3%BC_Arslan.jpg",
+        "aciklama": "AYM Başkanı, eski Polis Akademisi Başkanı ve Polis Akademisi Güvenlik Bilimleri Fakültesi Öğretim Üyesi Zühtü Arslan.",
+        "konu": "Zühtü Arslan"
+      }
+    },
+    {
+      "id": "2024-haber-2162259",
+      "yil": 2024,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Somali cumhurbaşkanının oğlu Türkiye’de: Yakalama kararı kaldırıldı",
+      "aciklama": "Son dakika haberi... Motokurye Yunus Emre Göçer'e çarparak ölümüne neden olduğu iddiasıyla 6 yıla kadar hapsi istenen Somali cumhurbaşkanının oğlu Mohammed Hassan Sheikh Mohamud ara celseye getirilerek ifade verdikten sonra yakalaması kaldırıldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-somali-cumhurbaskaninin-oglu-turkiyede-yakalama-karari-2162259"
+      },
+      "konular": [
+        "Yunus Emre Göçer",
+        "Mohammed Hassan Sheikh Mohamud",
+        "İstanbul"
+      ],
+      "yayin": "2024-01-12T17:29:00+03:00",
+      "puan": 9,
+      "durum": "yazildi",
+      "baslik": "Somali Cumhurbaşkanının Oğluna Yönelik Yakalama Kararı Kaldırıldı",
+      "ozet": "İstanbul'da bir motokuryenin hayatını kaybettiği trafik kazasına karışan Somali Cumhurbaşkanının oğlu Mohammed Hassan Sheikh Mohamud, mahkemeye gelerek ifade verdi. Hakkında altı yıla kadar hapis cezası talep edilen şüphelinin, ara celsede alınan ifadesinin ardından daha önce çıkarılan yakalama kararı mahkeme tarafından iptal edildi.",
+      "kategori": "Toplum",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/500px-Bosphorus_Bridge_%28235499411%29.jpeg",
+        "genislik": 960,
+        "yukseklik": 494,
+        "orijinalGenislik": 2048,
+        "yazar": "Alexxx Malev",
+        "lisans": "CC BY-SA 3.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
+        "aciklama": "The Bosphorus Bridge in Istanbul, Turkey, viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
+        "konu": "İstanbul"
+      }
+    },
+    {
+      "id": "2023-haber-2020730",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Memur ve emekli maaş artışlarını içeren kanun teklifi, TBMM Genel Kurulu'nda kabul edildi",
+      "aciklama": "TBMM Genel Kurulu'nda, 'Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile Bazı Kanunlarda Değişiklik yapılmasına Dair Yasa Teklifi' kabul edildi. Kabul edilen kanun teklifi ile emekli maaşlarının alt sınırı 3 bin 500 TL'den, 5 bin 500 TL'ye çıkarılıyor.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/memur-ve-emekli-maas-artislarini-iceren-kanun-teklifi-tbmm-genel-kurulunda-kabul-edildi-2020730"
+      },
+      "konular": [
+        "Türkiye Büyük Millet Meclisi",
+        "Emekli maaşı",
+        "Türkiye ekonomisi"
+      ],
+      "yayin": "2023-01-12T02:49:00+03:00",
+      "puan": 13,
+      "durum": "elendi",
+      "baslik": "Emekli ve memur maaş düzenlemesi Türkiye Büyük Millet Meclisi'nde onaylandı",
+      "ozet": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile bazı yasalarda değişiklik öngören teklif, Türkiye Büyük Millet Meclisi Genel Kurulu'nda görüşülerek kabul edildi. Bu düzenleme kapsamında emekli aylıklarının alt sınırı 3 bin 500 liradan 5 bin 500 liraya yükseltildi. Söz konusu kanun teklifi, memur ve emekli maaşlarında yapılan artışları yasal zemine kavuşturdu.",
+      "kategori": "Ekonomi"
+    },
+    {
+      "id": "2023-haber-2020799",
+      "yil": 2023,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Kuşadası'nda tarihi ev depremde yıkıldı",
+      "aciklama": "Aydın'ın Kuşadası ilçesinde, iki katlı tarihi ahşap ve yığma taş ev dün öğlen saatlerinde meydana gelen 3.7 büyüklüğündeki depremde kısmen yıkıldı. Sit alanında bulunan evde yaşayan Neriman Özgün ve eltisi Gültane Özgün zabıta ekipleri tarafından tehlike arz etmesi nedeniyle evde",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/kusadasinda-tarihi-ev-depremde-yikildi-2020799"
+      },
+      "konular": [
+        "Kuşadası",
+        "Aydın",
+        "Deprem"
+      ],
+      "yayin": "2023-01-12T10:41:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Kuşadası'ndaki tarihi yapı deprem nedeniyle hasar gördü",
+      "ozet": "Aydın ilinin Kuşadası ilçesinde gerçekleşen üç nokta yedi büyüklüğündeki sarsıntı, sit alanında yer alan iki katlı tarihi bir binanın kısmen çökmesine yol açtı. Ahşap ve yığma taş malzemeden inşa edilen yapıda ikamet eden iki kişi, binanın güvenlik riski oluşturması sebebiyle zabıta ekiplerinin müdahalesiyle tahliye edildi. Olayda herhangi bir can kaybı yaşanmazken, sarsıntının etkisiyle yapının bir bölümü kullanılamaz hale geldi.",
+      "kategori": "Afet"
+    },
+    {
+      "id": "2022-haber-1899665",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İBB Meclisi’nde gerginlik: AKP ve CHP'li üyeler arasında itişme yaşandı, oturuma ara verildi",
+      "aciklama": "İstanbul Büyükşehir Belediyesi (İBB) Meclisi'nde, AKP’li Muhammet Kaynar’ın daha önceki birleşimde sarf ettiği Bektaşilerle ilgili sözlerinin yeniden gündeme gelmesi üzerine tansiyon yükseldi. CHP Grubu, Kaynar’ı kınayan bir açıklama yaparken, AKP Grubu sözcüleri ise sürçülisan v",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/ibb-meclisinde-gerginlik-akp-ve-chpli-uyeler-arasinda-itisme-yasandi-oturuma-ara-verildi-1899665"
+      },
+      "konular": [
+        "İstanbul Büyükşehir Belediyesi",
+        "İstanbul"
+      ],
+      "yayin": "2022-01-12T19:18:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "İstanbul Büyükşehir Belediyesi Meclisi'nde tartışma yaşandı",
+      "ozet": "İstanbul Büyükşehir Belediyesi Meclisi toplantısı sırasında Bektaşilerle ilgili geçmişte sarf edilen ifadeler nedeniyle gergin anlar yaşandı. Cumhuriyet Halk Partisi üyeleri söz konusu açıklamaları kınadıklarını belirtirken, Adalet ve Kalkınma Partisi temsilcileri ise durumun bir dil sürçmesinden ibaret olduğunu savundu. Taraflar arasında yaşanan fiziksel itişme sonrasında oturuma kısa bir süre ara verildi.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2022-haber-1899633",
+      "yil": 2022,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Zamları protesto ettiler: Erdoğan’a memleketinden kötü haber",
+      "aciklama": "Rize Güneysu'da  zamlara karşı eylem düzenlendi. CHP Rize İl Başkanı Saltuk Deniz, Türkiye’nin 20 yıl sonra 2002 yılının gerisine düştüğünü söyledi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/zamlari-protesto-ettiler-erdogana-memleketinden-kotu-haber-1899633"
+      },
+      "konular": [
+        "Güneysu",
+        "Rize",
+        "Türkiye'de ekonomi"
+      ],
+      "yayin": "2022-01-12T16:07:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Rize Güneysu'da hayat pahalılığına karşı protesto düzenlendi",
+      "ozet": "Rize'nin Güneysu ilçesinde bir araya gelen grup, son dönemde uygulanan zamları protesto etti. Eylemde konuşma yapan Cumhuriyet Halk Partisi Rize İl Başkanı Saltuk Deniz, ülkenin ekonomik açıdan yirmi yıl önceki seviyesinin gerisinde kaldığını ifade etti.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2021-haber-1805551",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Galatasaray'a 'Avrupa Şampiyonu' başantrenör",
+      "aciklama": "Galatasaray kökenli olan Ekrem Memnun, Anadolu Efes'te Oktay Mahmuti, Ergin Ataman gibi isimlerle çalışmış, 2013 yılında Galatasaray Kadın Takımı'nı Euroleague Şampiyonu yapmıştı",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/galatasaraya-avrupa-sampiyonu-basantrenor-1805551"
+      },
+      "konular": [
+        "Ekrem Memnun",
+        "Galatasaray (kadın basketbol takımı)",
+        "EuroLeague Women"
+      ],
+      "yayin": "2021-01-12T21:00:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Galatasaray Kadın Basketbol Takımı'nda Ekrem Memnun Dönemi",
+      "ozet": "Daha önce Galatasaray Kadın Basketbol Takımı ile Euroleague şampiyonluğu yaşayan Ekrem Memnun, kulübe geri döndü. Kariyeri boyunca Anadolu Efes bünyesinde önemli antrenörlerle birlikte görev alan Memnun, sarı kırmızılı ekibin teknik sorumluluğunu üstlendi.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2021-haber-1805455",
+      "yil": 2021,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Orhun Ene: İlk hedefimiz Avrupa Şampiyonası'na katılmak",
+      "aciklama": "A Milli Erkek Basketbol Takımı Başantrenörü Orhun Ene, milli takımdaki ilk hedeflerinin Avrupa Şampiyonası'na katılmak olduğunu söyledi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/orhun-ene-ilk-hedefimiz-avrupa-sampiyonasina-katilmak-1805455"
+      },
+      "konular": [
+        "Orhun Ene",
+        "Türkiye millî basketbol takımı"
+      ],
+      "yayin": "2021-01-12T13:23:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Orhun Ene A Milli Basketbol Takımı İçin Hedeflerini Belirledi",
+      "ozet": "A Milli Erkek Basketbol Takımı Başantrenörü Orhun Ene, görevindeki öncelikli amacının Avrupa Şampiyonası'na katılım hakkı elde etmek olduğunu ifade etti. Ene, milli takımın turnuvaya gitmesi için gerekli çalışmaları yürüteceklerini belirtti.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2020-haber-1714050",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İspanya Süper Kupası’nda şampiyon Real Madrid",
+      "aciklama": "İspanya Süper Kupası finalinde Madrid Derbisi'nde 120 dakika boyunca gol sesi çıkmazken kupaya uzanan taraf penaltılarla 4-1 üstünlük kuran Real Madrid oldu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/ispanya-super-kupasinda-sampiyon-real-madrid-1714050"
+      },
+      "konular": [
+        "İspanya Süper Kupası",
+        "Real Madrid",
+        "Madrid Derbisi"
+      ],
+      "yayin": "2020-01-12T23:56:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "İspanya Süper Kupası Real Madrid'in Oldu",
+      "ozet": "İspanya Süper Kupası finalinde karşı karşıya gelen iki Madrid ekibi, normal sürede ve uzatma dakikalarında birbirlerine üstünlük sağlayamadı. Gol sesi çıkmayan mücadelenin ardından penaltı atışlarına geçildi. Rakibine karşı penaltılarda 4-1'lik skor elde eden Real Madrid, kupayı müzesine götüren taraf oldu.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2020-haber-1713987",
+      "yil": 2020,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "İstanbul depreminin ön inceleme raporu yayınlandı",
+      "aciklama": "İstanbul Üniversitesi Cerrahpaşa Mühendislik Fakültesi, Jeofizik ve Jeoloji Mühendisliği Bölümleri tarafından hazırlanan dün Silivri Açıklarında Meydana gelen depremin Ön Inceleme Raporu  yayınlandı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/istanbul-depreminin-on-inceleme-raporu-yayinlandi-1713987"
+      },
+      "konular": [
+        "İstanbul depremi",
+        "İstanbul Üniversitesi-Cerrahpaşa",
+        "Silivri"
+      ],
+      "yayin": "2020-01-12T17:49:00+03:00",
+      "puan": 8,
+      "durum": "yazildi",
+      "baslik": "Silivri merkezli depreme dair teknik inceleme raporu paylaşıldı",
+      "ozet": "İstanbul Üniversitesi Cerrahpaşa bünyesindeki mühendislik fakülteleri, bölgede yaşanan sarsıntının ardından bir çalışma yürüttü. Jeofizik ve Jeoloji Mühendisliği bölümlerinden uzmanlar, Silivri açıklarında meydana gelen depremin teknik detaylarını içeren ön inceleme raporunu kamuoyuna sundu.",
+      "kategori": "Afet",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/SilivriPedestrianBridge.jpg/960px-SilivriPedestrianBridge.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/SilivriPedestrianBridge.jpg/500px-SilivriPedestrianBridge.jpg",
+        "genislik": 960,
+        "yukseklik": 636,
+        "orijinalGenislik": 4365,
+        "yazar": "CeeGee",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:SilivriPedestrianBridge.jpg",
+        "aciklama": "Pedestrian bridge in Silivri, Istanbul, Turkey",
+        "konu": "Silivri"
+      }
+    },
+    {
+      "id": "2019-haber-1199331",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Oğuz Arda Sel Çocuk Derneği açıldı",
+      "aciklama": "8 Temmuz 2018'de Çorlu'da meydana gelen tren kazasında hayatını kaybeden Oğuz Arda Sel'in adına dernek açıldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/oguz-arda-sel-cocuk-dernegi-acildi-1199331"
+      },
+      "konular": [
+        "Çorlu tren kazası",
+        "Oğuz Arda Sel"
+      ],
+      "yayin": "2019-01-12T13:59:00+03:00",
+      "puan": 7,
+      "durum": "elendi",
+      "baslik": "Oğuz Arda Sel adına kurulan çocuk derneği faaliyete geçti",
+      "ozet": "Çorlu tren kazasında yaşamını yitiren Oğuz Arda Sel anısına bir dernek kuruldu. Söz konusu oluşum, çocuğun ismini yaşatmak ve faaliyetlerini sürdürmek amacıyla hizmet vermeye başladı.",
+      "kategori": "Toplum"
+    },
+    {
+      "id": "2019-haber-1199391",
+      "yil": 2019,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Japonya Olimpiyat Komitesi başkanına yolsuzluk soruşturması",
+      "aciklama": "2020 Yaz Olimpiyatları'nın Tokyo'ya verilmesinde en büyük pay sahibi olan Japonya Olimpiyat Komitesi (JOC) Başkanı Tsunekazu Takeda hakkında Fransa'da soruşturma başlatıldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/japonya-olimpiyat-komitesi-baskanina-yolsuzluk-sorusturmasi-1199391"
+      },
+      "konular": [
+        "Tsunekazu Takeda",
+        "Japonya Olimpiyat Komitesi",
+        "2020 Yaz Olimpiyatları"
+      ],
+      "yayin": "2019-01-12T15:01:00+03:00",
+      "puan": 6,
+      "durum": "yazildi",
+      "baslik": "Japonya Olimpiyat Komitesi Başkanı Takeda hakkında soruşturma açıldı",
+      "ozet": "Tokyo Olimpiyatları sürecinde önemli bir rol üstlenen Japonya Olimpiyat Komitesi Başkanı Tsunekazu Takeda hakkında Fransa merkezli bir yolsuzluk soruşturması başlatıldı. Söz konusu soruşturma, 2020 Yaz Olimpiyatları'nın ev sahipliği sürecindeki usulsüzlük iddialarını kapsıyor.",
+      "kategori": "Spor",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg/960px-Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg/500px-Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg",
+        "genislik": 960,
+        "yukseklik": 640,
+        "orijinalGenislik": 5004,
+        "yazar": "Breno Barros",
+        "lisans": "CC BY 3.0 br",
+        "lisansUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg",
+        "aciklama": "Dezenas de drones formam o Globo Terrestre no Estádio Olímpico de Tóquio.",
+        "konu": "2020 Yaz Olimpiyatları"
+      }
+    },
+    {
+      "id": "2018-haber-903525",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "CHP, iptal edilen metro ihaleleri için Meclis Araştırması istedi",
+      "aciklama": "İptal edilen metro ihaleleri için firmalara  en az 1 milyar liralık 'cayma bedeli' ödeneceği iddiası için CHP Meclis Araştırması istedi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/chp-iptal-edilen-metro-ihaleleri-icin-meclis-arastirmasi-istedi-903525"
+      },
+      "konular": [
+        "Cumhuriyet Halk Partisi",
+        "Türkiye Büyük Millet Meclisi",
+        "Metro"
+      ],
+      "yayin": "2018-01-12T10:50:00+03:00",
+      "puan": 9,
+      "durum": "elendi",
+      "baslik": "CHP metro ihalelerinin iptali hakkında meclis araştırması talep etti",
+      "ozet": "Cumhuriyet Halk Partisi, bazı metro projelerine ait ihalelerin sonlandırılması üzerine harekete geçti. Söz konusu iptaller nedeniyle firmalara bir milyar lirayı aşan tutarda cayma bedeli ödeneceği yönündeki iddiaların açıklığa kavuşturulması amacıyla meclis araştırması açılması istendi.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2018-haber-903403",
+      "yil": 2018,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP'li Elitaş kolunda Erdoğan imzalı, cebinde Bahçeli'nin Bozkurt'lu saatini taşıyor (12.01.2018)",
+      "aciklama": "AKP ve MHP kulislerinde Erdoğan ile Bahçeli'nin ittifak konusunda anlaşmaya varması memnuniyetle karşılanırken AK Parti Grup Başkanvekili Mustafa Elitaş,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/akpli-elitas-kolunda-erdogan-imzali-cebinde-bahcelinin-bozkurtlu-saatini-tasiyor-903403"
+      },
+      "konular": [
+        "Mustafa Elitaş",
+        "Adalet ve Kalkınma Partisi",
+        "Milliyetçi Hareket Partisi"
+      ],
+      "yayin": "2018-01-12T08:23:00+03:00",
+      "puan": 9,
+      "durum": "elendi",
+      "baslik": "Mustafa Elitaş'ın İttifak Mesajı Taşıyan Aksesuarları Dikkat Çekti",
+      "ozet": "Adalet ve Kalkınma Partisi ile Milliyetçi Hareket Partisi arasında yürütülen ittifak görüşmelerinin olumlu sonuçlanması siyasi kulislerde memnuniyetle karşılandı. Bu süreçte AK Parti Grup Başkanvekili Mustafa Elitaş, üzerinde Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasını taşıyan bir saat ile Devlet Bahçeli'nin hediye ettiği bozkurt figürlü saati birlikte kullanarak ittifakın sembolik bir yansımasını sergiledi.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2017-haber-659164",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Erdoğan elinde doları olanı terörist ilan etti",
+      "aciklama": "Cumhurbaşkanı Tayyip Erdoğan, muhtarlar toplantısında",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/erdogan-elinde-dolari-olani-terorist-ilan-etti-659164"
+      },
+      "konular": [
+        "Recep Tayyip Erdoğan",
+        "Türkiye ekonomisi",
+        "Döviz"
+      ],
+      "yayin": "2017-01-12T13:36:00+03:00",
+      "puan": 13,
+      "durum": "yazildi",
+      "baslik": "Cumhurbaşkanı Erdoğan'dan döviz bozdurma çağrısı",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, muhtarlar ile gerçekleştirdiği bir toplantıda ekonomi gündemine dair açıklamalarda bulundu. Elinde döviz bulunduran kişilere yönelik sert ifadeler kullanan Erdoğan, bu tutumun ülke ekonomisine zarar verdiğini savundu. Söz konusu konuşmasında döviz birikimi olan vatandaşları bu varlıklarını Türk lirasına çevirmeye davet etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/960px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg/500px-Recep_Tayyip_Erdo%C4%9Fan_2025_%28cropped%29.jpg",
+        "genislik": 960,
+        "yukseklik": 1318,
+        "orijinalGenislik": 1144,
+        "yazar": "Bilinmeyen yazar",
+        "lisans": "CC BY 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_2025_(cropped).jpg",
+        "aciklama": "Türkiye Cumhuriyeti'nin Cumhurbaşkanı Recep Tayyip Erdoğan",
+        "konu": "Recep Tayyip Erdoğan"
+      }
+    },
+    {
+      "id": "2017-haber-659200",
+      "yil": 2017,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP-MHP'den Anayasa 'acelesi': 5 madde daha kabul edildi",
+      "aciklama": "AKP ile MHP'nin anlaşıp Genel Kurul'a getirdiği 'başkanlık anayasası' görüşmeleri devam ediyor. Anayasa değişiklik teklifinin 12., 13., 14., 15. ve 16. maddeleri de kabul edildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/akp-mhpden-anayasa-acelesi-5-madde-daha-kabul-edildi-659200"
+      },
+      "konular": [
+        "2017 Türkiye anayasa değişikliği referandumu",
+        "Türkiye Büyük Millet Meclisi",
+        "Anayasa"
+      ],
+      "yayin": "2017-01-12T14:30:00+03:00",
+      "puan": 10,
+      "durum": "yazildi",
+      "baslik": "Anayasa Değişikliği Teklifinde Beş Madde Daha Kabul Edildi",
+      "ozet": "Adalet ve Kalkınma Partisi ile Milliyetçi Hareket Partisi tarafından hazırlanan anayasa değişikliği teklifinin görüşmeleri Türkiye Büyük Millet Meclisi Genel Kurulu'nda sürdü. Oturum sırasında teklifin on ikinci, on üçüncü, on dördüncü, on beşinci ve on altıncı maddeleri oylanarak kabul edildi. Başkanlık sistemini öngören düzenlemeye ilişkin süreç devam etti.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/1950_Constitution_Eng.jpg",
+        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/1950_Constitution_Eng.jpg",
+        "genislik": 530,
+        "yukseklik": 645,
+        "orijinalGenislik": 530,
+        "yazar": "Davidelit",
+        "lisans": "Public domain",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:1950_Constitution_Eng.jpg",
+        "aciklama": "An official translation of the Indonesian 1950 Constitution",
+        "konu": "Anayasa"
+      }
+    },
+    {
+      "id": "2016-haber-462382",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Trabzon'a UEFA Kupası şampiyonu hoca",
+      "aciklama": "Lucescu'dan ümidi kesen Trabzonspor, kararını verdi, kariyeri başarılarla dolu İspanyol teknik direktör Juande Ramos için sefere çıktı. 61 yaşındaki hoca Başkan Usta'nın gelecek planlarıyla örtüşüyor.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/trabzona-uefa-kupasi-sampiyonu-hoca-462382"
+      },
+      "konular": [
+        "Juande Ramos",
+        "Trabzonspor"
+      ],
+      "yayin": "2016-01-12T11:09:00+03:00",
+      "puan": 10,
+      "durum": "elendi",
+      "baslik": "Trabzonspor teknik direktörlük için Juande Ramos ile görüştü",
+      "ozet": "Lucescu ile anlaşma sağlayamayan Trabzonspor yönetimi, teknik direktör arayışlarını İspanyol çalıştırıcı Juande Ramos üzerine yoğunlaştırdı. Kulüp başkanı, deneyimli teknik adamın gelecek vizyonuyla kendi planlarının uyumlu olduğunu belirterek görüşmelere başladı.",
+      "kategori": "Spor"
+    },
+    {
+      "id": "2016-haber-462451",
+      "yil": 2016,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Sultanahmet'teki patlamanın ardından Erdoğan için alarm (12.01.2016)",
+      "aciklama": "Sultanahmet Meydanı'nda meydana gelen patlama sonrasında Cumhurbaşkanı Recep Tayyip Erdoğan için alınan güvenlik önlemlerinin artırıldığı bildilrildi.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/sultanahmetteki-patlamanin-ardindan-erdogan-icin-alarm-462451"
+      },
+      "konular": [
+        "2016 Sultanahmet saldırısı",
+        "Recep Tayyip Erdoğan",
+        "Sultanahmet Meydanı"
+      ],
+      "yayin": "2016-01-12T12:07:00+03:00",
+      "puan": 9,
+      "durum": "yazildi",
+      "baslik": "Sultanahmet Meydanı'ndaki patlama sonrası güvenlik önlemleri artırıldı",
+      "ozet": "İstanbul Sultanahmet Meydanı'nda gerçekleşen patlama olayının ardından Cumhurbaşkanı Recep Tayyip Erdoğan'ın güvenliğine yönelik tedbirler üst seviyeye çıkarıldı. Yetkililer, yaşanan saldırı sonrasında koruma önlemlerinin genişletildiğini ve güvenlik protokollerinin güncellendiğini duyurdu.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg/960px-Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg/500px-Sultanahmet_Square_%28Hippodrome%29%2C_Istanbul.jpg",
+        "genislik": 960,
+        "yukseklik": 540,
+        "orijinalGenislik": 5312,
+        "yazar": "Maurice Flesier",
+        "lisans": "CC BY-SA 4.0",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Sultanahmet_Square_(Hippodrome),_Istanbul.jpg",
+        "aciklama": "Sultanahmet Square (Hippodrome), İstanbul, Turkey.",
+        "konu": "2016 Sultanahmet saldırısı"
+      }
+    },
+    {
+      "id": "2015-haber-183011",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Call of Duty şampiyonu 1 milyon dolar kazanacak",
+      "aciklama": "27–29 Mart tarihleri arasında Los Angeles’ta düzenlenecek olan Call of Duty şampiyonasında kazanan 1 milyon dolar kazanacak.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/call-of-duty-sampiyonu-1-milyon-dolar-kazanacak-183011"
+      },
+      "konular": [
+        "Call of Duty",
+        "E-spor",
+        "Los Angeles"
+      ],
+      "yayin": "2015-01-12T09:50:00+03:00",
+      "puan": 12,
+      "durum": "elendi",
+      "baslik": "Call of Duty Dünya Şampiyonası İçin Ödül Miktarı Belirlendi",
+      "ozet": "Mart ayının sonunda Los Angeles şehrinde gerçekleştirilecek olan Call of Duty turnuvasının ödül havuzu açıklandı. Organizasyonda birinci olmayı başaran ekip, toplamda 1 milyon dolarlık para ödülünün sahibi olacak. Oyun dünyasının yakından takip ettiği bu büyük etkinlik, dünya genelinden profesyonel oyuncuları bir araya getirecek.",
+      "kategori": "Teknoloji"
+    },
+    {
+      "id": "2015-haber-183189",
+      "yil": 2015,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "AKP'li isimden şok itiraflar: Seçimleri böyle kazandık",
+      "aciklama": "AKP içinden bir isim, seçimlerde nasıl bir strateji izlendiğini ve ne tür hileler yapıldığına ilişkin Taraf’a açıklamalarda bulundu.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/akpli-isimden-sok-itiraflar-secimleri-boyle-kazandik-183189"
+      },
+      "konular": [
+        "Adalet ve Kalkınma Partisi",
+        "Türkiye'de seçimler"
+      ],
+      "yayin": "2015-01-12T13:33:00+03:00",
+      "puan": 11,
+      "durum": "elendi",
+      "baslik": "İktidar partisi mensubundan seçim stratejilerine dair iddialar",
+      "ozet": "Adalet ve Kalkınma Partisi bünyesinde yer alan bir kişi, seçim süreçlerinde izlenen yöntemler ve usulsüzlük iddiaları hakkında bir gazeteye demeç verdi. Söz konusu isim, partinin seçim zaferlerini elde etmek için uyguladığı çeşitli taktikleri ve süreçte yaşanan tartışmalı uygulamaları kamuoyuyla paylaştı.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2013-haber-397076",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Çağlayan: 'Müteahhitlik sektörü 2013'e rekorla başladı'",
+      "aciklama": "Ekonomi Bakanı Zafer Çağlayan, müteahhitlik sektörünün 2013 yılına rekorla başladığını belirterek, sektörün yılın ilk iki haftasında 2,9 milyar dolar değerinde proje üstlendiğini açıkladı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/caglayan-muteahhitlik-sektoru-2013e-rekorla-basladi-397076"
+      },
+      "konular": [
+        "Zafer Çağlayan",
+        "İnşaat sektörü",
+        "Ekonomi"
+      ],
+      "yayin": "2013-01-12T19:27:00+03:00",
+      "puan": 7,
+      "durum": "elendi",
+      "baslik": "Müteahhitlik sektöründe yılın ilk günlerinde rekor iş hacmi",
+      "ozet": "Ekonomi Bakanı Zafer Çağlayan, inşaat sektörünün yıla oldukça hızlı bir giriş yaptığını ifade etti. Sektör temsilcilerinin yılın ilk iki haftalık döneminde toplamda 2,9 milyar dolar tutarında yeni projeyi üstlendiği bilgisi paylaşıldı.",
+      "kategori": "Ekonomi"
+    },
+    {
+      "id": "2013-haber-397044",
+      "yil": 2013,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Anayasal Vatandaşlık ve Kürtçü Yaklaşımlar - III",
+      "aciklama": "“Yeni anayasa” tartışmalarında vatandaşlık sisteminin değişmesini ve sistemin “anayasal vatandaşlık” görüşüne göre tanımlanmasını isteyen kesimlerden",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/anayasal-vatandaslik-ve-kurtcu-yaklasimlar-iii-397044"
+      },
+      "konular": [
+        "Türkiye Cumhuriyeti Anayasası",
+        "Vatandaşlık",
+        "Siyaset"
+      ],
+      "yayin": "2013-01-12T09:09:00+03:00",
+      "puan": 7,
+      "durum": "yazildi",
+      "baslik": "Yeni Anayasa Sürecinde Vatandaşlık Tanımı Tartışmaları",
+      "ozet": "Yeni anayasa hazırlık çalışmaları kapsamında vatandaşlık kavramının nasıl tanımlanması gerektiği üzerine farklı görüşler ortaya konuldu. Bazı kesimler mevcut sistemin değiştirilerek anayasal vatandaşlık modeline geçilmesi gerektiğini savundu. Bu öneri, vatandaşlık tanımının yeniden şekillendirilmesi tartışmalarını beraberinde getirdi.",
+      "kategori": "Siyaset",
+      "gorsel": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf/page1-960px-Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf.jpg",
+        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf/page1-960px-Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf.jpg",
+        "genislik": 960,
+        "yukseklik": 1357,
+        "orijinalGenislik": 1239,
+        "yazar": "Republic of Türkiye",
+        "lisans": "Copyrighted free use",
+        "lisansUrl": null,
+        "kaynak": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_Republic_of_T%C3%BCrkiye_(1982).pdf",
+        "aciklama": "Constitution of the Republic of Türkiye (1982)",
+        "konu": "Türkiye Cumhuriyeti Anayasası"
+      }
+    },
+    {
+      "id": "2012-haber-312244",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "'Memurlar ilk kez zamsız maaş alacak'",
+      "aciklama": "CHP Grup Başkanvekili Akif Hamzaçebi, memurların maaş artışlarının toplu sözleşme ile belirlenmesini öngören anayasa değişikliğinin gereği yerine getirilmediği için memurların Ocak ayında zamsız maaş alacağını belirterek,",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/memurlar-ilk-kez-zamsiz-maas-alacak-312244"
+      },
+      "konular": [
+        "Akif Hamzaçebi",
+        "Cumhuriyet Halk Partisi",
+        "Türkiye'de memur maaşları"
+      ],
+      "yayin": "2012-01-12T12:09:00+03:00",
+      "puan": 7,
+      "durum": "elendi",
+      "baslik": "Memur maaşlarında toplu sözleşme süreci kaynaklı ödeme değişikliği",
+      "ozet": "Memurların maaş zamlarını belirleyecek toplu sözleşme sistemine geçiş için gerekli anayasal düzenlemeler tamamlanamadı. Bu durum nedeniyle kamu çalışanları ocak ayı maaşlarını herhangi bir artış yapılmadan aldı. Cumhuriyet Halk Partisi Grup Başkanvekili Akif Hamzaçebi, yasal sürecin işletilmemesi sonucu oluşan bu durumu kamuoyuyla paylaştı.",
+      "kategori": "Siyaset"
+    },
+    {
+      "id": "2012-haber-312368",
+      "yil": 2012,
+      "bolge": "turkiye",
+      "tur": "haber",
+      "metin": "Kullanılmayan maden ocağına 3 kişi öldü, iki kişi mahsur kaldı",
+      "aciklama": "Çin'in doğusundaki Şandong eyaletinde kullanılmayan bir altın madenine giren 3 kişi hayatını kaybetti, iki kişi mahsur kaldı.",
+      "haberKaynagi": {
+        "ad": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/haber/kullanilmayan-maden-ocagina-3-kisi-oldu-iki-kisi-mahsur-kaldi-312368"
+      },
+      "konular": [
+        "Maden kazası",
+        "Şandong",
+        "Çin"
+      ],
+      "yayin": "2012-01-12T18:49:00+03:00",
+      "puan": 4,
+      "durum": "elendi",
+      "baslik": "Çin'de terk edilmiş maden ocağında göçük faciası yaşandı",
+      "ozet": "Çin'in doğusunda yer alan Şandong eyaletinde, faaliyet göstermeyen bir altın madenine giren beş kişiden üçü yaşamını yitirdi. Olay yerinde mahsur kalan diğer iki kişiyi kurtarma çalışmaları başlatıldı. Yetkililer, maden ocağındaki durumla ilgili incelemelerini sürdürdü.",
+      "kategori": "Afet"
+    }
+  ],
+  "haberYillari": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012
+  ]
 }

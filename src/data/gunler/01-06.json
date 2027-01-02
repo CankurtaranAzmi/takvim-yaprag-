@@ -1186,7 +1186,7 @@
     "url": "https://tr.wikipedia.org/wiki/6_Ocak",
     "revid": 36613417
   },
-  "guncelleme": "2027-01-01T14:40:38.738Z",
+  "guncelleme": "2027-01-02T13:13:58.021Z",
   "haberler": [
     {
       "id": "2026-haber-2467608",
@@ -1461,8 +1461,8 @@
       "yayin": "2021-01-06T10:11:00+03:00",
       "puan": 8,
       "durum": "yazildi",
-      "baslik": "İzmir depreminin çevre fay hatları üzerindeki etkileri değerlendirildi",
-      "ozet": "Dokuz Eylül Üniversitesi Deprem Araştırma ve Uygulama Merkezi Müdürü Hasan Sözbilir, İzmir açıklarında yaşanan sarsıntının bölgedeki diğer fay hatlarını harekete geçirdiğini ifade etti. Söz konusu sarsıntının, 6.8 büyüklüğüne kadar deprem üretme potansiyeli olan fayları tetiklediği belirtildi. Uzmanlar, bölgedeki sismik hareketliliğin risk oluşturmaya devam ettiğini vurguladı.",
+      "baslik": "İzmir depreminin bölgedeki diğer fay hatlarını tetiklediği belirtildi",
+      "ozet": "Dokuz Eylül Üniversitesi Deprem Araştırma ve Uygulama Merkezi Müdürü Hasan Sözbilir, İzmir açıklarında yaşanan ve çok sayıda can kaybına yol açan sarsıntının çevredeki fay hatlarını harekete geçirdiğini ifade etti. Sözbilir, bölgede 6.8 büyüklüğünde deprem üretme potansiyeli bulunan fayların tetiklendiğine dair değerlendirmelerde bulundu.",
       "kategori": "Bilim",
       "gorsel": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2020_Aegean_Sea_earthquake_search_and_rescue_efforts_2.jpg/960px-2020_Aegean_Sea_earthquake_search_and_rescue_efforts_2.jpg",
@@ -1568,10 +1568,11 @@
       ],
       "yayin": "2019-01-06T12:12:00+03:00",
       "puan": 7,
-      "durum": "elendi",
+      "durum": "yazildi",
       "baslik": "NBA maçında üç sayılık atış rekoru kırıldı",
-      "ozet": "Golden State Warriors ile Sacramento Kings arasında oynanan karşılaşma, toplamda kırk bir adet üç sayılık isabetle lig tarihine geçti. Çekişmeli geçen mücadeleyi Golden State Warriors, rakibine karşı yüz yirmi yediye yüz yirmi üçlük skorla üstünlük sağlayarak kazandı.",
-      "kategori": "Spor"
+      "ozet": "Golden State Warriors ile Sacramento Kings arasında oynanan müsabaka, atılan üç sayılık basket sayısı bakımından lig tarihine geçti. Toplamda kırk bir isabetli üçlük kaydedilen çekişmeli mücadeleyi, Golden State Warriors rakibine karşı dört sayılık bir farkla kazanmayı başardı.",
+      "kategori": "Spor",
+      "gorsel": null
     },
     {
       "id": "2018-haber-899887",
@@ -1713,14 +1714,13 @@
       },
       "konular": [
         "Robin van Persie",
-        "Fenerbahçe (futbol takımı)",
-        "Süper Lig"
+        "Fenerbahçe (futbol takımı)"
       ],
       "yayin": "2016-01-06T16:50:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Fenerbahçe'de Robin Van Persie'nin Sakatlığı Nüksetti",
-      "ozet": "Fenerbahçe takımı sezonun ikinci yarısına yönelik hazırlıklarına Hollandalı futbolcusunun sakatlık haberiyle başladı. Deneyimli oyuncunun antrenman sırasında daha önce yaşadığı sağlık sorunu tekrar ortaya çıktı.",
+      "baslik": "Fenerbahçe'de Robin Van Persie sakatlığı",
+      "ozet": "Fenerbahçe'nin Hollandalı futbolcusu Robin Van Persie, sezonun ikinci yarısı için yapılan ilk antrenmanda sakatlık yaşadı. Oyuncunun daha önce geçirdiği sakatlığın tekrar nüksettiği bilgisi paylaşıldı.",
       "kategori": "Spor"
     },
     {

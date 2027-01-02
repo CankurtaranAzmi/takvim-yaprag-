@@ -1015,7 +1015,7 @@
     },
     {
       "yil": 1953,
-      "metin": "Guccio Gucci, İtalyan iş insanı ve moda tasarımcısı (d. 1881)"
+      "metin": "Guccio Gucci, İtalyan iş adamı ve moda tasarımcısı (d. 1881)"
     },
     {
       "yil": 1974,
@@ -1424,15 +1424,23 @@
     {
       "yil": 2025,
       "metin": "Ferdi Tayfur, Türk şarkıcı, besteci, yazar ve oyuncu (d. 1945)"
+    },
+    {
+      "yil": 2027,
+      "metin": "Ali Bakıri, İranlı diplomat ve eski İran Dışişleri Bakanı (d. 1967)"
+    },
+    {
+      "yil": 2027,
+      "metin": "Said Celili, İranlı siyasetçi ve diplomat (d. 1965)"
     }
   ],
   "ozelGunler": [],
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/2_Ocak",
-    "revid": 38217558
+    "revid": 38928281
   },
-  "guncelleme": "2027-01-01T14:40:36.862Z",
+  "guncelleme": "2027-01-02T13:13:56.133Z",
   "haberler": [
     {
       "id": "2026-haber-2466436",
@@ -1519,8 +1527,8 @@
       "yayin": "2025-01-02T09:24:00+03:00",
       "puan": 12,
       "durum": "elendi",
-      "baslik": "İstanbul Olimpiyat Hazırlık Kurulunun Harcamaları Kamuoyuna Yansıdı",
-      "ozet": "İstanbul Olimpiyat Oyunları Hazırlık ve Düzenleme Kurulu tarafından gerçekleştirilen finansal faaliyetlere dair veriler paylaşıldı. Söz konusu kurulun 2023 yılı içerisinde tek bir toplantı yapmasına rağmen toplamda 81.4 milyon Türk lirası tutarında harcama yaptığı belirlendi.",
+      "baslik": "İstanbul Olimpiyat Hazırlık Kurulu harcamaları kamuoyuna yansıdı",
+      "ozet": "İstanbul Olimpiyat Oyunları Hazırlık ve Düzenleme Kurulu tarafından gerçekleştirilen harcamalar dikkat çekti. Kurulun 2023 yılı içerisinde yalnızca bir kez bir araya gelmesine rağmen toplamda 81.4 milyon liralık bir gider kalemine ulaştığı belirlendi. Söz konusu harcama miktarı, oyunların düzenlenmesine henüz uzun bir süre bulunmasına rağmen gündeme geldi.",
       "kategori": "Ekonomi"
     },
     {
@@ -1698,13 +1706,13 @@
       "konular": [
         "İstanbul",
         "Enflasyon",
-        "Tarım ürünleri"
+        "Tüketici fiyat endeksi"
       ],
       "yayin": "2020-01-02T10:26:00+03:00",
       "puan": 12,
       "durum": "elendi",
-      "baslik": "İstanbul piyasasında Aralık ayının fiyat değişimleri belli oldu",
-      "ozet": "İstanbul genelinde Aralık ayı içerisinde fiyatı en çok yükselen ürün yaş üzüm olarak kaydedildi. Söz konusu dönemde yaş üzüm fiyatlarında yüzde 35,35 oranında bir artış yaşandı. Aynı süreçte portakal ise yüzde 15,90 oranındaki fiyat düşüşüyle en fazla ucuzlayan ürün oldu.",
+      "baslik": "İstanbul'da Aralık ayının fiyat değişimleri açıklandı",
+      "ozet": "İstanbul piyasasında geride kalan ay içerisinde fiyatı en yüksek oranda artış gösteren ürün yaş üzüm olarak belirlendi. Söz konusu dönemde yaş üzüm fiyatlarında yüzde 35,35 oranında bir yükseliş yaşandı. Bununla birlikte portakal fiyatlarında yüzde 15,90 oranında bir düşüş gerçekleşerek temel gıda ürünleri arasında en fazla ucuzlayan mahsul oldu.",
       "kategori": "Ekonomi"
     },
     {
@@ -1960,8 +1968,8 @@
       "yayin": "2015-01-02T09:40:00+03:00",
       "puan": 8,
       "durum": "elendi",
-      "baslik": "Dolar yeni yılın ilk günlerinde yükseliş eğilimi gösterdi",
-      "ozet": "Dünya genelindeki piyasalarda tatil sürecinin sona ermesiyle birlikte döviz hareketliliği yaşandı. Dolar, küresel çapta diğer para birimleri karşısında değer kazandı. Bu gelişmenin ardından dolar kuru 2,34 lira seviyesinin üzerinde işlem görmeye başladı.",
+      "baslik": "Dolar kuru yeni yılın ilk günlerinde yükseliş eğilimi gösterdi",
+      "ozet": "Yeni yıl tatilinin sona ermesiyle birlikte küresel piyasalarda hareketlilik gözlendi. Bu süreçte dolar, dünya genelindeki diğer para birimleri karşısında değer kazandı. Türkiye piyasalarında ise dolar kuru 2,34 seviyesinin üzerinde işlem görmeye başladı.",
       "kategori": "Ekonomi"
     },
     {
