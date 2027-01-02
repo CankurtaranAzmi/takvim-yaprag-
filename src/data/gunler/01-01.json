@@ -2646,6 +2646,10 @@
     {
       "yil": 2027,
       "metin": "Lukas Hacilukas, Kıbrıs Rumu teknik direktör ve milli futbolcu (d. 1967)"
+    },
+    {
+      "yil": 2027,
+      "metin": "Bualem Benhamuda, Cezayirli siyasetçi (d. 1933)"
     }
   ],
   "ozelGunler": [
@@ -2658,9 +2662,9 @@
   "kaynak": {
     "ad": "Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/1_Ocak",
-    "revid": 38923554
+    "revid": 38928283
   },
-  "guncelleme": "2027-01-01T14:40:36.409Z",
+  "guncelleme": "2027-01-02T13:13:55.661Z",
   "haberler": [
     {
       "id": "2026-haber-2466247",
@@ -2673,17 +2677,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/ekonomi/istanbul-un-enflasyon-orani-aciklandi-aralik-ayi-zam-sampiyonlari-belli-oldu-2466247"
       },
-      "konular": [
-        "İstanbul Ticaret Odası",
-        "Enflasyon",
-        "İstanbul"
-      ],
+      "konular": [],
       "yayin": "2026-01-01T12:48:00+03:00",
       "puan": 13,
-      "durum": "elendi",
-      "baslik": "İstanbul Ticaret Odası Aralık Ayı Enflasyon Verilerini Paylaştı",
-      "ozet": "İstanbul Ticaret Odası, kentteki tüketici fiyatlarına dair aralık ayı değişim oranlarını kamuoyuyla paylaştı. Açıklanan veriler, şehirdeki fiyat hareketliliğinin aylık ve yıllık düzeydeki seyrini gözler önüne serdi. Bu rapor, İstanbul genelindeki ekonomik tabloyu ve fiyat artışlarının ulaştığı güncel seviyeyi ortaya koydu.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2026-haber-2466269",
@@ -2696,29 +2693,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/kahramanmaras-depremlerinde-152-kisiye-mezar-olmustu-3-kamu-gorevlisine-dava-acildi-2466269"
       },
-      "konular": [
-        "2023 Kahramanmaraş depremleri",
-        "Kahramanmaraş"
-      ],
+      "konular": [],
       "yayin": "2026-01-01T14:26:00+03:00",
       "puan": 12,
-      "durum": "yazildi",
-      "baslik": "Yıkılan sitedeki ihmal iddiaları üzerine kamu görevlilerine dava açıldı",
-      "ozet": "Kahramanmaraş merkezli depremlerde çok sayıda kişinin yaşamını yitirdiği Palmiye Sitesi'nin yıkılmasıyla ilgili hukuki süreç başlatıldı. Söz konusu binanın yıkımında sorumluluğu bulunduğu öne sürülen üç kamu görevlisi hakkında bilinçli taksirle ölüme ve yaralanmaya sebebiyet verme suçlamasıyla dava açıldı. İlgili kişiler için yirmi iki yıl altı aya kadar hapis cezası talep edildi.",
-      "kategori": "Afet",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/960px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/500px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
-        "genislik": 960,
-        "yukseklik": 960,
-        "orijinalGenislik": 1400,
-        "yazar": "Adem",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
-        "aciklama": "2023 Turkey–Syria earthquake",
-        "konu": "2023 Kahramanmaraş depremleri"
-      }
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2284964",
@@ -2731,16 +2709,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/hakkaride-toplu-tasimaya-zam-karari-2284964"
       },
-      "konular": [
-        "Hakkari",
-        "Toplu taşıma"
-      ],
+      "konular": [],
       "yayin": "2025-01-01T12:38:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Hakkari ilinde toplu taşıma ücretlerinde fiyat artışına gidildi",
-      "ozet": "Hakkari sınırları içerisinde şehir içi ulaşım hizmetlerinde yeni bir fiyat düzenlemesi yapıldı. Alınan karar doğrultusunda tam bilet bedeli 12 liraya, öğrenci bilet bedeli ise 8 liraya yükseltildi. Söz konusu tarife değişikliği ile birlikte ulaşım maliyetlerinde artış gerçekleşmiş oldu.",
-      "kategori": "Ulaşım"
+      "durum": "haber"
     },
     {
       "id": "2025-haber-2285056",
@@ -2753,29 +2725,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/ronesans-rezidans-furkan-apartmani-emlakbank-konutlari-depremin-2285056"
       },
-      "konular": [
-        "2023 Kahramanmaraş depremleri",
-        "Deprem"
-      ],
+      "konular": [],
       "yayin": "2025-01-01T15:59:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "Depremde Yıkılan Binaların Sorumluları Hakkında Arama Çalışmaları Sürüyor",
-      "ozet": "Kahramanmaraş merkezli depremlerin ardından geçen yirmi üç aylık sürece rağmen yıkılan binalarda sorumluluğu bulunan on altı kişi henüz yakalanamadı. Yakınlarını kaybeden ailelerin adalet arayışı devam ederken, haklarında yakalama kararı bulunan şüphelilerin bulunması için yürütülen çalışmalar sonuçsuz kaldı. Yüzlerce kişinin yaşamını yitirdiği binaların sorumlularının bulunması için hukuki süreç takip ediliyor.",
-      "kategori": "Afet",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/960px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg/500px-Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
-        "genislik": 960,
-        "yukseklik": 960,
-        "orijinalGenislik": 1400,
-        "yazar": "Adem",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg",
-        "aciklama": "2023 Turkey–Syria earthquake",
-        "konu": "2023 Kahramanmaraş depremleri"
-      }
+      "durum": "haber"
     },
     {
       "id": "2024-haber-2158055",
@@ -2788,16 +2741,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/31-martta-yapilacak-yerel-secim-icin-surec-basladi-2158055"
       },
-      "konular": [
-        "2024 Türkiye yerel seçimleri",
-        "Yüksek Seçim Kurulu"
-      ],
+      "konular": [],
       "yayin": "2024-01-01T13:21:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Yerel seçim takvimi resmen işlemeye başladı",
-      "ozet": "Yüksek Seçim Kurulu, yerel seçimlerde yer alacak siyasi partilerin listesini yarın kamuoyuyla paylaşacak. Seçim hazırlıkları kapsamında muhtarlık bölgesi askı listeleri ise 4 Ocak tarihinde ilçe seçim kurulları tarafından güncellenmek üzere askıya çıkarılacak.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2017335",
@@ -2810,16 +2757,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/siyaset/hkp-secime-girmeye-hak-kazandigini-duyurdu-2017335"
       },
-      "konular": [
-        "Halkın Kurtuluş Partisi",
-        "Türkiye'de seçimler"
-      ],
+      "konular": [],
       "yayin": "2023-01-01T02:24:00+03:00",
       "puan": 10,
-      "durum": "elendi",
-      "baslik": "Halkın Kurtuluş Partisi seçimlere katılma yeterliliği kazandı",
-      "ozet": "Halkın Kurtuluş Partisi, geçmiş yıllarda yaşadığı engellemelere rağmen seçimlere girebilmek için gerekli olan teşkilatlanma çalışmalarını yeniden tamamladığını açıkladı. Parti yönetimi, yasal şartları yerine getirerek seçimlere katılma hakkını elde ettiklerini kamuoyuna duyurdu.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2023-haber-2017468",
@@ -2832,30 +2773,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/dunya/new-yorkta-cevreci-defin-yasasi-kabul-edildi-2017468"
       },
-      "konular": [
-        "İnsan kompostu",
-        "New York",
-        "Defin"
-      ],
+      "konular": [],
       "yayin": "2023-01-01T17:07:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "New York eyaletinde insan bedeninin gübreye dönüştürülmesi yasallaştı",
-      "ozet": "New York eyalet yönetimi, vefat eden kişilerin cenazelerinin toprakla karıştırılarak gübre haline getirilmesine olanak tanıyan düzenlemeyi onayladı. Vali tarafından imzalanan bu yeni yasa ile birlikte, geleneksel defin yöntemlerine alternatif olarak biyolojik ayrıştırma süreci resmiyet kazandı. Söz konusu uygulama, çevreci bir yaklaşım olarak eyalet genelinde yasal bir seçenek haline geldi.",
-      "kategori": "Toplum",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/500px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 540,
-        "orijinalGenislik": 8207,
-        "yazar": "Dllu",
-        "lisans": "CC BY-SA 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
-        "aciklama": "View of the Empire State Building in New York City from the Top of the Rock at 30 Rockefeller Plaza during sunset. The tower was illuminated in green in honor of Climate Week NYC.[1]",
-        "konu": "New York"
-      }
+      "durum": "haber"
     },
     {
       "id": "2022-haber-1897066",
@@ -2868,17 +2789,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/marmaray-bilet-ucretlerine-rekor-zam-1897066"
       },
-      "konular": [
-        "Marmaray",
-        "Ulaştırma ve Altyapı Bakanlığı",
-        "İstanbul"
-      ],
+      "konular": [],
       "yayin": "2022-01-01T21:36:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Marmaray bilet tarifelerinde fiyat artışına gidildi",
-      "ozet": "Ulaştırma ve Altyapı Bakanlığı tarafından alınan kararla Marmaray bilet fiyatları güncellendi. Daha önce köprü ve Avrasya Tüneli geçiş ücretlerinde yapılan düzenlemelerin ardından, raylı sistem ulaşımında da yeni bir fiyat tarifesi uygulamaya konuldu.",
-      "kategori": "Ulaşım"
+      "durum": "haber"
     },
     {
       "id": "2022-haber-1896896",
@@ -2891,17 +2805,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika--turkiye-yeni-yila-boyle-girdi-dogalgaza-da-rekor-zam-1896896"
       },
-      "konular": [
-        "Doğalgaz",
-        "Türkiye",
-        "Ekonomi"
-      ],
+      "konular": [],
       "yayin": "2022-01-01T00:02:00+03:00",
       "puan": 12,
-      "durum": "elendi",
-      "baslik": "Doğalgaz fiyatlarında yeni yıl düzenlemesi yapıldı",
-      "ozet": "Yeni yılın ilk gününde doğalgaz tarifelerinde değişikliğe gidildi. Konutlarda kullanılan doğalgazın fiyatı yüzde 25 oranında artırıldı. Aynı düzenleme kapsamında elektrik üretim santrallerinin kullandığı doğalgazda yüzde 15, sanayi tesislerinde tüketilen doğalgazda ise yüzde 50 oranında fiyat artışı uygulandı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1803082",
@@ -2914,30 +2821,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/abdde-turkiyeye-yonelik-yaptirimlarin-da-oldugu-2021-savunma-butcesi-yasalasti-1803082"
       },
-      "konular": [
-        "ABD savunma bütçesi",
-        "Donald Trump",
-        "Amerika Birleşik Devletleri Kongresi"
-      ],
+      "konular": [],
       "yayin": "2021-01-01T23:20:00+03:00",
       "puan": 11,
-      "durum": "yazildi",
-      "baslik": "ABD savunma bütçesi için veto yetkisi aşıldı",
-      "ozet": "Amerika Birleşik Devletleri yönetimi tarafından hazırlanan savunma bütçesi, başkanlık vetosuna rağmen yürürlüğe girdi. Temsilciler Meclisi ve Senato bünyesinde yapılan oylamalarda üçte ikilik çoğunluk sağlandı. Bu gelişme sonucunda, daha önce geri çevrilen bütçe tasarısı yasalaşarak resmiyet kazandı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1200,
-        "orijinalGenislik": 1638,
-        "yazar": "Daniel Torok",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "aciklama": "Official Presidential Portrait of President Donald J. Trump in his second term",
-        "konu": "Donald Trump"
-      }
+      "durum": "haber"
     },
     {
       "id": "2021-haber-1802991",
@@ -2950,17 +2837,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-yeni-yila-boyle-basladi-1802991"
       },
-      "konular": [
-        "Recep Tayyip Erdoğan",
-        "Fikri Sağlar",
-        "Türkiye'de başörtüsü tartışması"
-      ],
+      "konular": [],
       "yayin": "2021-01-01T14:14:00+03:00",
       "puan": 9,
-      "durum": "elendi",
-      "baslik": "Cumhurbaşkanı Erdoğan'dan yargıdaki başörtüsü tartışmasına yönelik açıklama",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, yeni yılın ilk gününde gerçekleştirdiği cuma namazı çıkışında basın mensuplarının sorularını cevapladı. Eski milletvekili Fikri Sağlar'ın başörtülü hakimlerin adaletli karar veremeyeceğine dair ifadelerini eleştiren Erdoğan, bu tür bir yaklaşımın günümüz şartlarıyla bağdaşmadığını belirtti.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1712050",
@@ -2973,16 +2853,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/diyanetten-takvime-rekor-harcama-1712050"
       },
-      "konular": [
-        "Diyanet İşleri Başkanlığı",
-        "Takvim"
-      ],
+      "konular": [],
       "yayin": "2020-01-01T19:46:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Diyanet İşleri Başkanlığının 2020 Takvim Basım Maliyeti Açıklandı",
-      "ozet": "Diyanet İşleri Başkanlığı tarafından hazırlatılan 2020 yılı takvimlerinin basım süreciyle ilgili harcama detayları kamuoyuna yansıdı. Toplamda üç milyon üç yüz seksen dört bin adet basılan takvimler için yaklaşık dokuz milyon dokuz yüz bin Türk lirası tutarında bir ödeme yapıldığı belirtildi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2020-haber-1712037",
@@ -2995,30 +2869,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/bakan-kurum-5-termik-santralin-tamamen-bir-termik-santralin-ise-kismi-olarak-kapatilmasina-karar-verildi-1712037"
       },
-      "konular": [
-        "Termik santral",
-        "Murat Kurum",
-        "Çevre ve Şehircilik Bakanlığı"
-      ],
+      "konular": [],
       "yayin": "2020-01-01T19:09:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Altı termik santralin faaliyetlerine son verildi",
-      "ozet": "Çevre ve Şehircilik Bakanı Murat Kurum, çevre mevzuatına uyum sağlamayan tesislerle ilgili önemli bir karar alındığını duyurdu. Bu kapsamda beş termik santralin faaliyetleri tamamen durdurulurken, bir santralin ise kısmi olarak kapatılmasına hükmedildi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/TermoElectricaBulgaria.jpg/960px-TermoElectricaBulgaria.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/TermoElectricaBulgaria.jpg/500px-TermoElectricaBulgaria.jpg",
-        "genislik": 960,
-        "yukseklik": 720,
-        "orijinalGenislik": 1280,
-        "yazar": "—ArielR 23:29, 4 May 2006 (UTC)",
-        "lisans": "CC BY-SA 3.0",
-        "lisansUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:TermoElectricaBulgaria.jpg",
-        "aciklama": "Republika Power Plant in Bulgaria",
-        "konu": "Termik santral"
-      }
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1187723",
@@ -3031,17 +2885,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/hayko-cepkin-aydinda-vergi-rekortmeni-oldu-1187723"
       },
-      "konular": [
-        "Hayko Cepkin",
-        "Aydın",
-        "Vergi"
-      ],
+      "konular": [],
       "yayin": "2019-01-01T11:46:00+03:00",
       "puan": 11,
-      "durum": "elendi",
-      "baslik": "Aydın ilinde vergi rekortmenleri listesine Hayko Cepkin de girdi",
-      "ozet": "Aydın sınırları içerisinde gerçekleştirilen 2017 yılı vergi ödemeleri değerlendirildi. Yapılan incelemeler sonucunda sanatçı Hayko Cepkin, listenin yirminci sırasında yer alarak vergi rekortmenleri arasına adını yazdırdı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2019-haber-1187891",
@@ -3054,17 +2901,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-akpnin-ankara-adaylarini-acikladi-1187891"
       },
-      "konular": [
-        "2019 Türkiye yerel seçimleri",
-        "Recep Tayyip Erdoğan",
-        "Ankara"
-      ],
+      "konular": [],
       "yayin": "2019-01-01T14:26:00+03:00",
       "puan": 7,
-      "durum": "elendi",
-      "baslik": "Adalet ve Kalkınma Partisi Ankara Belediye Başkan Adaylarını Duyurdu",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, partisinin Ankara genelindeki yerel seçim adaylarını kamuoyuyla paylaştı. Yapılan açıklamada Cumhur İttifakı çatısı altında belirlenen yirmi beş adaydan üçünün Milliyetçi Hareket Partisi kontenjanından gösterildiği belirtildi.",
-      "kategori": "Siyaset"
+      "durum": "haber"
     },
     {
       "id": "2018-haber-896491",
@@ -3077,30 +2917,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-isaret-etti-akpli-vekil-gule-hakaret-yagdirdi-darbecilerin-siyasi-itleri-896491"
       },
-      "konular": [
-        "696 sayılı Kanun Hükmünde Kararname",
-        "Abdullah Gül",
-        "Adalet ve Kalkınma Partisi"
-      ],
+      "konular": [],
       "yayin": "2018-01-01T12:07:00+03:00",
       "puan": 9,
-      "durum": "yazildi",
-      "baslik": "696 Sayılı Kanun Hükmünde Kararname Üzerine Tartışmalar Sürüyor",
-      "ozet": "Sivillere yargı muafiyeti sağlayan 696 sayılı Kanun Hükmünde Kararname kamuoyunda tartışılmaya devam etti. On birinci Cumhurbaşkanı Abdullah Gül, düzenlemenin hukuk diliyle bağdaşmayan belirsizlikler içerdiğini belirterek eleştirilerini dile getirdi. Bu açıklamaların ardından siyasi çevrelerde konuyla ilgili farklı görüşler ve tepkiler ortaya çıktı.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Abdullah_G%C3%BCl_Senate_of_Poland_%28cropped%29.JPG",
-        "kucukUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Abdullah_G%C3%BCl_Senate_of_Poland_%28cropped%29.JPG",
-        "genislik": 624,
-        "yukseklik": 854,
-        "orijinalGenislik": 624,
-        "yazar": "Michał Koziczyński",
-        "lisans": "CC BY-SA 3.0 pl",
-        "lisansUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:Abdullah_G%C3%BCl_Senate_of_Poland_(cropped).JPG",
-        "aciklama": "President of Turkey Abdullah Gül in the Polish Senate",
-        "konu": "Abdullah Gül"
-      }
+      "durum": "haber"
     },
     {
       "id": "2017-haber-653929",
@@ -3113,18 +2933,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/tbmm-baskanvekili-hamzacebi-ilk-kez-yasam-tarzi-hedef-alindi-653929"
       },
-      "konular": [
-        "2017 Reina saldırısı",
-        "Akif Hamzaçebi",
-        "TBMM"
-      ],
+      "konular": [],
       "yayin": "2017-01-01T20:57:00+03:00",
       "puan": 8,
-      "durum": "yazildi",
-      "baslik": "Akif Hamzaçebi Reina Saldırısı Hakkında Değerlendirmelerde Bulundu",
-      "ozet": "TBMM Başkanvekili Akif Hamzaçebi, İstanbul'da gerçekleşen Reina saldırısına dair açıklama yaptı. Hamzaçebi, yaşanan bu olayın Türkiye'de ilk defa doğrudan yaşam tarzını hedef alan bir saldırı niteliği taşıdığını ifade etti.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2017-haber-653948",
@@ -3137,18 +2949,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/akp-anayasada-tartismali-maddeleri-perdeledi-653948"
       },
-      "konular": [
-        "2017 Türkiye anayasa değişikliği referandumu",
-        "Adalet ve Kalkınma Partisi",
-        "Türkiye Büyük Millet Meclisi"
-      ],
+      "konular": [],
       "yayin": "2017-01-01T22:46:00+03:00",
       "puan": 7,
-      "durum": "yazildi",
-      "baslik": "Anayasa değişikliği teklifinde maddelerin yerleri yeniden düzenlendi",
-      "ozet": "İktidar partisi, anayasa değişikliği teklifinde yer alan ve kamuoyunda tartışmalara yol açan bazı hükümleri farklı maddelerin içerisine taşıdı. Cumhurbaşkanına kararname çıkarma yetkisi tanıyan düzenleme, teklifin on beşinci maddesinden çıkarılarak on birinci maddeye dahil edildi. Bu değişiklikle birlikte tartışmalı hükümlerin teklif metni içerisindeki konumu yeniden belirlenmiş oldu.",
-      "kategori": "Siyaset",
-      "gorsel": null
+      "durum": "haber"
     },
     {
       "id": "2016-haber-457084",
@@ -3161,16 +2965,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/gsaraya-agir-vergi-cezasi-457084"
       },
-      "konular": [
-        "Galatasaray (futbol takımı)",
-        "Vergi"
-      ],
+      "konular": [],
       "yayin": "2016-01-01T11:41:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "Galatasaray Spor Kulübü'ne Vergi Cezası Kesildi",
-      "ozet": "Maliye Bakanlığı tarafından yapılan incelemeler sonucunda Galatasaray'a yönelik mali yaptırım kararı alındı. Kulüp yönetimi, kurumun 15 milyon lira tutarında vergi aslı ile 19 milyon lira değerinde vergi cezasıyla karşı karşıya kaldığını kamuoyuna bildirdi.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2016-haber-457135",
@@ -3183,17 +2981,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/secimden-sonra-twitterda-kapistilar-457135"
       },
-      "konular": [
-        "Trabzonspor",
-        "Muharrem Usta",
-        "Celil Hekimoğlu"
-      ],
+      "konular": [],
       "yayin": "2016-01-01T13:08:00+03:00",
       "puan": 5,
-      "durum": "elendi",
-      "baslik": "Muharrem Usta ve Celil Hekimoğlu Arasında Sosyal Medya Tartışması",
-      "ozet": "Başkanlık seçimleri sürecinde sergiledikleri uyumlu tavırla dikkat çeken Muharrem Usta ve Celil Hekimoğlu, seçimlerin ardından fikir ayrılığı yaşadı. İkili, sosyal medya platformu Twitter üzerinden birbirlerine yönelik eleştirilerde bulunarak tartışmaya girdi. Seçim dönemindeki dostane görüntülerin yerini gergin bir iletişim sürecine bıraktığı gözlemlendi.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2015-haber-176475",
@@ -3206,17 +2997,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/2015-zamla-basladi-alkol-ve-sigaraya-buyuk-zam-176475"
       },
-      "konular": [
-        "Vergi",
-        "Alkol",
-        "Sigara"
-      ],
+      "konular": [],
       "yayin": "2015-01-01T10:28:00+03:00",
       "puan": 8,
-      "durum": "elendi",
-      "baslik": "Yeni yılın ilk gününde alkol ve tütün ürünlerine vergi artışı yapıldı",
-      "ozet": "Takvimlerin yılın ilk gününü göstermesiyle birlikte alkollü içecekler ve sigara fiyatlarında değişikliğe gidildi. Söz konusu ürünlerin üzerindeki vergi oranları yükseltildi. Bu düzenleme ile birlikte piyasadaki satış fiyatlarında artış yaşandı.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2015-haber-176484",
@@ -3229,17 +3013,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/omer-asik-kendi-potasina-atti-spurs-kazandi-176484"
       },
-      "konular": [
-        "Ömer Aşık",
-        "San Antonio Spurs",
-        "NBA"
-      ],
+      "konular": [],
       "yayin": "2015-01-01T11:49:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "NBA maçında Ömer Aşık'ın kendi potasına attığı sayı sonucu belirledi",
-      "ozet": "Amerikan Basketbol Ligi mücadelesinde San Antonio Spurs, New Orleans Pelicans ile karşı karşıya geldi. Normal süresi eşitlikle sonuçlanan karşılaşmanın uzatma bölümünde, Ömer Aşık'ın kendi potasına gönderdiği top maçın kaderini değiştirdi. Bu talihsiz pozisyonun ardından San Antonio Spurs, rakibini 95-93 mağlup ederek sahadan galibiyetle ayrıldı.",
-      "kategori": "Spor"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-394706",
@@ -3252,16 +3029,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/motorlu-tasitlar-vergisi-artti-394706"
       },
-      "konular": [
-        "Motorlu taşıtlar vergisi",
-        "Vergi"
-      ],
+      "konular": [],
       "yayin": "2013-01-01T16:39:00+03:00",
       "puan": 6,
-      "durum": "elendi",
-      "baslik": "Motorlu taşıtlar vergisinde yeni oranlar uygulamaya girdi",
-      "ozet": "Taşıt sahiplerinin ödediği motorlu taşıtlar vergisi tutarlarında güncelleme yapıldı. Yeniden değerleme oranı baz alınarak belirlenen yüzde 7,80 oranındaki artış yürürlüğe konuldu.",
-      "kategori": "Ekonomi"
+      "durum": "haber"
     },
     {
       "id": "2013-haber-394590",
@@ -3274,30 +3045,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/obama-temsilciler-meclisi-de-gecikmeden-onaylamali-394590"
       },
-      "konular": [
-        "Mali uçurum",
-        "Barack Obama",
-        "Amerika Birleşik Devletleri Kongresi"
-      ],
+      "konular": [],
       "yayin": "2013-01-01T08:48:00+03:00",
       "puan": 5,
-      "durum": "yazildi",
-      "baslik": "ABD Başkanı Obama'dan mali uçurum anlaşması için onay çağrısı",
-      "ozet": "Barack Obama, Senato tarafından kabul edilen mali uçurum tasarısının ülke ekonomisi adına olumlu bir gelişme olduğunu ifade etti. Başkan, Temsilciler Meclisi üyelerinden de tasarıyı vakit kaybetmeden onaylamalarını istedi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/960px-President_Barack_Obama.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/500px-President_Barack_Obama.jpg",
-        "genislik": 960,
-        "yukseklik": 1199,
-        "orijinalGenislik": 2687,
-        "yazar": "Official White House Photo by Pete Souza",
-        "lisans": "Public domain",
-        "lisansUrl": null,
-        "kaynak": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
-        "aciklama": "U.S. President Barack Obama's official photograph in the Oval Office on December 6, 2012.",
-        "konu": "Barack Obama"
-      }
+      "durum": "haber"
     },
     {
       "id": "2012-haber-309644",
@@ -3310,30 +3061,10 @@
         "ad": "Cumhuriyet",
         "url": "https://www.cumhuriyet.com.tr/haber/erdogan-haniyeyi-kabul-etti-309644"
       },
-      "konular": [
-        "İsmail Haniye",
-        "Recep Tayyip Erdoğan",
-        "Filistin"
-      ],
+      "konular": [],
       "yayin": "2012-01-01T17:11:00+03:00",
       "puan": 5,
-      "durum": "yazildi",
-      "baslik": "Recep Tayyip Erdoğan ve İsmail Haniye İstanbul'da bir araya geldi",
-      "ozet": "Dönemin Başbakanı Recep Tayyip Erdoğan, Gazze'de görev yapan Filistin Hükümeti Başbakanı İsmail Haniye ile resmi bir görüşme gerçekleştirdi. İkili, bölgesel konuları ele almak üzere bir araya geldi.",
-      "kategori": "Siyaset",
-      "gorsel": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/03-03-2020_Ismail_Haniyeh_%28cropped%29.jpg/960px-03-03-2020_Ismail_Haniyeh_%28cropped%29.jpg",
-        "kucukUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/03-03-2020_Ismail_Haniyeh_%28cropped%29.jpg/500px-03-03-2020_Ismail_Haniyeh_%28cropped%29.jpg",
-        "genislik": 960,
-        "yukseklik": 1362,
-        "orijinalGenislik": 1977,
-        "yazar": "council.gov.ru",
-        "lisans": "CC BY 4.0",
-        "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
-        "kaynak": "https://commons.wikimedia.org/wiki/File:03-03-2020_Ismail_Haniyeh_(cropped).jpg",
-        "aciklama": "Ismail Abdel Salam Ahmed Haniyeh (Arabic: إسماعيل عبد السلام أحمد هنية‎, born 29 January 1962), a senior political leader of Hamas, at a meeting in Moscow with Konstantin Kosachev",
-        "konu": "İsmail Haniye"
-      }
+      "durum": "haber"
     }
   ],
   "haberYillari": [
